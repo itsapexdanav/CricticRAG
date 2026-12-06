@@ -9,7 +9,7 @@ def run_critic_rag(question: str, evidence: list[dict], generator, critic, regen
     started=time.perf_counter()
     draft=generator.complete(answer_prompt(question,evidence),temperature=0)
     claims=extract_claims(draft["text"])
-    if not claims: return {"draft_answer":draft["text"],"answer":draft["text"],"claims":[],"verdicts":[],"status":"no_claims","total_latency_seconds":time.perf_counter()-started}
+    if not claims: return {"draft_answer":draft["text"],"answer":"I cannot provide a reliable answer from the supplied evidence.","claims":[],"verdicts":[],"status":"extraction_failure","abstained":True,"total_latency_seconds":time.perf_counter()-started}
     review=critic.complete(critic_prompt(question,evidence,draft["text"],claims),temperature=0)
     verdicts=parse_verdicts(review["text"],claims,{c["chunk_id"] for c in evidence})
     correction=filter_claims(claims,verdicts,regenerate)

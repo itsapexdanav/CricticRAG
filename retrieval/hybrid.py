@@ -5,8 +5,12 @@ def hybrid_search(question: str, bm25, dense, documents: list[dict], k: int=5, c
     lexical=bm25.search(question,candidate_k)
     semantic=dense.search(question,candidate_k)
     fused=fuse([lexical,semantic],rrf_constant)[:candidate_k]
-    by_id={d["chunk_id"]:d for d in documents}
-    candidates=[{**by_id[x["chunk_id"]],"retrieval_score":x["score"],"source_ranks":x["source_ranks"]} for x in fused if x["chunk_id"] in by_id]
+    by_id=getattr(bm25,"by_id",None) or {d["chunk_id"]:d for d in documents}
+    lexical_scores={x["chunk_id"]:x["score"] for x in lexical}
+    dense_scores={x["chunk_id"]:x["score"] for x in semantic}
+    candidates=[{**by_id[x["chunk_id"]],"retrieval_score":x["score"],"source_ranks":x["source_ranks"],
+                 "rrf_score":x["score"],"bm25_score":lexical_scores.get(x["chunk_id"]),
+                 "dense_score":dense_scores.get(x["chunk_id"])} for x in fused if x["chunk_id"] in by_id]
     if reranker is not None:
         candidates=reranker.rerank(question,candidates)
     return candidates[:k]

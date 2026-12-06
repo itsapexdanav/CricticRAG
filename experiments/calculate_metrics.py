@@ -14,11 +14,23 @@ def main():
         records=[json.loads(line) for line in src.read_text(encoding="utf-8").splitlines() if line.strip()]
     else:
         payload=json.loads(src.read_text(encoding="utf-8")); records=payload if isinstance(payload,list) else payload.get("per_example",[])
+    if records and records[0].get('schema_version') == '2.0':
+        from evaluation.run_summary import summarize_run
+        summary=summarize_run(records)
+        out=Path(args.output)
+        if out.exists():
+            raise FileExistsError('Refusing to overwrite metrics; choose a new output path')
+        out.parent.mkdir(parents=True,exist_ok=True)
+        out.write_text(json.dumps(summary,indent=2,ensure_ascii=False),encoding='utf-8')
+        print(json.dumps(summary,indent=2))
+        return
     summary=aggregate_records(records,args.k)
     summary["input"]=str(src); summary["limitations"]=[]
     if not summary["claims"]["evaluable"]: summary["limitations"].append("Hallucination rate is undefined because no claim verdicts were supplied.")
     if not summary["cited_claims"]: summary["limitations"].append("Citation faithfulness is undefined because no claims with citations were supplied.")
-    out=Path(args.output); out.parent.mkdir(parents=True,exist_ok=True)
+    out=Path(args.output)
+    if out.exists(): raise FileExistsError('Refusing to overwrite metrics; choose a new output path')
+    out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(json.dumps(summary,indent=2,ensure_ascii=False),encoding="utf-8")
     print(json.dumps(summary,indent=2,ensure_ascii=False))
 

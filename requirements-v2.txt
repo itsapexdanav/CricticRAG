@@ -1,0 +1,19 @@
+# Windows/Python 3.11. Install CUDA torch separately using setup_environment.ps1.
+PyYAML==6.0.2
+pydantic==2.12.5
+numpy==2.2.6
+pandas==2.2.3
+sentence-transformers==3.4.1
+transformers==4.51.3
+huggingface-hub==0.36.0
+pytest==8.4.2
+streamlit==1.57.0
+plotly==6.5.0
+fastapi==0.124.0
+uvicorn==0.38.0
+httpx==0.28.1
+psutil==7.1.3
+nvidia-ml-py==13.615.71
+matplotlib==3.10.7
+sentencepiece==0.2.1
+gguf==0.17.1

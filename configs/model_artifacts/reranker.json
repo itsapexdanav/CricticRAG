@@ -1,0 +1,7 @@
+{
+  "role": "reranker",
+  "repo": "BAAI/bge-reranker-base",
+  "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+  "license": "mit",
+  "local_path": ".cache\\checkpoints\\reranker\\2cfc18c9415c912f9d8155881c133215df768a70"
+}

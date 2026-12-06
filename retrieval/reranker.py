@@ -1,29 +1,33 @@
-from __future__ import annotations
-
+﻿from __future__ import annotations
+import json
+from pathlib import Path
+from gpu.policy import adaptive_batches, release_cuda, require_cuda, verify_model
 
 class CrossEncoderReranker:
-    """Rerank the RRF candidate set with a sentence-transformers cross encoder."""
+    def __init__(self, model_name='BAAI/bge-reranker-base',device='cuda:0',batch_size=8):
+        from sentence_transformers import CrossEncoder
+        self.device = str(require_cuda(device))
+        artifact = json.loads(Path('configs/model_artifacts/reranker.json').read_text(encoding='utf-8'))
+        if artifact['repo'] != model_name:
+            raise ValueError('Reranker differs from pinned artifact')
+        self.model = CrossEncoder(artifact['local_path'],device=self.device,local_files_only=True)
+        verify_model(self.model.model,self.device)
+        self.batch_size,self.retries = batch_size,[]
+        self.truncation_events=[]
 
-    def __init__(self, model_name: str = "BAAI/bge-reranker-base"):
-        try:
-            from sentence_transformers import CrossEncoder
-            from huggingface_hub import snapshot_download
-        except ImportError as exc:
-            raise RuntimeError("Install criticrag[retrieval] to enable the cross-encoder reranker") from exc
-        self.model_name = model_name
-        try:
-            local_model = snapshot_download(repo_id=model_name, local_files_only=True)
-            self.model = CrossEncoder(local_model, local_files_only=True)
-        except Exception:
-            # If it is not cached, permit the normal Hugging Face download path.
-            self.model = CrossEncoder(model_name)
-
-    def rerank(self, question: str, candidates: list[dict]) -> list[dict]:
+    def rerank(self,question,candidates):
         if not candidates:
             return []
-        pairs = [(question, item["text"]) for item in candidates]
-        scores = self.model.predict(pairs, show_progress_bar=False)
-        ranked = []
-        for item, score in zip(candidates, scores):
-            ranked.append({**item, "retrieval_score": float(score), "rrf_score": item["retrieval_score"]})
-        return sorted(ranked, key=lambda item: (-item["retrieval_score"], item["chunk_id"]))
+        verify_model(self.model.model,self.device)
+        pairs = [(question,item['text']) for item in candidates]
+        window=min(self.model.tokenizer.model_max_length,self.model.model.config.max_position_embeddings)
+        lengths=[len(self.model.tokenizer(a,b,truncation=False)['input_ids']) for a,b in pairs]
+        self.truncation_events.extend({'chunk_id':item['chunk_id'],'tokens':length,'encoder_window':window}
+                                      for item,length in zip(candidates,lengths) if length>window)
+        scores = adaptive_batches(pairs,lambda batch:list(self.model.predict(batch,batch_size=len(batch),show_progress_bar=False)),self.batch_size,self.retries.append)
+        ranked = [{**item,'reranker_score':float(score),'retrieval_score':float(score),'rrf_score':item.get('rrf_score',item['retrieval_score'])} for item,score in zip(candidates,scores)]
+        return sorted(ranked,key=lambda item:(-item['retrieval_score'],item['chunk_id']))
+
+    def close(self):
+        self.model = None
+        release_cuda()

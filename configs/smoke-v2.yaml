@@ -1,0 +1,19 @@
+schema_version: '2.0'
+phase: smoke
+seed: 17
+device: cuda:0
+conditions: [E1, E5]
+fiqa_root: data/raw/fiqa/fiqa
+retrieval:
+  method: hybrid_rerank
+  candidate_k: 50
+  evaluation_k: 10
+  context_k: 5
+  rrf_constant: 60
+nli_threshold: 0.8
+nli_threshold_status: development setting, uncalibrated, no final research use
+roles:
+  generator: {context: 8192, max_tokens: 1024, seed: 17}
+  extractor: {context: 6656, max_tokens: 1536, seed: 17}
+  critic: {context: 8192, max_tokens: 512, seed: 17}
+  evaluator: {context: 8192, max_tokens: 512, seed: 17}
