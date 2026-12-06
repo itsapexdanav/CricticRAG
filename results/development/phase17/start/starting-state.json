@@ -1,0 +1,3703 @@
+{
+  "git_head_before_checkpoint": "41f4ac7ec2b52f356a8e7ae71b3dba9345a9f83d",
+  "git_status": " M .gitignore\n M README.md\n M dashboard/app.py\n M docs/DATASET_PROTOCOL.md\n M docs/EXPERIMENT_LEDGER.md\n M docs/EXPERIMENT_PROTOCOL.md\n M docs/HUMAN_ANNOTATION_PROTOCOL.md\n M docs/METRIC_DEFINITIONS_AND_VALIDATION.md\n M docs/PAPER_DRAFT.md\n M docs/RESEARCH_LOG.md\n M scripts/validate_dashboard.py\n M test_verifier_model.py\n?? .streamlit/\n?? CHANGELOG.md\n?? configs/experiment-registry-v3.yaml\n?? configs/model_candidates/phase16-gemma3.json\n?? configs/model_candidates/phase16-minicheck.json\n?? configs/model_candidates/phase16-qwen3.json\n?? configs/phase16-development.json\n?? dashboard/phase16.py\n?? data/manifests/\n?? docs/HALLUCINATION_LOCALIZATION_ANALYSIS.md\n?? docs/METHODOLOGY_V3.md\n?? docs/PHASE1_6_VALIDATION_REPORT.md\n?? docs/PHASE1_FILE_INVENTORY.txt\n?? docs/RAGTRUTH_EXPERIMENTAL_PROTOCOL.md\n?? docs/VERIFIER_CAPABILITY_BENCHMARK.md\n?? phase16/\n?? results/development/phase15/\n?? results/development/phase16/MiniCheck-20261206T145628Z.txt\n?? results/development/phase16/answer-judge-probe-v1/\n?? results/development/phase16/authored-reference-sensitivity.json\n?? results/development/phase16/benchmark/\n?? results/development/phase16/capability-fixtures-v1/\n?? results/development/phase16/capability-fixtures-v2/\n?? results/development/phase16/capability-summary-v2.json\n?? results/development/phase16/comparison-v1/\n?? results/development/phase16/controlled-development-20261206T141126Z.txt\n?? results/development/phase16/controlled-development-20261206T144306Z.txt\n?? results/development/phase16/controlled-v1/\n?? results/development/phase16/controlled-v2/\n?? results/development/phase16/dashboard-final-console.txt\n?? results/development/phase16/dashboard-final-validation.json\n?? results/development/phase16/dashboard-historical-console.txt\n?? results/development/phase16/dashboard-historical-validation.json\n?? results/development/phase16/dataset-v1/\n?? results/development/phase16/engineering-tests-v2.xml\n?? results/development/phase16/engineering-tests-v3.xml\n?? results/development/phase16/engineering-tests-v4.xml\n?? results/development/phase16/engineering-tests.xml\n?? results/development/phase16/evaluation-20261206T145803Z.txt\n?? results/development/phase16/evaluation-20261206T145850Z.txt\n?? results/development/phase16/execution-progress.json\n?? results/development/phase16/extraction-20261206T140126Z.txt\n?? results/development/phase16/extraction-guard-v2-replay.json\n?? results/development/phase16/extraction-v1/\n?? results/development/phase16/final-tests.xml\n?? results/development/phase16/gemma3-benchmark-20261206T135623Z.txt\n?? results/development/phase16/human-answers-20261206T145853Z.txt\n?? results/development/phase16/human-answers-v1/\n?? results/development/phase16/human-review-v1/\n?? results/development/phase16/llama-benchmark-console.txt\n?? results/development/phase16/minicheck-download-console.txt\n?? results/development/phase16/minicheck-download-elevated-console.txt\n?? results/development/phase16/minicheck-v1/\n?? results/development/phase16/postprocessing-progress.json\n?? results/development/phase16/pre-inference-tests.xml\n?? results/development/phase16/progress.json\n?? results/development/phase16/qwen-benchmark-console.txt\n?? results/development/phase16/qwen3-benchmark-20261206T135024Z.txt\n?? results/development/phase16/start/checkpoint-paths.txt\n?? results/development/phase16/start/environment-current.json\n?? results/development/phase16/start/environment-versions.json\n?? results/development/phase16/start/gemma3-tokenizer.json\n?? results/development/phase16/start/qwen3-tokenizer.json\n?? results/development/phase16/tokenizer-conversion-console.txt\n?? results/development/phase16/validation-console.txt\n?? results/development/phase16/validation/\n?? results/infrastructure/\n?? results/qualification/\n?? results/smoke/\n?? scripts/phase16_after.py\n?? scripts/phase16_annotation_workflow.py\n?? scripts/phase16_answer_bias.py\n?? scripts/phase16_answer_review.py\n?? scripts/phase16_benchmark.py\n?? scripts/phase16_benchmark_summary.py\n?? scripts/phase16_checkpoint.py\n?? scripts/phase16_closeout.py\n?? scripts/phase16_common_population.py\n?? scripts/phase16_dataset.py\n?? scripts/phase16_evaluate.py\n?? scripts/phase16_execute.py\n?? scripts/phase16_extract.py\n?? scripts/phase16_extraction_guard.py\n?? scripts/phase16_finalize_docs.py\n?? scripts/phase16_fixture_erratum.py\n?? scripts/phase16_fixtures.py\n?? scripts/phase16_human.py\n?? scripts/phase16_human_answers.py\n?? scripts/phase16_import_adjudication.py\n?? scripts/phase16_minicheck.py\n?? scripts/phase16_prepare_minicheck.py\n?? scripts/phase16_progress.py\n?? scripts/phase16_reports.py\n?? scripts/phase16_run.py\n?? scripts/phase16_tokenizers.py\n?? scripts/phase16_validate.py\n?? scripts/phase17_checkpoint.py\n?? tests/test_phase16.py\n",
+  "prior187_sha256": {
+    "results/development/phase15/dashboard-comparison-console.txt": "88cba83504f7d72fa73fd1397edec056112194126e80c86a5f99a66d75f5ed7a",
+    "results/development/phase15/dashboard-comparison-validation.json": "44db141c070ec62009600bc3703c2e1207882765c2343aaddf32c125f7871dc1",
+    "results/development/phase15/dashboard-final-console.txt": "59fe1a8c22b5f9b74022b1c7c810dd57dc252af16c18c7608021a581b6ff1194",
+    "results/development/phase15/dashboard-final-validation.json": "929cc9b5ba961040b8034dfba5b7ad399f7900c63713f8a587aecd818d9cae84",
+    "results/development/phase15/dashboard-historical-v2-console.txt": "887c73d5259e66fa803a691e9f546552a514f4279d774b500001aa6be56b6232",
+    "results/development/phase15/dashboard-historical-v2-validation.json": "114e15a181148f4f8feaffcb6ebef533fdf86de33fbe83af3e367c1d0ac5de43",
+    "results/development/phase15/dashboard-historical-validation.json": "62befe153669d1633f75fa8edba62c7408c8dbcaa5733c16ffc7365e622aa535",
+    "results/development/phase15/final-tests.xml": "393afda95490ce4d296ed7fc5f1b4a47ff6de1b15a91e78d3faf774a7bd1a327",
+    "results/development/phase15/human-material-audit.json": "0c998c42a0f279252c5dba0181856853284e0089ec550acf6e77372a266536d4",
+    "results/development/phase15/human-review-preparation.json": "824de0e10ce172bfcf2c9ca4976ad3e85721e2c860e59ba4839d69573c0409bb",
+    "results/development/phase15/metric-v2-tests.xml": "e8dfaa450fd52b3ecca6ee05384d4c3b61431883309b62f32b1a01612edfcd61",
+    "results/development/phase15/tests.xml": "39379f22160a2eba09b315513d0f9660f9d119035b4536d37e9f5b9d031f24ea",
+    "results/development/phase15/answer-rubric-v1/events.json": "02cd46facb0bb022a3dd10d4732c7c6394c6510724464566debbd235e1d39164",
+    "results/development/phase15/answer-rubric-v1/gpu_telemetry.json": "873aec4421d3ebd8bbe6cb96f0e2bb217f8f2b9605deb878ddc8bea58abd5dd4",
+    "results/development/phase15/answer-rubric-v1/manifest.json": "17e14ace1ee0988ae664ed8eceec1fff6de2f25abfe669c715f45b520b99f752",
+    "results/development/phase15/answer-rubric-v1/scores.json": "e47f3604c33303f727241b1ece50eafb22318782c9f699ef929da56dfe49b7f4",
+    "results/development/phase15/answer-rubric-v1/state.sqlite": "c7f0861aa73ec631af306de644b8622e144e96cef47bbc1d79aa19385d2e7079",
+    "results/development/phase15/audit-v1/claim-forensics.jsonl": "eeccef5c99e0a6b3c16bdd11a1da9c18b5de6f9728873c06791552b273cf8cb9",
+    "results/development/phase15/audit-v1/historical-sha256.json": "3a4cca7f5b471b8225fb3a9fd4c380cd8d7e06c0be1a4dea2f319d68c6e63452",
+    "results/development/phase15/audit-v1/reconstruction.json": "92c444d0b814c5352aa6b55a08c5f40520f40af37300b999f806fc43cc5c64e1",
+    "results/development/phase15/comparison-v1/analysis.json": "263727043f6e814e68199fadb299ea019a45f5f50fe61162a710dcc1c70ec08f",
+    "results/development/phase15/comparison-v1/events.json": "e6b25613e713e9ab38e3c08d8819f5da1d6e0329e1902bf487cddb202501d9af",
+    "results/development/phase15/comparison-v1/gpu_telemetry.json": "d2137e1d29c22b8a48c8bb68384fbc0c63e3894f28f96b2628b648c0400df077",
+    "results/development/phase15/comparison-v1/manifest.json": "caab9fce8ef31b7291ca3bf15406345dff9370c513249c36944c51778384a1b7",
+    "results/development/phase15/comparison-v1/result.json": "7cf3ac9cfd26304382442e5f8aec3e2096d0a76fd3625a09b8643b1ccfaf6f4d",
+    "results/development/phase15/comparison-v1/summary-frozen-reference.json": "ccd6e5b746b8d1c876c1d9980860565746a6aa4512d2520407a0f238574601c3",
+    "results/development/phase15/comparison-v1/summary-v3.json": "9231bd00c1abc38d8ee71467c318dfe7f27bc929c60113d692fd3c8d4a1525d6",
+    "results/development/phase15/comparison-v1/fiqa/policy-metrics.csv": "244746b45cb39a2155f835bc0fdd2984ba813633ff7aa18512187589d363fb41",
+    "results/development/phase15/comparison-v1/fiqa/policy-metrics.tex": "278ae3f4eefa2fd4ef21f0f462b8478b1731f1e494abee0142f68f8fd13552d1",
+    "results/development/phase15/comparison-v1/fiqa/queries.json": "54441107cbe42474d80bdd548b95a123614fbf17d2a93f775f40a7ad0ef07f7d",
+    "results/development/phase15/comparison-v1/fiqa/tradeoff.png": "b03b6efbe9ddc5bc367a4a4f01779d6d592e5223f3b88eacb4a185183680353a",
+    "results/development/phase15/comparison-v1/fiqa/tradeoff.svg": "c63bf9dead6586123db56b11da22636e867792195068a663ef5d9d10864b3b64",
+    "results/development/phase15/comparison-v1/ragtruth/policy-metrics.csv": "95094b5121e1b7cccdb8297873f9704c43f708fccc8af20331c611305f5101d4",
+    "results/development/phase15/comparison-v1/ragtruth/policy-metrics.tex": "0f710b844aa50e36e5f83e28b611fd8a7414bbd8c5baf6ebd9edbcf3d594eafe",
+    "results/development/phase15/comparison-v1/ragtruth/queries.json": "85a26880ad41116df2d5dba74bb175e193c10ccfca176971605f39bd37bbb3cf",
+    "results/development/phase15/comparison-v1/ragtruth/tradeoff.png": "b6281514d521387b8055b4996f20fbe3b7a4a2fcfe415dced45fa513d21c5be5",
+    "results/development/phase15/comparison-v1/ragtruth/tradeoff.svg": "a5311f483d721f989ef729f43cc1f2f0697eb60588531eaae051d998cd47c251",
+    "results/development/phase15/comparison-v2/analysis.json": "730cdba60a946d74803aaee5498af3bcd5dfac21ee1ae5460f1170ce86690596",
+    "results/development/phase15/comparison-v2/events.json": "e6b25613e713e9ab38e3c08d8819f5da1d6e0329e1902bf487cddb202501d9af",
+    "results/development/phase15/comparison-v2/gpu_telemetry.json": "d2137e1d29c22b8a48c8bb68384fbc0c63e3894f28f96b2628b648c0400df077",
+    "results/development/phase15/comparison-v2/manifest.json": "3a690e4581aef3eaa92692f91a40d4f1200baeea099b15497194be20911e6ad8",
+    "results/development/phase15/comparison-v2/result.json": "d191c2019bd14d555b93e4892675ee746013e184b20bfc7ce548814dc9269470",
+    "results/development/phase15/comparison-v2/summary-frozen-reference.json": "99645e9ec4f02cc55faf79ddb20a8d34b909dddd94a4365823dfe6758899d4af",
+    "results/development/phase15/comparison-v2/summary-v3.json": "4f55a593c5788d0aee4595a2dea5289836c2a5b65cbc7e59db57a549bf9baec3",
+    "results/development/phase15/comparison-v2/fiqa/policy-metrics.csv": "244746b45cb39a2155f835bc0fdd2984ba813633ff7aa18512187589d363fb41",
+    "results/development/phase15/comparison-v2/fiqa/policy-metrics.tex": "278ae3f4eefa2fd4ef21f0f462b8478b1731f1e494abee0142f68f8fd13552d1",
+    "results/development/phase15/comparison-v2/fiqa/queries.json": "6a7dfab91a58f800034c6ade274f445a8520581f2969c4e40dbd2652305b5c80",
+    "results/development/phase15/comparison-v2/fiqa/tradeoff.png": "b03b6efbe9ddc5bc367a4a4f01779d6d592e5223f3b88eacb4a185183680353a",
+    "results/development/phase15/comparison-v2/fiqa/tradeoff.svg": "66ee31d1976de2cb708a622ab97bff0e9411afa945d91f59e4ccddcd03ea2002",
+    "results/development/phase15/comparison-v2/ragtruth/policy-metrics.csv": "95094b5121e1b7cccdb8297873f9704c43f708fccc8af20331c611305f5101d4",
+    "results/development/phase15/comparison-v2/ragtruth/policy-metrics.tex": "0f710b844aa50e36e5f83e28b611fd8a7414bbd8c5baf6ebd9edbcf3d594eafe",
+    "results/development/phase15/comparison-v2/ragtruth/queries.json": "d430e86116099c45db3dcdc05f8b4ef08d074b5857cb54e51af683b99d389b19",
+    "results/development/phase15/comparison-v2/ragtruth/tradeoff.png": "b6281514d521387b8055b4996f20fbe3b7a4a2fcfe415dced45fa513d21c5be5",
+    "results/development/phase15/comparison-v2/ragtruth/tradeoff.svg": "2c4e4fe5579085b38b947e40d72fb4495bce6e4aa974e80d9308fcc66b6220d0",
+    "results/development/phase15/controlled-v1/events.json": "6f104030d2fdd5fd90a33955fc666769c36838daee15b0d21f53792e18287b71",
+    "results/development/phase15/controlled-v1/gpu_telemetry.json": "c265ad7a29139a126b8a6157b512384cf8ea803e2c6c57d6d0ea6d086ffbb6c7",
+    "results/development/phase15/controlled-v1/manifest.json": "cd8dd5cf5832ce2fa806111547155da8458569a6059dd3f286799defb6bf633f",
+    "results/development/phase15/controlled-v1/qualification.json": "bb1f4b8a589589af64de114acd6b1cc420e9c51068df75749e700b1b7a3d0244",
+    "results/development/phase15/controlled-v1/result.json": "edc41e2c1b2eb292c5902f0493b9250cae0b00180d259ab8728df3c68bc67996",
+    "results/development/phase15/controlled-v1/source.zip": "72be473d3329f7d24fbb3f072bbe62f8b90f045a85969f2f0442c9f07e59bfd7",
+    "results/development/phase15/controlled-v1/state.sqlite": "790fb15426117c3e9a0be03e11f90c866246488f3e8711f18a0912a1c849d83f",
+    "results/development/phase15/controlled-v1/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/development/phase15/controlled-v1/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/development/phase15/controlled-v1/summary-frozen-reference.json": "0a7b635742c5a32a36d2a55a93eb600792cf6519400b70db13459f5b0597b706",
+    "results/development/phase15/controlled-v1/summary-v3.json": "5d8d7c4d58ba802b53ddc15f826604479849da0679ee2d92124b410f00dbc671",
+    "results/development/phase15/controlled-v1/fiqa/queries.json": "1954cb6d4eaeb9c89f83a9a37494a85b1113fe9d362fb2378d6b3edad6beb507",
+    "results/development/phase15/controlled-v1/ragtruth/queries.json": "422490611b8bad459479a2f01bb273e1dbc7601138e6bd4dedaa9a66de0e1327",
+    "results/development/phase15/evaluator-bias-v1/bias.json": "32ac55a5e40d63bb12f1ab8afd0401fb3f421e809a89bcbc896c7d7b0a9f98af",
+    "results/development/phase15/extraction-v1/events.json": "e7fd0f0cb83a8af0ee933467b521bb82732065cbc30413baf3dfda59b7fcde5d",
+    "results/development/phase15/extraction-v1/extraction.json": "2e92b9eade87a24e4a89f7337c81420269801c05e46770ae42a39647937e24c2",
+    "results/development/phase15/extraction-v1/gpu_telemetry.json": "7252c2f7598a57501c91d1039ff5788bd1adcbea4cf50f948581eaa21ef290f8",
+    "results/development/phase15/extraction-v1/manifest.json": "1c3fb10a1e3153d2c10330b6e4b4ad7820da0b6fca6606a5dcbd54581737eae0",
+    "results/development/phase15/extraction-v1/state.sqlite": "5c53abe7c6819398e59bfda0b3208cdb7d9c0482318bdd10927ace059f1de54b",
+    "results/development/phase15/nli-probe-v1/probe.json": "8e34e941e494a7164d5fc3ef1bb3317b976901fa3e8dd7547602de3aa58c81eb",
+    "results/development/phase15/prompt-control-v1/branches.json": "df4cfa96ac6172482ade60bf53c59be78863191215d95f6fe7278fe3a7c32875",
+    "results/development/phase15/prompt-control-v1/events.json": "66bc12084d3d5e42712bfa9c05dc8ceded74535ebeae9c0cf79b6ebca9013169",
+    "results/development/phase15/prompt-control-v1/gpu_telemetry.json": "e3f00a31622ff18d46cb5f7b0c9b52e4ab002a6780046b1fc55013cee951542d",
+    "results/development/phase15/prompt-control-v1/manifest.json": "a5c4469e0298c76db194169fdc4831b0dd79f850c92a0b6e3d66816ab344d31f",
+    "results/development/phase15/prompt-control-v1/state.sqlite": "fb2b94cf721d07ee3e92aaa8f215741556fe3c1018819dd534cfb1804cc29cb9",
+    "results/development/phase15/qualification-critic-v1/qualification.json": "ac6e62f108aa2d49adf577f527d1d63eb23334e78944f9502b16d952f47ca8aa",
+    "results/development/phase15/qualification-critic-v3/qualification.json": "96c7860c3cfed11bce3ff08f797a9b50c4d5206da5fb83f16a866eea664c56ba",
+    "results/development/phase15/qualification-evaluator-v1/qualification.json": "a74d243b82c59213c7da42ac948822f3b277178e9491fb63fba4b3518a403aea",
+    "results/development/phase15/qualification-evaluator-v2/qualification.json": "12473b4e660b3d54c22cb25aff296cdc7cb373754046ae5d010ce1f827f55a4a",
+    "results/development/phase15/qualification-evaluator-v3/qualification.json": "17bb18a72a4f57a12478f5fda6a7d0bf13cf784fb94c3835f2fe80b51769a0ce",
+    "results/development/phase15/qualification-extractor-v1/qualification.json": "0bf80d407e7d4ec70e911367c893d114317e6ae5199cdc4894d05f90bb03c8e7",
+    "results/development/phase15/qualification-extractor-v2/qualification.json": "0f2e9cef08f0655c58c745b5971898bead8a801089de5be70717be8c7b8bbd1c",
+    "results/development/phase15/qualification-extractor-v3/qualification.json": "9cd63d90c3b7a8d2fefa1f501909c876a4dcc5b1e37dccd83c2103d215750312",
+    "results/development/phase15/qualification-secondary-v1/qualification.json": "d3afa3453e25281d7be806b3f46bda39bc8b07635ec638681564c1449c7ea874",
+    "results/development/phase15/qualification-secondary-v3/qualification.json": "2c5506db096272f199e0d728729f4c6f0358312f730b222756b5d6e9ce8e7d58",
+    "results/development/phase15/sentence-ablations-v1/branches.json": "ac79e8fa5f5d20819f3dc0c15f89445fe825038b94a0a774b6d6042d173b0b2f",
+    "results/development/phase15/sentence-ablations-v1/events.json": "30d7b9edc0cd53813c432f0f78186b13e114c77ef21c4d1ceb4c92dbbf61f57c",
+    "results/development/phase15/sentence-ablations-v1/gpu_telemetry.json": "4fb84fc555cb03ba3ab1d51d48896fccb98dff26bde685144600146e6fcade14",
+    "results/development/phase15/sentence-ablations-v1/manifest.json": "3507264599fe8f581e99078331298e4bc96debd9267ce37fee2fabbf79e6d827",
+    "results/development/phase15/sentence-ablations-v1/state.sqlite": "95339e0ac06ff728ea45b28f441b21e9b70eabf92061fc173cddfdc3c1287027",
+    "results/development/phase15/validation/closeout.json": "e80862f2fd371ae7a3bddf9f74a9104b90d6ca57f8267b3bf35963a611895012",
+    "results/development/phase15/validation/final-source-phase15.zip": "831f4c1d5f40477f55cc07da7fed5fbdd819982a808ff049f916ef2a836678c1",
+    "results/development/phase15/validation/final-source-sha256.json": "f6b060754a7adbc313b52174ce1dcf29fcde4a1915796ce4d1c3e7a0ec9f807b",
+    "results/development/phase15/validation/source-phase15.zip": "bde306d748e215415e0b8e292ae5a1775b01f9449918b14d5dcc0ec458f2590b",
+    "results/development/phase15/validation/source-sha256.json": "61230e4e63c3b0de440d35beb28336608ef56d15bf9724a515413406135a2ee0",
+    "results/development/phase15/validation/validation.json": "87e747060ab08758e92acf38fe96894110211a65eecfdaeb3be8d87d409f83ec",
+    "results/smoke/paired/smoke-20261206-v2/events.json": "cb1ec1693f8bcb877fa926f35ee4966cb58fe49b8b0ed57994bf83079608e349",
+    "results/smoke/paired/smoke-20261206-v2/gpu_telemetry.json": "aa81ec722fbcc37b8204daa7b938f3afdcae31c091bfb3b03d39991af2660aca",
+    "results/smoke/paired/smoke-20261206-v2/manifest.json": "3f4a2a41df315878c62fcf0729bc67748ba202742c7eebaf59a0dc43235cc130",
+    "results/smoke/paired/smoke-20261206-v2/result.json": "e763733d0e18e6041687995190527db03e36b87ed0ce2c048df9d92ad0d64b68",
+    "results/smoke/paired/smoke-20261206-v2/source.zip": "2d69a430c11f212f513b7282aaad915a23ae632f5ede97c38a0d8256ada0da03",
+    "results/smoke/paired/smoke-20261206-v2/state.sqlite": "703f66d24fd1c79c7ca605bf9e59f6499a9e5a408317d195c41854a099930e5c",
+    "results/smoke/paired/smoke-20261206-v2/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/smoke/paired/smoke-20261206-v2/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/smoke/paired/smoke-20261206-v2/summary.json": "9d5afeff87cd24144c18ea499d87ea505aac01a4be3ea7ee427bca69223809eb",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/claims.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/claims.jsonl": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/metrics.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/metrics.tex": "c6732af8888ae1075036a88f28abc701a967461e0620c092a791bb1c7b0df44a",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/queries.json": "b98dd5001938971a682e86bafc1935cca5497be3958ab373778ab3ea1b75e191",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/queries.jsonl": "0925687b322765fb28b5769d49eeffa5969a0ecc3d81dba4f2608169fcc3b711",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/summary.json": "b5c4763abba11df748d718843668f449611a86f0cb94aff22ed9314619499d47",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/claims.csv": "85a034140ce45c077ba43aeb0c2dac47128b930653ad4c333e76d6c3f25b6d7b",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/claims.jsonl": "ae35f0ecc3b7d33cd500944294ed52ca1d58c53a95bcec553689652500ba5a6a",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/metrics.csv": "ade8bb99bf8a2849ebb996f326cd16e5ee6dc5ab420582b1e14d5c287460f542",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/metrics.tex": "ff724401276bc4112b3628a543fdef9ccd8ac79ba5ecf2e3f68e07b8bd84de2d",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/queries.json": "74b82776ccfbbd97aef83e3d5ac6e79fe0671028b8f99a78924eeca8e0e90d06",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/queries.jsonl": "a2069d2ce7c86f42ceef947b175426739668d5d6bdf4098418ea057ee9035219",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/residual-rates.png": "6b1773218d3e47ce8a67839e26d345e0d6c61ece60234544a83b89bc5df33da5",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/residual-rates.svg": "d51224581097129648583ef9b91b73a59d181eaa012c585cd32159a658e5203d",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/summary.json": "0a8ffaff09da99ae95ddc442d523af586c4ad9b53353964260fafef593fd330c",
+    "results/smoke/paired/smoke-20261206-v2r1/events.json": "70cf2c76897417d6bc1d95a220512a3d4f64af0ca14d4c77324a06871edd5ca8",
+    "results/smoke/paired/smoke-20261206-v2r1/gpu_telemetry.json": "0fa63fe664695d3787da125f740bc594a31ff9973c49a3ab82803b8f2b4d21a2",
+    "results/smoke/paired/smoke-20261206-v2r1/manifest.json": "a94dfdebfd8f3fba9ce1119348d339fe3da3c21db811034c60d613bed62f81eb",
+    "results/smoke/paired/smoke-20261206-v2r1/result.json": "c51b2b8727249ddf78262ffc659938cf66c7365088e2590db0be762ea28e11f9",
+    "results/smoke/paired/smoke-20261206-v2r1/source.zip": "87a0af2e0e778600205fd6cd3bc034ce4e44e524d447be4aa450e28bc6e37d16",
+    "results/smoke/paired/smoke-20261206-v2r1/state.sqlite": "5b283d7d35b27ab3856adb3aebb4fe5fa34b547b452efa2ae89ac4f636667f97",
+    "results/smoke/paired/smoke-20261206-v2r1/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/smoke/paired/smoke-20261206-v2r1/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/smoke/paired/smoke-20261206-v2r1/summary.json": "069315ec14e2b670f026fae4ae1754592c756d1629e80dea5fb80352e03a6ad0",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/claims.csv": "7d4ab752b974fc28a7d487fd0d3f780b8fd1ead0f58d45f065b5d2b5a70696db",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/claims.jsonl": "4f2953fca931838b9d49cb3d8f139f6f5bf57de5177b789f31e554d9af31a696",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/metrics.csv": "f3f0dadf96695e9f9593951445a00d86c66392ed95baaabb74f698e1e197751f",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/metrics.tex": "6b67b95bec8e1df57e5edee2541505ec3927e14124b0bd6c4d34d13cede24296",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/queries.json": "7ea081de6e63733bb41f553f8b9e1657f7578c0cdc9362eca2744083996d5d19",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/queries.jsonl": "d0a1de17227b57ff48ca959b8f675a490f85e019b194ed08a3959b79d5b352eb",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/residual-rates.png": "d88ba89da42ce31359adacd7f4b36e4ffdc1b1e6b1649e08f6ebee1886a6c4a3",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/residual-rates.svg": "d3cd9061da3b6ec468096f4fddb0c26c1c11dd4157ad94672ac0d139c2cf432e",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/summary.json": "5e15931580cf666d79fc79f8d23228bba0e21ca6d555ae1cbb5389ccc9cab9c3",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/claims.csv": "ca07774b3affa50cbc32496085a45e51e8a24322ce3f5287dab70d72eda307a8",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/claims.jsonl": "39c22dff86bfecc0a6c3fa2680b9440e1a2318fb36d7094a9a881b90be96929d",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/metrics.csv": "e69696c549e4310631a491a2b57e06d0d79a55b4b90eea992ed8323312868bec",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/metrics.tex": "0b1e64e5fc4c61270f229d9de73390cace1492cb2b248e5b4fa3d1b397bf728f",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/queries.json": "de06a532a4ba4a0019086de26692a7761a21edaa07f48e49134edbab588680fd",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/queries.jsonl": "5970800d2f9af056109eaa201c654f7dcddff15bf9e350c29ac3bf57b2999b59",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/residual-rates.png": "4edad6c29e34b3e004d68f2eb33d136aa2397d70dd9735ac8817531de7144a1e",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/residual-rates.svg": "2d5922be049786d796f4e7476d5efdb6e780418402d72f6feec05df61dbe541b",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/summary.json": "e70466dbfbb2548ed990001b8a634180f05c61ae32cddda5c31926e73e3a8312",
+    "results/smoke/paired/smoke-20261206-v2r2/acceptance.json": "5c642015e2f5b2c3ee67b6148234ac00ffa311e63319cfd06c4e05af06bc477f",
+    "results/smoke/paired/smoke-20261206-v2r2/analysis.json": "f9c42bf01b6ebda854c107351030c559580e62f93c6de6f6b3d46c741f64810a",
+    "results/smoke/paired/smoke-20261206-v2r2/dashboard_validation.json": "f429464dbbfe825909f1d2277849bd2b3b182ab75ed6f4b1a72a182aabac07bd",
+    "results/smoke/paired/smoke-20261206-v2r2/events.json": "f3662c8e17037e400e0841da7706389251c90a140218c872f8b2e11260732b39",
+    "results/smoke/paired/smoke-20261206-v2r2/gpu_telemetry.json": "5aaf3450dfbd0e7b27566c641fa9f69bd5818714bdfeb6ceb87ee829b0f7ceee",
+    "results/smoke/paired/smoke-20261206-v2r2/manifest.json": "aa714a47f73ae8469fa847e270b2f8585752f9e4d25568bf59c7d53aa485f533",
+    "results/smoke/paired/smoke-20261206-v2r2/result.json": "8759ad5c34d4c227fae2f941aa0b5eadbb8cb491f5ae449fa24fcf14649f78a6",
+    "results/smoke/paired/smoke-20261206-v2r2/resume.log": "eae7579aaa6930ac18c9cd57ac5591b976380cb9749d27ec37012da19667465b",
+    "results/smoke/paired/smoke-20261206-v2r2/resume_validation.json": "d868b59dde1f4209bdc2bb0a80d32a1330e9208b5f1c0a39e6263346cf65a582",
+    "results/smoke/paired/smoke-20261206-v2r2/source.zip": "07be42856513153357b8ca30d68ce2b8be5ce315661324c9c9060fb7af47240f",
+    "results/smoke/paired/smoke-20261206-v2r2/state.sqlite": "a30cc161d9eaab85ba9bc7b3d09e7cea17c2d914be9be139334c9301f10040af",
+    "results/smoke/paired/smoke-20261206-v2r2/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/smoke/paired/smoke-20261206-v2r2/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/smoke/paired/smoke-20261206-v2r2/summary.json": "6d825d0d075c0a3b73826c1afcffc179fdeb2d4d3187c585e0251e43b35198fe",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/claims.csv": "2f79c7502e5d8c9a506052adf0fb8f326f371ed5dfdfefaa363fb8af28b4c99e",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/claims.jsonl": "8f3f7c08a4dcc28764e4d3fb7f73d73c7267fca03b7c7c4f528c72801df809c2",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/metrics.csv": "a2bf49b06802f9dd516a317f34d59f3df16d0cb6bd765f87282774baa2e3eec3",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/metrics.tex": "2cecb0b673dddf6ebef6d06074c4d255ae56f50e8bb96533d75c486b89f577d0",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/queries.json": "7b3433b8ca4ccb572b6763e90463bbaea0e8ad456e56c351d0b96074288e6eee",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/queries.jsonl": "887ef7399d8df3ee2ef58b1f3a6d4c1b3123fa825c2c6f77f57ba9bd6a92f11d",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/residual-rates.png": "69575fe4510ef88645cce8a53285b603dacd6b2c2bd7dd0cfa4463aa24f1c6cd",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/residual-rates.svg": "2f058c7eb20df80c1e0f19fe20db18048eab360541553fd31e946f95844cce36",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/summary.json": "af3f29f9acd07b22a7d4387996efa2a6a8d8cd8e89687cafb2970a089bea424d",
+    "results/smoke/paired/smoke-20261206-v2r2/human-review/ADMIN-answer-key.jsonl": "63309275761b1c0610c25768bc0c10399ee0ff215f71037da69aa9c398a3bd64",
+    "results/smoke/paired/smoke-20261206-v2r2/human-review/answer-review-template.jsonl": "2d1bf1d6548dddea4367c129b9ba12ab3c303590251336eba5ab5d785afe66cf",
+    "results/smoke/paired/smoke-20261206-v2r2/human-review/claim-review-template.jsonl": "53b9a088617a8f1471df6982a92e8a22d6f5a3be078e5319900702d49bd82840",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/claims.csv": "ffecb3f89a830ce58b5abb227cf1542187b0efc323c6b60ea58daa9e7b7cd7c6",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/claims.jsonl": "5fdeef4ec3806f0153bd04ec7e978c7b9cf6b5a21b730dc51ed0f1ae5cd29d7e",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/metrics.csv": "b453d681d57ff867622b2b4c9f56c8c257e0b7c68665888dba1c7cd6a9d4e33b",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/metrics.tex": "9c6a2fcb8c82e1759b51bde3ea9c8e74c45ced249eb079ff66eadf848d2448de",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/queries.json": "796c9c641908b45725ebc8192a8514e2f2a88dcedc0d87b952e9ab9a199433a0",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/queries.jsonl": "342d2038a158dfa5a24e5c28c6f7feead575f1f602d017ce4d4e20850a504649",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/residual-rates.png": "07d5a33b91568cd696cd512f06b386cc093d7c0607e88467aeb0b9a78b671a1e",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/residual-rates.svg": "6f5b72bd788877fe7e3bcff4e9c5084f4dea920c9d33562c051a7e7b1764ae7f",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/summary.json": "235a5a5cd9d2b765e54437153760f77091b8e3ca14a9d8daf966b39edad354ba"
+  },
+  "phase16_artifact_sha256": {
+    "results/development/phase16/authored-reference-sensitivity.json": "6d5828f0ff1815244e78fb732d07a04b5fcb76402fa2a227617dc709e3e3de48",
+    "results/development/phase16/capability-summary-v2.json": "4b3510fac63368274a7cf724d3bbec935dd96d27936140454ffaf11ed4be310f",
+    "results/development/phase16/controlled-development-20261206T141126Z.txt": "d725099953f1357cd8fab759b027fdbd1289e624c181ce6f78d9c7e8d883e25e",
+    "results/development/phase16/controlled-development-20261206T144306Z.txt": "f3452825887ebd7a2b451fab0543c07c8ab54331300fd81bb115bd7002eafaae",
+    "results/development/phase16/dashboard-final-console.txt": "e0620ac21c3d372688cd287f057da0cdb82e840fc7c0b06689dd90c060fff479",
+    "results/development/phase16/dashboard-final-validation.json": "39911447d77feefd3115df1a5389969a3efe289d0aa3d42fb4b8869de385aad1",
+    "results/development/phase16/dashboard-historical-console.txt": "03a8ace081ef163ec1ae183a2be6417fce417712fb1f8a47802592664ff0ff61",
+    "results/development/phase16/dashboard-historical-validation.json": "a860243b5eb86f3e304e91976646c4fc74dbfb950697296750f0b68adaf76411",
+    "results/development/phase16/engineering-tests-v2.xml": "ebfc71b7b3fdddddc15a11946cc6364b46709897c410e9c4860319c8a08ddb7d",
+    "results/development/phase16/engineering-tests-v3.xml": "8e68b865effbb201bc986e3539e805bc2f013be298c273573ce95c0a8c5fea09",
+    "results/development/phase16/engineering-tests-v4.xml": "0d3b4cdbf75f1eb71c661bec5b832d39853a8fd1f9da09f2d347e1fff50e7bc6",
+    "results/development/phase16/engineering-tests.xml": "53555fb6b28524bee5d7abf69a7e7a2440cda29be29199a4f6f1337ac6156ac5",
+    "results/development/phase16/evaluation-20261206T145803Z.txt": "57f5e729e6871d843479366ab93a4786ca663cbb63636e9ce2933b5b41cc1c0b",
+    "results/development/phase16/evaluation-20261206T145850Z.txt": "b22a296acb942859fb614b965d8ebe707a1cdf51671a2717085edd42b0bc6e35",
+    "results/development/phase16/execution-progress.json": "d7cbb43182c5f081d5ef4b7be9b40749f5c1de8450626858ff5fe3512cd62622",
+    "results/development/phase16/extraction-20261206T140126Z.txt": "034cdb8de012edb2edf1ffe3f82e596d024a6a1305c67b17b169f4b90262af55",
+    "results/development/phase16/extraction-guard-v2-replay.json": "30dc0404b9c7f774f1095e75e39cb1f916eb154b7ad0213fbd8a605f0260c777",
+    "results/development/phase16/final-tests.xml": "56312517d0834e1a9693854231fb8162caeaba265630700695ad6366bd5dbe44",
+    "results/development/phase16/gemma3-benchmark-20261206T135623Z.txt": "5f9a5be0a21f7e7598703ba2a2ce9f04c49996587099eb4a93c77b9c1d5eebba",
+    "results/development/phase16/human-answers-20261206T145853Z.txt": "17874b0d600918d3669c2921decd102486793983e51041f51003d9a38b8d006d",
+    "results/development/phase16/llama-benchmark-console.txt": "65d343f078e5cd14fbed6b9b368c3c7d13c5771fd823158cfdd4d17f777fff8d",
+    "results/development/phase16/MiniCheck-20261206T145628Z.txt": "e45d3417aa5bc2ab33b01d2b8ac7bf9ee5056f1590aa1f354e75bc29835a9aa8",
+    "results/development/phase16/minicheck-download-console.txt": "6f88342c8ad779f481656c2436dfb40373c0bb33bb9083fd1590b15cacd23a24",
+    "results/development/phase16/minicheck-download-elevated-console.txt": "a175da7cd3b129424ab4740d83872f81b0da158c9ac3f83c910b2cba46ad4dd0",
+    "results/development/phase16/postprocessing-progress.json": "a6d7925e1ca71307028fe1bc537ad379e7de008e7d1097af6923dff1c966374b",
+    "results/development/phase16/pre-inference-tests.xml": "b7ce173223173bb55db74c01ae88bb569058808df87a671093ebda5540736e94",
+    "results/development/phase16/progress.json": "92edc40c353be53c062a3e8dae12e6686f66ccd0a1c9e0a9cad6f835e68e508f",
+    "results/development/phase16/qwen-benchmark-console.txt": "f03986f659b2b170b9665c828e8e725935a9c5f6dabe665ee9ab22a9879960d8",
+    "results/development/phase16/qwen3-benchmark-20261206T135024Z.txt": "7d5744dd02ee35dfd037a08bc90e1a1fde5303522b98bef9d8a951d5c299ffdb",
+    "results/development/phase16/tokenizer-conversion-console.txt": "2968d72ba90e6a9eeb05de09d033b1edd021cb81a8977565a303bc1ed8be4bfb",
+    "results/development/phase16/validation-console.txt": "0d2a560603a7c1c000fea4d859061b96cbe11ea61c40a8a9d11f4039074d5e72",
+    "results/development/phase16/answer-judge-probe-v1/bias.json": "8518278ce43ae2b2daf6a099a52ea6c3836512faa37b39f341a8a7ac1843dd50",
+    "results/development/phase16/answer-judge-probe-v1/events.json": "e89ce92fd49f175a8ba3d1fd6732d8dff6a42ec79982de8b845902fbd328eb02",
+    "results/development/phase16/answer-judge-probe-v1/gpu_telemetry.json": "2d93ce1fc1bec17e238b8bd2f814c3ca2a00d67b6ac371ae1f613ff0863583e5",
+    "results/development/phase16/answer-judge-probe-v1/manifest.json": "16374232b93254f8d187add9ff46649b072d2b4fffdfab2668b2d5dde6a14a34",
+    "results/development/phase16/answer-judge-probe-v1/state.sqlite": "7d2da2142a643067f6ee230572caee66afa11477455b2c4f6004a96f6af635e0",
+    "results/development/phase16/benchmark/gemma3-v2/gpu_telemetry.json": "410bfd042d6ee270738097760ecfca93c65ac9726917048baf4762be3899a8c9",
+    "results/development/phase16/benchmark/gemma3-v2/manifest.json": "b4a6ef0f3e3272c319f211870b76b9e26903ae2af8074c3f16d1e6999546224f",
+    "results/development/phase16/benchmark/gemma3-v2/qualification.json": "160bc6fe7f5bd28b868ed95f5ebcc6f5fb22a517215d2b320643bb3ea1c880b6",
+    "results/development/phase16/benchmark/gemma3-v2/state.sqlite": "4041c2993e6b700a6b8fc8fab19e00b5e28effafdcb7277dacc9a204c41bdf95",
+    "results/development/phase16/benchmark/gemma3-v2/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/development/phase16/benchmark/gemma3-v2/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/development/phase16/benchmark/llama3-baseline/gpu_telemetry.json": "e48e09d8f43dd460378d8c9ebc58337b53c424a4395bad73216c906e2cdfdb03",
+    "results/development/phase16/benchmark/llama3-baseline/manifest.json": "8f9156f48b2132af249bd42b7f7aeac24ed19bf871462b86dea6e2497707f90d",
+    "results/development/phase16/benchmark/llama3-baseline/qualification.json": "c04cacf7a775de0425bb33c3c8aa1b9848318113c7542af3cee8100de6b83ff1",
+    "results/development/phase16/benchmark/llama3-baseline/state.sqlite": "29c8d5b85a0a6d3f75b416eb5dbf82e75a883de9ad20a8f516d21444b590eb54",
+    "results/development/phase16/benchmark/llama3-baseline/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/development/phase16/benchmark/llama3-baseline/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/development/phase16/benchmark/qwen3-v2/gpu_telemetry.json": "64ac24e53e4e2a18bb4cfae57d4a95bc8eeb315812a072e42d37d1bab7912731",
+    "results/development/phase16/benchmark/qwen3-v2/manifest.json": "bddeb0098d94a616e369952abe6000a0c734b8830daa323b026c0aacc4f33b71",
+    "results/development/phase16/benchmark/qwen3-v2/qualification.json": "b06865b5bf9a4a117b6397e2928c8380c780bd1e3a3dc8ddb0ff4e0faba2f6c4",
+    "results/development/phase16/benchmark/qwen3-v2/state.sqlite": "7b03dca684fea1fa8772ccc14f3f53130b2aad08905cdad2de5895f9c223328c",
+    "results/development/phase16/benchmark/qwen3-v2/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/development/phase16/benchmark/qwen3-v2/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/development/phase16/capability-fixtures-v1/prompt-development.json": "184768b0de14be80f8025d6e6a7f60525624b02761c9c988304529945f9302db",
+    "results/development/phase16/capability-fixtures-v1/protocol.json": "6b7d1e8aa63914923927bf6edda54a707829c65e9146a753febc3bbb5112749a",
+    "results/development/phase16/capability-fixtures-v1/qualification.json": "cf6a0b1dacad865deac7fac7c5d1e09931cb1c3aac246294cbdf82d4917f22e9",
+    "results/development/phase16/capability-fixtures-v2/prompt-development.json": "d94a1603e6243f3e0f7d3df9c14111cce4754f65a28779740859c9b7582114e1",
+    "results/development/phase16/capability-fixtures-v2/protocol.json": "bf3b1a6e76b197ca234f6f3d8da8edd8acec96576006bdab08ce261719ac3901",
+    "results/development/phase16/capability-fixtures-v2/qualification.json": "d30892b937e6a080b5720d024fb2140a275ebf243186a8a852fe19edbe2385ac",
+    "results/development/phase16/comparison-v1/All-tradeoff.png": "df71c3b2f2a1c312583cdbd93703084cbac2a976d84327410ae9cd3b99c5cf2e",
+    "results/development/phase16/comparison-v1/All-tradeoff.svg": "98d061409fa2b1565878f037f34d2424d609bfe8d150f68c215c72c8e875adc7",
+    "results/development/phase16/comparison-v1/analysis.json": "ae8c13169a8a7ad45ee255d56f7fe77116cee24ddab470fe35151990f871a8db",
+    "results/development/phase16/comparison-v1/candidate-decision.json": "e695e998c9f5942cb54396e477e6419e5578665fe106b9cbf031f67ac3ba2c32",
+    "results/development/phase16/comparison-v1/cost.json": "684eec361cbddecaef2a7870b45e56fa38c1fd02704d3c636946febea4eda691",
+    "results/development/phase16/comparison-v1/Data2txt-tradeoff.png": "a60cb016bfc2a7f6cb8e1d574792f44c3a34e22519833691020f3c985d7ef5c4",
+    "results/development/phase16/comparison-v1/Data2txt-tradeoff.svg": "1084b73f0ccd7748f816fdc27a0ceecda8c14c07927dabc7b0c1d76d9c16a554",
+    "results/development/phase16/comparison-v1/events.json": "1af3d91e6b988fe88a0bbfa137136adc66f50968100bb0b9ed5341ea240125f6",
+    "results/development/phase16/comparison-v1/gpu_telemetry.json": "5544b61dfd9acc6aa87d92b569ee4c64c307c7e68b8d8debada6bdc970f1afaa",
+    "results/development/phase16/comparison-v1/manifest.json": "8b00b69a679c3c1dcd5b863545ac0580f465ccc47112a746638f867d1727428f",
+    "results/development/phase16/comparison-v1/original5-frozen-reference.json": "760b5124fa5fd2e58f9ef8793b19a7dff311e83e0bbf1753c315937efe8b3b61",
+    "results/development/phase16/comparison-v1/policy-metrics.csv": "98bbd68fb7b5d47d331e51ce15294fa4294aab8fe1172e6a58fe76e976b002b7",
+    "results/development/phase16/comparison-v1/policy-metrics.tex": "b660c097d894046df55fdecd76e7c9080cca24278bce3e536178642095580e08",
+    "results/development/phase16/comparison-v1/QA-tradeoff.png": "43925b9ac70cfa876dc5cdfac88054a71d6701e256959fbf59907c4a252a81fd",
+    "results/development/phase16/comparison-v1/QA-tradeoff.svg": "dd4ff3a08e83425de8203987651e6113e56165043183fbd2e324d444d77e43f5",
+    "results/development/phase16/comparison-v1/reference-drift.json": "8bafe99deb005da694dddeae9b75ac1dde77c3f3c575e2a19dcb9632b416b41a",
+    "results/development/phase16/comparison-v1/result.json": "e75023f2542253127a9996bd7edd6470fa5cd11cbbe671c68fa912145fe88143",
+    "results/development/phase16/comparison-v1/Summary-tradeoff.png": "981e73b3098afbd28c56e84791d5a86658dde2df13eb54fb8be50d3490c4c2a2",
+    "results/development/phase16/comparison-v1/Summary-tradeoff.svg": "c50536b4b28e3f6f3204cab83151a088d6a0d9fe1757c4eac08b3c50c82ea13e",
+    "results/development/phase16/controlled-v1/gpu_telemetry.json": "91a9c1b61fe7494f1d0cf68e71e31ed00aa6ec8faf2fd41c3ddf24c9ce84ebbb",
+    "results/development/phase16/controlled-v1/manifest.json": "8fa38edbde92c4e04ddbf01068da7978f4adfc7424c5a1a944077eda430050f6",
+    "results/development/phase16/controlled-v1/source-inference-sha256.json": "69040a4a9a9468648e7d8f8f863c0f05a4edfef11f05f010367a07b1b19ab011",
+    "results/development/phase16/controlled-v1/source-inference-v1.zip": "111bc9b2fc3d63868700015814a45995a5423e498f6621e6a35583dc49024577",
+    "results/development/phase16/controlled-v1/state.sqlite": "3e07cff9d4a39cc4f48b956aba451233425c7592e087c70b7c6b318e91ccbaeb",
+    "results/development/phase16/controlled-v1/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/development/phase16/controlled-v1/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/development/phase16/controlled-v2/events.json": "1c6fcaa88f73266efe4d5ffef8229da3ecbc20ffa73fcd81b5e8733cc842c92f",
+    "results/development/phase16/controlled-v2/gpu_telemetry.json": "c97322d4d5021342b7f623291069d7701c15e600ecbacd5a76e96691ca878320",
+    "results/development/phase16/controlled-v2/manifest.json": "e532be5b01913c87568533d2afec5c7465ede3accc66e37289ecd05fe8dc0f19",
+    "results/development/phase16/controlled-v2/result-inference-only.json": "b7a76ef95e2701424acc7255d491f748846f78da8ba514ed597ffec860fbc4bc",
+    "results/development/phase16/controlled-v2/reuse.json": "f89b520433735d555d9f66711e58ebcd886ed11cec48338f216da1971b8a93c7",
+    "results/development/phase16/controlled-v2/source-inference-sha256.json": "a38f42d60af3367b94142c088b89855d6bc6c4f4e15b66cad4532aa686a0efc5",
+    "results/development/phase16/controlled-v2/source-inference-v2.zip": "6dda5b93712e1feedba52bd9e673d3df1bf0a0a15dba2fa7d4a28f1604f1a8b5",
+    "results/development/phase16/controlled-v2/state.sqlite": "30645dd4c6ef15c0c0b03895ad144aae87352f82315d10914550f7fb589c1e79",
+    "results/development/phase16/controlled-v2/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/development/phase16/controlled-v2/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/development/phase16/dataset-v1/evaluation-only.json": "f0acde67f1ac91b30ac8498a93d68317dbf1986c9c4c1726b73e4338b3ef666d",
+    "results/development/phase16/dataset-v1/inference-records.json": "e3038eb24ca36f18902203ea38bbdac931eb2c84947ea92c7fc37789e16743a7",
+    "results/development/phase16/dataset-v1/manifest.json": "d32b2af3087a950e6096e49483c69ce201ca4993d172a3fa816be5461b523b84",
+    "results/development/phase16/extraction-v1/common-claims-v2.json": "7ee3a660b305751ab41aea6a1278452d06593b486f04455c2e37acd1a94d1223",
+    "results/development/phase16/extraction-v1/common-claims.json": "40fe56d71a0088f239a23efe36fba3a208f1d8f5de95052540d5323f54ed9fc8",
+    "results/development/phase16/extraction-v1/common-population-v2-provenance.json": "cf1009a0aa713c3684c0c5a43342c43e0aca3f377e4e57b5e3e6b0ea20c19e6a",
+    "results/development/phase16/extraction-v1/events.json": "0d7442e501b9d88270a4cd8d524e7482cb99e3c50eb3899eb301d6e9b11e87a8",
+    "results/development/phase16/extraction-v1/fixture-results.json": "b522625a7260d845da7dcd6eb7e0be75416afb165de1cba1d0c8dfa199f4299b",
+    "results/development/phase16/extraction-v1/gpu_telemetry.json": "85223ebed0edb8f04053eaab949f3e999c81992553e85c88c8b05a96c4beff22",
+    "results/development/phase16/extraction-v1/manifest.json": "986cb1771e429a77562eac11c0a9fb26896ca0ba95790627cde59cfca6b27dc7",
+    "results/development/phase16/extraction-v1/state.sqlite": "5f234ea577c5d983ea6eedc7c8960e0479a72b48bc56c64d40e5fbc28a8b65f1",
+    "results/development/phase16/extraction-v1/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/development/phase16/extraction-v1/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/development/phase16/extraction-v1/variants.json": "b41c698be20f0f6b4c5b2f2ae18da9551ba165c23560e716de4d601e77af7170",
+    "results/development/phase16/human-answers-v1/ADMIN-condition-key.json": "cdbc441f128df9a35f7c0dcaddad6fa2112210e3e1dcd081266a55c74eca9297",
+    "results/development/phase16/human-answers-v1/reviewer-A-answers.jsonl": "88141c195fc741ba288dccf854a6b0ee14fdec21c0e8eb1768a71cdf43d1be3f",
+    "results/development/phase16/human-answers-v1/reviewer-A-fidelity.jsonl": "57557ac496d3795be45c97e51f5a1be3fb95ddd46184f0d379d998753cea6ab1",
+    "results/development/phase16/human-answers-v1/reviewer-B-answers.jsonl": "88141c195fc741ba288dccf854a6b0ee14fdec21c0e8eb1768a71cdf43d1be3f",
+    "results/development/phase16/human-answers-v1/reviewer-B-fidelity.jsonl": "57557ac496d3795be45c97e51f5a1be3fb95ddd46184f0d379d998753cea6ab1",
+    "results/development/phase16/human-answers-v1/status.json": "9b581056cb260f605f393082bee964579cbe0da83ff18e5ab437d3e8dd1997f4",
+    "results/development/phase16/human-review-v1/ADMIN-priorities-and-reference-key.jsonl": "0a92879397ecd15d4cc8dab56b5f1cfccfb9d58f5cbc77af356214cc94f65a9d",
+    "results/development/phase16/human-review-v1/ADMIN-semantic-priorities.json": "f7c34081980c2c2c4160f08adb39529726cffaaa84f1f9149b972efca06b9ead",
+    "results/development/phase16/human-review-v1/reviewer-A-claims.jsonl": "06f4ea34c39eb4624fedbd75e9ed55d28cbdf8f003868bc8e05f522384696ae5",
+    "results/development/phase16/human-review-v1/reviewer-B-claims.jsonl": "06f4ea34c39eb4624fedbd75e9ed55d28cbdf8f003868bc8e05f522384696ae5",
+    "results/development/phase16/human-review-v1/status.json": "3ee6956395afb388113cc6edd7e5a24f4b9858482ab87da8a9a53006cedd8122",
+    "results/development/phase16/minicheck-v1/answer-evaluation.json": "a1a50db1a3af8fd3d025a379a9a8deebfdfed65b9e8b799a7aea53b0880064b7",
+    "results/development/phase16/minicheck-v1/branches.json": "d31ffdbce61474fbf612cff6d49000ef7679df16757f88525cef652e453bf0c2",
+    "results/development/phase16/minicheck-v1/events.json": "3030f40f3efbb9ce24ce2c9b3db1c628e68de93889778a67a3cef6be73a128db",
+    "results/development/phase16/minicheck-v1/gpu_telemetry.json": "9945d995926ff842db209f66b30599f58df15b7e7acc1d1f53300c4925e2dc44",
+    "results/development/phase16/minicheck-v1/manifest.json": "9bdb45404e6fc4a2f38ddac5920b02aad9704be1586d5eabec57148dff1d17e6",
+    "results/development/phase16/minicheck-v1/predictions.json": "7b3243bcd34ced8e9d0f998c247120b77dafa9b280f8766329149dfb1791a183",
+    "results/development/phase16/minicheck-v1/qualification.json": "9501238c5c26e281ccf46c233a23bb979de7ecdcd40ff38a9130d2c9234e0f0c",
+    "results/development/phase16/minicheck-v1/state.sqlite": "86e6c424eee9ad286d5ea62856ad9c2cdd6cf5d44d5b6f02061c2e8f5c46b69c",
+    "results/development/phase16/start/checkpoint-paths.txt": "01637d98eeabe96798611c37c62be4f3e7de1ac91cb4127be97deff6b825a841",
+    "results/development/phase16/start/environment-current.json": "9e9158cf07b9231a52d8ef372348adb31a06dfa295973a42425a21aaa28eae67",
+    "results/development/phase16/start/environment-versions.json": "9e9158cf07b9231a52d8ef372348adb31a06dfa295973a42425a21aaa28eae67",
+    "results/development/phase16/start/gemma3-tokenizer.json": "2458203b4d59bd81c3a355dd8e73735a218d56b858046d807612454a999f8ec2",
+    "results/development/phase16/start/qwen3-tokenizer.json": "04da462c3305b20ff2b08b0ac7ba1adb2edd34d3763b523303d85878ac6fd941",
+    "results/development/phase16/start/starting-state.json": "887982666a84aafd72b59140fcb38445d8e50e4a37018afaec41d0e72c394594",
+    "results/development/phase16/validation/source-phase16.zip": "a7cf2995aacb3ae68bdfb24e8e1f56fecffab3bd6b703d425204b1fb443bf0a5",
+    "results/development/phase16/validation/source-sha256.json": "87c421e370ea685837842984082be32942ac96caee238c922f6f4e99d3a1d48a",
+    "results/development/phase16/validation/validation.json": "e7e4a2f0db562e1e658a7f4e0cbb00af5df8a6fec37b366f555f375f5666c113"
+  },
+  "phase16_source_sha256": {
+    "configs/base.yaml": "f43036f2ef861f44bd1543c24b2e3872df58b05dc8be3b5272b0e5a454f7e922",
+    "configs/dataset.yaml": "01548a8e469da155ef47e18777f27fd7b7385894fceeba5e0d818c1c9ee7c4a7",
+    "configs/experiment-registry-v2.yaml": "1ac3a9e6212c12c08a34f90fb8a8c693c9cc0218daec1577418c7799c7dcfdc9",
+    "configs/experiment-registry-v3.yaml": "6da6580cc53bc891fb1298d103f1bf786df6cd983f3234311eef925f3bb82640",
+    "configs/experiments/baseline_rag.yaml": "e04ef29b47047be333a24d88d51f3f8b2d3a2a7bc9cca470f7539098ab66ef55",
+    "configs/experiments/cross_model_critic.yaml": "fed69bff7167a2ce4f1d0b77cebb4c4d5efbd8b337ad0397d04db7a568c256bc",
+    "configs/experiments/same_model_critic.yaml": "69855623fc06af96a9e57cead794041cfe1f66918b4226e36c8550507fa308e3",
+    "configs/model_artifacts/critic.json": "f3e17bfdcf77c740089acb3af5cd638d6a5175ef75c7f999be909add7c4d47c4",
+    "configs/model_artifacts/embedding.json": "894b02e8c7c8a186f7d93a34464f6d88d431fd35f966dbd8895c4bf01d6d1a22",
+    "configs/model_artifacts/evaluator.json": "17cf128ba06d60dbb043bd795d753a011eb2160c1ebf2dc82704ec8a46a60836",
+    "configs/model_artifacts/extractor.json": "ce76e64248b46000397031ec0aeb7a5e2964678b62db82c169958dca3efd7f12",
+    "configs/model_artifacts/generator.json": "2470b0ef96ed9070f02ee1b08962e7738ac3b7f03715e4250ceb154d3bd0c58f",
+    "configs/model_artifacts/history/critic-llama32-3b.json": "e69b6331d2d775dba45d95377309e9e955719fe5ed31189aa1d57c890ca5c546",
+    "configs/model_artifacts/nli.json": "e04c66d203c53504344ccdb1c1540275d0cdd4f2e3e860e6ed29cf2f730d985b",
+    "configs/model_artifacts/reranker.json": "58610ed0b7a8d329b7d72a97412d330f0ed9d855b94366b12d9c6c3bafe6f846",
+    "configs/model_candidates/critic-llama3-8b.json": "f3e17bfdcf77c740089acb3af5cd638d6a5175ef75c7f999be909add7c4d47c4",
+    "configs/model_candidates/phase16-gemma3.json": "7c3d0ca984efa9d1cc75b3726ba0c179644fb1d96fa5513e3c43ec794173a8b5",
+    "configs/model_candidates/phase16-minicheck.json": "1d22cd702e30546ee6e03ff16228332d88a2297e4a1dc0689581cf6603483a06",
+    "configs/model_candidates/phase16-qwen3.json": "65b0e99416726f4d9da9761fe749ad5666144456ad6cb9f47b766a5172868cb6",
+    "configs/models.yaml": "4266c9766680bd28484a1e566fba895f4b257a570a6a0124db3cbcf7d8f26ebb",
+    "configs/phase16-development.json": "c89e73d151dc3bc9b0e9d3f77053470c9a09f72bd76d3a03fffb7970160e0702",
+    "configs/phase_approvals.json": "1e5c1108e1251779a89c328effba0dcc058a4feeeeb0fe169ad0f94b7f9108ed",
+    "configs/retrieval.yaml": "552ce2d07fdc4342ee759c50d7583175c79af41376c20718ce81cf5b9216c909",
+    "configs/smoke-v2.yaml": "c477cd6ba05a11d49592b1d38e17aa6613b616a2b8389189026325368f6cf1e0",
+    "critic/__init__.py": "080c62ec16171e7fefe9806c7506cc5d5affbfd9a9cec59f7160e54ff60eca09",
+    "critic/audited_verification.py": "a27fc1d85fb03c2d457e37da207aa35f17a138779534ed6209f4c13abaaa878d",
+    "critic/correction.py": "a87e3fd5292969c1c4bbcda5b4806e6c0084797999ba6e32955e2a75161b36da",
+    "critic/development_correction.py": "b38562757665e905cfb3909063736164c1e66567f3be1a11a2e3a39e1ede8b68",
+    "critic/evidence_checker.py": "aa7855bce56ddab1b5ccb71ba213022c1677aa6e75eee181e2b9476aaa817abd",
+    "critic/evidence_selection.py": "2887ee419422bed4fcb8804e1aa9e7cb9507cfd32086b34dc52b852ad07fdda3",
+    "critic/nli.py": "7e81aad128061230087c165ef25ea27f2c804052dc7ef5eed0e32e3df43fe6d6",
+    "critic/verification.py": "a177c2413bb3db43596cb20c4a2262ca4cf7cb40bde7d681fec540c772edb762",
+    "critic/verifier.py": "de4fce2a237cb67bc620fbc919baf575c15e5f2c569c808aa33e23f75f4ae941",
+    "dashboard/__init__.py": "aa6b34e41d22ca1438841a2a312590ce8dae8038314564d99415c6738d1f1c3c",
+    "dashboard/app.py": "b9fd6651873924e87a179bb6cfca2d38e294e2e4d0f1cc45f3421c31060fea29",
+    "dashboard/development.py": "e9d80ec3ffbe439f2d294d54cc87f4321cc745b8ad140f0e53664692d7d49cdb",
+    "dashboard/exports.py": "ed42332a9d93ccc31fc1e9cbfdd27bd95c4a8d8e1b4ab36bf00ab51f855dfc18",
+    "dashboard/loaders.py": "cf657570c90d010f7e6e0340a8e72877ffc01cbf818865ec564254b1eae15625",
+    "dashboard/phase16.py": "425baa2efa79a54e34f8b9a08dd9282d69cba384cae87142b45b5f15a14624bb",
+    "distributed/__init__.py": "7b45b74ab2a3c4dfb8fc3a5a4daf3bf225c7474bf3937880c37535374b0a80d4",
+    "distributed/controller.py": "4966c12ef2f534e184ac459a2f28c2ceaf41cbff93604079c649fbd01a9e9279",
+    "distributed/queue.py": "d1f64f97ba2433ce29037918ab9287e042f65a76157e9114ceb80cb90965c228",
+    "distributed/worker.py": "35f05c5fca09d45efcda6811969215c428c598306219997228b2ce280f9e86a8",
+    "docs/ARCHITECTURE.md": "64ad9d0a1488a6a693dd408a7f17f2dc8d770e3df830769099620b89d8cb9d6c",
+    "docs/build_project_guide_pdf.py": "60ab778de7aac2e201b86b8193b03b148c99357d81073988afcf1f31f10786e3",
+    "docs/DATASET_PROTOCOL.md": "141d3cccba4cfae3023a1bdc0f3d107898eb7bb2772ece2f1c5a50ccfc28cd99",
+    "docs/DISTRIBUTED_EXECUTION.md": "8e90c8bdccb1f028b4bb1c55dce987affb963c57e0ceaa144345c06911a65ae0",
+    "docs/ERROR_ANALYSIS.md": "f39567caf49ea41fcfbde8278476ed4de1afbdc182c58913f0cc92fe87c5a2c8",
+    "docs/EXISTING_PROJECT_AUDIT.md": "7f6373fbf970cdeae2065331b982ef3a60f05503d6c0df169fb28358dd89347f",
+    "docs/EXPERIMENT_LEDGER.md": "d898fa910f7d9d96f311550de5119f32485c61e9ba2b78781a7ffe26134966e4",
+    "docs/EXPERIMENT_LOG.md": "0b56ae9fa8c070212e053b237e7f147dabe5d530f0ca72f1aa075d85085a66c8",
+    "docs/EXPERIMENT_PROTOCOL.md": "974b052848432f3d3c5e2d9f895cbe5d84d49c9f3ecefe06c8a678e29a4a2f8e",
+    "docs/GPU_SETUP.md": "409955a8de25690a1b11e8cc944ae6f85efe73d80c51c5acd18f880808f9e8b4",
+    "docs/HALLUCINATION_LOCALIZATION_ANALYSIS.md": "e6a25ceb5b2d10fb53571f608ad2fa400bcd3db6b0137ee6091a1bb3b0de4c7a",
+    "docs/HARDWARE_INVENTORY.md": "e41b6e10241c829c28a312f966ef3287f3af212b823ebc763a51088804b2c90a",
+    "docs/HUMAN_ANNOTATION.md": "6a0b9c934e4575b314fc4072b860845b4ce9f501ebdd93dea64cca714ce07c5c",
+    "docs/HUMAN_ANNOTATION_PROTOCOL.md": "822d2b15a43bb5af3ffb65472bfd639a4ddddf045ec243e89b3ef75eb49c74be",
+    "docs/IMPLEMENTATION_PLAN.md": "6642320a8fad77c8636e9556ebe4458c9d5be6e8e3b873783417970ac36c437e",
+    "docs/ISSUE_RESOLUTION_MATRIX.md": "41ca3d9b03d81908d2c4f800fe7f04f5391c76c48988d3b5e764ad60fa2f35b2",
+    "docs/METHODOLOGY.md": "debf61e8ea04bf76a25fe6dab3c977a66a419624d2fed7b7eb0de3932d304260",
+    "docs/METHODOLOGY_V2.md": "a35759e2cdb120383b296cc4d69c15bc2153416ba578024111d15dee71fe5912",
+    "docs/METHODOLOGY_V3.md": "fb36666f34fd788b61afcce01cf4d7b285aa5e73e8b4b31f158b946addd7cf0b",
+    "docs/METRIC_DEFINITIONS_AND_VALIDATION.md": "d45936573dfe1375dcb366f63555ec2a82878fba4353818dea98cd9c6cddeb3b",
+    "docs/METRICS.md": "9b23e7aa53ade0b804884c37afc0b3a004faff29fc27970476d692d588611685",
+    "docs/MODEL_AND_VERIFICATION_VALIDATION.md": "b3e118dc07df5568bd402be162a68d76f93b620b3c8e09cbaae2565a44c8f3df",
+    "docs/MODEL_SELECTION.md": "cf085145a7d284fb9e97348f40676e5f354077c497e5df2226e74e8f1f6b7b2c",
+    "docs/PAPER_DRAFT.md": "fde7abaf94e976fd6aea808f5685138bfb4f779037b7e9139f80b99cb06c293b",
+    "docs/PHASE1_5_VALIDATION_REPORT.md": "cf4341cc66524539d9a8ff92cae9967ae02372acc06d161c6c2c64de756f6997",
+    "docs/PHASE1_6_VALIDATION_REPORT.md": "75c72f796da0b15ab7c602ddcab1ade7cbc66160b65ea1dbd5a1ce247628f576",
+    "docs/PHASE1_IMPLEMENTATION_REPORT.md": "a1e79cc94fbc71109483a79adce33fd4ddb6a714ebe521149686c8ae06819a56",
+    "docs/PROBLEM_ANALYSIS.md": "313ceedc0a8faf08bc67d928d063e3ba1fada24ba0da73a86d377c344c099033",
+    "docs/project_guide.md": "a4e563bc7cc76334d16117d4687401e0acbd874a23822ab49b56d4517dd8cd4d",
+    "docs/RAGTRUTH_EXPERIMENTAL_PROTOCOL.md": "ad034da783fb4764697d81e1af49e63a56dbdff573fc3fbd1654e78daec20c61",
+    "docs/REPRODUCIBILITY.md": "42e14a0398661fd23fdd882f929e6ed39cdf973561f4f37ea740b19c087e7c54",
+    "docs/RESEARCH_LOG.md": "dff2127fac616688c1841067f2fac35a5076e4845f8de68c19c5feaa1aec158a",
+    "docs/SCIENTIFIC_ROOT_CAUSE_ANALYSIS.md": "a1d5ddafc2f0aac9c8fa46984a0db51f69d35233ebae97f41dc9bf5bee4303ff",
+    "docs/SMOKE_TEST_REPORT.md": "bd138492e5d0dfc4b31a6ec984f2050472e4589288ab0f0a4e5d3f4b16a56bf5",
+    "docs/STATISTICAL_ANALYSIS.md": "b0221d3b9be5d82c1e752ccf2a1920c9f7c4f2996f06fb6bd82b49df93433cdc",
+    "docs/VERIFIER_CAPABILITY_BENCHMARK.md": "d3e82b99b1f6121cd5deedce4555721e38e76078146c215a09b8b4dfbf689188",
+    "evaluation/__init__.py": "7d47802f5b23bd21b4b55156b96896b48bf34e2d2d38a3fe171568964987c79e",
+    "evaluation/aggregate.py": "4d710afde900e163b7f081d8b70e48411461dbda4d57d1ea2a311eff207cfc39",
+    "evaluation/answer_metrics.py": "434718a4d5271644980e9a570ca84eb6daaf1515a263e45d03c79afaf8afa390",
+    "evaluation/citation_metrics.py": "2d5c71e84580d55439f33307c7d9dd67bea9fb4f57d617155d00de220005d69a",
+    "evaluation/claim_metrics.py": "82a61fc35fa478adf3511d1675739f16973bf3ea42fd2ab8a35b67583b32bb63",
+    "evaluation/development_metrics.py": "2aebf6a0083c9439bb5588c6a6f97c9f9bf0ea4933ee5f499b76f8eaca64d26c",
+    "evaluation/human_annotations.py": "c7d1e75e879cbd080b3fac6ede37c1206ff5bc30ada72885cbbd9b2e4e9b5d9b",
+    "evaluation/independent.py": "1c2be9faec15d719d009c1742a7ee2f763b4d978858ae210c7cc8d58796ac917",
+    "evaluation/paired_metrics.py": "709a7235a314af4934f3412e9a44079b329fcc27e5c5865c48deed6f239b65af",
+    "evaluation/retrieval_metrics.py": "c153477989d08f96ca0b718c3725c0b5028967ec9c1de4d838814cf38df51c1c",
+    "evaluation/run_summary.py": "a6b866381f9dbfec25c0607a5fa30215c4748e88aa8acd5990c52cdd5319769f",
+    "evaluation/semantic_citations.py": "dade66c4043cd45ffe9f0b7210a9f1ac1da7bd9676025b045d211fa54d220f8b",
+    "evaluation/statistical_tests.py": "7811cb09dd4f3208a3c1f1d59df3c55d146bec995433877f26b216b60dee7787",
+    "experiments/__init__.py": "758b9ff9e00bfaa87847b8bd732c5acaaa8283c25c9ba6d6077607b8e936f23d",
+    "experiments/ablations.py": "b1a76888cac2ec2ff41bba4940eac5dcb7ef631d5b27dd03373481191331aff0",
+    "experiments/calculate_metrics.py": "45e0f89969f0ab89129a0571232a54cab36774b91c6a16c2fdf6da17ae14b232",
+    "experiments/experiment_registry.yaml": "ede68d2dfc7ac6af48664ed9f106b9c56936b3262e07aa878d8b2b7906fc9d05",
+    "experiments/export_run.py": "50a98d622502323f1545a2dffd5a29bc8d606120793125fd976523df49e4bb43",
+    "experiments/freeze_protocol.py": "711124593696ab6b4b7902b6b2085024948a9514486ef753b561b93116fc54f2",
+    "experiments/model_comparison.py": "a6980f0c1167412e26d62a6680ce44b91a6e9d9d5286fb4d5d82cc0956c9b335",
+    "experiments/phase15_audit.py": "0cff3121282eb7e65d8fd3fca3034c9bb363740ec500ca63c1addc7f2ecedefd",
+    "experiments/phase15_fixtures.py": "133c90a3c62c95d58f35e23fb98d5592f9168a4bf06a16bc374f52cbbc049d8a",
+    "experiments/phase15_nli_probe.py": "fd7c18388e47e99a0119f562ea386d02be0e063e1a620d58e72bb10eb8cbe8fb",
+    "experiments/phase15_qualify.py": "e45e03cf2afee54068b535d9a02eae740ddc27c582296205e289ba6a93baf185",
+    "experiments/phase15_run.py": "1ac21a6ac5e14b59d6e58ba4406797745aba7e0f61d8ec7bfcde9ac2f6384198",
+    "experiments/qualify_encoders.py": "6d2e75a80c1da54e5785dde984593f1cbf21b08549b2f65e2820ecc3c54b1fd8",
+    "experiments/run_baseline.py": "2b84ab3f4480a8e93b074d1810f3f23cb7fdc93302800ed7597a9a5dd1978a6b",
+    "experiments/run_critic.py": "ae61f327b6a3c5fb0c3d04cf50fe294f77c66dba7f20e0bbf1416a6d1c689f95",
+    "experiments/run_extension.py": "a175919d3fbfc65713454bcef7c6ce10059afb431437bede92eed615d2fc184b",
+    "experiments/run_paired.py": "68cb848b3096a0f38ddea5d97838f2bba8db8218f7a177d3abb0417cbd81e800",
+    "experiments/run_rag.py": "1da203f6858cd33fd16746b7b688f7486595c5d25433ec5bd989e0b3bae22352",
+    "experiments/sampling.py": "039016ff410b0e787500f38282b2f1f86b7f2df71b80c09247038ed7edd68b81",
+    "experiments/storage.py": "b475203b00dbde0c14421f21328652bba5cc547b322833c1b9744b8288275316",
+    "generation/__init__.py": "abcf3ad7763d578590dd4c2ef8643bf8b791e3b32920d75625173883839b8f98",
+    "generation/audited_extraction.py": "604df12679b56db71aa5ceb978f6c165ccc0f4ab966ac6d7471b4db8d58d50ac",
+    "generation/claim_extractor.py": "19f58839a669c909487d1e66d023d709ef893161a14488aa73e34fd0ff41c085",
+    "generation/generator.py": "2cafb073c84429ac5841b8dd45e757ce7d5bf8b78aee52a0bb97b07dca619b15",
+    "generation/source_alignment.py": "ccc2a499f91bf756fa01f3e661097d0c6fb8615ad2e5f2d65614a9f5d5aba8e3",
+    "generation/token_budget.py": "5334b5105c08c131cbc30610aeeb074667da140c27f20e5d4d399d319c616076",
+    "gpu/__init__.py": "bce2bf4a3aebf2c931f11c4daa02840c346c1dada63039d32c761f329900d44a",
+    "gpu/discovery.py": "45352b21bf1e746081f6ca86d11c51d970499e2b072fe115929b1513ae12fe57",
+    "gpu/lifecycle.py": "9cfb958b29497313b82eee7f41412b8f559c0592f530e08e3473a584b7bd0915",
+    "gpu/policy.py": "01cb03436b355a3020e71d14dd685c3e4a7b2eb7dcedc77fe9a894ccbfb11a01",
+    "gpu/telemetry.py": "92dc3bfc7846510cf7a23cb35a3ce78049ba9106fd6a93967c6c6319bf8f0295",
+    "ingestion/__init__.py": "3e35f1a7448587b582a817c45def377250d5bfbd19c84085556b8c4bd6983947",
+    "ingestion/chunker.py": "136e187d36c06d3d767d7e1453b70b6fd1fe36895c64225361b4a663f5e0d01e",
+    "ingestion/fiqa.py": "8c09fa2740779dd06998fddd793465856db0893a7298fb362cea7fcc1707888c",
+    "ingestion/ragtruth.py": "5e362284ddaa02e29782d1473db759a14a522dfb3f90d3cfb8a55f09e8987444",
+    "metrics/__init__.py": "eb96f30400d953c9774a1a8b8d3118d08d4fc8a7dac2976587e5f4d92d65594e",
+    "metrics/phase15.py": "d4c9dfce102058048a2ac2a03216efde2a5aa324d565a715b5475163f0db291f",
+    "phase16/__init__.py": "3387fb8318f3c31d851ef8f3075a7a1d7ea6dd3cb51924a6a233e5cf3fc2636c",
+    "phase16/data.py": "337ae81147bf1e8a634785cfabb88db51d37e4f9b6ba4400f31559aa4bbab41d",
+    "phase16/evaluation.py": "06b7a89bcfbce900739183157e0e28789c9c920ad126f80c01e923ca0008ef43",
+    "phase16/localization.py": "abc3ccb33ccd9abeb7480b76576da18c0c0abffbcab00883c2bf9def0592556b",
+    "phase16/verification.py": "c6c9f6de47b15d56fce58924804516aa0c0d6ee6224f68dd8bb4fce815d9358d",
+    "pipeline/__init__.py": "7c8ea960176d580f871a962780074309bf57f706428eca6acba0ebf53ae7f63f",
+    "pipeline/additional_retrieval.py": "5a755316b4a8a3339108feebb8e1664b7af2348d2e49eda964da997c0ad5e838",
+    "pipeline/baseline.py": "8542035978edfbfe977a70590bd7633185aa47b8ab89dacbac4f6f8fbf412edd",
+    "pipeline/critic_rag.py": "082e1fdc431cc77fa8e6610a8881800c57034122a5e4a1da9c907c142b751348",
+    "pipeline/paired.py": "e94cfba84082c6db2a638b8a5d432f221f8a146d4881d270cb5fd1170a0b885f",
+    "pipeline/retrieval_cache.py": "90b70532b4049fe3d53f24ad9f50f2cce35f7796c3600a5a313c7af7f1af62e3",
+    "pipeline/schemas.py": "bac4d639baffbde73af6ca20305be6d8957fd602992f9842c03d827528b6748e",
+    "pipeline/spans.py": "a5a0dc559959285b22f472001bcdbcf3e40a78253f93aeabb0168441519802e4",
+    "retrieval/__init__.py": "d0e006c7f36b070bf6bfaa7659d877fa9463d5915402987d1d6a4a4996f392b6",
+    "retrieval/bm25.py": "af65a1806a8779c2bb0315e195573b27b7cfa69f99f699231da15c15aa5c27f0",
+    "retrieval/dense_search.py": "6d6d8a9fcdc88ef2304928c7f40b39b7fe19aeebcce7a56957e025e9f779416f",
+    "retrieval/hybrid.py": "37be987693cd37f07e9e9d3172fc5b1ca9e7631a7606b70b866c2c4ea7a0dce6",
+    "retrieval/reranker.py": "86d78f4ba7a32ed6c90cd8abda7c029bb37a352235a7c779489e16917728cab9",
+    "retrieval/rrf.py": "3d9d4a494f2ffaad64ed21467fdae370fc801179cbc3dd284e1500d1fb6e34d7",
+    "scripts/analyze_run.py": "f5bbb38583d095cebaba3c7aa47a55e15d327fed8a8c015186d08a13ae808cf0",
+    "scripts/build_phase1_reports.py": "1986a7b6ed8f81331eb4a731a0b190057a51db83e1b30aa68710fe7e0e5e21b9",
+    "scripts/check_gpu.ps1": "e75e10dad130a9276ac0589c2ba61c42dc4c541f97fefb88e2e6f66a4398a7e7",
+    "scripts/check_worker_health.ps1": "fec56374c934021dfe57173687bb072ab14986f864a1e3182c929f3b8bece22f",
+    "scripts/export_human_review.py": "bccf98a94ed1ad96011fb8df795d4aa7c99c9594657d5644ae444597311d27a5",
+    "scripts/inspect_smoke.py": "3ef17ca15eed131a1d73a502e31d4d1c9975f0dccf907921bdb08347427655ce",
+    "scripts/phase15_analyze.py": "7e98e4212a77e6cbb0b9223197d9a1248d2fa4ccb815de98d1262308a9221a67",
+    "scripts/phase15_answer_rubrics.py": "34b38c174ec25a8443677342e0821bdf82e3354b9232974437c67b63a05b4cff",
+    "scripts/phase15_closeout.py": "7939b5b1a9dc12d48d687203b4fced6a931525125f10d8b25e6730cec929f97d",
+    "scripts/phase15_evaluator_bias.py": "7225a530ba5e6e132f89c35907a021b983d3a17c2f87ef384a2cbdb517321cc5",
+    "scripts/phase15_extraction_check.py": "2b88401e23199e63c3162b189acc8a5cd256844f8d76170fcea07c29b98a3dea",
+    "scripts/phase15_finalize_docs.py": "00b1c1baaa4fc2e4551b34c6fc8c669207bb383d6af015e3d369151378e1e9bd",
+    "scripts/phase15_human_material_audit.py": "65624642016af1bb3339ff291c6e3bfd57d4df1e9d2d38db736530acfa9a9eb9",
+    "scripts/phase15_merge.py": "954b713093f53aff5f87913bc8d2c1b564394e02f9764188dfb579650a117a49",
+    "scripts/phase15_prompt_control.py": "ba58ef1bb2b36acf18781e796f8dae97fec26fcd17a84ea51b4744cff1698214",
+    "scripts/phase15_reports.py": "5cc669528243325ba48df95bd588133e1ed35e9bfe5206ce97d942ce05d13227",
+    "scripts/phase15_review_subset.py": "8b38895d2412c3828156a591ed4c119e00b7b169d4dcfce3bc6754c235eebe37",
+    "scripts/phase15_sentence_ablations.py": "fd44732262c3b07cce9f7e64457db948176c04fc4768d0fa07105a510659a31d",
+    "scripts/phase16_after.py": "42127f98ce0bea0b6c8dc8fdd9eb6c9ad655167b67386015b43c4b9bd1a73915",
+    "scripts/phase16_annotation_workflow.py": "2edc4a63461a2ffd4ba0714b276d529876197d83da5a3ff2d900e74c34205669",
+    "scripts/phase16_answer_bias.py": "ba32d37d764ae4d55691a9e8635cd11dca7ec7cfda2fa3075d28c47f906b5e78",
+    "scripts/phase16_answer_review.py": "a2685393fe6a55fea1620aab96fc9201171b0392eab4bff6ad05f295b4027bb6",
+    "scripts/phase16_benchmark.py": "ba26485f8319b0465b77e7a850acd0958c9234a8398d2c809729159012e82b84",
+    "scripts/phase16_benchmark_summary.py": "3ac9b2b3e98b536d9fc20e20151e076e61fbe8c04282a243f632c3ec06ade5c4",
+    "scripts/phase16_checkpoint.py": "cc3684eaba0ca18bb32a84e35ec89268c8722c3d674d5e08dada24d2be2f975d",
+    "scripts/phase16_common_population.py": "4bb39bf080e092c09379c50c7a6de9c956a38fc0f345316ba0e8e260a555c264",
+    "scripts/phase16_dataset.py": "a072acaf0e1cd5ab928a113d15ac8c4915381b0642b45c88e0c642d7b9013ff1",
+    "scripts/phase16_evaluate.py": "b3c9dff7393a169ea67f5cce0befb8c2c97d5991b21b1f66c3df0236ef677515",
+    "scripts/phase16_execute.py": "aae8f014b55a7933eca45b5be65f758ca88a5229221694d53feac8e79450a484",
+    "scripts/phase16_extract.py": "0698720168a17bc9d27cea910f88a67e4da9741251a6df575bc89e0a6292427a",
+    "scripts/phase16_extraction_guard.py": "b99c0d261c5e0b56264e718e82105671a0490d9a2731ea5b7b30b20d1087f5a7",
+    "scripts/phase16_finalize_docs.py": "952aaed8db23bea92f413491f8dc8e996553da09e3165b349e5d50af403cca74",
+    "scripts/phase16_fixture_erratum.py": "e484d5113b63ec74ba1f981e5e95c0896e145c4975901dcc187ff58a72685f78",
+    "scripts/phase16_fixtures.py": "6cc10ab076cae4e7fbe02e6eec1e598227001e511b8cbb4082eb9cb286494fb7",
+    "scripts/phase16_human.py": "95dedfe5d9288094fc7c77f4da49e1de4d942d5ea9c5c29da72ef4857fceac5e",
+    "scripts/phase16_human_answers.py": "5951e086924ec3e984f4387cbe560c73c7de02809f05dee7952d29be3737640a",
+    "scripts/phase16_import_adjudication.py": "400b9281538b37b114e3df43e14fd555b1c0040c5d85d74b7fcf99c623811be9",
+    "scripts/phase16_minicheck.py": "1e03dee47b495521a6ce9d8eb34ef35c2d39d12f703bc0e1d3fd48c210e08d73",
+    "scripts/phase16_prepare_minicheck.py": "89014550bfc2193d66a8099ae591eb7278bdb638483ebde1c1e89ca58eed4138",
+    "scripts/phase16_progress.py": "52ec205a35b5f212a4235ddd8e5f36ebcc48a1a0de0336b2247c811e2c3900b3",
+    "scripts/phase16_reports.py": "8ad870e1f6579a48384d08f5c9f963a6cd0592b67a6ddb58f3057147ed657ca7",
+    "scripts/phase16_run.py": "7b5fdf54b45cd2c05c480202941dd0f49d14b6354b186d69282673e7710cd24d",
+    "scripts/phase16_tokenizers.py": "6a3f76bb2b7c89aa561bd836db6021af2dde7f79d8a0aee55cdcee471f396a7f",
+    "scripts/phase16_validate.py": "4ff362a0cd4525da0dcf5bf26f193d440f7a030d67cdd9a1bd7ad6b3f37b9907",
+    "scripts/prepare_datasets.py": "bbf513348f0c4088c1850bc67da690fbdb244a44fe66ac84206f5ae20938c3c2",
+    "scripts/prepare_models.py": "1caf7893cf3d8e77fa288ec84cf593c52623433cfde81c29ef1b3797c9a6ea28",
+    "scripts/setup_environment.ps1": "6d781672a421918c50db1b6235b0c1b5a28a5d7ad49d370c24902f0138df936c",
+    "scripts/start_gpu_worker.ps1": "d8d0a9a50a824b53ee33026b20f91df820e05664a17c567b0fade349f95cbe0c",
+    "scripts/stop_gpu_worker.ps1": "b869650935a59278bf4fc45307473dc16deac54700bb2cb7d3065af9b05fb217",
+    "scripts/validate_dashboard.py": "23b57fe60f892e32900e67ef6dc10015cc8352de2698f69c970f096ef77aefe1",
+    "scripts/validate_phase15.py": "3268822a1f159838fd1915dd063fe4067793e6c59e8157ef60a12cfee12984c8",
+    "scripts/validate_project.py": "63e0dc5e27607cd8ef53c1580f99f19d5cabd157506bcb0e3060cdc1a64a6694",
+    "scripts/validate_resume.py": "18610275eea1cdacb4fc118cec226b2e4e22bb1d20548a9850c5b32e60390e56",
+    "scripts/validate_smoke.py": "7e9ec0e5ecf9791c7caaf65ae5d0c5d47645eb463eaf168ec2aa3250dad31e91",
+    "tests/test_additional_retrieval.py": "3a4f828b3e4bc96e91b4f30924144b05e83d759aeafa66d28e984c5dbb7399f5",
+    "tests/test_contracts.py": "d705c887f464bea314572d52d7cc3f968f54bf72d456f6b14a84720147eb0770",
+    "tests/test_dashboard.py": "c073f751eb74f7d21c3bcda77b5e0cd4c2765dd13c1cfc3ba14760ca69ea46b8",
+    "tests/test_failure_boundaries.py": "6fe4be8a8b19f435fcd01d13b1c2ce2f15e4a6f818d168861b3d5f91bceea815",
+    "tests/test_gpu_retrieval.py": "02c0d31fc926123d27232e73bda48f595026686f986cfef1c75d7fedbec714d3",
+    "tests/test_phase15.py": "a3e692efca5880f6ed2349cc5a03014e4eff60a3e0d28c5e2b9b0bdf4dc08715",
+    "tests/test_phase16.py": "73dc59b6d3a015a0fb537a318222004c0d1c1f520f7dfc51f021879e07ef2a51",
+    "tests/test_runner.py": "6321533587cd6f289f8555de729cc142e7bc57d24d43b108639e45c473419cdc",
+    "tests/test_workflows.py": "02772f4c3fd9e71806744564c58987d103cd3248c9a6f98655b888869ba7ba85",
+    "README.md": "3ee87207deb6cbd117b4979839108889596d253ed87ce343408b1d34eade52c9",
+    "pyproject.toml": "725cffd3ffe1831cffcaa899d2203d3dc027a8f32b4c34c46d1be8021660b794",
+    "requirements-v2.lock.txt": "37f8621cf1c3febdd4c0c99afa81f2a24a765d710c3e7ec404ffb617f686fd35",
+    "requirements-v2.txt": "ce791b162d72676d7b08064ab939d3097300c67aa56e7ce8de2301eeacfa65e1",
+    "scripts/phase16_closeout.py": "7301874fccd73da1d7359d79f1af81677267bcd334a5f5cd512351e199cfa3ac"
+  },
+  "reviewed_documents": {
+    "PHASE1_6_VALIDATION_REPORT": "75c72f796da0b15ab7c602ddcab1ade7cbc66160b65ea1dbd5a1ce247628f576",
+    "METHODOLOGY_V3": "fb36666f34fd788b61afcce01cf4d7b285aa5e73e8b4b31f158b946addd7cf0b",
+    "VERIFIER_CAPABILITY_BENCHMARK": "d3e82b99b1f6121cd5deedce4555721e38e76078146c215a09b8b4dfbf689188",
+    "HALLUCINATION_LOCALIZATION_ANALYSIS": "e6a25ceb5b2d10fb53571f608ad2fa400bcd3db6b0137ee6091a1bb3b0de4c7a",
+    "RAGTRUTH_EXPERIMENTAL_PROTOCOL": "ad034da783fb4764697d81e1af49e63a56dbdff573fc3fbd1654e78daec20c61",
+    "EXPERIMENT_LEDGER": "d898fa910f7d9d96f311550de5119f32485c61e9ba2b78781a7ffe26134966e4",
+    "METRIC_DEFINITIONS_AND_VALIDATION": "d45936573dfe1375dcb366f63555ec2a82878fba4353818dea98cd9c6cddeb3b",
+    "HUMAN_ANNOTATION_PROTOCOL": "822d2b15a43bb5af3ffb65472bfd639a4ddddf045ec243e89b3ef75eb49c74be",
+    "RESEARCH_LOG": "dff2127fac616688c1841067f2fac35a5076e4845f8de68c19c5feaa1aec158a"
+  },
+  "model_artifacts": {
+    "phase16-gemma3.json": {
+      "role": "evaluator",
+      "tag": "gemma3:4b-it-q4_K_M",
+      "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "details": {
+        "parent_model": "dhiltgen/gemma3:4b-it-q4_K_M-llamacpp",
+        "format": "gguf",
+        "family": "gemma3",
+        "families": [
+          "gemma3",
+          "clip"
+        ],
+        "parameter_size": "3.9B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 2560,
+        "runner": "llamacpp"
+      },
+      "model_info": {
+        "gemma3.attention.head_count": 8,
+        "gemma3.attention.head_count_kv": 4,
+        "gemma3.attention.key_length": 256,
+        "gemma3.attention.layer_norm_rms_epsilon": 1e-06,
+        "gemma3.attention.sliding_window": 1024,
+        "gemma3.attention.value_length": 256,
+        "gemma3.block_count": 34,
+        "gemma3.context_length": 131072,
+        "gemma3.embedding_length": 2560,
+        "gemma3.feed_forward_length": 10240,
+        "gemma3.rope.freq_base": 1000000,
+        "gemma3.rope.scaling.factor": 8,
+        "gemma3.rope.scaling.type": "linear",
+        "general.architecture": "gemma3",
+        "general.file_type": 15,
+        "general.parameter_count": 3880101888,
+        "general.quantization_version": 2,
+        "tokenizer.ggml.add_bos_token": true,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.add_padding_token": false,
+        "tokenizer.ggml.add_unknown_token": false,
+        "tokenizer.ggml.bos_token_id": 2,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.eos_token_ids": [
+          1,
+          106
+        ],
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "llama",
+        "tokenizer.ggml.padding_token_id": 0,
+        "tokenizer.ggml.pre": "default",
+        "tokenizer.ggml.scores": [],
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": [],
+        "tokenizer.ggml.unknown_token_id": 3
+      },
+      "license": "Gemma Terms of Use \n\nLast modified: February 21, 2024\n\nBy using, reproducing, modifying, distributing, performing or displaying any portion or element of Gemma, Model Derivatives including via any Hosted Service, (each as defined below) (collectively, the \"Gemma Services\") or otherwise accepting the terms of this Agreement, you agree to be bound by this Agreement.\n\nSection 1: DEFINITIONS\n1.1 Definitions\n(a) \"Agreement\" or \"Gemma Terms of Use\" means these terms and conditions that govern the use, reproduction, Distribution or modification of the Gemma Services and any terms and conditions incorporated by reference.\n\n(b) \"Distribution\" or \"Distribute\" means any transmission, publication, or other sharing of Gemma or Model Derivatives to a third party, including by providing or making Gemma or its functionality available as a hosted service via API, web access, or any other electronic or remote means (\"Hosted Service\").\n\n(c) \"Gemma\" means the set of machine learning language models, trained model weights and parameters identified at ai.google.dev/gemma, regardless of the source that you obtained it from.\n\n(d) \"Google\" means Google LLC.\n\n(e) \"Model Derivatives\" means all (i) modifications to Gemma, (ii) works based on Gemma, or (iii) any other machine learning model which is created by transfer of patterns of the weights, parameters, operations, or Output of Gemma, to that model in order to cause that model to perform similarly to Gemma, including distillation methods that use intermediate data representations or methods based on the generation of synthetic data Outputs by Gemma for training that model. For clarity, Outputs are not deemed Model Derivatives.\n\n(f) \"Output\" means the information content output of Gemma or a Model Derivative that results from operating or otherwise using Gemma or the Model Derivative, including via a Hosted Service.\n\n1.2\nAs used in this Agreement, \"including\" means \"including without limitation\".\n\nSection 2: ELIGIBILITY AND USAGE\n2.1 Eligibility\nYou represent and warrant that you have the legal capacity to enter into this Agreement (including being of sufficient age of consent). If you are accessing or using any of the Gemma Services for or on behalf of a legal entity, (a) you are entering into this Agreement on behalf of yourself and that legal entity, (b) you represent and warrant that you have the authority to act on behalf of and bind that entity to this Agreement and (c) references to \"you\" or \"your\" in the remainder of this Agreement refers to both you (as an individual) and that entity.\n\n2.2 Use\nYou may use, reproduce, modify, Distribute, perform or display any of the Gemma Services only in accordance with the terms of this Agreement, and must not violate (or encourage or permit anyone else to violate) any term of this Agreement.\n\nSection 3: DISTRIBUTION AND RESTRICTIONS\n3.1 Distribution and Redistribution\nYou may reproduce or Distribute copies of Gemma or Model Derivatives if you meet all of the following conditions:\n\nYou must include the use restrictions referenced in Section 3.2 as an enforceable provision in any agreement (e.g., license agreement, terms of use, etc.) governing the use and/or distribution of Gemma or Model Derivatives and you must provide notice to subsequent users you Distribute to that Gemma or Model Derivatives are subject to the use restrictions in Section 3.2.\nYou must provide all third party recipients of Gemma or Model Derivatives a copy of this Agreement.\nYou must cause any modified files to carry prominent notices stating that you modified the files.\nAll Distributions (other than through a Hosted Service) must be accompanied by a \"Notice\" text file that contains the following notice: \"Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms\".\nYou may add your own intellectual property statement to your modifications and, except as set forth in this Section, may provide additional or different terms and conditions for use, reproduction, or Distribution of your modifications, or for any such Model Derivatives as a whole, provided your use, reproduction, modification, Distribution, performance, and display of Gemma otherwise complies with the terms and conditions of this Agreement. Any additional or different terms and conditions you impose must not conflict with the terms of this Agreement.\n\n3.2 Use Restrictions\nYou must not use any of the Gemma Services:\n\nfor the restricted uses set forth in the Gemma Prohibited Use Policy at ai.google.dev/gemma/prohibited_use_policy (\"Prohibited Use Policy\"), which is hereby incorporated by reference into this Agreement; or\nin violation of applicable laws and regulations.\nTo the maximum extent permitted by law, Google reserves the right to restrict (remotely or otherwise) usage of any of the Gemma Services that Google reasonably believes are in violation of this Agreement.\n\n3.3 Generated Output\nGoogle claims no rights in Outputs you generate using Gemma. You and your users are solely responsible for Outputs and their subsequent uses.\n\nSection 4: ADDITIONAL PROVISIONS\n4.1 Updates\nGoogle may update Gemma from time to time, and you must make reasonable efforts to use the latest version of Gemma.\n\n4.2 Trademarks\nNothing in this Agreement grants you any rights to use Google's trademarks, trade names, logos or to otherwise suggest endorsement or misrepresent the relationship between you and Google. Google reserves any rights not expressly granted herein.\n\n4.3 DISCLAIMER OF WARRANTY\nUNLESS REQUIRED BY APPLICABLE LAW, THE GEMMA SERVICES, AND OUTPUTS, ARE PROVIDED ON AN \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USING, REPRODUCING, MODIFYING, PERFORMING, DISPLAYING OR OR DISTRIBUTING ANY OF THE GEMMA SERVICES OR OUTPUTS AND ASSUME ANY AND ALL RISKS ASSOCIATED WITH YOUR USE OR DISTRIBUTION OF ANY OF THE GEMMA SERVICES OR OUTPUTS AND YOUR EXERCISE OF RIGHTS AND PERMISSIONS UNDER THIS AGREEMENT.\n\n4.4 LIMITATION OF LIABILITY\nTO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT AND UNDER NO LEGAL THEORY, WHETHER IN TORT (INCLUDING NEGLIGENCE), PRODUCT LIABILITY, CONTRACT, OR OTHERWISE, UNLESS REQUIRED BY APPLICABLE LAW, SHALL GOOGLE OR ITS AFFILIATES BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOST PROFITS OF ANY KIND ARISING FROM THIS AGREEMENT OR RELATED TO, ANY OF THE GEMMA SERVICES OR OUTPUTS EVEN IF GOOGLE OR ITS AFFILIATES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\n\n4.5 Term, Termination, and Survival\nThe term of this Agreement will commence upon your acceptance of this Agreement (including acceptance by your use, modification, or Distribution, reproduction, performance or display of any portion or element of the Gemma Services) and will continue in full force and effect until terminated in accordance with the terms of this Agreement. Google may terminate this Agreement if you are in breach of any term of this Agreement. Upon termination of this Agreement, you must delete and cease use and Distribution of all copies of Gemma and Model Derivatives in your possession or control. Sections 1, 2.1, 3.3, 4.2 to 4.9 shall survive the termination of this Agreement.\n\n4.6 Governing Law and Jurisdiction\nThis Agreement will be governed by the laws of the State of California without regard to choice of law principles. The UN Convention on Contracts for the International Sale of Goods does not apply to this Agreement. The state and federal courts of Santa Clara County, California shall have exclusive jurisdiction of any dispute arising out of this Agreement.\n\n4.7 Severability\nIf any provision of this Agreement is held to be invalid, illegal or unenforceable, the remaining provisions shall be unaffected thereby and remain valid as if such provision had not been set forth herein.\n\n4.8 Entire Agreement\nThis Agreement states all the terms agreed between the parties and supersedes all other agreements between the parties as of the date of acceptance relating to its subject matter.\n\n4.9 No Waiver\nGoogle will not be treated as having waived any rights by not exercising (or delaying the exercise of) any rights under this Agreement.\n",
+      "parameters": "top_p                          0.95\nstop                           \"<end_of_turn>\"\ntemperature                    1\ntop_k                          64",
+      "template": "{{- range $i, $_ := .Messages }}\n{{- $last := eq (len (slice $.Messages $i)) 1 }}\n{{- if or (eq .Role \"user\") (eq .Role \"system\") }}<start_of_turn>user\n{{ .Content }}<end_of_turn>\n{{ if $last }}<start_of_turn>model\n{{ end }}\n{{- else if eq .Role \"assistant\" }}<start_of_turn>model\n{{ .Content }}{{ if not $last }}<end_of_turn>\n{{ end }}\n{{- end }}\n{{- end }}",
+      "size_bytes": 3350272403
+    },
+    "phase16-minicheck.json": {
+      "repo": "lytang/MiniCheck-DeBERTa-v3-Large",
+      "revision": "2f2d01a54fa022a7ffadb76260e1ea8bc88c82bb",
+      "local_path": ".cache\\checkpoints\\phase16-minicheck\\2f2d01a54fa022a7ffadb76260e1ea8bc88c82bb",
+      "license": "mit",
+      "role": "published binary factual-consistency baseline; no four-state claim"
+    },
+    "phase16-qwen3.json": {
+      "role": "critic",
+      "tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "qwen3",
+        "general.basename": "Qwen3",
+        "general.file_type": 15,
+        "general.finetune": "Instruct",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/main/LICENSE",
+        "general.parameter_count": 4022468096,
+        "general.quantization_version": 2,
+        "general.size_label": "4B",
+        "general.tags": [
+          "text-generation"
+        ],
+        "general.type": "model",
+        "general.version": "2507",
+        "qwen3.attention.head_count": 32,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.layer_norm_rms_epsilon": 1e-06,
+        "qwen3.attention.value_length": 128,
+        "qwen3.block_count": 36,
+        "qwen3.context_length": 262144,
+        "qwen3.embedding_length": 2560,
+        "qwen3.feed_forward_length": 9728,
+        "qwen3.rope.freq_base": 5000000,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.bos_token_id": 151643,
+        "tokenizer.ggml.eos_token_id": 151645,
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.padding_token_id": 151643,
+        "tokenizer.ggml.pre": "qwen2",
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": []
+      },
+      "license": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n   Copyright 2024 Alibaba Cloud\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n       http://www.apache.org/licenses/LICENSE-2.0\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.",
+      "parameters": "repeat_penalty                 1\nstop                           \"<|im_start|>\"\nstop                           \"<|im_end|>\"\ntemperature                    0.7\ntop_k                          20\ntop_p                          0.8",
+      "template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and message.content is string and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if message.content is string %}\n        {%- set content = message.content %}\n    {%- else %}\n        {%- set content = '' %}\n    {%- endif %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is string %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in content %}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n                {%- set content = content.split('</think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "size_bytes": 2497293803
+    }
+  },
+  "dataset_manifest": {
+    "schema_version": "phase16-dataset-v1",
+    "seed": 16017,
+    "provenance": {
+      "dataset": "RAGTruth",
+      "repository": "https://github.com/ParticleMedia/RAGTruth",
+      "revision": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+      "sha256": {
+        "response.jsonl": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+        "source_info.jsonl": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+        "LICENSE": "b7fd7d6bdfe0cbba63c63a310914beb4a4acb8bf08da73849219f45385f5b244",
+        "README.md": "3686178d505a38cb20a94827917369bcb9d0aa44cf5154d7ddbac740ee06628d"
+      },
+      "license": "Repository MIT; underlying source material retains its own terms"
+    },
+    "development": [
+      {
+        "id": "8655",
+        "source_id": "14529",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "14078",
+        "source_id": "15266",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "2968",
+        "source_id": "11960",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "11702",
+        "source_id": "15064",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15043",
+        "source_id": "15428",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "1382",
+        "source_id": "15824",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "687",
+        "source_id": "15707",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13839",
+        "source_id": "15226",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "6306",
+        "source_id": "13718",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2748",
+        "source_id": "11924",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14538",
+        "source_id": "15344",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "9224",
+        "source_id": "14629",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2807",
+        "source_id": "11933",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13323",
+        "source_id": "15140",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "8849",
+        "source_id": "14564",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "3880",
+        "source_id": "13817",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13415",
+        "source_id": "15155",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "10897",
+        "source_id": "14922",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "889",
+        "source_id": "15741",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "16390",
+        "source_id": "12223",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "QA"
+      }
+    ],
+    "pilot_reserved_metadata_only": [
+      {
+        "id": "4941",
+        "source_id": "13479",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "2602",
+        "source_id": "11899",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12391",
+        "source_id": "14383",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "4948",
+        "source_id": "13480",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "11078",
+        "source_id": "14954",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "6093",
+        "source_id": "13680",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4622",
+        "source_id": "13941",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "7040",
+        "source_id": "14041",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "5720",
+        "source_id": "13609",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4428",
+        "source_id": "13909",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "17767",
+        "source_id": "12457",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "5857",
+        "source_id": "13638",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7517",
+        "source_id": "14124",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2618",
+        "source_id": "11902",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "16671",
+        "source_id": "12270",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "3002",
+        "source_id": "11966",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "7125",
+        "source_id": "14057",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1405",
+        "source_id": "15828",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8088",
+        "source_id": "14225",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "3926",
+        "source_id": "13825",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1082",
+        "source_id": "15774",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "10576",
+        "source_id": "14865",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1440",
+        "source_id": "15834",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12318",
+        "source_id": "14371",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "11989",
+        "source_id": "14314",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "17620",
+        "source_id": "12432",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "4303",
+        "source_id": "13888",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1378",
+        "source_id": "15823",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "17431",
+        "source_id": "12397",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "6441",
+        "source_id": "13742",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "13634",
+        "source_id": "15192",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "13659",
+        "source_id": "15196",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "14491",
+        "source_id": "15336",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "16581",
+        "source_id": "12255",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "11976",
+        "source_id": "14312",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "2026",
+        "source_id": "11801",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14641",
+        "source_id": "15361",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "16576",
+        "source_id": "12254",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "1",
+        "source_id": "15592",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8114",
+        "source_id": "14229",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1416",
+        "source_id": "15830",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12304",
+        "source_id": "14367",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "11777",
+        "source_id": "15076",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2586",
+        "source_id": "11897",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12730",
+        "source_id": "14439",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "13301",
+        "source_id": "15136",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "12832",
+        "source_id": "14456",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "13061",
+        "source_id": "15095",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "9371",
+        "source_id": "14654",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2482",
+        "source_id": "11879",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      }
+    ],
+    "final_reserved_metadata_only": [
+      {
+        "id": "16774",
+        "source_id": "12287",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "4471",
+        "source_id": "13916",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13364",
+        "source_id": "15147",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "11295",
+        "source_id": "14991",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15342",
+        "source_id": "15478",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "1109",
+        "source_id": "15778",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13444",
+        "source_id": "15160",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "4026",
+        "source_id": "13842",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12016",
+        "source_id": "14318",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "12469",
+        "source_id": "14396",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "15552",
+        "source_id": "15513",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "11190",
+        "source_id": "14974",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15270",
+        "source_id": "15466",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "10813",
+        "source_id": "14907",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "12295",
+        "source_id": "14366",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "6902",
+        "source_id": "14017",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "11181",
+        "source_id": "14972",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "14005",
+        "source_id": "15254",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "7065",
+        "source_id": "14045",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4299",
+        "source_id": "13887",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "7506",
+        "source_id": "14123",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7983",
+        "source_id": "14205",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "906",
+        "source_id": "15744",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14818",
+        "source_id": "15390",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14804",
+        "source_id": "15388",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "1172",
+        "source_id": "15789",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "2667",
+        "source_id": "11910",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "9556",
+        "source_id": "14685",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7232",
+        "source_id": "14076",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "879",
+        "source_id": "15739",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14713",
+        "source_id": "15373",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "480",
+        "source_id": "15673",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "4480",
+        "source_id": "13917",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "5853",
+        "source_id": "13637",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "17566",
+        "source_id": "12422",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "8674",
+        "source_id": "14532",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1481",
+        "source_id": "11317",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6173",
+        "source_id": "13693",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2796",
+        "source_id": "11932",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6635",
+        "source_id": "13775",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1894",
+        "source_id": "11779",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8573",
+        "source_id": "14515",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "10017",
+        "source_id": "14769",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "13743",
+        "source_id": "15210",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "17112",
+        "source_id": "12344",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "13532",
+        "source_id": "15175",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "4075",
+        "source_id": "13850",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12241",
+        "source_id": "14357",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "15966",
+        "source_id": "15583",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14468",
+        "source_id": "15332",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "11909",
+        "source_id": "14300",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "13493",
+        "source_id": "15168",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "10071",
+        "source_id": "14778",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "845",
+        "source_id": "15733",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "9161",
+        "source_id": "14618",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15677",
+        "source_id": "15533",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "589",
+        "source_id": "15691",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "7099",
+        "source_id": "14053",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4263",
+        "source_id": "13881",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14053",
+        "source_id": "15262",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "604",
+        "source_id": "15693",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "10819",
+        "source_id": "14908",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9769",
+        "source_id": "14726",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "14505",
+        "source_id": "15338",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "7007",
+        "source_id": "14035",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7324",
+        "source_id": "14091",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "6772",
+        "source_id": "13994",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "17570",
+        "source_id": "12423",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "16687",
+        "source_id": "12273",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "616",
+        "source_id": "15695",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1523",
+        "source_id": "11332",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "2358",
+        "source_id": "11858",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "7299",
+        "source_id": "14087",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "6932",
+        "source_id": "14022",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2892",
+        "source_id": "11948",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "249",
+        "source_id": "15634",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1183",
+        "source_id": "15791",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "2168",
+        "source_id": "11826",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8755",
+        "source_id": "14546",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "17234",
+        "source_id": "12364",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "15127",
+        "source_id": "15442",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "13916",
+        "source_id": "15239",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "16852",
+        "source_id": "12300",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "8780",
+        "source_id": "14551",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2425",
+        "source_id": "11870",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "271",
+        "source_id": "15638",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6279",
+        "source_id": "13713",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4844",
+        "source_id": "13979",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "4018",
+        "source_id": "13840",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8788",
+        "source_id": "14552",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "13040",
+        "source_id": "15092",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "2373",
+        "source_id": "11860",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12229",
+        "source_id": "14355",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "2604",
+        "source_id": "11900",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "145",
+        "source_id": "15617",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "17514",
+        "source_id": "12414",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14357",
+        "source_id": "15313",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "467",
+        "source_id": "15670",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "2247",
+        "source_id": "11839",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "3872",
+        "source_id": "13816",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6239",
+        "source_id": "13706",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15786",
+        "source_id": "15552",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "16507",
+        "source_id": "12243",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "998",
+        "source_id": "15759",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "727",
+        "source_id": "15714",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "16935",
+        "source_id": "12314",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "2468",
+        "source_id": "11877",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12183",
+        "source_id": "14347",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "963",
+        "source_id": "15753",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13312",
+        "source_id": "15138",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "10352",
+        "source_id": "14828",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4338",
+        "source_id": "13894",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6718",
+        "source_id": "13790",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "334",
+        "source_id": "15648",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12435",
+        "source_id": "14390",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "12903",
+        "source_id": "14468",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "5761",
+        "source_id": "13619",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "14376",
+        "source_id": "15317",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "4065",
+        "source_id": "13848",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "884",
+        "source_id": "15740",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8152",
+        "source_id": "14236",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7262",
+        "source_id": "14081",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15626",
+        "source_id": "15525",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "10714",
+        "source_id": "14890",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15466",
+        "source_id": "15498",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "11286",
+        "source_id": "14990",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "11485",
+        "source_id": "15025",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7095",
+        "source_id": "14052",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1589",
+        "source_id": "11353",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "9842",
+        "source_id": "14738",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9081",
+        "source_id": "14605",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9211",
+        "source_id": "14627",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "12102",
+        "source_id": "14334",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "8080",
+        "source_id": "14223",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "16634",
+        "source_id": "12264",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "11445",
+        "source_id": "15018",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9873",
+        "source_id": "14745",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "8729",
+        "source_id": "14541",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "6677",
+        "source_id": "13783",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "14099",
+        "source_id": "15269",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "9068",
+        "source_id": "14603",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "5691",
+        "source_id": "13604",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7953",
+        "source_id": "14200",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7027",
+        "source_id": "14039",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "5530",
+        "source_id": "13577",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "204",
+        "source_id": "15627",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "16061",
+        "source_id": "12167",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "12263",
+        "source_id": "14360",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "6929",
+        "source_id": "14021",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "11525",
+        "source_id": "15031",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15931",
+        "source_id": "15577",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "12603",
+        "source_id": "14418",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "4751",
+        "source_id": "13962",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8383",
+        "source_id": "14282",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "8561",
+        "source_id": "14513",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "11105",
+        "source_id": "14958",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "6549",
+        "source_id": "13761",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7780",
+        "source_id": "14169",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9525",
+        "source_id": "14680",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "10458",
+        "source_id": "14846",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "14761",
+        "source_id": "15381",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "9919",
+        "source_id": "14753",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9581",
+        "source_id": "14689",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "8511",
+        "source_id": "14504",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "13210",
+        "source_id": "15120",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "2065",
+        "source_id": "11808",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "2534",
+        "source_id": "11888",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6410",
+        "source_id": "13736",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "5822",
+        "source_id": "13632",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9878",
+        "source_id": "14746",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "17104",
+        "source_id": "12342",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "853",
+        "source_id": "15735",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13717",
+        "source_id": "15206",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "774",
+        "source_id": "15722",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "10881",
+        "source_id": "14918",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "5831",
+        "source_id": "13633",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7316",
+        "source_id": "14090",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15775",
+        "source_id": "15550",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "6840",
+        "source_id": "14006",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "6915",
+        "source_id": "14019",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "10365",
+        "source_id": "14830",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "12069",
+        "source_id": "14327",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "724",
+        "source_id": "15713",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "5393",
+        "source_id": "13554",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "4588",
+        "source_id": "13935",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1112",
+        "source_id": "15779",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "9835",
+        "source_id": "14737",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4198",
+        "source_id": "13870",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "4533",
+        "source_id": "13926",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13265",
+        "source_id": "15130",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14397",
+        "source_id": "15320",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "17754",
+        "source_id": "12455",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "5671",
+        "source_id": "13601",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "16465",
+        "source_id": "12236",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14858",
+        "source_id": "15397",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "15484",
+        "source_id": "15501",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "12460",
+        "source_id": "14394",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14998",
+        "source_id": "15420",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "8935",
+        "source_id": "14580",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "12216",
+        "source_id": "14353",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "24",
+        "source_id": "15596",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1606",
+        "source_id": "11356",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "15194",
+        "source_id": "15453",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "1623",
+        "source_id": "11366",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "11453",
+        "source_id": "15019",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "17198",
+        "source_id": "12358",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "6859",
+        "source_id": "14009",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "3811",
+        "source_id": "13806",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "610",
+        "source_id": "15694",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "15754",
+        "source_id": "15546",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "5479",
+        "source_id": "13569",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "4805",
+        "source_id": "13972",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "16878",
+        "source_id": "12305",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "656",
+        "source_id": "15702",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "645",
+        "source_id": "15700",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "10333",
+        "source_id": "14825",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7258",
+        "source_id": "14080",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "16664",
+        "source_id": "12269",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "1702",
+        "source_id": "11395",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1674",
+        "source_id": "11383",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1646",
+        "source_id": "11370",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "3916",
+        "source_id": "13823",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13108",
+        "source_id": "15103",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "7238",
+        "source_id": "14077",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7140",
+        "source_id": "14060",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "12914",
+        "source_id": "14470",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "3611",
+        "source_id": "12068",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "3951",
+        "source_id": "13829",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "9072",
+        "source_id": "14604",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1351",
+        "source_id": "15819",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6782",
+        "source_id": "13996",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "16151",
+        "source_id": "12182",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14753",
+        "source_id": "15379",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "4208",
+        "source_id": "13872",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14774",
+        "source_id": "15383",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "13130",
+        "source_id": "15107",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "3982",
+        "source_id": "13834",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8662",
+        "source_id": "14530",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15461",
+        "source_id": "15497",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "5062",
+        "source_id": "13499",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "15209",
+        "source_id": "15455",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "12707",
+        "source_id": "14435",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "17056",
+        "source_id": "12334",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "8418",
+        "source_id": "14289",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2457",
+        "source_id": "11875",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1751",
+        "source_id": "11410",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "3936",
+        "source_id": "13827",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1965",
+        "source_id": "11791",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "5201",
+        "source_id": "13522",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "3559",
+        "source_id": "12060",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13432",
+        "source_id": "15158",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "124",
+        "source_id": "15613",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6983",
+        "source_id": "14031",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "16453",
+        "source_id": "12234",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "12693",
+        "source_id": "14433",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "4034",
+        "source_id": "13843",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12623",
+        "source_id": "14421",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "2652",
+        "source_id": "11908",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "4009",
+        "source_id": "13839",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13138",
+        "source_id": "15108",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "1684",
+        "source_id": "11384",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "925",
+        "source_id": "15747",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "16560",
+        "source_id": "12252",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14744",
+        "source_id": "15378",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "9541",
+        "source_id": "14683",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "6854",
+        "source_id": "14008",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "13940",
+        "source_id": "15243",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "13069",
+        "source_id": "15097",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "3887",
+        "source_id": "13818",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14849",
+        "source_id": "15395",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "3863",
+        "source_id": "13814",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "15106",
+        "source_id": "15438",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14323",
+        "source_id": "15308",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "3149",
+        "source_id": "11991",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13161",
+        "source_id": "15112",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "1828",
+        "source_id": "11768",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8054",
+        "source_id": "14219",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "6774",
+        "source_id": "13995",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "12844",
+        "source_id": "14458",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "6251",
+        "source_id": "13708",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "3246",
+        "source_id": "12008",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "9586",
+        "source_id": "14690",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9778",
+        "source_id": "14727",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "5730",
+        "source_id": "13613",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1239",
+        "source_id": "15800",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "5037",
+        "source_id": "13495",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "839",
+        "source_id": "15732",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13464",
+        "source_id": "15164",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "10114",
+        "source_id": "14785",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7012",
+        "source_id": "14036",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7153",
+        "source_id": "14062",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15011",
+        "source_id": "15422",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "7036",
+        "source_id": "14040",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "12765",
+        "source_id": "14445",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "8243",
+        "source_id": "14254",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1598",
+        "source_id": "11355",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "2136",
+        "source_id": "11821",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "4349",
+        "source_id": "13895",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14201",
+        "source_id": "15286",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "586",
+        "source_id": "15690",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      }
+    ],
+    "retained_original_ids": [
+      "ragtruth_11702",
+      "ragtruth_14078",
+      "ragtruth_15043",
+      "ragtruth_2968",
+      "ragtruth_8655"
+    ],
+    "development_strata": [
+      {
+        "task": "Data2txt",
+        "bad": true,
+        "model": "llama-2-7b-chat",
+        "count": 1
+      },
+      {
+        "task": "QA",
+        "bad": true,
+        "model": "mistral-7B-instruct",
+        "count": 1
+      },
+      {
+        "task": "Summary",
+        "bad": false,
+        "model": "llama-2-13b-chat",
+        "count": 1
+      },
+      {
+        "task": "Data2txt",
+        "bad": true,
+        "model": "mistral-7B-instruct",
+        "count": 1
+      },
+      {
+        "task": "QA",
+        "bad": false,
+        "model": "gpt-3.5-turbo-0613",
+        "count": 1
+      },
+      {
+        "task": "Summary",
+        "bad": false,
+        "model": "mistral-7B-instruct",
+        "count": 1
+      },
+      {
+        "task": "Summary",
+        "bad": false,
+        "model": "llama-2-7b-chat",
+        "count": 1
+      },
+      {
+        "task": "QA",
+        "bad": false,
+        "model": "llama-2-7b-chat",
+        "count": 1
+      },
+      {
+        "task": "Data2txt",
+        "bad": true,
+        "model": "gpt-4-0613",
+        "count": 1
+      },
+      {
+        "task": "Summary",
+        "bad": false,
+        "model": "gpt-4-0613",
+        "count": 1
+      },
+      {
+        "task": "QA",
+        "bad": false,
+        "model": "gpt-4-0613",
+        "count": 1
+      },
+      {
+        "task": "Data2txt",
+        "bad": false,
+        "model": "mistral-7B-instruct",
+        "count": 1
+      },
+      {
+        "task": "Summary",
+        "bad": false,
+        "model": "llama-2-70b-chat",
+        "count": 1
+      },
+      {
+        "task": "QA",
+        "bad": true,
+        "model": "llama-2-7b-chat",
+        "count": 1
+      },
+      {
+        "task": "Data2txt",
+        "bad": false,
+        "model": "llama-2-70b-chat",
+        "count": 1
+      },
+      {
+        "task": "Summary",
+        "bad": true,
+        "model": "llama-2-13b-chat",
+        "count": 1
+      },
+      {
+        "task": "QA",
+        "bad": false,
+        "model": "llama-2-70b-chat",
+        "count": 1
+      },
+      {
+        "task": "Data2txt",
+        "bad": false,
+        "model": "gpt-3.5-turbo-0613",
+        "count": 1
+      },
+      {
+        "task": "Summary",
+        "bad": true,
+        "model": "gpt-3.5-turbo-0613",
+        "count": 1
+      },
+      {
+        "task": "QA",
+        "bad": false,
+        "model": "llama-2-13b-chat",
+        "count": 1
+      }
+    ],
+    "old_reserved_groups_excluded_from_development": [
+      "11349",
+      "11356",
+      "11384",
+      "11400",
+      "11791",
+      "11808",
+      "11817",
+      "11870",
+      "11877",
+      "11932",
+      "12041",
+      "12060",
+      "12091",
+      "12177",
+      "12236",
+      "12238",
+      "12243",
+      "12252",
+      "12307",
+      "12342",
+      "12350",
+      "12391",
+      "12404",
+      "12423",
+      "12434",
+      "12455",
+      "12456",
+      "13481",
+      "13492",
+      "13495",
+      "13499",
+      "13601",
+      "13603",
+      "13604",
+      "13632",
+      "13636",
+      "13673",
+      "13688",
+      "13775",
+      "13785",
+      "13790",
+      "13814",
+      "13823",
+      "13829",
+      "13833",
+      "13834",
+      "13839",
+      "13842",
+      "13857",
+      "13872",
+      "13875",
+      "13881",
+      "13903",
+      "13911",
+      "13926",
+      "13972",
+      "13979",
+      "13996",
+      "13999",
+      "14009",
+      "14021",
+      "14040",
+      "14043",
+      "14045",
+      "14051",
+      "14053",
+      "14059",
+      "14062",
+      "14077",
+      "14084",
+      "14086",
+      "14157",
+      "14164",
+      "14200",
+      "14219",
+      "14223",
+      "14268",
+      "14300",
+      "14318",
+      "14319",
+      "14327",
+      "14355",
+      "14360",
+      "14366",
+      "14389",
+      "14396",
+      "14410",
+      "14421",
+      "14435",
+      "14468",
+      "14470",
+      "14498",
+      "14515",
+      "14530",
+      "14532",
+      "14536",
+      "14541",
+      "14603",
+      "14605",
+      "14680",
+      "14685",
+      "14691",
+      "14694",
+      "14719",
+      "14720",
+      "14727",
+      "14737",
+      "14753",
+      "14756",
+      "14767",
+      "14778",
+      "14785",
+      "14890",
+      "14908",
+      "14909",
+      "14974",
+      "14990",
+      "15013",
+      "15018",
+      "15025",
+      "15092",
+      "15111",
+      "15112",
+      "15138",
+      "15149",
+      "15158",
+      "15160",
+      "15175",
+      "15194",
+      "15206",
+      "15243",
+      "15275",
+      "15313",
+      "15315",
+      "15373",
+      "15379",
+      "15381",
+      "15397",
+      "15405",
+      "15453",
+      "15478",
+      "15497",
+      "15513",
+      "15533",
+      "15543",
+      "15546",
+      "15552",
+      "15572",
+      "15576",
+      "15583",
+      "15594",
+      "15601",
+      "15604",
+      "15617",
+      "15638",
+      "15661",
+      "15665",
+      "15667",
+      "15683",
+      "15690",
+      "15695",
+      "15700",
+      "15702",
+      "15713",
+      "15735",
+      "15744",
+      "15747",
+      "15753",
+      "15759",
+      "15768",
+      "15769",
+      "15786",
+      "15788",
+      "15798",
+      "15817"
+    ],
+    "source_group_disjoint": true,
+    "sampling": "20 train groups; task/model/clean status greedy balance; seeded tie order; final100/task nonrepresentative balanced test sample",
+    "git_checkpoint": "41f4ac7ec2b52f356a8e7ae71b3dba9345a9f83d",
+    "public_hash": "3fd57a4d1c8de35c5f492deb90473883c9eac2025e65d70139779215adf44d16",
+    "evaluation_only_hash": "a22132af6b6395e4994ec04582e196a65df4312606b1d692cdfb3e0c6e5bddaf"
+  },
+  "dependencies": {
+    "criticrag": "0.2.0",
+    "altair": "6.3.0",
+    "annotated-doc": "0.0.7",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "attrs": "26.1.0",
+    "blinker": "1.9.0",
+    "cachetools": "7.3.6",
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "click": "8.5.1",
+    "cloudpickle": "3.1.3",
+    "colorama": "0.4.6",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "fastapi": "0.124.0",
+    "filelock": "4.2.4",
+    "fonttools": "4.69.1",
+    "fsspec": "2026.9.0",
+    "gguf": "0.17.1",
+    "gitdb": "4.0.12",
+    "GitPython": "3.2.1",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httptools": "0.9.0",
+    "httpx": "0.28.1",
+    "huggingface-hub": "0.36.0",
+    "idna": "3.21",
+    "iniconfig": "2.3.1",
+    "itsdangerous": "2.2.0",
+    "Jinja2": "3.1.6",
+    "joblib": "1.6.0",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "kiwisolver": "1.5.1",
+    "MarkupSafe": "3.0.3",
+    "matplotlib": "3.10.7",
+    "mpmath": "1.3.0",
+    "narwhals": "2.30.0",
+    "networkx": "3.6.1",
+    "numpy": "2.2.6",
+    "nvidia-ml-py": "13.615.71",
+    "packaging": "26.4",
+    "pandas": "2.2.3",
+    "pillow": "12.3.0",
+    "pip": "24.0",
+    "plotly": "6.5.0",
+    "pluggy": "1.7.0",
+    "protobuf": "7.36.2",
+    "psutil": "7.1.3",
+    "pyarrow": "26.0.1",
+    "pydantic": "2.12.5",
+    "pydantic_core": "2.41.5",
+    "pydeck": "0.9.3",
+    "Pygments": "2.21.0",
+    "pyparsing": "3.3.3",
+    "pytest": "8.4.2",
+    "python-dateutil": "4.0.0",
+    "python-multipart": "0.0.34",
+    "pytz": "2026.6",
+    "PyYAML": "6.0.2",
+    "referencing": "0.37.0",
+    "regex": "2026.12.2",
+    "requests": "2.34.2",
+    "rpds-py": "2026.9.1",
+    "safetensors": "0.8.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "sentencepiece": "0.2.1",
+    "sentence-transformers": "3.4.1",
+    "setuptools": "65.5.0",
+    "smmap": "5.0.3",
+    "starlette": "0.50.0",
+    "streamlit": "1.57.0",
+    "sympy": "1.14.0",
+    "tenacity": "9.2.1",
+    "threadpoolctl": "3.8.0",
+    "tokenizers": "0.21.4",
+    "toml": "0.10.2",
+    "torch": "2.7.1+cu128",
+    "tqdm": "4.70.1",
+    "transformers": "4.51.3",
+    "typing_extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.0",
+    "uvicorn": "0.38.0",
+    "watchdog": "6.0.0",
+    "websockets": "17.4"
+  },
+  "authorization": "Phase1.7 existing development20 only; no pilot/final/laboratory inference"
+}

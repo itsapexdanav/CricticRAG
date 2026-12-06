@@ -37,3 +37,34 @@ The authoritative combined comparison is `results/development/phase15/comparison
 Metric/merge preparation had one reporting-script type error (string versus Path) before any comparison file was written; fixed, then comparison-v1 completed. No inference was repeated for it. An existing full-train data-alignment integrity test was narrowed to the saved five RAGTruth records so routine development tests no longer scan reserved annotations. No held-out outcome influenced selection.
 
 E4 improves preservation but does not dominate strict E5 on residual hallucination. E5-B's attractive frozen RAGTruth result is not stable under revised references and is worse than E4 on FiQA. The simple candidate is selected with those costs disclosed. E6, E7, pilot, final, distributed execution and real human annotation remain unexecuted.
+
+## Phase 1.6 completed controlled development
+
+RAGTruth only. Git41f4ac7 checkpoints Phase1.5 source/provenance; raw historical hashes remain unchanged. Twenty fixed training source groups, six generators,7QA/6Data2txt/7Summary and7bad/13clean; metadata-only50pilot/300finalreservations are disjoint and unexecuted. All record IDs and original attributes remain preserved.
+
+| Intervention | Observation / decision |
+|---|---|
+| New verifier benchmark |32development+32qualification fixtures,16categories; all ordinary/structured Qwen/Gemma protocols fail critical gate; no tuning afterward |
+| Structured component alignment | Qwen25→20/32 and Gemma25→21/32 qualification; rejected as assumed improvement; natural E8/E9 data retained |
+| Reference audit | Versioned development entity-label erratum; post-qualification existential label sensitivity retained separately; no prompt changes or discarded outputs |
+| Tokenizer compatibility | Installed GGUF converter lacks Qwen3 architecture; exact pinned GGUF tokenizer metadata adapter; runtime backend bounds/full-GPU checks pass; initial failed attempt preserved |
+| Extraction | Phi18/20,176claims; Qwen18/20,228claims; lexical12fixture scores9/12,10/12; semantic fidelity pending |
+| Guard-scope correction | Saved-output replay identifies modal-scope overreach; ambiguous cases REVIEW_REQUIRED, zero new inference, no active population replacement |
+| E4/E8/E9 | Same common186propositions; original42unchanged; original5 E4 reuses historical contract, new15 model comparison isolated |
+| E10 | Direct exact error-quote localization, independent of atomic verdicts; original-human metrics by task |
+| E11 | Full source-anchor deletion requires bad overlapping claims+direct error quote; exact output survivors; no factual rewrite |
+| MiniCheck-adapted | Pinned published binary grounding checkpoint, explicit2048token windows and max support; separate diagnostic baseline, not published-score reproduction |
+| Human workflow |42claims, actual answer/fidelity outputs, two blank reviewer copies, agreement/adjudication import; actualhumanlabels0 |
+| Selection |E8 provisional development candidate; no critical-qualified verifier; no pilot-readiness claim |
+
+All natural-policy results, original5/E5 comparisons, task-specific rates, source-group intervals, failed operations and costs are in PHASE1_6_VALIDATION_REPORT.md and comparison-v1. Historical FiQA remains available but inactive. No pilot/final/lab inference was executed.
+
+## Phase 1.6 final engineering closeout
+
+All 55 GPU-enabled tests passed with zero skips/failures/errors; one upstream Starlette/AnyIO deprecation warning remains. Dependency checking found no broken requirements. All 45 saved-data dashboard checks passed across fifteen views and the three task filters; historical dashboard validation separately passed 47 checks. PowerShell reported Streamlit bare-mode warnings as native stderr during dashboard validation; the structured validation artifact records every rendering check as passed.
+
+All 23 final reproducibility checks passed. The 187 historical artifact hashes remain unchanged; all 65 recovered checkpoints and 559 parent raw events match. An actual completed-run resume preserved all 140 stage checksums, 801 raw events, result and telemetry hashes, with no additional inference. All 1,212 recorded LLM calls across the qualification, extraction, controlled comparison, baseline answer scoring and judge probe have full-GPU placement checks. MiniCheck tensor inference is recorded separately and is not included in that LLM-call count. The controlled comparison plus baseline answer scoring accounts for 811 calls. E8 verification took 532.72 call-seconds versus E9's 791.98 on the same twenty records; this excludes stage overhead and is not a generalized speed benchmark.
+
+Human review remains pending: 42 claim items, 80 distinct answer items and 40 extraction-fidelity items, each prepared for two reviewers, with zero real annotations. The answer-judge abstention/incorrect-answer probe exposes unreliable utility ratings; those scores cannot establish success. E8 is a provisional research choice only. No tested instruction contract passes critical qualification. Pilot50, final300 and laboratory execution remain unstarted and unauthorized.
+
+Evidence: results/development/phase16/final-tests.xml, dashboard-final-validation.json, dashboard-historical-validation.json, validation/validation.json and validation/source-sha256.json. The source ZIP captures the dirty working tree, including these final documents. This establishes local checkpoint reproducibility, not clean-host installation or stochastic replication.

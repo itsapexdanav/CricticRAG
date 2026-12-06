@@ -39,6 +39,9 @@ def value(metric):
 
 
 def overview():
+    if manifest.get('phase')=='phase16-development':
+        ragtruth_view()
+        return
     if manifest.get('phase')=='development':
         from dashboard.development import policy_comparison
         policy_comparison(records)
@@ -179,6 +182,9 @@ def citations_view():
 
 
 def models_view():
+    if manifest.get('phase')=='phase16-development':
+        from dashboard.phase16 import read
+        st.json(read('results/development/phase16/capability-summary-v2.json',{}))
     metadata = manifest.get("models", {})
     table([{"role": role, "model": item.get("tag", item.get("repo")), "digest_or_revision": item.get("digest", item.get("revision")),
             "quantization": item.get("details", {}).get("quantization_level"), "family": item.get("details", {}).get("family")} for role, item in metadata.items()])
@@ -300,16 +306,25 @@ def export_view():
 
 
 def policy_view():
+    if manifest.get('phase')=='phase16-development':
+        ragtruth_view()
+        return
     from dashboard.development import policy_comparison
     policy_comparison(records)
 
 
 def disagreement_view():
+    if manifest.get('phase')=='phase16-development':
+        ragtruth_view()
+        return
     from dashboard.development import disagreements
     disagreements(records)
 
 
 def localization_view():
+    if manifest.get('phase')=='phase16-development':
+        ragtruth_view()
+        return
     from dashboard.development import localization
     localization(records)
 
@@ -321,12 +336,18 @@ def selected_record():
     return next((r for r in records if r["id"] == record_id), records[0])
 
 
+def ragtruth_view():
+    from dashboard.phase16 import render
+    render(records,path,manifest)
+
+
 runs = find_runs()
 with st.sidebar:
     st.markdown("### CriticRAG\nResearch Observatory")
     phase = st.selectbox("Experiment phase", ["All"] + sorted({r["phase"] for r in runs}))
     available = [r for r in runs if phase == "All" or r["phase"] == phase]
-    selected = st.selectbox("Saved experiment run", available, format_func=lambda r: f"{r['phase']} / {r['run_id']}") if available else None
+    preferred=next((i for i,r in enumerate(available) if r['run_id']=='phase16-comparison-v1'),0)
+    selected = st.selectbox("Saved experiment run", available,index=preferred, format_func=lambda r: f"{r['phase']} / {r['run_id']}") if available else None
 if selected is None:
     st.title("CriticRAG Research Observatory")
     st.info("No saved runs yet. Completed and interrupted runs will appear here after their manifests are persisted.")
@@ -344,6 +365,7 @@ with st.sidebar:
     record_id = st.selectbox("Query / response ID", [r["id"] for r in records]) if records else None
     st.caption("Saved results only · no automatic inference")
 navigation = st.navigation({
+    'RAGTruth Phase 1.6': [st.Page(ragtruth_view,title='RAGTruth Development',icon=':material/science:')],
     'Development': [st.Page(policy_view,title='Policy Comparisons',icon=':material/compare_arrows:'),
                     st.Page(disagreement_view,title='Verification Disagreements',icon=':material/rule:'),
                     st.Page(localization_view,title='Hallucination Localization',icon=':material/highlight:')],

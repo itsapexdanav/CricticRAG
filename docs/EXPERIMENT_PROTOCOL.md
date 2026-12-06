@@ -1,3 +1,5 @@
+> Historical Phase1/1.5 document. Active Phase1.6 research uses RAGTruth only; see RAGTRUTH_EXPERIMENTAL_PROTOCOL.md and METHODOLOGY_V3.md. Pilot/final execution remains unauthorized.
+
 # Experiment execution and approval gates
 
 Only smoke is currently authorized in `configs/phase_approvals.json`. The executable supports 5/25/150 records per dataset but refuses unapproved phases. Final execution additionally requires a matching frozen protocol for configuration, models, source hashes and dataset manifest. Freezing never itself authorizes execution.

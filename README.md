@@ -1,3 +1,5 @@
+> Active research: Phase1.6, RAGTruth-only. See docs/RAGTRUTH_EXPERIMENTAL_PROTOCOL.md. Pilot/final experiments are not authorized. Earlier FiQA plans below are historical.
+
 ﻿# CriticRAG 2.0
 
 Research software for paired post-generation verification, selective correction, information preservation and evidence attribution. Phase 1 implements the revised pipeline; the ten-record smoke is engineering validation, not proof of research effectiveness. Pilot/final experiments remain approval-gated.
@@ -77,3 +79,17 @@ Development investigation completed on the same ten smoke records. **Pilot is no
 - Saved comparison: `results/development/phase15/comparison-v2/`; reproducibility evidence/source archive: `results/development/phase15/validation/`.
 
 The dashboard now includes14saved-data views and both frozen/revised automated references. Select `comparison-v2` for the final version; prior runs remain available. No dashboard navigation launches inference. All historical smoke evidence remains unchanged.
+
+## Phase 1.6 — active RAGTruth-only research
+
+Working title: **CriticRAG: Evidence-Grounded Atomic Claim Verification for Information-Preserving Hallucination Mitigation**. FiQA remains historical. No retrieval-improvement or cross-dataset contribution is claimed.
+
+Twenty fixed RAGTruth source groups were used for controlled development across QA/Data2txt/Summary. Candidate:E8, provisional. **Pilot is not started; critical verifier qualification and real human validation remain unresolved.**
+
+- [Consolidated Phase1.6 results, comparisons and readiness](docs/PHASE1_6_VALIDATION_REPORT.md)
+- [RAGTruth protocol](docs/RAGTRUTH_EXPERIMENTAL_PROTOCOL.md), [capability benchmark](docs/VERIFIER_CAPABILITY_BENCHMARK.md), [localization](docs/HALLUCINATION_LOCALIZATION_ANALYSIS.md), [methodologyV3](docs/METHODOLOGY_V3.md)
+- Artifacts:`results/development/phase16/comparison-v1/`; progress:`results/development/phase16/progress.json` and`execution-progress.json`; exact source/test/resume evidence:`results/development/phase16/validation/`.
+- Run dashboard:`.venv\Scripts\python.exe -m streamlit run dashboard/app.py`; select`phase16-comparison-v1`. Historical FiQA/RAGTruth remain accessible; navigation never runs inference.
+- Human action: two independent reviewers complete blank claim/answer/fidelity forms, then adjudicate disagreements using evidence; see[annotation protocol](docs/HUMAN_ANNOTATION_PROTOCOL.md). No artificial human labels are present.
+
+To recover an interruption, run`scripts/phase16_progress.py` and inspect current logs before resuming`scripts/phase16_execute.py`. Successful steps and immutable per-call checkpoints are reused. Do not rerun directory-creating sampling/report aggregation scripts over existing immutable artifacts. The metadata reservations for50pilot/300finalresponses do not authorize inference.

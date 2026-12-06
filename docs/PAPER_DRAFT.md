@@ -1,3 +1,5 @@
+> Historical Phase1/1.5 document. Active Phase1.6 research uses RAGTruth only; see RAGTRUTH_EXPERIMENTAL_PROTOCOL.md and METHODOLOGY_V3.md. Pilot/final execution remains unauthorized.
+
 # CriticRAG 2.0 paper working outline
 
 Status: provisional research scaffold. No final abstract, novelty claim, results claim or conclusion is established. The prior paper was unavailable; this outline follows verified code, protocol and actual experiment artifacts.

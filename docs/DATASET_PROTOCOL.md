@@ -1,3 +1,5 @@
+> Historical Phase1/1.5 document. Active Phase1.6 research uses RAGTruth only; see RAGTRUTH_EXPERIMENTAL_PROTOCOL.md and METHODOLOGY_V3.md. Pilot/final execution remains unauthorized.
+
 # Dataset protocol and manifests
 
 Date: 2026-12-06. Dataset acquisition/validation completed; final outcomes must not be used for tuning.

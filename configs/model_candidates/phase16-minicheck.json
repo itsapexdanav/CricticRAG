@@ -1,0 +1,7 @@
+{
+  "repo": "lytang/MiniCheck-DeBERTa-v3-Large",
+  "revision": "2f2d01a54fa022a7ffadb76260e1ea8bc88c82bb",
+  "local_path": ".cache\\checkpoints\\phase16-minicheck\\2f2d01a54fa022a7ffadb76260e1ea8bc88c82bb",
+  "license": "mit",
+  "role": "published binary factual-consistency baseline; no four-state claim"
+}

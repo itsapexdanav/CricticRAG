@@ -1,0 +1,31 @@
+schema_version: phase16-v1
+title: 'CriticRAG: Evidence-Grounded Atomic Claim Verification for Information-Preserving Hallucination Mitigation'
+title_status: provisional
+active_dataset: ragtruth
+historical_dataset: fiqa
+retrieval_improvement_contribution: false
+development_manifest: results/development/phase16/dataset-v1/manifest.json
+development_records: 20
+pilot_records_proposed: 50
+final_records_proposed: 300
+pilot_authorized: false
+final_authorized: false
+lab_authorized: false
+conditions:
+  E1: original RAGTruth responses
+  E4: original five historical primary outputs; same ordinary contract on fifteen new responses; provenance stratified
+  E5: preserved historical mandatory-NLI outputs on original five only; no new gate execution
+  E8: ordinary Qwen3 diagnostic verification; failed critical qualification; same supported-only correction
+  E9: same Qwen3 model with structured semantic alignment; failed qualification; same correction rule
+  E10: independent direct error-quote localization; no atomic verdicts or human annotations
+  E11: exact source-anchor deletion requiring E9 bad and E10 overlap; preserve supported/uncertain overlapping claims
+  MiniCheck-adapted: published binary checkpoint, explicit2048token windows, max support aggregation, fixed0.5threshold
+qualification:
+  fixtures: results/development/phase16/capability-fixtures-v2
+  accuracy_minimum: 0.95
+  critical_failures_allowed: 0
+  invalid_allowed: 0
+  current_status: all instruction-verifier protocols failed; diagnostic use only
+  reference_sensitivity: results/development/phase16/authored-reference-sensitivity.json
+human_validation: pending actual independent annotations and adjudication
+inference_gold_access: forbidden
