@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: criticrag-dashboard
+    runtime: python
+    plan: free
+    branch: main
+    buildCommand: pip install -r dashboard/requirements.txt
+    startCommand: streamlit run dashboard/app.py --server.address 0.0.0.0 --server.port $PORT
+    healthCheckPath: /_stcore/health
+    autoDeployTrigger: commit
