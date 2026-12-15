@@ -1,0 +1,25 @@
+{
+  "source_sha256": "d414af079987a9ac2fded8ff79dc8991d69b53dd7817f54ef1058ede41eeb51c",
+  "pdf_sha256": "ca70e5dee12c0adcc3f1fa726f1e7b4a9a02c256228017d1babc886140e16c86",
+  "table_sha256": "542d16495eb49b3570e10c6f80160556c6660e66f8e85e997e1a27727cb44f6b",
+  "sources": [
+    {
+      "path": "results\\finalization\\evaluations\\ragtruth\\pilot\\analysis.json",
+      "sha256": "4e6f8664cbff92c2eac6eb8a4910050108a927984a4f98bd28cbc84b67ca2626"
+    },
+    {
+      "path": "results\\finalization\\evaluations\\ragtruth\\final\\analysis.json",
+      "sha256": "be9a5f5b7b56e77e39c5e66646d4a0a15585355ec922b07b3ccb997a998885c0"
+    },
+    {
+      "path": "results\\finalization\\evaluations\\llm-aggrefact\\development\\analysis.json",
+      "sha256": "8f19fda838bccab8ed9c9f844537f8f7d48500fcf675e4bd2700aaabc27b3d20"
+    },
+    {
+      "path": "results\\finalization\\evaluations\\llm-aggrefact\\test\\analysis.json",
+      "sha256": "f3646f68887d50d5a69b395e678f2459138e04c775c7bc89074ac0648c1d8e70"
+    }
+  ],
+  "rendering": "Matplotlib PDF backend; simple readable methodology/metrics report, not a claimed camera-ready IEEE compilation",
+  "author_details": "omitted per user request for a simple PDF"
+}

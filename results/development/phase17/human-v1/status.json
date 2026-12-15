@@ -1,0 +1,13 @@
+{
+  "claims": 186,
+  "reviewers": 2,
+  "priority_items": 36,
+  "genuine_annotations": 0,
+  "agreement": null,
+  "adjudicated": 0,
+  "prior_answer_items": 80,
+  "prior_fidelity_items": 40,
+  "prior_forms": "../phase16/human-answers-v1",
+  "status": "pending genuine independent judgments",
+  "priority_sampling": "Disputes/human-overlap enrichment, never a full-population estimator"
+}

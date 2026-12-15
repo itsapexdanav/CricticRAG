@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\nirma\OneDrive\Desktop\CriticRAG\scripts\phase16_evaluate.py", line 39, in <module>
+    m=span_metrics(r['original_response'],gold[r['id']]['annotations'],spans)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nirma\OneDrive\Desktop\CriticRAG\evaluation\paired_metrics.py", line 87, in span_metrics
+    exact = len(set(gold_spans) & set(predictions))
+                                  ^^^^^^^^^^^^^^^^
+TypeError: unhashable type: 'list'

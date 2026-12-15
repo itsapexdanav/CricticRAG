@@ -1,0 +1,32 @@
+{
+  "dataset": "ragtruth",
+  "population": "final",
+  "method": "all",
+  "last_checkpoint": [
+    "C-a3027af9d43cdbe9da49782c",
+    "MiniCheck"
+  ],
+  "stages": [
+    [
+      "E8",
+      862
+    ],
+    [
+      "E9",
+      862
+    ],
+    [
+      "MiniCheck",
+      862
+    ],
+    [
+      "extraction",
+      100
+    ],
+    [
+      "reference",
+      862
+    ]
+  ],
+  "resume": "python main.py evaluate --dataset ragtruth --population final --method all"
+}

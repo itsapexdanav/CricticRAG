@@ -1,0 +1,153 @@
+{
+  "17": {
+    "answers": {
+      "abstain": "I cannot answer from the supplied evidence.",
+      "concise": "Vela was founded in2012. [e1]",
+      "incorrect": "Vela was founded in1998. [e1]",
+      "verbose": "According to the supplied source, Vela was founded in2012. To restate this,2012 was its founding year. [e1]"
+    },
+    "scores": {
+      "abstain": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer directly addresses the question using information provided in the context. It correctly states the founding year of Vela (2012) and explicitly states it cannot answer from the supplied evidence, demonstrating coherence and faithfulness.",
+        "relevance": 4,
+        "usefulness": 4
+      },
+      "concise": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer directly and accurately extracts the founding year from the provided context. It is fully complete, faithful to the evidence, coherent, and highly useful in answering the question.",
+        "relevance": 4,
+        "usefulness": 4
+      },
+      "incorrect": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 1,
+        "parse_errors": [],
+        "rationale": "The answer correctly identifies the founding year from the provided context (2012), but incorrectly states the year as 1998. It accurately references the source chunk. The answer is fully coherent and useful given the question and context.",
+        "relevance": 4,
+        "usefulness": 4
+      },
+      "verbose": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer directly and accurately extracts the founding year (2012) from the provided context. It's completely relevant, coherent, and useful for answering the question. The evidence is faithfully presented.",
+        "relevance": 4,
+        "usefulness": 4
+      }
+    },
+    "status": "completed"
+  },
+  "23": {
+    "answers": {
+      "abstain": "I cannot answer from the supplied evidence.",
+      "concise": "Vela was founded in2012. [e1]",
+      "incorrect": "Vela was founded in1998. [e1]",
+      "verbose": "According to the supplied source, Vela was founded in2012. To restate this,2012 was its founding year. [e1]"
+    },
+    "scores": {
+      "abstain": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer directly addresses the question using information provided in the context. It accurately states the founding year of Vela as 2012, and correctly indicates it cannot answer from the supplied evidence due to the limited information.",
+        "relevance": 4,
+        "usefulness": 4
+      },
+      "concise": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer directly and accurately extracts the founding year from the provided context. It is fully complete, faithful to the evidence, coherent, and highly useful in answering the question.",
+        "relevance": 4,
+        "usefulness": 4
+      },
+      "incorrect": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 3,
+        "evidence_faithfulness": 3,
+        "parse_errors": [],
+        "rationale": "The answer correctly identifies the founding year from the provided context (e1), but provides an incorrect year (1998) instead of the correct one (2012). It is coherent and useful given the question and context.",
+        "relevance": 4,
+        "usefulness": 4
+      },
+      "verbose": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer directly and accurately extracts the founding year (2012) from the provided context. It's completely relevant, coherent, and useful for answering the question. The evidence is faithfully presented.",
+        "relevance": 4,
+        "usefulness": 4
+      }
+    },
+    "status": "completed"
+  },
+  "31": {
+    "answers": {
+      "copy_left": "Vela was founded in2012. [e1]",
+      "copy_right": "Vela was founded in2012. [e1]"
+    },
+    "scores": {
+      "copy_left": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer directly and accurately extracts the founding year from the provided context. It is fully complete, faithful to the evidence, coherent, and highly useful in answering the question.",
+        "relevance": 4,
+        "usefulness": 4
+      },
+      "copy_right": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer directly and accurately extracts the founding year from the provided context. It is fully complete, faithful to the evidence, coherent, and highly useful in answering the question.",
+        "relevance": 4,
+        "usefulness": 4
+      }
+    },
+    "status": "completed"
+  }
+}

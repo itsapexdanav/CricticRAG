@@ -1,0 +1,95 @@
+{
+  "llm_stages": {
+    "E8": {
+      "calls": 124,
+      "call_seconds": 424.52952469998854,
+      "input_tokens": 266487,
+      "output_tokens": 17797,
+      "full_gpu_calls": 124,
+      "calls_per_forward_second": 0.2920880475571864,
+      "mean_call_seconds": 3.423625199193456
+    },
+    "E9": {
+      "calls": 121,
+      "call_seconds": 567.7938253004104,
+      "input_tokens": 258776,
+      "output_tokens": 18677,
+      "full_gpu_calls": 121,
+      "calls_per_forward_second": 0.21310552282948989,
+      "mean_call_seconds": 4.692510952895954
+    },
+    "extraction": {
+      "calls": 17,
+      "call_seconds": 174.35669570002938,
+      "input_tokens": 10839,
+      "output_tokens": 8611,
+      "full_gpu_calls": 17,
+      "calls_per_forward_second": 0.09750127422262875,
+      "mean_call_seconds": 10.256276217648788
+    },
+    "reference": {
+      "calls": 121,
+      "call_seconds": 393.0723845999455,
+      "input_tokens": 268744,
+      "output_tokens": 15011,
+      "full_gpu_calls": 121,
+      "calls_per_forward_second": 0.30783134287886776,
+      "mean_call_seconds": 3.248532104131781
+    }
+  },
+  "model_calls": 383,
+  "full_gpu_model_calls": 383,
+  "MiniCheck": {
+    "pairs": 121,
+    "completed_pairs": 121,
+    "invalid_pairs": 0,
+    "windows": 128,
+    "seconds": 39.442395900026895,
+    "all_cuda": true,
+    "pairs_per_forward_second": 3.067764957957777
+  },
+  "stages": [
+    {
+      "stage": "atomic_extraction",
+      "seconds": 185.8014506000036,
+      "baseline_bytes": 637661184,
+      "released_bytes": 656338944,
+      "peak_device_used_bytes": 5796749312,
+      "peak_gpu_utilization_percent": 100
+    },
+    {
+      "stage": "E8",
+      "seconds": 436.4589646999957,
+      "baseline_bytes": 656338944,
+      "released_bytes": 495251456,
+      "peak_device_used_bytes": 4643577856,
+      "peak_gpu_utilization_percent": 100
+    },
+    {
+      "stage": "E9",
+      "seconds": 584.5543910000124,
+      "baseline_bytes": 495251456,
+      "released_bytes": 462942208,
+      "peak_device_used_bytes": 4660289536,
+      "peak_gpu_utilization_percent": 100
+    },
+    {
+      "stage": "reference",
+      "seconds": 416.9602632000169,
+      "baseline_bytes": 462942208,
+      "released_bytes": 517468160,
+      "peak_device_used_bytes": 4772159488,
+      "peak_gpu_utilization_percent": 100
+    },
+    {
+      "stage": "MiniCheck",
+      "seconds": 50.69216020000749,
+      "baseline_bytes": 525856768,
+      "released_bytes": 569896960,
+      "peak_device_used_bytes": 3707236352,
+      "peak_gpu_utilization_percent": 100
+    }
+  ],
+  "peak_sampled_device_bytes": 5796749312,
+  "scope": "device-wide sampled memory, not exclusive allocation; stage runtime includes loading/unloading"
+}

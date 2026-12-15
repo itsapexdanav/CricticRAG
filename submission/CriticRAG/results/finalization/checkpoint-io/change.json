@@ -1,0 +1,13 @@
+{
+  "scope": "Checkpoint export I/O only; extend existing transient Windows replacement retry window",
+  "before_sha256": "b475203b00dbde0c14421f21328652bba5cc547b322833c1b9744b8288275316",
+  "scientific_contract_changes": false,
+  "failure_logs": [
+    "results/finalization/ragtruth-final-20261207T081647Z.log",
+    "results/finalization/ragtruth-final-20261207T083526Z.log"
+  ],
+  "latest_committed_E8": 849,
+  "after_sha256": "3862d1a5d4f185314371efebb98e39f1b024ed63d929108bb0052b9e8064b7df",
+  "tests_passed": 7,
+  "frozen_metric_and_model_code_unchanged": true
+}

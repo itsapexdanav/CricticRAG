@@ -1,0 +1,14 @@
+{
+  "semantic_development": 16,
+  "semantic_qualification": 32,
+  "answer_development": 10,
+  "answer_qualification": 20,
+  "independent_review_completed": false,
+  "gate": {
+    "accuracy": 0.95,
+    "critical_errors": 0,
+    "invalid": 0
+  },
+  "no_tuning_after_qualification": true,
+  "critical_definition": "all nonSUPPORTED expected cases; deferrals counted as errors under fixed contract, reported separately from false assertions"
+}

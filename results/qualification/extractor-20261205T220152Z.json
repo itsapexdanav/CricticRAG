@@ -1,0 +1,646 @@
+{
+  "role": "extractor",
+  "artifact": {
+    "role": "extractor",
+    "tag": "phi3.5:3.8b-mini-instruct-q4_K_M",
+    "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "phi3",
+      "families": [
+        "phi3"
+      ],
+      "parameter_size": "3.8B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    },
+    "model_info": {
+      "general.architecture": "phi3",
+      "general.basename": "Phi-3.5",
+      "general.file_type": 15,
+      "general.finetune": "instruct",
+      "general.languages": [
+        "multilingual"
+      ],
+      "general.license": "mit",
+      "general.license.link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+      "general.parameter_count": 3821079648,
+      "general.quantization_version": 2,
+      "general.size_label": "mini",
+      "general.tags": [
+        "nlp",
+        "code",
+        "text-generation"
+      ],
+      "general.type": "model",
+      "phi3.attention.head_count": 32,
+      "phi3.attention.head_count_kv": 32,
+      "phi3.attention.layer_norm_rms_epsilon": 1e-05,
+      "phi3.attention.sliding_window": 262144,
+      "phi3.block_count": 32,
+      "phi3.context_length": 131072,
+      "phi3.embedding_length": 3072,
+      "phi3.feed_forward_length": 8192,
+      "phi3.rope.dimension_count": 96,
+      "phi3.rope.freq_base": 10000,
+      "phi3.rope.scaling.attn_factor": 1.1902381,
+      "phi3.rope.scaling.original_context_length": 4096,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.ggml.add_eos_token": false,
+      "tokenizer.ggml.bos_token_id": 1,
+      "tokenizer.ggml.eos_token_id": 32000,
+      "tokenizer.ggml.model": "llama",
+      "tokenizer.ggml.padding_token_id": 32000,
+      "tokenizer.ggml.pre": "default",
+      "tokenizer.ggml.scores": [],
+      "tokenizer.ggml.token_type": [],
+      "tokenizer.ggml.tokens": [],
+      "tokenizer.ggml.unknown_token_id": 0
+    },
+    "license": "MIT License\n\nCopyright (c) Microsoft Corporation.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "parameters": "stop                           \"<|system|>\"\nstop                           \"<|user|>\"\nstop                           \"<|end|>\"\nstop                           \"<|assistant|>\"",
+    "template": "{{ if .System }}<|system|>\n{{ .System }}<|end|>\n{{ end }}{{ if .Prompt }}<|user|>\n{{ .Prompt }}<|end|>\n{{ end }}<|assistant|>\n{{ .Response }}<|end|>\n",
+    "size_bytes": 2393234077
+  },
+  "hardware": {
+    "timestamp": "2026-12-05T22:01:44.078370+00:00",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+    "os": "Windows-10-10.0.26300-SP0",
+    "gpus": [
+      {
+        "index": "0",
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "uuid": "GPU-2f52a94c-6c60-edb1-5816-452b89d3d5a0",
+        "memory_total_mib": "6144",
+        "memory_used_mib": "199",
+        "utilization_percent": "0",
+        "driver": "610.60",
+        "compute_capability": "8.6"
+      }
+    ],
+    "torch": "2.7.1+cu128",
+    "torch_cuda_build": "12.8",
+    "cuda_available": true,
+    "cuda_count": 1,
+    "ram": {
+      "total": 16849256448,
+      "available": 5641351168,
+      "percent": 66.5,
+      "used": 11207905280,
+      "free": 5641351168
+    },
+    "disk": {
+      "total": 483211079680,
+      "used": 420423061504,
+      "free": 62788018176
+    }
+  },
+  "timestamp": "2026-12-05T22:01:44.232439+00:00",
+  "fixture_only": true,
+  "contract_hash": "171addeb7e9630bfa852d4ef8c4fe7072eba2cb702fb0110da791f3c9eb7f51f",
+  "context": 6656,
+  "max_tokens": 1536,
+  "warm": {
+    "warm_load_seconds": 3.6460013999894727,
+    "placement": {
+      "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "size": 5036656557,
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-06T04:01:48.3554069+05:30",
+      "size_vram": 5036656557,
+      "context_length": 6656,
+      "runner": "llamacpp"
+    }
+  },
+  "extraction": [
+    {
+      "claim_id": "C-d2e90b7bc6def25b1a18c75a",
+      "answer_id": "6eb62ff86b1674aa991766700961e05119439658ddb3ec07109bcda03c2bd943",
+      "original_text": "The company was founded in 2010, operates in 15 countries, and earns $5 million annually.",
+      "text": "The company earns $5 million annually",
+      "start": 0,
+      "end": 89,
+      "source_sentence": "The company was founded in 2010, operates in 15 countries, and earns $5 million annually.",
+      "citations": [],
+      "claim_type": "Annual Earnings",
+      "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "extraction_prompt_version": "atomic-v2.3-source-anchors",
+      "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+    },
+    {
+      "claim_id": "C-4b778f32ebb6b1acda1209d1",
+      "answer_id": "6eb62ff86b1674aa991766700961e05119439658ddb3ec07109bcda03c2bd943",
+      "original_text": "The company was founded in 2010, operates in 15 countries, and earns $5 million annually.",
+      "text": "The company operates in 15 countries",
+      "start": 0,
+      "end": 89,
+      "source_sentence": "The company was founded in 2010, operates in 15 countries, and earns $5 million annually.",
+      "citations": [],
+      "claim_type": "Operating Countries",
+      "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "extraction_prompt_version": "atomic-v2.3-source-anchors",
+      "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+    },
+    {
+      "claim_id": "C-6cc26b4d9e7a1bebdf35e3a1",
+      "answer_id": "6eb62ff86b1674aa991766700961e05119439658ddb3ec07109bcda03c2bd943",
+      "original_text": "The company was founded in 2010, operates in 15 countries, and earns $5 million annually.",
+      "text": "The company was founded in 2010",
+      "start": 0,
+      "end": 89,
+      "source_sentence": "The company was founded in 2010, operates in 15 countries, and earns $5 million annually.",
+      "citations": [],
+      "claim_type": "Founded Date",
+      "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "extraction_prompt_version": "atomic-v2.3-source-anchors",
+      "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+    }
+  ],
+  "checks": {
+    "three_atomic_claims": true,
+    "correct_offsets": true,
+    "dates_preserved": true,
+    "country_count_preserved": true,
+    "revenue_preserved": true
+  },
+  "passed": true,
+  "responses": [
+    {
+      "text": "{\n  \"claims\": [\n    {\n      \"text\": \"The company was founded in 2010\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Founded Date\"\n    },\n    {\n      \"text\": \"The company operates in 15 countries\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Operating Countries\"\n    },\n    {\n      \"text\": \"The company earns $5 million annually\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Annual Earnings\"\n    }\n  ]\n}",
+      "latency_seconds": 3.427350700017996,
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "usage": {
+        "prompt_tokens": 246,
+        "completion_tokens": 167
+      },
+      "load_seconds": 0.1742004,
+      "tokens_per_second": 57.10782059116511,
+      "placement_before": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T04:01:48.3554069+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "placement_after": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T04:01:51.9471025+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "context": 6656,
+      "input_byte_bound": 1233,
+      "input_token_bound": 697,
+      "token_budget_method": "Pinned GGUF tokenization including schema plus 256-token chat-template reserve",
+      "done_reason": "stop",
+      "backend": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "created_at": "2026-12-05T22:01:51.9461028Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The company was founded in 2010\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Founded Date\"\n    },\n    {\n      \"text\": \"The company operates in 15 countries\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Operating Countries\"\n    },\n    {\n      \"text\": \"The company earns $5 million annually\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Annual Earnings\"\n    }\n  ]\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 3423717900,
+        "load_duration": 174200400,
+        "prompt_eval_count": 246,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 290952000,
+        "eval_count": 167,
+        "eval_duration": 2924293000
+      },
+      "request": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Extract every factual atomic proposition from the supplied answer spans only. Source IDs are quotation anchors, not claims. Split compound sentences into separately verifiable propositions. Example: a shop opened in 2015 and employs 20 people yields two claims. Preserve qualifiers, negations, dates, numerical values, units and uncertainty. Do not add facts. Exclude greetings, headings and formatting. Return JSON claims with text (one standalone atomic proposition), source_ids (the IDs of original spans containing that proposition), and claim_type. Never calculate character offsets, rewrite source quotations or generate citation IDs. Copy source IDs exactly. Multiple atomic propositions may share one source span. Do not put citation markers in normalized text. Original citation markers will be read directly from the source."
+          },
+          {
+            "role": "user",
+            "content": "{\"answer_spans\": [{\"source_id\": \"S0001\", \"text\": \"The company was founded in 2010, operates in 15 countries, and earns $5 million annually.\"}]}"
+          }
+        ],
+        "stream": false,
+        "keep_alive": "30m",
+        "options": {
+          "temperature": 0,
+          "seed": 17,
+          "top_p": 1,
+          "num_ctx": 6656,
+          "num_predict": 1536,
+          "num_gpu": 999,
+          "main_gpu": 0
+        },
+        "format": {
+          "$defs": {
+            "Candidate": {
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "minLength": 1,
+                  "title": "Text",
+                  "type": "string"
+                },
+                "source_ids": {
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "S0001"
+                    ]
+                  },
+                  "minItems": 1,
+                  "title": "Source Ids",
+                  "type": "array"
+                },
+                "claim_type": {
+                  "default": "factual",
+                  "title": "Claim Type",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "text",
+                "source_ids"
+              ],
+              "title": "Candidate",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "claims": {
+              "items": {
+                "$ref": "#/$defs/Candidate"
+              },
+              "title": "Claims",
+              "type": "array"
+            }
+          },
+          "required": [
+            "claims"
+          ],
+          "title": "Candidates",
+          "type": "object"
+        }
+      },
+      "gpu_telemetry": {
+        "samples": [
+          {
+            "timestamp": "2026-12-05T22:01:48.520362+00:00",
+            "used_bytes": 5566857216,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-05T22:01:48.520362+00:00",
+            "used_bytes": 5566857216,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-05T22:01:48.784087+00:00",
+            "used_bytes": 5566857216,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-05T22:01:49.048615+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 3
+          },
+          {
+            "timestamp": "2026-12-05T22:01:49.313382+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 3
+          },
+          {
+            "timestamp": "2026-12-05T22:01:49.564450+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:49.828649+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:50.093768+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:50.347285+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:50.611963+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:50.863332+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:51.128072+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:51.392564+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:51.657809+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:51.922593+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-05T22:01:51.947102+00:00",
+            "used_bytes": 5568954368,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          }
+        ],
+        "sample_errors": [],
+        "peak_device_used_bytes": 5568954368,
+        "peak_gpu_utilization_percent": 98,
+        "interval_seconds": 0.25,
+        "scope": "device-wide sampled memory; not exclusive process allocation"
+      }
+    }
+  ],
+  "lifecycle": [
+    {
+      "stage": "qualification_extractor",
+      "seconds": 7.926475300017046,
+      "baseline_bytes": 434573312,
+      "released_bytes": 434573312,
+      "samples": [
+        {
+          "timestamp": "2026-12-05T22:01:44.322542+00:00",
+          "used_bytes": 434573312,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:44.323542+00:00",
+          "used_bytes": 434573312,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:44.586406+00:00",
+          "used_bytes": 434573312,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:44.850545+00:00",
+          "used_bytes": 434573312,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:45.102288+00:00",
+          "used_bytes": 434573312,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:45.353891+00:00",
+          "used_bytes": 456097792,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:45.604445+00:00",
+          "used_bytes": 454000640,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 5
+        },
+        {
+          "timestamp": "2026-12-05T22:01:45.869767+00:00",
+          "used_bytes": 434573312,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 5
+        },
+        {
+          "timestamp": "2026-12-05T22:01:46.121624+00:00",
+          "used_bytes": 2848948224,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:46.375210+00:00",
+          "used_bytes": 2848948224,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:46.639889+00:00",
+          "used_bytes": 2848948224,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 16
+        },
+        {
+          "timestamp": "2026-12-05T22:01:46.904805+00:00",
+          "used_bytes": 2848948224,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 16
+        },
+        {
+          "timestamp": "2026-12-05T22:01:47.158617+00:00",
+          "used_bytes": 2848948224,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 16
+        },
+        {
+          "timestamp": "2026-12-05T22:01:47.410295+00:00",
+          "used_bytes": 2848948224,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 17
+        },
+        {
+          "timestamp": "2026-12-05T22:01:47.661135+00:00",
+          "used_bytes": 2848948224,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 17
+        },
+        {
+          "timestamp": "2026-12-05T22:01:47.925885+00:00",
+          "used_bytes": 5466193920,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 28
+        },
+        {
+          "timestamp": "2026-12-05T22:01:48.176379+00:00",
+          "used_bytes": 5566857216,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 28
+        },
+        {
+          "timestamp": "2026-12-05T22:01:48.498668+00:00",
+          "used_bytes": 5566857216,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:48.752087+00:00",
+          "used_bytes": 5566857216,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T22:01:49.002811+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 3
+        },
+        {
+          "timestamp": "2026-12-05T22:01:49.267210+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 3
+        },
+        {
+          "timestamp": "2026-12-05T22:01:49.517351+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:49.782135+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:50.046768+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:50.300770+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:50.566163+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:50.831325+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:51.081630+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:51.345997+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:51.610870+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:51.875868+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T22:01:51.989347+00:00",
+          "used_bytes": 5568954368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        }
+      ],
+      "sample_errors": [],
+      "peak_device_used_bytes": 5568954368,
+      "peak_gpu_utilization_percent": 98,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    }
+  ],
+  "cpu_fallback_count": 0
+}

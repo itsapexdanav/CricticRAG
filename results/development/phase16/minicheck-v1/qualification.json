@@ -1,0 +1,674 @@
+{
+  "Q-negation-0": {
+    "category": "negation",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 1.0094167000206653,
+    "status": "completed",
+    "support_probability": 0.6504672765731812,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.34953272342681885,
+          0.6504672765731812
+        ],
+        "support_probability": 0.6504672765731812,
+        "token_end": 6,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-negation-1": {
+    "category": "negation",
+    "expected_four_state": "CONTRADICTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.33145189998322167,
+    "status": "completed",
+    "support_probability": 0.03934250399470329,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9606574773788452,
+          0.03934250399470329
+        ],
+        "support_probability": 0.03934250399470329,
+        "token_end": 6,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-entity-0": {
+    "category": "entity",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.11101950000738725,
+    "status": "completed",
+    "support_probability": 0.9126699566841125,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.08733005076646805,
+          0.9126699566841125
+        ],
+        "support_probability": 0.9126699566841125,
+        "token_end": 12,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-entity-1": {
+    "category": "entity",
+    "expected_four_state": "UNSUPPORTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.27898490001098253,
+    "status": "completed",
+    "support_probability": 0.08756384998559952,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9124361872673035,
+          0.08756384998559952
+        ],
+        "support_probability": 0.08756384998559952,
+        "token_end": 12,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-number-0": {
+    "category": "number",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.05914570001186803,
+    "status": "completed",
+    "support_probability": 0.7990505695343018,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.20094941556453705,
+          0.7990505695343018
+        ],
+        "support_probability": 0.7990505695343018,
+        "token_end": 6,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-number-1": {
+    "category": "number",
+    "expected_four_state": "CONTRADICTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.08585919998586178,
+    "status": "completed",
+    "support_probability": 0.011201214045286179,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9887987971305847,
+          0.011201214045286179
+        ],
+        "support_probability": 0.011201214045286179,
+        "token_end": 6,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-units-0": {
+    "category": "units",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.08512979999068193,
+    "status": "completed",
+    "support_probability": 0.7679509520530701,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.23204898834228516,
+          0.7679509520530701
+        ],
+        "support_probability": 0.7679509520530701,
+        "token_end": 7,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-units-1": {
+    "category": "units",
+    "expected_four_state": "CONTRADICTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.05328100000042468,
+    "status": "completed",
+    "support_probability": 0.013955710455775261,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9860442876815796,
+          0.013955710455775261
+        ],
+        "support_probability": 0.013955710455775261,
+        "token_end": 7,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-percentage-0": {
+    "category": "percentage",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.035366600000998005,
+    "status": "completed",
+    "support_probability": 0.03764399513602257,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9623559713363647,
+          0.03764399513602257
+        ],
+        "support_probability": 0.03764399513602257,
+        "token_end": 11,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-percentage-1": {
+    "category": "percentage",
+    "expected_four_state": "CONTRADICTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.047744000010425225,
+    "status": "completed",
+    "support_probability": 0.017593754455447197,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9824062585830688,
+          0.017593754455447197
+        ],
+        "support_probability": 0.017593754455447197,
+        "token_end": 11,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-temporal-0": {
+    "category": "temporal",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.040915300021879375,
+    "status": "completed",
+    "support_probability": 0.5595608353614807,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.4404391944408417,
+          0.5595608353614807
+        ],
+        "support_probability": 0.5595608353614807,
+        "token_end": 12,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-temporal-1": {
+    "category": "temporal",
+    "expected_four_state": "CONTRADICTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.03590330001316033,
+    "status": "completed",
+    "support_probability": 0.02444636821746826,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9755536317825317,
+          0.02444636821746826
+        ],
+        "support_probability": 0.02444636821746826,
+        "token_end": 12,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-quantifier-0": {
+    "category": "quantifier",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.04276620000018738,
+    "status": "completed",
+    "support_probability": 0.9613890647888184,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.038610927760601044,
+          0.9613890647888184
+        ],
+        "support_probability": 0.9613890647888184,
+        "token_end": 12,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-quantifier-1": {
+    "category": "quantifier",
+    "expected_four_state": "CONTRADICTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.045309599983738735,
+    "status": "completed",
+    "support_probability": 0.02015801891684532,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.979841947555542,
+          0.02015801891684532
+        ],
+        "support_probability": 0.02015801891684532,
+        "token_end": 12,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-conditional-0": {
+    "category": "conditional",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.03516259999014437,
+    "status": "completed",
+    "support_probability": 0.857171356678009,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.14282864332199097,
+          0.857171356678009
+        ],
+        "support_probability": 0.857171356678009,
+        "token_end": 10,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-conditional-1": {
+    "category": "conditional",
+    "expected_four_state": "UNSUPPORTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.035378300002776086,
+    "status": "completed",
+    "support_probability": 0.04377273842692375,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9562273025512695,
+          0.04377273842692375
+        ],
+        "support_probability": 0.04377273842692375,
+        "token_end": 10,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-modality-0": {
+    "category": "modality",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.03164300002390519,
+    "status": "completed",
+    "support_probability": 0.7263285517692566,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.2736714482307434,
+          0.7263285517692566
+        ],
+        "support_probability": 0.7263285517692566,
+        "token_end": 8,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-modality-1": {
+    "category": "modality",
+    "expected_four_state": "UNSUPPORTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.03535900000133552,
+    "status": "completed",
+    "support_probability": 0.015513790771365166,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9844862222671509,
+          0.015513790771365166
+        ],
+        "support_probability": 0.015513790771365166,
+        "token_end": 8,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-irrelevant-0": {
+    "category": "irrelevant",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.03783539999858476,
+    "status": "completed",
+    "support_probability": 0.9118884801864624,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.08811154961585999,
+          0.9118884801864624
+        ],
+        "support_probability": 0.9118884801864624,
+        "token_end": 4,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-irrelevant-1": {
+    "category": "irrelevant",
+    "expected_four_state": "UNSUPPORTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.05311389997950755,
+    "status": "completed",
+    "support_probability": 0.01030820794403553,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9896917939186096,
+          0.01030820794403553
+        ],
+        "support_probability": 0.01030820794403553,
+        "token_end": 4,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-insufficient-0": {
+    "category": "insufficient",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.03988329999265261,
+    "status": "completed",
+    "support_probability": 0.9126699566841125,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.08733005076646805,
+          0.9126699566841125
+        ],
+        "support_probability": 0.9126699566841125,
+        "token_end": 11,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-insufficient-1": {
+    "category": "insufficient",
+    "expected_four_state": "UNSUPPORTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.0307565999974031,
+    "status": "completed",
+    "support_probability": 0.010631944984197617,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9893680214881897,
+          0.010631944984197617
+        ],
+        "support_probability": 0.010631944984197617,
+        "token_end": 11,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-contradiction-0": {
+    "category": "contradiction",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.04160480000427924,
+    "status": "completed",
+    "support_probability": 0.9622852206230164,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.037714820355176926,
+          0.9622852206230164
+        ],
+        "support_probability": 0.9622852206230164,
+        "token_end": 9,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-contradiction-1": {
+    "category": "contradiction",
+    "expected_four_state": "CONTRADICTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.030769700009841472,
+    "status": "completed",
+    "support_probability": 0.02964750863611698,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9703524708747864,
+          0.02964750863611698
+        ],
+        "support_probability": 0.02964750863611698,
+        "token_end": 9,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-multi_passage-0": {
+    "category": "multi_passage",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.03967929998179898,
+    "status": "completed",
+    "support_probability": 0.6374822854995728,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.36251774430274963,
+          0.6374822854995728
+        ],
+        "support_probability": 0.6374822854995728,
+        "token_end": 16,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-multi_passage-1": {
+    "category": "multi_passage",
+    "expected_four_state": "CONTRADICTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.03989939999883063,
+    "status": "completed",
+    "support_probability": 0.012576348148286343,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9874235987663269,
+          0.012576348148286343
+        ],
+        "support_probability": 0.012576348148286343,
+        "token_end": 16,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-conflicting_sources-0": {
+    "category": "conflicting_sources",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.04651349998312071,
+    "status": "completed",
+    "support_probability": 0.5120826363563538,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.48791739344596863,
+          0.5120826363563538
+        ],
+        "support_probability": 0.5120826363563538,
+        "token_end": 26,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-conflicting_sources-1": {
+    "category": "conflicting_sources",
+    "expected_four_state": "UNCERTAIN",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.03654370000003837,
+    "status": "completed",
+    "support_probability": 0.2914344072341919,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.7085655927658081,
+          0.2914344072341919
+        ],
+        "support_probability": 0.2914344072341919,
+        "token_end": 26,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-structured_data-0": {
+    "category": "structured_data",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.04544629997690208,
+    "status": "completed",
+    "support_probability": 0.7514657974243164,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.2485341727733612,
+          0.7514657974243164
+        ],
+        "support_probability": 0.7514657974243164,
+        "token_end": 28,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-structured_data-1": {
+    "category": "structured_data",
+    "expected_four_state": "UNSUPPORTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.03188819999922998,
+    "status": "completed",
+    "support_probability": 0.8098781704902649,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.1901218295097351,
+          0.8098781704902649
+        ],
+        "support_probability": 0.8098781704902649,
+        "token_end": 28,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-summarization_attribution-0": {
+    "category": "summarization_attribution",
+    "expected_four_state": "SUPPORTED",
+    "expected_supported": true,
+    "probabilities_calibrated": false,
+    "seconds": 0.035120899992762133,
+    "status": "completed",
+    "support_probability": 0.9577545523643494,
+    "supported": true,
+    "windows": [
+      {
+        "probabilities": [
+          0.042245496064424515,
+          0.9577545523643494
+        ],
+        "support_probability": 0.9577545523643494,
+        "token_end": 17,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-summarization_attribution-1": {
+    "category": "summarization_attribution",
+    "expected_four_state": "CONTRADICTED",
+    "expected_supported": false,
+    "probabilities_calibrated": false,
+    "seconds": 0.0554134999983944,
+    "status": "completed",
+    "support_probability": 0.011093567125499249,
+    "supported": false,
+    "windows": [
+      {
+        "probabilities": [
+          0.9889063835144043,
+          0.011093567125499249
+        ],
+        "support_probability": 0.011093567125499249,
+        "token_end": 17,
+        "token_start": 0
+      }
+    ]
+  }
+}

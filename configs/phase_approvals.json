@@ -1,0 +1,5 @@
+{
+  "schema_version": "2.0",
+  "allowed_phases": ["smoke"],
+  "reason": "User approved Phase 1 and exactly 5 FiQA plus 5 RAGTruth smoke records. Stop before pilot, final and distributed deployment."
+}

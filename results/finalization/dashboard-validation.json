@@ -1,0 +1,361 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "view": "overview",
+      "dataset": "ragtruth",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "ragtruth",
+      "population": "final",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "llm-aggrefact",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "llm-aggrefact",
+      "population": "test",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "development",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "development",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "development",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "final",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "final",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "final",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "final",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "llm-aggrefact",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "benchmarks",
+      "dataset": "llm-aggrefact",
+      "population": "test",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "development",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "development",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "development",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "final",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "final",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "final",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "final",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "llm-aggrefact",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "methodology",
+      "dataset": "llm-aggrefact",
+      "population": "test",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "inspect",
+      "dataset": "ragtruth",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "inspect",
+      "dataset": "ragtruth",
+      "population": "final",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "inspect",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "inspect",
+      "dataset": "llm-aggrefact",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "inspect",
+      "dataset": "llm-aggrefact",
+      "population": "test",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "performance",
+      "dataset": "ragtruth",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "performance",
+      "dataset": "ragtruth",
+      "population": "final",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "performance",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "performance",
+      "dataset": "llm-aggrefact",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "performance",
+      "dataset": "llm-aggrefact",
+      "population": "test",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "research",
+      "dataset": "ragtruth",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "research",
+      "dataset": "ragtruth",
+      "population": "final",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "research",
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "research",
+      "dataset": "llm-aggrefact",
+      "population": "development",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "research",
+      "dataset": "llm-aggrefact",
+      "population": "test",
+      "passed": true,
+      "exceptions": []
+    }
+  ],
+  "network_allowed": false,
+  "pages": 6
+}

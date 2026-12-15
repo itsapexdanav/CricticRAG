@@ -1,0 +1,519 @@
+{
+  "run": "results\\development\\phase17\\comparison-v1",
+  "network_allowed": false,
+  "checks": [
+    {
+      "view": "overview",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "query_explorer",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "query_explorer",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "evidence_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "evidence_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "claims_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "claims_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "citations_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "citations_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "models_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "models_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ablations_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ablations_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "errors_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "errors_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "gpu_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "gpu_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "human_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "human_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "export_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "export_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "policy_view",
+      "dataset": "All",
+      "passed": false,
+      "exceptions": [
+        "'list' object has no attribute 'get'"
+      ]
+    },
+    {
+      "view": "policy_view",
+      "dataset": "ragtruth",
+      "passed": false,
+      "exceptions": [
+        "'list' object has no attribute 'get'"
+      ]
+    },
+    {
+      "view": "disagreement_view",
+      "dataset": "All",
+      "passed": false,
+      "exceptions": [
+        "'list' object has no attribute 'get'"
+      ]
+    },
+    {
+      "view": "disagreement_view",
+      "dataset": "ragtruth",
+      "passed": false,
+      "exceptions": [
+        "'list' object has no attribute 'get'"
+      ]
+    },
+    {
+      "view": "localization_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "localization_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ragtruth_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ragtruth_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "reliability_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "reliability_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Failure attribution",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Failure attribution",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Failure attribution",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Failure attribution",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "False positives and negatives",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "False positives and negatives",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "False positives and negatives",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "False positives and negatives",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Summarization traces",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Summarization traces",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Summarization traces",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Summarization traces",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Human annotation progress",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Human annotation progress",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Human annotation progress",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Human annotation progress",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Reference disagreement",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Reference disagreement",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Reference disagreement",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Reference disagreement",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Task verification",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Task verification",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Task verification",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Task verification",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Selective correction",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Selective correction",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Selective correction",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Selective correction",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Preservation and mitigation",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Preservation and mitigation",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Preservation and mitigation",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Preservation and mitigation",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Localization spans",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Localization spans",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Localization spans",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Localization spans",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Fresh qualification",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Fresh qualification",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Fresh qualification",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Fresh qualification",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Condition comparison",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Condition comparison",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Condition comparison",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Condition comparison",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "GPU and reproducibility",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "GPU and reproducibility",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "GPU and reproducibility",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "GPU and reproducibility",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Readiness blockers",
+      "task": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Readiness blockers",
+      "task": "QA",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Readiness blockers",
+      "task": "Data2txt",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "section": "Readiness blockers",
+      "task": "Summary",
+      "passed": true,
+      "exceptions": []
+    }
+  ],
+  "passed": false
+}

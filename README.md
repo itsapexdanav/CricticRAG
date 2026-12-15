@@ -1,132 +1,107 @@
-# CriticRAG
+<!-- final-submission -->
+# Final exploratory submission
 
-Research code for a controlled comparison of standard RAG and RAG with an inference-time critic. The project documentation defines the study; this repository implements core retrieval, prompting, claim review, and evaluation components. It does not claim critic-based RAG is a new architecture.
+The final authorized evaluation and consolidation are complete. Open [the simple methodology/metrics PDF](docs/FINAL_METHOD_AND_METRICS.pdf), [reproducibility record](docs/FINAL_REPRODUCIBILITY.md), or the clean project at [submission/CriticRAG](submission/CriticRAG/README.md). The submission ZIP is submission_dist/CriticRAG_Submission.zip; recovery/historical archives remain outside it. Frozen E8 is primary, E9 competing; scientific readiness remains unmet and genuine new human adjudication is pending. Laboratory deployment remains unauthorized.
 
-## Dataset
+The phase reports and older authorization statements below are historical; the final submission request authorized the completed exploratory pilot/held-out evaluations.
+<!-- /final-submission -->
 
-The initial benchmark is the [BEIR FiQA dataset](https://huggingface.co/datasets/BeIR/fiqa), originating from the [FiQA 2018 challenge](https://sites.google.com/view/fiqa/home). It supplies finance-domain questions, a corpus of community text passages, and relevance judgments. This is suitable for retrieval benchmarking. It does **not** supply the verified answer strings, claim labels, unanswerable questions, or multi-hop/category labels required for all planned analyses. Those results stay unavailable until separately annotated; no labels are fabricated.
+<!-- phase17 -->
+Active research: **Phase1.7 completed development; scientific readiness unmet.** [Consolidated report](docs/PHASE1_7_VALIDATION_REPORT.md), [methodology](docs/METHODOLOGY_V4.md), [research plan](docs/PHASE1_7_RESEARCH_PLAN.md). E8provisional/E9competing controls; no pilot/final/laboratory execution. Saved dashboard: `.venv\Scripts\python.exe -m streamlit run dashboard/app.py`, select phase17-comparison-v1. Genuine human review remains pending.
+<!-- /phase17 -->
 
-### 1. Run hybrid retrieval and Retrieval Recall@k
+> Active research: Phase1.6, RAGTruth-only. See docs/RAGTRUTH_EXPERIMENTAL_PROTOCOL.md. Pilot/final experiments are not authorized. Earlier FiQA plans below are historical.
 
-Measure hybrid retrieval (BM25 + dense embeddings, fused with RRF and reranked) against the official test qrels:
+﻿# CriticRAG 2.0
 
-```powershell
-python -m experiments.run_baseline --download --split test --k 5
-```
+Research software for paired post-generation verification, selective correction, information preservation and evidence attribution. Phase 1 implements the revised pipeline; the ten-record smoke is engineering validation, not proof of research effectiveness. Pilot/final experiments remain approval-gated.
 
-The retrieval report is written to `results/metrics/fiqa_retrieval.json` and distinguishes evidence-set recall from query-level evidence hit rate. To get enough retrieved passages to calculate Recall@3, @5, and @10 from one run, retrieve 10:
+Start with [Phase 1 report](docs/PHASE1_IMPLEMENTATION_REPORT.md), [smoke report](docs/SMOKE_TEST_REPORT.md), [reproduction commands](docs/REPRODUCIBILITY.md), [methodology](docs/METHODOLOGY.md) and the [19-issue resolution matrix](docs/ISSUE_RESOLUTION_MATRIX.md). Reports distinguish actual results from pending validation.
 
-```powershell
-python -m experiments.run_baseline --split test --k 10 --limit 10 --output results/metrics/fiqa_hybrid_pilot.json
-python -m experiments.calculate_metrics --input results/metrics/fiqa_hybrid_pilot.json --k 3 5 10
-```
+## Environment
 
-`--limit N` runs a pilot subset. Omit it to use the full selected split. If the saved retrieval output contains fewer than k passages, the calculator marks Recall@k as undefined for that k.
-
-The benchmark uses relevance judged passages, not strict evidence-set gold for every answer. Recall figures should therefore be described as retrieval against BEIR qrels. Review the dataset's original terms before redistributing downloaded data.
-
-## Setup
+Validated: Windows/Python 3.11.9, RTX 3050 Laptop 6 GiB, project torch 2.7.1+cu128. Global Python is not the research environment.
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -e .
+.\scripts\setup_environment.ps1
+.\.venv\Scripts\python.exe -m pip install -r requirements-v2.lock.txt
+.\.venv\Scripts\python.exe -m pip check
+.\scripts\check_gpu.ps1 -Output results/infrastructure/my-host.json
 ```
 
-Install dense retrieval and cross-encoder reranker dependencies:
+This does not install drivers, alter firewall settings or expose services. Tokenization, storage and small bookkeeping remain on CPU; all model inference and heavy retrieval use explicit CUDA, with no silent CPU fallback/offload.
+
+## Data and model preparation
+
+Follow [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for official pinned dataset/model acquisition and qualification. FiQA uses the full corpus and qrels for retrieval only. RAGTruth uses original responses/context and original annotated spans, never newly generated answers against old labels.
+
+Current roles: Qwen 3B generation, Phi 3.5 extraction, Llama 3 8B criticism and Gemma 2 independent evaluation. Exact artifacts are recorded under `configs/model_artifacts/`. Larger/secondary candidates are not automatically downloaded. Runtime token budgeting reads the actual GGUF vocabulary; model tensors are never evaluated on CPU.
 
 ```powershell
-python -m pip install -e ".[retrieval]"
+.\.venv\Scripts\python.exe scripts/prepare_datasets.py --revision c103204b9ce28d6bbad859304bf30de72b8ed8fe
+.\.venv\Scripts\python.exe -m experiments.sampling
 ```
 
-Hybrid retrieval requires downloading the configured sentence-transformers embedding and reranker models plus a compatible PyTorch runtime. The default config is CPU-compatible, though a GPU can speed up indexing. Passage vectors are cached under `.cache/criticrag/` and reused when the corpus and embedding model are unchanged. Set `reranker_model: null` in `configs/retrieval.yaml` or pass `--reranker-model none` to skip reranking while retaining BM25 + dense + RRF.
+The final human-review subset is 50 FiQA plus 50 RAGTruth records, preselected in the manifest. Actual additional human judgments are pending.
 
-## Components
-
-- `ingestion/fiqa.py`: download and normalize BEIR FiQA questions, corpus, and qrels.
-- `ingestion/chunker.py`: deterministic text chunks with source offsets.
-- `retrieval/`: BM25, dense embeddings, RRF fusion, and cross-encoder reranking; both experiment runners use this hybrid path.
-- `pipeline/retrieval_cache.py`: retrieval configuration fingerprinting for paired conditions.
-- `generation/`: OpenAI-compatible generation adapter and sentence-level claim candidates.
-- `critic/`: evidence-bounded critic schema validation, citation ID checks, and conservative unsupported-claim filtering.
-- `evaluation/`: retrieval, claim, citation, and paired binary metrics.
-- `experiments/`: entry points and condition registry.
-
-### 2. Run generation and critic review
-
-Inference defaults to your local Ollama server. Install/pull models with Ollama, then set the roles in `configs/models.yaml`:
-
-```yaml
-backend: ollama
-base_url: http://localhost:11434
-generator: llama3.2:latest
-critic: llama3.2:latest
-evaluator: llama3.2:latest
-```
-
-Check local models with `ollama list`. If a model is absent, fetch it with `ollama pull llama3.2`. Ollama serves its local chat API at `http://localhost:11434`; the project uses `/api/chat` with streaming disabled. No API key or paid cloud inference is needed. You can set `OLLAMA_HOST` if your server uses a different address. `CRITICRAG_MODEL`, `CRITICRAG_CRITIC_MODEL`, and `CRITICRAG_EVALUATOR_MODEL` can override the YAML names in the current shell. `.env.example` is an example only; this project does not load it automatically.
-
-The OpenAI-compatible backend remains available by setting `backend: openai_compatible` in the YAML and supplying `CRITICRAG_API_BASE`, `CRITICRAG_API_KEY`, and `CRITICRAG_MODEL` environment variables.
-
-Run a small baseline pilot and a critic pilot on the same first five test questions. Both use the same BM25 + dense + RRF + reranker retrieval configuration:
+## Tests
 
 ```powershell
-python -m experiments.run_rag --condition baseline --limit 5 --k 10
-python -m experiments.run_rag --condition critic --limit 5 --k 10
+.\.venv\Scripts\python.exe -m pytest -q
+$env:CRITICRAG_TEST_GPU = '1'
+.\.venv\Scripts\python.exe -m pytest tests/test_gpu_retrieval.py -q
 ```
 
-Each command prints a new JSONL output path under `results/raw/`. The baseline condition keeps the generated answer; it still runs a claim reviewer to obtain comparable metric labels. Set `CRITICRAG_EVALUATOR_MODEL` to the same evaluator for both runs. If unset, the generator model is also used as evaluator, which is a weaker self-evaluation setup. Use `--limit 0` to process the full 648-question split; this makes two model calls per question and can incur substantial latency and API cost.
+Default collection does not start live LLM inference. Real model qualification is an explicit separate command; failed qualification attempts remain saved.
 
-### 3. Calculate the requested metrics
-
-Use the exact JSONL path printed by `run_rag`:
+## Paired experiments
 
 ```powershell
-python -m experiments.calculate_metrics --input results/raw/critic_fiqa_test_YYYYMMDDTHHMMSSZ.jsonl --k 3 5 10
+.\.venv\Scripts\python.exe -u -m experiments.run_paired --config configs/smoke-v2.yaml --run-dir results/smoke/paired/my-new-run
+.\.venv\Scripts\python.exe -u -m experiments.run_paired --config configs/smoke-v2.yaml --run-dir results/smoke/paired/my-new-run --resume
 ```
 
-The summary is saved to `results/metrics/aggregate_metrics.json` (choose a different `--output` path to preserve multiple runs). Hallucination rate is `(UNSUPPORTED + CONTRADICTED claims) / evaluable claims`. Citation faithfulness is the fraction of **cited** claims whose verdict is `SUPPORTED` and whose cited chunk appears in the evaluator's `supporting_evidence_ids`. Retrieval Recall@k is computed against FiQA's relevant passage IDs. If claims or citations are absent, the corresponding metric is `null`/undefined; they are never silently counted as zero.
+Choose a new run path. Each run stores its configuration, models, source archive/hashes, dataset manifest, environment, raw model events, immutable drafts, all original claims, correction decisions, evaluation, failures and GPU evidence. Resume rejects incompatible code/configuration/dependencies/backend changes. Compatible existing drafts can be reused explicitly with `--reuse-run PATH --reuse-drafts-only`; verification is rebuilt without generating new answers.
 
-These claim and citation metrics are automated evaluator estimates, not human-validated findings. For research claims, annotate a sample independently and report agreement. FiQA retrieval qrels do not provide answer correctness or human claim verdicts.
+E1 and E5 share one draft and initial evidence. Final rates are accompanied by fixed-denominator residuals, supported-information retention, abstention, technical failures and coverage. Independent evaluation cannot change saved correction decisions. Additional retrieval is a separate E6 executor. Human annotations, correctness references and final statistical claims are never invented.
 
-The callable interfaces are also available in `pipeline.baseline.run_baseline` and `pipeline.critic_rag.run_critic_rag`.
+`experiments.run_rag` and `experiments.run_critic` route to the paired runner. The old unpaired command requires explicit `run_rag --historical ...` and is not the current primary experiment. `configs/models.yaml` and the old registry preserve historical settings; v2 uses the smoke configuration and artifact metadata.
 
-## Status and limitations
-
-Implemented: reusable retrieval and model interfaces, FiQA qrel normalization, claim-level metric functions, validated critic JSON parsing, and configuration-fingerprinted in-memory retrieval cache.
-
-Not completed: full paired generation runner, persistent cache, cross-model orchestration, human annotation and adjudication workflow, reference-answer correctness scoring, statistical analysis beyond paired binary outcomes, and full-dataset model experiments. Experiment status is tracked in `experiments/experiment_registry.yaml`. No model outputs, annotations, or research findings are included.
-
-The default retrieval configuration uses hybrid BM25/dense retrieval, RRF fusion, and the `BAAI/bge-reranker-base` cross-encoder. Override the model or disable the reranker in `configs/retrieval.yaml`. Retrieval metadata and candidate scores/ranks are recorded in the result outputs.
-
-## Useful CLI help
+## Dashboard
 
 ```powershell
-python -m experiments.run_baseline --help
-python -m experiments.run_critic --help
-python -m experiments.model_comparison --help
-python -m experiments.ablations --help
+.\.venv\Scripts\python.exe -m streamlit run dashboard/app.py --server.address 127.0.0.1 --server.port 8501
 ```
 
-See `data/evaluation/annotation_guidelines.md` before collecting claim labels. Keep raw model outputs and human annotations separate from derived metric summaries.
+Open http://127.0.0.1:8501. Eleven views cover overview, queries, evidence, claims, citations, models, ablations, errors, GPU telemetry, human evaluation and export. It reads saved results only; unavailable data is N/A. Historical results and interrupted runs remain explorable. Navigation does not trigger inference.
 
-#
+## Research status
 
-# Run the baseline for 100 questions
+See [EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md), [ERROR_ANALYSIS.md](docs/ERROR_ANALYSIS.md) and [RESEARCH_LOG.md](docs/RESEARCH_LOG.md). Implementation success is separate from scientific effectiveness. NLI thresholds and automated judges require calibration/human validation; withheld claims count as information loss. No automatic pilot, final experiment or lab GPU deployment is authorized.
 
-python -m experiments.run_rag --condition baseline --limit 100 --k 5
+The original [project guide](docs/project_guide.md) and [PDF](docs/CriticRAG_Project_Guide.pdf) are preserved historical documentation from October 2026. Their old commands/status descriptions do not define the v2 protocol.
 
-# Calculate baseline metrics
+## Phase 1.5 review
 
-python -m experiments.calculate_metrics --input "results/raw/baseline_fiqa_test_20261019T231151Z.jsonl" --k 3 5 10 --output results/metrics/baseline_100_metrics.json
+Development investigation completed on the same ten smoke records. **Pilot is not started and is not recommended yet.** E4 (critic-only, no mandatory NLI) is the provisional simpler candidate; human validation and verifier reliability remain unresolved.
 
-# Run the critic for the same 100 questions
+- [Final numerical results, candidate decision and limitations](docs/PHASE1_5_VALIDATION_REPORT.md)
+- [Root causes](docs/SCIENTIFIC_ROOT_CAUSE_ANALYSIS.md), [methodology](docs/METHODOLOGY_V2.md), [model qualification and GPU costs](docs/MODEL_AND_VERIFICATION_VALIDATION.md)
+- [Experiment ledger](docs/EXPERIMENT_LEDGER.md), [metric definitions](docs/METRIC_DEFINITIONS_AND_VALIDATION.md), [human protocol](docs/HUMAN_ANNOTATION_PROTOCOL.md), [research log](docs/RESEARCH_LOG.md)
+- Saved comparison: `results/development/phase15/comparison-v2/`; reproducibility evidence/source archive: `results/development/phase15/validation/`.
 
-python -m experiments.run_rag --condition critic --limit 100 --k 5
+The dashboard now includes14saved-data views and both frozen/revised automated references. Select `comparison-v2` for the final version; prior runs remain available. No dashboard navigation launches inference. All historical smoke evidence remains unchanged.
 
-# Calculate critic metrics
+## Phase 1.6 — active RAGTruth-only research
 
-python -m experiments.calculate_metrics --input "results/raw/PASTE_THE_REAL_CRITIC_FILENAME.jsonl" --k 3 5 10 --output results/metrics/critic_100_metrics.json
-#   c r i t i c R A G  
- #   c r i t i c R A G  
- 
+Working title: **CriticRAG: Evidence-Grounded Atomic Claim Verification for Information-Preserving Hallucination Mitigation**. FiQA remains historical. No retrieval-improvement or cross-dataset contribution is claimed.
+
+Twenty fixed RAGTruth source groups were used for controlled development across QA/Data2txt/Summary. Candidate:E8, provisional. **Pilot is not started; critical verifier qualification and real human validation remain unresolved.**
+
+- [Consolidated Phase1.6 results, comparisons and readiness](docs/PHASE1_6_VALIDATION_REPORT.md)
+- [RAGTruth protocol](docs/RAGTRUTH_EXPERIMENTAL_PROTOCOL.md), [capability benchmark](docs/VERIFIER_CAPABILITY_BENCHMARK.md), [localization](docs/HALLUCINATION_LOCALIZATION_ANALYSIS.md), [methodologyV3](docs/METHODOLOGY_V3.md)
+- Artifacts:`results/development/phase16/comparison-v1/`; progress:`results/development/phase16/progress.json` and`execution-progress.json`; exact source/test/resume evidence:`results/development/phase16/validation/`.
+- Run dashboard:`.venv\Scripts\python.exe -m streamlit run dashboard/app.py`; select`phase16-comparison-v1`. Historical FiQA/RAGTruth remain accessible; navigation never runs inference.
+- Human action: two independent reviewers complete blank claim/answer/fidelity forms, then adjudicate disagreements using evidence; see[annotation protocol](docs/HUMAN_ANNOTATION_PROTOCOL.md). No artificial human labels are present.
+
+To recover an interruption, run`scripts/phase16_progress.py` and inspect current logs before resuming`scripts/phase16_execute.py`. Successful steps and immutable per-call checkpoints are reused. Do not rerun directory-creating sampling/report aggregation scripts over existing immutable artifacts. The metadata reservations for50pilot/300finalresponses do not authorize inference.

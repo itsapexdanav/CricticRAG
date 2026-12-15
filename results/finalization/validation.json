@@ -1,0 +1,402 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "prior187_sha256",
+      "passed": true,
+      "details": {
+        "files": 187,
+        "changed": []
+      }
+    },
+    {
+      "name": "phase16_artifact_sha256",
+      "passed": true,
+      "details": {
+        "files": 138,
+        "changed": []
+      }
+    },
+    {
+      "name": "all_phase17_artifacts_preserved",
+      "passed": true,
+      "details": {
+        "files": 139,
+        "changed": []
+      }
+    },
+    {
+      "name": "complete_verified_recovery_checkpoint_recorded",
+      "passed": true,
+      "details": {
+        "files": 46773,
+        "sha256": "2ff10555425ae807be4890610611562676fe7a7ac3631a61287cb31627f16537",
+        "verification": "Every archived file independently reread and SHA256 matched; includes .git, .venv, .cache, raw datasets and all previous results"
+      }
+    },
+    {
+      "name": "checkpoint_IO_recovery_is_documented_and_tested",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "resumed_metric_definitions_unchanged",
+      "passed": true,
+      "details": {
+        "files": 5
+      }
+    },
+    {
+      "name": "ragtruth/final_interrupted_prior_stages_and_raw_events_preserved",
+      "passed": true,
+      "details": {
+        "stages": 754,
+        "events": 775
+      }
+    },
+    {
+      "name": "llm-aggrefact/test_interrupted_prior_stages_and_raw_events_preserved",
+      "passed": true,
+      "details": {
+        "stages": 607,
+        "events": 300
+      }
+    },
+    {
+      "name": "ragtruth/pilot_frozen_coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/pilot_all_methods_same_records",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/pilot_MiniCheck_CUDA_and_window_budget",
+      "passed": true,
+      "details": {
+        "pairs": 121,
+        "completed": 121,
+        "invalid": 0
+      }
+    },
+    {
+      "name": "ragtruth/pilot_fullGPU",
+      "passed": true,
+      "details": {
+        "calls": 383
+      }
+    },
+    {
+      "name": "ragtruth/pilot_no_silent_truncation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/pilot_gold_payload_isolation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/pilot_transaction_checksums",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/pilot_actual_no_call_resume",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stage_count": 499,
+        "event_count": 383,
+        "stdout": "results\\finalization\\runs\\ragtruth\\pilot\n",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "ragtruth/final_frozen_coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/final_all_methods_same_records",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/final_MiniCheck_CUDA_and_window_budget",
+      "passed": true,
+      "details": {
+        "pairs": 862,
+        "completed": 862,
+        "invalid": 0
+      }
+    },
+    {
+      "name": "ragtruth/final_fullGPU",
+      "passed": true,
+      "details": {
+        "calls": 2711
+      }
+    },
+    {
+      "name": "ragtruth/final_no_silent_truncation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/final_gold_payload_isolation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/final_transaction_checksums",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ragtruth/final_actual_no_call_resume",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stage_count": 3548,
+        "event_count": 2711,
+        "stdout": "results\\finalization\\runs\\ragtruth\\final\n",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "llm-aggrefact/development_frozen_coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/development_all_methods_same_records",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/development_MiniCheck_CUDA_and_window_budget",
+      "passed": true,
+      "details": {
+        "pairs": 50,
+        "completed": 50,
+        "invalid": 0
+      }
+    },
+    {
+      "name": "development_supplied_claim_no_extraction",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/development_fullGPU",
+      "passed": true,
+      "details": {
+        "calls": 100
+      }
+    },
+    {
+      "name": "llm-aggrefact/development_no_silent_truncation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/development_gold_payload_isolation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/development_transaction_checksums",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/development_actual_no_call_resume",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stage_count": 200,
+        "event_count": 100,
+        "stdout": "results\\finalization\\runs\\llm-aggrefact\\development\n",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "llm-aggrefact/test_frozen_coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/test_all_methods_same_records",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/test_MiniCheck_CUDA_and_window_budget",
+      "passed": true,
+      "details": {
+        "pairs": 300,
+        "completed": 300,
+        "invalid": 0
+      }
+    },
+    {
+      "name": "test_supplied_claim_no_extraction",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/test_fullGPU",
+      "passed": true,
+      "details": {
+        "calls": 586
+      }
+    },
+    {
+      "name": "llm-aggrefact/test_no_silent_truncation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/test_gold_payload_isolation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/test_transaction_checksums",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "llm-aggrefact/test_actual_no_call_resume",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stage_count": 1200,
+        "event_count": 586,
+        "stdout": "results\\finalization\\runs\\llm-aggrefact\\test\n",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "all_final_metrics_reconstruct_from_raw_presence_or_official_labels",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_new_calls_fullGPU",
+      "passed": true,
+      "details": {
+        "calls": 3780
+      }
+    },
+    {
+      "name": "ragtruth_source_group_separation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "RAGTruth_official_train_pilot_test_heldout",
+      "passed": true,
+      "details": {
+        "pilot": {
+          "train": 15
+        },
+        "final": {
+          "test": 100
+        }
+      }
+    },
+    {
+      "name": "llm-aggrefact_source_group_separation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "AggreFact_RAGTruth_excluded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "AggreFact_development_balanced",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "AggreFact_test_balanced",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_fabricated_human_labels",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "simple_manuscript_and_figures_exist",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "paper_numbers_from_saved_tables",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission_excludes_weights_credentials_and_private_runtime",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "clean_export_import_origins",
+      "passed": true,
+      "details": "All critical imports resolve inside clean export\n"
+    },
+    {
+      "name": "clean_export_actual_completed_resume",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "output": "results\\finalization\\runs\\ragtruth\\pilot\n"
+      }
+    },
+    {
+      "name": "clean_essential_tests_pass",
+      "passed": true,
+      "details": {
+        "tests": 33,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "six_dashboard_pages_all_available_populations",
+      "passed": true,
+      "details": {
+        "checks": 48
+      }
+    },
+    {
+      "name": "lab_remains_unauthorized",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_provider_credential_strings_in_submission",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "record_counts": {
+    "ragtruth/pilot": 15,
+    "ragtruth/final": 100,
+    "llm-aggrefact/development": 50,
+    "llm-aggrefact/test": 300
+  },
+  "new_model_calls": 3780,
+  "scientific_readiness": false,
+  "interpretation": "Local engineering and completed-checkpoint reproducibility only; no clean-host or scientific validation claim"
+}

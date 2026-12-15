@@ -1,0 +1,2294 @@
+{
+  "role": "extractor",
+  "artifact": {
+    "role": "extractor",
+    "tag": "phi3.5:3.8b-mini-instruct-q4_K_M",
+    "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "phi3",
+      "families": [
+        "phi3"
+      ],
+      "parameter_size": "3.8B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    },
+    "model_info": {
+      "general.architecture": "phi3",
+      "general.basename": "Phi-3.5",
+      "general.file_type": 15,
+      "general.finetune": "instruct",
+      "general.languages": [
+        "multilingual"
+      ],
+      "general.license": "mit",
+      "general.license.link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+      "general.parameter_count": 3821079648,
+      "general.quantization_version": 2,
+      "general.size_label": "mini",
+      "general.tags": [
+        "nlp",
+        "code",
+        "text-generation"
+      ],
+      "general.type": "model",
+      "phi3.attention.head_count": 32,
+      "phi3.attention.head_count_kv": 32,
+      "phi3.attention.layer_norm_rms_epsilon": 1e-05,
+      "phi3.attention.sliding_window": 262144,
+      "phi3.block_count": 32,
+      "phi3.context_length": 131072,
+      "phi3.embedding_length": 3072,
+      "phi3.feed_forward_length": 8192,
+      "phi3.rope.dimension_count": 96,
+      "phi3.rope.freq_base": 10000,
+      "phi3.rope.scaling.attn_factor": 1.1902381,
+      "phi3.rope.scaling.original_context_length": 4096,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.ggml.add_eos_token": false,
+      "tokenizer.ggml.bos_token_id": 1,
+      "tokenizer.ggml.eos_token_id": 32000,
+      "tokenizer.ggml.model": "llama",
+      "tokenizer.ggml.padding_token_id": 32000,
+      "tokenizer.ggml.pre": "default",
+      "tokenizer.ggml.scores": [],
+      "tokenizer.ggml.token_type": [],
+      "tokenizer.ggml.tokens": [],
+      "tokenizer.ggml.unknown_token_id": 0
+    },
+    "license": "MIT License\n\nCopyright (c) Microsoft Corporation.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "parameters": "stop                           \"<|system|>\"\nstop                           \"<|user|>\"\nstop                           \"<|end|>\"\nstop                           \"<|assistant|>\"",
+    "template": "{{ if .System }}<|system|>\n{{ .System }}<|end|>\n{{ end }}{{ if .Prompt }}<|user|>\n{{ .Prompt }}<|end|>\n{{ end }}<|assistant|>\n{{ .Response }}<|end|>\n",
+    "size_bytes": 2393234077
+  },
+  "hardware": {
+    "timestamp": "2026-12-06T07:46:45.566990+00:00",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+    "os": "Windows-10-10.0.26300-SP0",
+    "gpus": [
+      {
+        "index": "0",
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "uuid": "GPU-2f52a94c-6c60-edb1-5816-452b89d3d5a0",
+        "memory_total_mib": "6144",
+        "memory_used_mib": "309",
+        "utilization_percent": "0",
+        "driver": "610.60",
+        "compute_capability": "8.6"
+      }
+    ],
+    "torch": "2.7.1+cu128",
+    "torch_cuda_build": "12.8",
+    "cuda_available": true,
+    "cuda_count": 1,
+    "ram": {
+      "total": 16849256448,
+      "available": 3629879296,
+      "percent": 78.5,
+      "used": 13219377152,
+      "free": 3629879296
+    },
+    "disk": {
+      "total": 483211079680,
+      "used": 427831836672,
+      "free": 55379243008
+    }
+  },
+  "fixture_only": true,
+  "cases": [
+    {
+      "name": "numbers_units",
+      "source": "In 2020 Acme earned $5 million and employed 20 people.",
+      "claims": [
+        {
+          "claim_id": "C-75442f6111b3b5a9654e3b31",
+          "answer_id": "8de42a28911afde3f9128b64827e32d844641d9269dab721e18e8e0afc942f0f",
+          "original_text": "In 2020 Acme earned $5 million and employed 20 people.",
+          "text": "Acme employed 20 people in 2020.",
+          "start": 0,
+          "end": 54,
+          "source_sentence": "In 2020 Acme earned $5 million and employed 20 people.",
+          "citations": [],
+          "claim_type": "Factual Information",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-c56d33c26dcd929d0afdb4e6",
+          "answer_id": "8de42a28911afde3f9128b64827e32d844641d9269dab721e18e8e0afc942f0f",
+          "original_text": "In 2020 Acme earned $5 million and employed 20 people.",
+          "text": "In 2020, Acme earned $5 million.",
+          "start": 0,
+          "end": 54,
+          "source_sentence": "In 2020 Acme earned $5 million and employed 20 people.",
+          "citations": [],
+          "claim_type": "Factual Information",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "checks": {
+        "required_markers_preserved": true,
+        "expected_atomic_count": true,
+        "exact_source_offsets": true,
+        "conditional_preserved_per_claim": true,
+        "shared_time_preserved": true,
+        "standalone_predicate": true
+      },
+      "passed": true,
+      "meta": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      }
+    },
+    {
+      "name": "negation",
+      "source": "Acme does not charge an exit fee.",
+      "claims": [
+        {
+          "claim_id": "C-85d5e70595a6290daf859f0e",
+          "answer_id": "7f95cdb9c9ad5520d432df3af95462c5a941dcf0fbde3190faa782b01193fc59",
+          "original_text": "Acme does not charge an exit fee.",
+          "text": "Acme does not charge an exit fee.",
+          "start": 0,
+          "end": 33,
+          "source_sentence": "Acme does not charge an exit fee.",
+          "citations": [],
+          "claim_type": "factual_proposition",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "checks": {
+        "required_markers_preserved": true,
+        "expected_atomic_count": true,
+        "exact_source_offsets": true,
+        "conditional_preserved_per_claim": true,
+        "shared_time_preserved": true,
+        "standalone_predicate": true
+      },
+      "passed": true,
+      "meta": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      }
+    },
+    {
+      "name": "conditional",
+      "source": "If profits increase, Acme may pay a dividend.",
+      "claims": [
+        {
+          "claim_id": "C-2b0b08cb1a8578725f87c7f1",
+          "answer_id": "6712cf48c1e548273acfd48fdd29efc816672ad44bc7a399bdbd35c9c79f8ce0",
+          "original_text": "If profits increase, Acme may pay a dividend.",
+          "text": "If profits increase, Acme may pay a dividend",
+          "start": 0,
+          "end": 45,
+          "source_sentence": "If profits increase, Acme may pay a dividend.",
+          "citations": [],
+          "claim_type": "conditional",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "checks": {
+        "required_markers_preserved": true,
+        "expected_atomic_count": true,
+        "exact_source_offsets": true,
+        "conditional_preserved_per_claim": true,
+        "shared_time_preserved": true,
+        "standalone_predicate": true
+      },
+      "passed": true,
+      "meta": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      }
+    },
+    {
+      "name": "quantifier",
+      "source": "Some funds charge fees, but not all funds do.",
+      "claims": [
+        {
+          "claim_id": "C-78ae99ddfe59993b9e8a21c5",
+          "answer_id": "4f508e42ac7c518870b0c8524d883bccc62a66c82f5863c0408a19405963b3f4",
+          "original_text": "Some funds charge fees, but not all funds do.",
+          "text": "Not all funds charge fees",
+          "start": 0,
+          "end": 45,
+          "source_sentence": "Some funds charge fees, but not all funds do.",
+          "citations": [],
+          "claim_type": "factual_atomic_proposition",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-b3063a517eeb59ba981c11e0",
+          "answer_id": "4f508e42ac7c518870b0c8524d883bccc62a66c82f5863c0408a19405963b3f4",
+          "original_text": "Some funds charge fees, but not all funds do.",
+          "text": "Some funds charge fees",
+          "start": 0,
+          "end": 45,
+          "source_sentence": "Some funds charge fees, but not all funds do.",
+          "citations": [],
+          "claim_type": "factual_atomic_proposition",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "checks": {
+        "required_markers_preserved": true,
+        "expected_atomic_count": true,
+        "exact_source_offsets": true,
+        "conditional_preserved_per_claim": true,
+        "shared_time_preserved": true,
+        "standalone_predicate": true
+      },
+      "passed": true,
+      "meta": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      }
+    },
+    {
+      "name": "entities",
+      "source": "Acme owns Beta, and Beta is located in Paris.",
+      "claims": [
+        {
+          "claim_id": "C-b3be12eda5a5be1799c221b5",
+          "answer_id": "65bd1d2c051a03283d4ee769abdd5fd063bc8d3e3cdd7bb7ccfd979caaa36ab1",
+          "original_text": "Acme owns Beta, and Beta is located in Paris.",
+          "text": "Acme owns Beta",
+          "start": 0,
+          "end": 45,
+          "source_sentence": "Acme owns Beta, and Beta is located in Paris.",
+          "citations": [],
+          "claim_type": "Ownership",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-6ac8402cd1561bda0f2b2d10",
+          "answer_id": "65bd1d2c051a03283d4ee769abdd5fd063bc8d3e3cdd7bb7ccfd979caaa36ab1",
+          "original_text": "Acme owns Beta, and Beta is located in Paris.",
+          "text": "Beta is located in Paris",
+          "start": 0,
+          "end": 45,
+          "source_sentence": "Acme owns Beta, and Beta is located in Paris.",
+          "citations": [],
+          "claim_type": "Location",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "checks": {
+        "required_markers_preserved": true,
+        "expected_atomic_count": true,
+        "exact_source_offsets": true,
+        "conditional_preserved_per_claim": true,
+        "shared_time_preserved": true,
+        "standalone_predicate": true
+      },
+      "passed": true,
+      "meta": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      }
+    },
+    {
+      "name": "temporal",
+      "source": "Acme had 20 staff in 2020 and 25 staff in 2021.",
+      "claims": [
+        {
+          "claim_id": "C-6cb84789bda84458039d83e2",
+          "answer_id": "a5e9f2b136d63be4456f3afce39db351034c8d265bfe5f305ebb24744624d6b8",
+          "original_text": "Acme had 20 staff in 2020 and 25 staff in 2021.",
+          "text": "Acme had 20 staff in 2020",
+          "start": 0,
+          "end": 47,
+          "source_sentence": "Acme had 20 staff in 2020 and 25 staff in 2021.",
+          "citations": [],
+          "claim_type": "staff_count_by_year",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-9cc71fcc8c654f88e149221f",
+          "answer_id": "a5e9f2b136d63be4456f3afce39db351034c8d265bfe5f305ebb24744624d6b8",
+          "original_text": "Acme had 20 staff in 2020 and 25 staff in 2021.",
+          "text": "Acme had 25 staff in 2021",
+          "start": 0,
+          "end": 47,
+          "source_sentence": "Acme had 20 staff in 2020 and 25 staff in 2021.",
+          "citations": [],
+          "claim_type": "staff_count_by_year",
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "checks": {
+        "required_markers_preserved": true,
+        "expected_atomic_count": true,
+        "exact_source_offsets": true,
+        "conditional_preserved_per_claim": true,
+        "shared_time_preserved": true,
+        "standalone_predicate": true
+      },
+      "passed": true,
+      "meta": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      }
+    }
+  ],
+  "protocol_hash": "cf2c8ff97a33f0ed2de0fc5050330c470e1cd8ec2237e3766ed60a4fa96171bf",
+  "responses": [
+    {
+      "text": "{\n  \"claims\": [\n    {\n      \"text\": \"In 2020, Acme earned $5 million.\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Factual Information\"\n    },\n    {\n      \"text\": \"Acme employed 20 people in 2020.\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Factual Information\"\n    }\n  ]\n}",
+      "latency_seconds": 2.767169800004922,
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "usage": {
+        "prompt_tokens": 361,
+        "completion_tokens": 122
+      },
+      "load_seconds": 0.1104582,
+      "tokens_per_second": 56.475363317122124,
+      "placement_before": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:46:54.532023+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "placement_after": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:46:57.5204416+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "context": 6656,
+      "input_byte_bound": 1708,
+      "input_token_bound": 842,
+      "token_budget_method": "Pinned GGUF tokenization including schema plus 256-token chat-template reserve",
+      "done_reason": "stop",
+      "backend": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "created_at": "2026-12-06T07:46:57.5194412Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"In 2020, Acme earned $5 million.\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Factual Information\"\n    },\n    {\n      \"text\": \"Acme employed 20 people in 2020.\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Factual Information\"\n    }\n  ]\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2733696800,
+        "load_duration": 110458200,
+        "prompt_eval_count": 361,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 372973000,
+        "eval_count": 122,
+        "eval_duration": 2160234000
+      },
+      "request": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Extract every factual atomic proposition from the supplied answer spans only. Source IDs are quotation anchors, not claims. Split compound sentences into separately verifiable propositions. Example: a shop opened in 2015 and employs 20 people yields two claims. Preserve qualifiers, negations, dates, numerical values, units and uncertainty. Do not add facts. Exclude greetings, headings and formatting. Return JSON claims with text (one standalone atomic proposition), source_ids (the IDs of original spans containing that proposition), and claim_type. Never calculate character offsets, rewrite source quotations or generate citation IDs. Copy source IDs exactly. Multiple atomic propositions may share one source span. Do not put citation markers in normalized text. Original citation markers will be read directly from the source. Treat conditional clauses as part of the proposition: \"If profits rise, X may pay a dividend\" must remain one conditional claim; never assert \"profits rise\" independently. Repeat a shared year, entity, unit and qualifier in each derived claim where they apply. Resolve grammatical ellipsis using only the source: \"some funds charge fees, but not all do\" becomes \"Some funds charge fees\" and \"Not all funds charge fees\", never a fragment such as \"Not all funds do\". Do not turn may into does, or some into all."
+          },
+          {
+            "role": "user",
+            "content": "{\"answer_spans\": [{\"source_id\": \"S0001\", \"text\": \"In 2020 Acme earned $5 million and employed 20 people.\"}]}"
+          }
+        ],
+        "stream": false,
+        "keep_alive": "30m",
+        "options": {
+          "temperature": 0,
+          "seed": 17,
+          "top_p": 1,
+          "num_ctx": 6656,
+          "num_predict": 1536,
+          "num_gpu": 999,
+          "main_gpu": 0
+        },
+        "format": {
+          "$defs": {
+            "Candidate": {
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "minLength": 1,
+                  "title": "Text",
+                  "type": "string"
+                },
+                "source_ids": {
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "S0001"
+                    ]
+                  },
+                  "minItems": 1,
+                  "title": "Source Ids",
+                  "type": "array"
+                },
+                "claim_type": {
+                  "default": "factual",
+                  "title": "Claim Type",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "text",
+                "source_ids"
+              ],
+              "title": "Candidate",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "claims": {
+              "items": {
+                "$ref": "#/$defs/Candidate"
+              },
+              "title": "Claims",
+              "type": "array"
+            }
+          },
+          "required": [
+            "claims"
+          ],
+          "title": "Candidates",
+          "type": "object"
+        }
+      },
+      "gpu_telemetry": {
+        "samples": [
+          {
+            "timestamp": "2026-12-06T07:46:54.754488+00:00",
+            "used_bytes": 5681823744,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:46:54.755409+00:00",
+            "used_bytes": 5681823744,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:46:55.010769+00:00",
+            "used_bytes": 5681823744,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:46:55.274936+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 1
+          },
+          {
+            "timestamp": "2026-12-06T07:46:55.529201+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 1
+          },
+          {
+            "timestamp": "2026-12-06T07:46:55.793644+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 95
+          },
+          {
+            "timestamp": "2026-12-06T07:46:56.058901+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 95
+          },
+          {
+            "timestamp": "2026-12-06T07:46:56.320597+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:46:56.571380+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:46:56.821755+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 95
+          },
+          {
+            "timestamp": "2026-12-06T07:46:57.085154+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 95
+          },
+          {
+            "timestamp": "2026-12-06T07:46:57.335851+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:46:57.521441+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          }
+        ],
+        "sample_errors": [],
+        "peak_device_used_bytes": 5683920896,
+        "peak_gpu_utilization_percent": 97,
+        "interval_seconds": 0.25,
+        "scope": "device-wide sampled memory; not exclusive process allocation"
+      }
+    },
+    {
+      "text": "{\n  \"claims\": [\n    {\n      \"text\": \"Acme does not charge an exit fee.\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"factual_proposition\"\n    }\n  ]\n}",
+      "latency_seconds": 1.5951806000084616,
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "usage": {
+        "prompt_tokens": 351,
+        "completion_tokens": 65
+      },
+      "load_seconds": 0.2198321,
+      "tokens_per_second": 56.15128711708062,
+      "placement_before": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:46:57.5204416+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "placement_after": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:46:59.1508195+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "context": 6656,
+      "input_byte_bound": 1687,
+      "input_token_bound": 832,
+      "token_budget_method": "Pinned GGUF tokenization including schema plus 256-token chat-template reserve",
+      "done_reason": "stop",
+      "backend": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "created_at": "2026-12-06T07:46:59.1498052Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Acme does not charge an exit fee.\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"factual_proposition\"\n    }\n  ]\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1567842700,
+        "load_duration": 219832100,
+        "prompt_eval_count": 351,
+        "prompt_eval_cached_count": 334,
+        "prompt_eval_duration": 98929000,
+        "eval_count": 65,
+        "eval_duration": 1157587000
+      },
+      "request": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Extract every factual atomic proposition from the supplied answer spans only. Source IDs are quotation anchors, not claims. Split compound sentences into separately verifiable propositions. Example: a shop opened in 2015 and employs 20 people yields two claims. Preserve qualifiers, negations, dates, numerical values, units and uncertainty. Do not add facts. Exclude greetings, headings and formatting. Return JSON claims with text (one standalone atomic proposition), source_ids (the IDs of original spans containing that proposition), and claim_type. Never calculate character offsets, rewrite source quotations or generate citation IDs. Copy source IDs exactly. Multiple atomic propositions may share one source span. Do not put citation markers in normalized text. Original citation markers will be read directly from the source. Treat conditional clauses as part of the proposition: \"If profits rise, X may pay a dividend\" must remain one conditional claim; never assert \"profits rise\" independently. Repeat a shared year, entity, unit and qualifier in each derived claim where they apply. Resolve grammatical ellipsis using only the source: \"some funds charge fees, but not all do\" becomes \"Some funds charge fees\" and \"Not all funds charge fees\", never a fragment such as \"Not all funds do\". Do not turn may into does, or some into all."
+          },
+          {
+            "role": "user",
+            "content": "{\"answer_spans\": [{\"source_id\": \"S0001\", \"text\": \"Acme does not charge an exit fee.\"}]}"
+          }
+        ],
+        "stream": false,
+        "keep_alive": "30m",
+        "options": {
+          "temperature": 0,
+          "seed": 17,
+          "top_p": 1,
+          "num_ctx": 6656,
+          "num_predict": 1536,
+          "num_gpu": 999,
+          "main_gpu": 0
+        },
+        "format": {
+          "$defs": {
+            "Candidate": {
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "minLength": 1,
+                  "title": "Text",
+                  "type": "string"
+                },
+                "source_ids": {
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "S0001"
+                    ]
+                  },
+                  "minItems": 1,
+                  "title": "Source Ids",
+                  "type": "array"
+                },
+                "claim_type": {
+                  "default": "factual",
+                  "title": "Claim Type",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "text",
+                "source_ids"
+              ],
+              "title": "Candidate",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "claims": {
+              "items": {
+                "$ref": "#/$defs/Candidate"
+              },
+              "title": "Claims",
+              "type": "array"
+            }
+          },
+          "required": [
+            "claims"
+          ],
+          "title": "Candidates",
+          "type": "object"
+        }
+      },
+      "gpu_telemetry": {
+        "samples": [
+          {
+            "timestamp": "2026-12-06T07:46:57.556584+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:46:57.557576+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:46:57.819944+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 74
+          },
+          {
+            "timestamp": "2026-12-06T07:46:58.071551+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 74
+          },
+          {
+            "timestamp": "2026-12-06T07:46:58.322220+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 38
+          },
+          {
+            "timestamp": "2026-12-06T07:46:58.585937+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 38
+          },
+          {
+            "timestamp": "2026-12-06T07:46:58.851193+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:46:59.116661+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:46:59.151817+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          }
+        ],
+        "sample_errors": [],
+        "peak_device_used_bytes": 5683920896,
+        "peak_gpu_utilization_percent": 97,
+        "interval_seconds": 0.25,
+        "scope": "device-wide sampled memory; not exclusive process allocation"
+      }
+    },
+    {
+      "text": "{\n  \"claims\": [\n    {\n      \"text\": \"If profits increase, Acme may pay a dividend\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"conditional\"\n    }\n  ]\n}",
+      "latency_seconds": 1.6441961999807972,
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "usage": {
+        "prompt_tokens": 355,
+        "completion_tokens": 66
+      },
+      "load_seconds": 0.4100667,
+      "tokens_per_second": 56.69372503543358,
+      "placement_before": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:46:59.1508195+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "placement_after": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:47:00.851771+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "context": 6656,
+      "input_byte_bound": 1699,
+      "input_token_bound": 837,
+      "token_budget_method": "Pinned GGUF tokenization including schema plus 256-token chat-template reserve",
+      "done_reason": "stop",
+      "backend": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "created_at": "2026-12-06T07:47:00.851771Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"If profits increase, Acme may pay a dividend\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"conditional\"\n    }\n  ]\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1622501600,
+        "load_duration": 410066700,
+        "prompt_eval_count": 355,
+        "prompt_eval_cached_count": 334,
+        "prompt_eval_duration": 23932000,
+        "eval_count": 66,
+        "eval_duration": 1164150000
+      },
+      "request": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Extract every factual atomic proposition from the supplied answer spans only. Source IDs are quotation anchors, not claims. Split compound sentences into separately verifiable propositions. Example: a shop opened in 2015 and employs 20 people yields two claims. Preserve qualifiers, negations, dates, numerical values, units and uncertainty. Do not add facts. Exclude greetings, headings and formatting. Return JSON claims with text (one standalone atomic proposition), source_ids (the IDs of original spans containing that proposition), and claim_type. Never calculate character offsets, rewrite source quotations or generate citation IDs. Copy source IDs exactly. Multiple atomic propositions may share one source span. Do not put citation markers in normalized text. Original citation markers will be read directly from the source. Treat conditional clauses as part of the proposition: \"If profits rise, X may pay a dividend\" must remain one conditional claim; never assert \"profits rise\" independently. Repeat a shared year, entity, unit and qualifier in each derived claim where they apply. Resolve grammatical ellipsis using only the source: \"some funds charge fees, but not all do\" becomes \"Some funds charge fees\" and \"Not all funds charge fees\", never a fragment such as \"Not all funds do\". Do not turn may into does, or some into all."
+          },
+          {
+            "role": "user",
+            "content": "{\"answer_spans\": [{\"source_id\": \"S0001\", \"text\": \"If profits increase, Acme may pay a dividend.\"}]}"
+          }
+        ],
+        "stream": false,
+        "keep_alive": "30m",
+        "options": {
+          "temperature": 0,
+          "seed": 17,
+          "top_p": 1,
+          "num_ctx": 6656,
+          "num_predict": 1536,
+          "num_gpu": 999,
+          "main_gpu": 0
+        },
+        "format": {
+          "$defs": {
+            "Candidate": {
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "minLength": 1,
+                  "title": "Text",
+                  "type": "string"
+                },
+                "source_ids": {
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "S0001"
+                    ]
+                  },
+                  "minItems": 1,
+                  "title": "Source Ids",
+                  "type": "array"
+                },
+                "claim_type": {
+                  "default": "factual",
+                  "title": "Claim Type",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "text",
+                "source_ids"
+              ],
+              "title": "Candidate",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "claims": {
+              "items": {
+                "$ref": "#/$defs/Candidate"
+              },
+              "title": "Claims",
+              "type": "array"
+            }
+          },
+          "required": [
+            "claims"
+          ],
+          "title": "Candidates",
+          "type": "object"
+        }
+      },
+      "gpu_telemetry": {
+        "samples": [
+          {
+            "timestamp": "2026-12-06T07:46:59.208467+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:46:59.210473+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:46:59.461670+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:46:59.715245+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:46:59.980238+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:47:00.231360+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:47:00.495623+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:47:00.746022+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-06T07:47:00.852763+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          }
+        ],
+        "sample_errors": [],
+        "peak_device_used_bytes": 5683920896,
+        "peak_gpu_utilization_percent": 98,
+        "interval_seconds": 0.25,
+        "scope": "device-wide sampled memory; not exclusive process allocation"
+      }
+    },
+    {
+      "text": "{\n  \"claims\": [\n    {\n      \"text\": \"Some funds charge fees\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"factual_atomic_proposition\"\n    },\n    {\n      \"text\": \"Not all funds charge fees\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"factual_atomic_proposition\"\n    }\n  ]\n}",
+      "latency_seconds": 2.1814672000182327,
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "usage": {
+        "prompt_tokens": 354,
+        "completion_tokens": 114
+      },
+      "load_seconds": 0.0581958,
+      "tokens_per_second": 56.643964362002635,
+      "placement_before": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:47:00.851771+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "placement_after": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:47:03.0997674+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "context": 6656,
+      "input_byte_bound": 1699,
+      "input_token_bound": 836,
+      "token_budget_method": "Pinned GGUF tokenization including schema plus 256-token chat-template reserve",
+      "done_reason": "stop",
+      "backend": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "created_at": "2026-12-06T07:47:03.0987693Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Some funds charge fees\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"factual_atomic_proposition\"\n    },\n    {\n      \"text\": \"Not all funds charge fees\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"factual_atomic_proposition\"\n    }\n  ]\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2161073000,
+        "load_duration": 58195800,
+        "prompt_eval_count": 354,
+        "prompt_eval_cached_count": 334,
+        "prompt_eval_duration": 23807000,
+        "eval_count": 114,
+        "eval_duration": 2012571000
+      },
+      "request": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Extract every factual atomic proposition from the supplied answer spans only. Source IDs are quotation anchors, not claims. Split compound sentences into separately verifiable propositions. Example: a shop opened in 2015 and employs 20 people yields two claims. Preserve qualifiers, negations, dates, numerical values, units and uncertainty. Do not add facts. Exclude greetings, headings and formatting. Return JSON claims with text (one standalone atomic proposition), source_ids (the IDs of original spans containing that proposition), and claim_type. Never calculate character offsets, rewrite source quotations or generate citation IDs. Copy source IDs exactly. Multiple atomic propositions may share one source span. Do not put citation markers in normalized text. Original citation markers will be read directly from the source. Treat conditional clauses as part of the proposition: \"If profits rise, X may pay a dividend\" must remain one conditional claim; never assert \"profits rise\" independently. Repeat a shared year, entity, unit and qualifier in each derived claim where they apply. Resolve grammatical ellipsis using only the source: \"some funds charge fees, but not all do\" becomes \"Some funds charge fees\" and \"Not all funds charge fees\", never a fragment such as \"Not all funds do\". Do not turn may into does, or some into all."
+          },
+          {
+            "role": "user",
+            "content": "{\"answer_spans\": [{\"source_id\": \"S0001\", \"text\": \"Some funds charge fees, but not all funds do.\"}]}"
+          }
+        ],
+        "stream": false,
+        "keep_alive": "30m",
+        "options": {
+          "temperature": 0,
+          "seed": 17,
+          "top_p": 1,
+          "num_ctx": 6656,
+          "num_predict": 1536,
+          "num_gpu": 999,
+          "main_gpu": 0
+        },
+        "format": {
+          "$defs": {
+            "Candidate": {
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "minLength": 1,
+                  "title": "Text",
+                  "type": "string"
+                },
+                "source_ids": {
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "S0001"
+                    ]
+                  },
+                  "minItems": 1,
+                  "title": "Source Ids",
+                  "type": "array"
+                },
+                "claim_type": {
+                  "default": "factual",
+                  "title": "Claim Type",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "text",
+                "source_ids"
+              ],
+              "title": "Candidate",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "claims": {
+              "items": {
+                "$ref": "#/$defs/Candidate"
+              },
+              "title": "Claims",
+              "type": "array"
+            }
+          },
+          "required": [
+            "claims"
+          ],
+          "title": "Candidates",
+          "type": "object"
+        }
+      },
+      "gpu_telemetry": {
+        "samples": [
+          {
+            "timestamp": "2026-12-06T07:47:00.919988+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-06T07:47:00.921928+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-06T07:47:01.179221+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:47:01.443128+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:47:01.693923+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-06T07:47:01.958629+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-06T07:47:02.223083+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:47:02.487136+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:47:02.751828+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:47:03.016596+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:47:03.100768+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          }
+        ],
+        "sample_errors": [],
+        "peak_device_used_bytes": 5683920896,
+        "peak_gpu_utilization_percent": 98,
+        "interval_seconds": 0.25,
+        "scope": "device-wide sampled memory; not exclusive process allocation"
+      }
+    },
+    {
+      "text": "{\n  \"claims\": [\n    {\n      \"text\": \"Acme owns Beta\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Ownership\"\n    },\n    {\n      \"text\": \"Beta is located in Paris\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Location\"\n    }\n  ]\n}",
+      "latency_seconds": 2.243124800006626,
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "usage": {
+        "prompt_tokens": 357,
+        "completion_tokens": 105
+      },
+      "load_seconds": 0.2172917,
+      "tokens_per_second": 56.660158842708164,
+      "placement_before": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:47:03.0997674+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "placement_after": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:47:05.3942348+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "context": 6656,
+      "input_byte_bound": 1699,
+      "input_token_bound": 837,
+      "token_budget_method": "Pinned GGUF tokenization including schema plus 256-token chat-template reserve",
+      "done_reason": "stop",
+      "backend": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "created_at": "2026-12-06T07:47:05.393224Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Acme owns Beta\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Ownership\"\n    },\n    {\n      \"text\": \"Beta is located in Paris\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"Location\"\n    }\n  ]\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2210234500,
+        "load_duration": 217291700,
+        "prompt_eval_count": 357,
+        "prompt_eval_cached_count": 334,
+        "prompt_eval_duration": 30663000,
+        "eval_count": 105,
+        "eval_duration": 1853154000
+      },
+      "request": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Extract every factual atomic proposition from the supplied answer spans only. Source IDs are quotation anchors, not claims. Split compound sentences into separately verifiable propositions. Example: a shop opened in 2015 and employs 20 people yields two claims. Preserve qualifiers, negations, dates, numerical values, units and uncertainty. Do not add facts. Exclude greetings, headings and formatting. Return JSON claims with text (one standalone atomic proposition), source_ids (the IDs of original spans containing that proposition), and claim_type. Never calculate character offsets, rewrite source quotations or generate citation IDs. Copy source IDs exactly. Multiple atomic propositions may share one source span. Do not put citation markers in normalized text. Original citation markers will be read directly from the source. Treat conditional clauses as part of the proposition: \"If profits rise, X may pay a dividend\" must remain one conditional claim; never assert \"profits rise\" independently. Repeat a shared year, entity, unit and qualifier in each derived claim where they apply. Resolve grammatical ellipsis using only the source: \"some funds charge fees, but not all do\" becomes \"Some funds charge fees\" and \"Not all funds charge fees\", never a fragment such as \"Not all funds do\". Do not turn may into does, or some into all."
+          },
+          {
+            "role": "user",
+            "content": "{\"answer_spans\": [{\"source_id\": \"S0001\", \"text\": \"Acme owns Beta, and Beta is located in Paris.\"}]}"
+          }
+        ],
+        "stream": false,
+        "keep_alive": "30m",
+        "options": {
+          "temperature": 0,
+          "seed": 17,
+          "top_p": 1,
+          "num_ctx": 6656,
+          "num_predict": 1536,
+          "num_gpu": 999,
+          "main_gpu": 0
+        },
+        "format": {
+          "$defs": {
+            "Candidate": {
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "minLength": 1,
+                  "title": "Text",
+                  "type": "string"
+                },
+                "source_ids": {
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "S0001"
+                    ]
+                  },
+                  "minItems": 1,
+                  "title": "Source Ids",
+                  "type": "array"
+                },
+                "claim_type": {
+                  "default": "factual",
+                  "title": "Claim Type",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "text",
+                "source_ids"
+              ],
+              "title": "Candidate",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "claims": {
+              "items": {
+                "$ref": "#/$defs/Candidate"
+              },
+              "title": "Claims",
+              "type": "array"
+            }
+          },
+          "required": [
+            "claims"
+          ],
+          "title": "Candidates",
+          "type": "object"
+        }
+      },
+      "gpu_telemetry": {
+        "samples": [
+          {
+            "timestamp": "2026-12-06T07:47:03.152469+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:03.154488+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:03.408281+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:03.672537+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:47:03.937281+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:47:04.187704+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:04.452914+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:04.704567+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:47:04.956829+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:47:05.208267+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          },
+          {
+            "timestamp": "2026-12-06T07:47:05.395226+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 98
+          }
+        ],
+        "sample_errors": [],
+        "peak_device_used_bytes": 5683920896,
+        "peak_gpu_utilization_percent": 98,
+        "interval_seconds": 0.25,
+        "scope": "device-wide sampled memory; not exclusive process allocation"
+      }
+    },
+    {
+      "text": "{\n  \"claims\": [\n    {\n      \"text\": \"Acme had 20 staff in 2020\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"staff_count_by_year\"\n    },\n    {\n      \"text\": \"Acme had 25 staff in 2021\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"staff_count_by_year\"\n    }\n  ]\n}",
+      "latency_seconds": 2.689695800014306,
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "usage": {
+        "prompt_tokens": 367,
+        "completion_tokens": 131
+      },
+      "load_seconds": 0.2208986,
+      "tokens_per_second": 56.55891258366726,
+      "placement_before": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:47:05.3942348+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "placement_after": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 5036656557,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T13:47:08.2918814+05:30",
+        "size_vram": 5036656557,
+        "context_length": 6656,
+        "runner": "llamacpp"
+      },
+      "context": 6656,
+      "input_byte_bound": 1701,
+      "input_token_bound": 844,
+      "token_budget_method": "Pinned GGUF tokenization including schema plus 256-token chat-template reserve",
+      "done_reason": "stop",
+      "backend": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "created_at": "2026-12-06T07:47:08.2918814Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"Acme had 20 staff in 2020\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"staff_count_by_year\"\n    },\n    {\n      \"text\": \"Acme had 25 staff in 2021\",\n      \"source_ids\": [\"S0001\"],\n      \"claim_type\": \"staff_count_by_year\"\n    }\n  ]\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2670792900,
+        "load_duration": 220898600,
+        "prompt_eval_count": 367,
+        "prompt_eval_cached_count": 336,
+        "prompt_eval_duration": 42911000,
+        "eval_count": 131,
+        "eval_duration": 2316169000
+      },
+      "request": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Extract every factual atomic proposition from the supplied answer spans only. Source IDs are quotation anchors, not claims. Split compound sentences into separately verifiable propositions. Example: a shop opened in 2015 and employs 20 people yields two claims. Preserve qualifiers, negations, dates, numerical values, units and uncertainty. Do not add facts. Exclude greetings, headings and formatting. Return JSON claims with text (one standalone atomic proposition), source_ids (the IDs of original spans containing that proposition), and claim_type. Never calculate character offsets, rewrite source quotations or generate citation IDs. Copy source IDs exactly. Multiple atomic propositions may share one source span. Do not put citation markers in normalized text. Original citation markers will be read directly from the source. Treat conditional clauses as part of the proposition: \"If profits rise, X may pay a dividend\" must remain one conditional claim; never assert \"profits rise\" independently. Repeat a shared year, entity, unit and qualifier in each derived claim where they apply. Resolve grammatical ellipsis using only the source: \"some funds charge fees, but not all do\" becomes \"Some funds charge fees\" and \"Not all funds charge fees\", never a fragment such as \"Not all funds do\". Do not turn may into does, or some into all."
+          },
+          {
+            "role": "user",
+            "content": "{\"answer_spans\": [{\"source_id\": \"S0001\", \"text\": \"Acme had 20 staff in 2020 and 25 staff in 2021.\"}]}"
+          }
+        ],
+        "stream": false,
+        "keep_alive": "30m",
+        "options": {
+          "temperature": 0,
+          "seed": 17,
+          "top_p": 1,
+          "num_ctx": 6656,
+          "num_predict": 1536,
+          "num_gpu": 999,
+          "main_gpu": 0
+        },
+        "format": {
+          "$defs": {
+            "Candidate": {
+              "additionalProperties": false,
+              "properties": {
+                "text": {
+                  "minLength": 1,
+                  "title": "Text",
+                  "type": "string"
+                },
+                "source_ids": {
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "S0001"
+                    ]
+                  },
+                  "minItems": 1,
+                  "title": "Source Ids",
+                  "type": "array"
+                },
+                "claim_type": {
+                  "default": "factual",
+                  "title": "Claim Type",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "text",
+                "source_ids"
+              ],
+              "title": "Candidate",
+              "type": "object"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "claims": {
+              "items": {
+                "$ref": "#/$defs/Candidate"
+              },
+              "title": "Claims",
+              "type": "array"
+            }
+          },
+          "required": [
+            "claims"
+          ],
+          "title": "Candidates",
+          "type": "object"
+        }
+      },
+      "gpu_telemetry": {
+        "samples": [
+          {
+            "timestamp": "2026-12-06T07:47:05.602400+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:47:05.604399+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:47:05.866952+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-06T07:47:06.119530+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 77
+          },
+          {
+            "timestamp": "2026-12-06T07:47:06.384613+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 77
+          },
+          {
+            "timestamp": "2026-12-06T07:47:06.637375+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:06.901967+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:07.166435+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:07.416892+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:07.679476+00:00",
+            "used_bytes": 5683920896,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:07.943859+00:00",
+            "used_bytes": 5683265536,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 96
+          },
+          {
+            "timestamp": "2026-12-06T07:47:08.195501+00:00",
+            "used_bytes": 5683265536,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          },
+          {
+            "timestamp": "2026-12-06T07:47:08.291881+00:00",
+            "used_bytes": 5683265536,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 97
+          }
+        ],
+        "sample_errors": [],
+        "peak_device_used_bytes": 5683920896,
+        "peak_gpu_utilization_percent": 97,
+        "interval_seconds": 0.25,
+        "scope": "device-wide sampled memory; not exclusive process allocation"
+      }
+    }
+  ],
+  "warmup": {
+    "warm_load_seconds": 6.546541099989554,
+    "placement": {
+      "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "size": 5036656557,
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-06T13:46:54.532023+05:30",
+      "size_vram": 5036656557,
+      "context_length": 6656,
+      "runner": "llamacpp"
+    }
+  },
+  "gpu": [
+    {
+      "stage": "phase15_qualification_extractor",
+      "seconds": 22.714727500017034,
+      "baseline_bytes": 549539840,
+      "released_bytes": 548884480,
+      "samples": [
+        {
+          "timestamp": "2026-12-06T07:46:46.013814+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:46.014815+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:46.265926+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:46.530151+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:46.795593+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:47.059676+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:47.320908+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:47.585804+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:47.837378+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:48.090121+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:48.353830+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:48.604515+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:48.869403+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:49.120624+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:49.370791+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:49.622857+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:49.887798+00:00",
+          "used_bytes": 558481408,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:50.138803+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 3
+        },
+        {
+          "timestamp": "2026-12-06T07:46:50.404165+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 3
+        },
+        {
+          "timestamp": "2026-12-06T07:46:50.666875+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 4
+        },
+        {
+          "timestamp": "2026-12-06T07:46:50.917828+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 4
+        },
+        {
+          "timestamp": "2026-12-06T07:46:51.182886+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:51.436309+00:00",
+          "used_bytes": 549539840,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:51.688425+00:00",
+          "used_bytes": 560578560,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:51.939487+00:00",
+          "used_bytes": 2963914752,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:52.193679+00:00",
+          "used_bytes": 2963914752,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 14
+        },
+        {
+          "timestamp": "2026-12-06T07:46:52.445809+00:00",
+          "used_bytes": 2963914752,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 14
+        },
+        {
+          "timestamp": "2026-12-06T07:46:52.709628+00:00",
+          "used_bytes": 2963914752,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 15
+        },
+        {
+          "timestamp": "2026-12-06T07:46:52.973395+00:00",
+          "used_bytes": 2963914752,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 15
+        },
+        {
+          "timestamp": "2026-12-06T07:46:53.223991+00:00",
+          "used_bytes": 2963914752,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 15
+        },
+        {
+          "timestamp": "2026-12-06T07:46:53.475805+00:00",
+          "used_bytes": 2963914752,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 15
+        },
+        {
+          "timestamp": "2026-12-06T07:46:53.725806+00:00",
+          "used_bytes": 2963914752,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 17
+        },
+        {
+          "timestamp": "2026-12-06T07:46:53.976641+00:00",
+          "used_bytes": 5677629440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 17
+        },
+        {
+          "timestamp": "2026-12-06T07:46:54.229015+00:00",
+          "used_bytes": 5681823744,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 47
+        },
+        {
+          "timestamp": "2026-12-06T07:46:54.494629+00:00",
+          "used_bytes": 5681823744,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 47
+        },
+        {
+          "timestamp": "2026-12-06T07:46:54.747412+00:00",
+          "used_bytes": 5681823744,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:55.010769+00:00",
+          "used_bytes": 5681823744,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:55.274936+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 1
+        },
+        {
+          "timestamp": "2026-12-06T07:46:55.529201+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 1
+        },
+        {
+          "timestamp": "2026-12-06T07:46:55.793644+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 95
+        },
+        {
+          "timestamp": "2026-12-06T07:46:56.058901+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 95
+        },
+        {
+          "timestamp": "2026-12-06T07:46:56.320597+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:46:56.575379+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:46:56.837579+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 95
+        },
+        {
+          "timestamp": "2026-12-06T07:46:57.101166+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:46:57.351476+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:46:57.602323+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 74
+        },
+        {
+          "timestamp": "2026-12-06T07:46:57.866815+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 74
+        },
+        {
+          "timestamp": "2026-12-06T07:46:58.118769+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 38
+        },
+        {
+          "timestamp": "2026-12-06T07:46:58.369366+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 38
+        },
+        {
+          "timestamp": "2026-12-06T07:46:58.632710+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:46:58.896779+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:46:59.148198+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:46:59.399945+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:46:59.652925+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:46:59.917603+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:47:00.169592+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:47:00.432787+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:47:00.683773+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-06T07:47:00.948363+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-06T07:47:01.209573+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:47:01.474633+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:47:01.725800+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-06T07:47:01.989849+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-06T07:47:02.253615+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:47:02.519003+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:47:02.782826+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:47:03.047109+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:47:03.297519+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:03.562509+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:03.813461+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:47:04.077549+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:47:04.327809+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:04.578619+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:04.830628+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:47:05.084289+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:47:05.348752+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-06T07:47:05.600400+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:47:05.851024+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:47:06.104208+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 77
+        },
+        {
+          "timestamp": "2026-12-06T07:47:06.369056+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 77
+        },
+        {
+          "timestamp": "2026-12-06T07:47:06.622371+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:06.885971+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:07.151034+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:07.416892+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:07.679476+00:00",
+          "used_bytes": 5683920896,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:07.943859+00:00",
+          "used_bytes": 5683265536,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 96
+        },
+        {
+          "timestamp": "2026-12-06T07:47:08.195501+00:00",
+          "used_bytes": 5683265536,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-06T07:47:08.352702+00:00",
+          "used_bytes": 5683265536,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        }
+      ],
+      "sample_errors": [],
+      "peak_device_used_bytes": 5683920896,
+      "peak_gpu_utilization_percent": 98,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "invalid": 0,
+  "basic_capability_passed": true
+}

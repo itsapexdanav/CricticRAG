@@ -1,0 +1,9 @@
+{
+  "dataset": "llm-aggrefact",
+  "population": "development",
+  "exploratory": true,
+  "parent_sha256": "9178e51b9b897f5c4b4d6bc0a87838a0e24bbfd57b303142d4293b6b7bab86cb",
+  "reference_sha256": "0cc6c1b264f985d8963fd4adfa1f54c8d0affec239aa583eee0b950c8e5f0497",
+  "protocol_sha256": "4d073bd90bcfd48e3b6d23139fc95aafcddd6b16908aa0fdf7bd75db00cb9237",
+  "aggregation_code_sha256": "ca93f8cf6697faee0ec3ac1895faf5d5ed29179f33049959dcbd3cc9b67d2f94"
+}

@@ -1,0 +1,1027 @@
+[
+  {
+    "item_id": "A-79059d2382d39c0c0bd6",
+    "record_id": "ragtruth_8655",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-3364a81112c10183c3f9",
+    "record_id": "ragtruth_8655",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-43e629c40861cb3ee02c",
+    "record_id": "ragtruth_8655",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-e2b981bdc3b68b4bedd1",
+    "record_id": "ragtruth_8655",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-f614e82126062d4b1a7c",
+    "record_id": "ragtruth_8655",
+    "policy": "E5"
+  },
+  {
+    "item_id": "A-8f92af19d794c5d09c48",
+    "record_id": "ragtruth_8655",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-b391cc84b0b73b43f391",
+    "record_id": "ragtruth_8655",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-e2b981bdc3b68b4bedd1",
+    "record_id": "ragtruth_8655",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-8f92af19d794c5d09c48",
+    "record_id": "ragtruth_8655",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-43e629c40861cb3ee02c",
+    "record_id": "ragtruth_8655",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-c94f8577bf681ede01ea",
+    "record_id": "ragtruth_8655",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-b8bc6cd87c1ce4b0f4a6",
+    "record_id": "ragtruth_14078",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-830e666c969cb0bffff9",
+    "record_id": "ragtruth_14078",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-22b0a76e3802a5dfb98f",
+    "record_id": "ragtruth_14078",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-8df16085b82a8a90cb34",
+    "record_id": "ragtruth_14078",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-9ee99e41df8c3c0104c0",
+    "record_id": "ragtruth_14078",
+    "policy": "E5"
+  },
+  {
+    "item_id": "A-b8bc6cd87c1ce4b0f4a6",
+    "record_id": "ragtruth_14078",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-8df16085b82a8a90cb34",
+    "record_id": "ragtruth_14078",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-8df16085b82a8a90cb34",
+    "record_id": "ragtruth_14078",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-c7169814f7a70563b57c",
+    "record_id": "ragtruth_14078",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-22b0a76e3802a5dfb98f",
+    "record_id": "ragtruth_14078",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-0e088f6838b0077422d5",
+    "record_id": "ragtruth_14078",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-96a03801f6c35516543f",
+    "record_id": "ragtruth_2968",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-e72ad74d1d1afb11c485",
+    "record_id": "ragtruth_2968",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-e72ad74d1d1afb11c485",
+    "record_id": "ragtruth_2968",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-e72ad74d1d1afb11c485",
+    "record_id": "ragtruth_2968",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-b475e35d0c3179664bca",
+    "record_id": "ragtruth_2968",
+    "policy": "E5"
+  },
+  {
+    "item_id": "A-96a03801f6c35516543f",
+    "record_id": "ragtruth_2968",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-e72ad74d1d1afb11c485",
+    "record_id": "ragtruth_2968",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-e72ad74d1d1afb11c485",
+    "record_id": "ragtruth_2968",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-96a03801f6c35516543f",
+    "record_id": "ragtruth_2968",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-31806f1e129d47927a5a",
+    "record_id": "ragtruth_2968",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-e72ad74d1d1afb11c485",
+    "record_id": "ragtruth_2968",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-f985ba11fce40264e2a1",
+    "record_id": "ragtruth_11702",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-57c7f3262fd05f58c6b4",
+    "record_id": "ragtruth_11702",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-4c700c3364eb87929a54",
+    "record_id": "ragtruth_11702",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-5653b1ff37af15159b94",
+    "record_id": "ragtruth_11702",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-5f18678c2cf062c2d1c2",
+    "record_id": "ragtruth_11702",
+    "policy": "E5"
+  },
+  {
+    "item_id": "A-f985ba11fce40264e2a1",
+    "record_id": "ragtruth_11702",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-bfa750b4d03009f2c21a",
+    "record_id": "ragtruth_11702",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-a6f7747131e10539bfaf",
+    "record_id": "ragtruth_11702",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-f985ba11fce40264e2a1",
+    "record_id": "ragtruth_11702",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-4c700c3364eb87929a54",
+    "record_id": "ragtruth_11702",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-81566e5bb03c84fa9611",
+    "record_id": "ragtruth_11702",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-08d4e715a649e25d2273",
+    "record_id": "ragtruth_15043",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-55a93e92e4ac89322edb",
+    "record_id": "ragtruth_15043",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-55a93e92e4ac89322edb",
+    "record_id": "ragtruth_15043",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-55a93e92e4ac89322edb",
+    "record_id": "ragtruth_15043",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-482db90dd9e3b0935063",
+    "record_id": "ragtruth_15043",
+    "policy": "E5"
+  },
+  {
+    "item_id": "A-08d4e715a649e25d2273",
+    "record_id": "ragtruth_15043",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-55a93e92e4ac89322edb",
+    "record_id": "ragtruth_15043",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-55a93e92e4ac89322edb",
+    "record_id": "ragtruth_15043",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-08d4e715a649e25d2273",
+    "record_id": "ragtruth_15043",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-55a93e92e4ac89322edb",
+    "record_id": "ragtruth_15043",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-83e577d76dd6399a47a7",
+    "record_id": "ragtruth_15043",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-62147ace07464ad5a428",
+    "record_id": "ragtruth_1382",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-29653282f8cd7d32e1f7",
+    "record_id": "ragtruth_1382",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-29653282f8cd7d32e1f7",
+    "record_id": "ragtruth_1382",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-7acec6f4ae276b701d58",
+    "record_id": "ragtruth_1382",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-62147ace07464ad5a428",
+    "record_id": "ragtruth_1382",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-31c262ae1e8e5c35bf97",
+    "record_id": "ragtruth_1382",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-7acec6f4ae276b701d58",
+    "record_id": "ragtruth_1382",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-62147ace07464ad5a428",
+    "record_id": "ragtruth_1382",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-7acec6f4ae276b701d58",
+    "record_id": "ragtruth_1382",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-7acec6f4ae276b701d58",
+    "record_id": "ragtruth_1382",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-ed3dcaf297b5d38fbab3",
+    "record_id": "ragtruth_687",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-1fa9986eee2c34b00154",
+    "record_id": "ragtruth_687",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-24e9428fbaadc43ccb11",
+    "record_id": "ragtruth_687",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-24e9428fbaadc43ccb11",
+    "record_id": "ragtruth_687",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-ed3dcaf297b5d38fbab3",
+    "record_id": "ragtruth_687",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-1ffc65beed74ed27223b",
+    "record_id": "ragtruth_687",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-24e9428fbaadc43ccb11",
+    "record_id": "ragtruth_687",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-ed3dcaf297b5d38fbab3",
+    "record_id": "ragtruth_687",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-24e9428fbaadc43ccb11",
+    "record_id": "ragtruth_687",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-24e9428fbaadc43ccb11",
+    "record_id": "ragtruth_687",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-5ae601ae4e3d7ce7dbe4",
+    "record_id": "ragtruth_13839",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-c9f4db7e337debc965b7",
+    "record_id": "ragtruth_13839",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-5e5513559647dea321c3",
+    "record_id": "ragtruth_13839",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-5e5513559647dea321c3",
+    "record_id": "ragtruth_13839",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-5ae601ae4e3d7ce7dbe4",
+    "record_id": "ragtruth_13839",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-5e5513559647dea321c3",
+    "record_id": "ragtruth_13839",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-c9f4db7e337debc965b7",
+    "record_id": "ragtruth_13839",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-5ae601ae4e3d7ce7dbe4",
+    "record_id": "ragtruth_13839",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-5e5513559647dea321c3",
+    "record_id": "ragtruth_13839",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-5e5513559647dea321c3",
+    "record_id": "ragtruth_13839",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-40e70bd00dbf6088e8b5",
+    "record_id": "ragtruth_6306",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-edc22994355d7209d381",
+    "record_id": "ragtruth_6306",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-de07b747997a6bafd1af",
+    "record_id": "ragtruth_6306",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-8a6db74c14215814e485",
+    "record_id": "ragtruth_6306",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-40e70bd00dbf6088e8b5",
+    "record_id": "ragtruth_6306",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-19c677b6db05d7e47033",
+    "record_id": "ragtruth_6306",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-ab4a637cd528b2ed06da",
+    "record_id": "ragtruth_6306",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-40e70bd00dbf6088e8b5",
+    "record_id": "ragtruth_6306",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-de07b747997a6bafd1af",
+    "record_id": "ragtruth_6306",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-b4fc7ddc5fb78b411c01",
+    "record_id": "ragtruth_6306",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-dbdb5d95b85ef2eb3ef4",
+    "record_id": "ragtruth_2748",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-c0485f2c5ec044b645ae",
+    "record_id": "ragtruth_2748",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-2e87996f9b1d58b37761",
+    "record_id": "ragtruth_2748",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-2e87996f9b1d58b37761",
+    "record_id": "ragtruth_2748",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-dbdb5d95b85ef2eb3ef4",
+    "record_id": "ragtruth_2748",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-c0485f2c5ec044b645ae",
+    "record_id": "ragtruth_2748",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-c0485f2c5ec044b645ae",
+    "record_id": "ragtruth_2748",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-dbdb5d95b85ef2eb3ef4",
+    "record_id": "ragtruth_2748",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-2e87996f9b1d58b37761",
+    "record_id": "ragtruth_2748",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-c0485f2c5ec044b645ae",
+    "record_id": "ragtruth_2748",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-4fee97d73086237f2ed8",
+    "record_id": "ragtruth_14538",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-b6add543aab39624e73d",
+    "record_id": "ragtruth_14538",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-b6add543aab39624e73d",
+    "record_id": "ragtruth_14538",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-b6add543aab39624e73d",
+    "record_id": "ragtruth_14538",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-4fee97d73086237f2ed8",
+    "record_id": "ragtruth_14538",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-592378db910f1634dc19",
+    "record_id": "ragtruth_14538",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-b6add543aab39624e73d",
+    "record_id": "ragtruth_14538",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-4fee97d73086237f2ed8",
+    "record_id": "ragtruth_14538",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-b6add543aab39624e73d",
+    "record_id": "ragtruth_14538",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-b6add543aab39624e73d",
+    "record_id": "ragtruth_14538",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-b991d42fe56762e7d2a9",
+    "record_id": "ragtruth_9224",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-732226f3e56560d42d0f",
+    "record_id": "ragtruth_9224",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-bc18f37ac58668e779f1",
+    "record_id": "ragtruth_9224",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-9f8b244cce891fcd94a1",
+    "record_id": "ragtruth_9224",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-b991d42fe56762e7d2a9",
+    "record_id": "ragtruth_9224",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-156764fec06f2e34f2a9",
+    "record_id": "ragtruth_9224",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-6ccc767c2a5fbcaac37c",
+    "record_id": "ragtruth_9224",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-b991d42fe56762e7d2a9",
+    "record_id": "ragtruth_9224",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-bc18f37ac58668e779f1",
+    "record_id": "ragtruth_9224",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-d85c09bb3de97f1a0e35",
+    "record_id": "ragtruth_9224",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-507dad1259e18b8dc7d9",
+    "record_id": "ragtruth_2807",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-9401c687f9804e0417b4",
+    "record_id": "ragtruth_2807",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-23ce8ccf5a700ec239bd",
+    "record_id": "ragtruth_2807",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-9401c687f9804e0417b4",
+    "record_id": "ragtruth_2807",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-507dad1259e18b8dc7d9",
+    "record_id": "ragtruth_2807",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-9401c687f9804e0417b4",
+    "record_id": "ragtruth_2807",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-23ce8ccf5a700ec239bd",
+    "record_id": "ragtruth_2807",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-507dad1259e18b8dc7d9",
+    "record_id": "ragtruth_2807",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-23ce8ccf5a700ec239bd",
+    "record_id": "ragtruth_2807",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-9401c687f9804e0417b4",
+    "record_id": "ragtruth_2807",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-e21e5476e7e4db94d74b",
+    "record_id": "ragtruth_13323",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-79af933ebc065b37f1f1",
+    "record_id": "ragtruth_13323",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-1733772d8c52411ef01c",
+    "record_id": "ragtruth_13323",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-1733772d8c52411ef01c",
+    "record_id": "ragtruth_13323",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-e21e5476e7e4db94d74b",
+    "record_id": "ragtruth_13323",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-1733772d8c52411ef01c",
+    "record_id": "ragtruth_13323",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-1d8779741c55be158118",
+    "record_id": "ragtruth_13323",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-e21e5476e7e4db94d74b",
+    "record_id": "ragtruth_13323",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-1733772d8c52411ef01c",
+    "record_id": "ragtruth_13323",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-90c8408558001e0934ce",
+    "record_id": "ragtruth_13323",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-e83ea81c126eb635b4c5",
+    "record_id": "ragtruth_8849",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-8d204ecb31df02148ef5",
+    "record_id": "ragtruth_8849",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-864a16d855c8fe1149b8",
+    "record_id": "ragtruth_8849",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-32b3f49e8b18aaa746e9",
+    "record_id": "ragtruth_8849",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-e83ea81c126eb635b4c5",
+    "record_id": "ragtruth_8849",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-32b3f49e8b18aaa746e9",
+    "record_id": "ragtruth_8849",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-768f021fdcc608348854",
+    "record_id": "ragtruth_8849",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-e83ea81c126eb635b4c5",
+    "record_id": "ragtruth_8849",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-864a16d855c8fe1149b8",
+    "record_id": "ragtruth_8849",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-b33d4c92a20dc020337f",
+    "record_id": "ragtruth_8849",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-c12f80a95a2b1e74539b",
+    "record_id": "ragtruth_3880",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-f1b7e7f8e4ca74e6b73b",
+    "record_id": "ragtruth_3880",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-7f2f9bb877ffe5e073c4",
+    "record_id": "ragtruth_3880",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-ace34dd55fe09ddec5c5",
+    "record_id": "ragtruth_3880",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-c12f80a95a2b1e74539b",
+    "record_id": "ragtruth_3880",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-de9da55376a59ee21e8a",
+    "record_id": "ragtruth_3880",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-ace34dd55fe09ddec5c5",
+    "record_id": "ragtruth_3880",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-c12f80a95a2b1e74539b",
+    "record_id": "ragtruth_3880",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-c7c5d9022ac0e12b7778",
+    "record_id": "ragtruth_3880",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-7f2f9bb877ffe5e073c4",
+    "record_id": "ragtruth_3880",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-0ef6fcedd63fe73dadc9",
+    "record_id": "ragtruth_13415",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-4426c6a67c4b67f4ba83",
+    "record_id": "ragtruth_13415",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-4426c6a67c4b67f4ba83",
+    "record_id": "ragtruth_13415",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-20aa3316ff3dd1436167",
+    "record_id": "ragtruth_13415",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-0ef6fcedd63fe73dadc9",
+    "record_id": "ragtruth_13415",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-4426c6a67c4b67f4ba83",
+    "record_id": "ragtruth_13415",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-20aa3316ff3dd1436167",
+    "record_id": "ragtruth_13415",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-0ef6fcedd63fe73dadc9",
+    "record_id": "ragtruth_13415",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-4426c6a67c4b67f4ba83",
+    "record_id": "ragtruth_13415",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-47864154e09a5e6763dc",
+    "record_id": "ragtruth_13415",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-c2c4cdfd097dabd57b37",
+    "record_id": "ragtruth_10897",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-5a3f6c2b3e1f3e7b9767",
+    "record_id": "ragtruth_10897",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-dbde8ce9bf2b1f810ecd",
+    "record_id": "ragtruth_10897",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-dbde8ce9bf2b1f810ecd",
+    "record_id": "ragtruth_10897",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-c2c4cdfd097dabd57b37",
+    "record_id": "ragtruth_10897",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-3459efcd4dc1bea5ee6d",
+    "record_id": "ragtruth_10897",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-dbde8ce9bf2b1f810ecd",
+    "record_id": "ragtruth_10897",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-c2c4cdfd097dabd57b37",
+    "record_id": "ragtruth_10897",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-dbde8ce9bf2b1f810ecd",
+    "record_id": "ragtruth_10897",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-b59c01e6e4173ad46d9a",
+    "record_id": "ragtruth_10897",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-5a517cad4adad8ad400c",
+    "record_id": "ragtruth_889",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-ebe6ab38ea73b2ef7b50",
+    "record_id": "ragtruth_889",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-c510ef4d9bb5bd1e3b60",
+    "record_id": "ragtruth_889",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-c510ef4d9bb5bd1e3b60",
+    "record_id": "ragtruth_889",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-5a517cad4adad8ad400c",
+    "record_id": "ragtruth_889",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-5350f87fab965f3183b3",
+    "record_id": "ragtruth_889",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-330734ad5a90cebe6d29",
+    "record_id": "ragtruth_889",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-5a517cad4adad8ad400c",
+    "record_id": "ragtruth_889",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-fbb773624b67dc747713",
+    "record_id": "ragtruth_889",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-330734ad5a90cebe6d29",
+    "record_id": "ragtruth_889",
+    "policy": "E16"
+  },
+  {
+    "item_id": "A-c5777c78d0cd48f743f3",
+    "record_id": "ragtruth_16390",
+    "policy": "E1"
+  },
+  {
+    "item_id": "A-03cfa15b8b35a006037f",
+    "record_id": "ragtruth_16390",
+    "policy": "E4"
+  },
+  {
+    "item_id": "A-03cfa15b8b35a006037f",
+    "record_id": "ragtruth_16390",
+    "policy": "E8"
+  },
+  {
+    "item_id": "A-8dad4f201c5e3a03803f",
+    "record_id": "ragtruth_16390",
+    "policy": "E9"
+  },
+  {
+    "item_id": "A-c5777c78d0cd48f743f3",
+    "record_id": "ragtruth_16390",
+    "policy": "E11"
+  },
+  {
+    "item_id": "A-8dad4f201c5e3a03803f",
+    "record_id": "ragtruth_16390",
+    "policy": "MiniCheck-adapted"
+  },
+  {
+    "item_id": "A-522236c09d4194f955c2",
+    "record_id": "ragtruth_16390",
+    "policy": "E12"
+  },
+  {
+    "item_id": "A-c5777c78d0cd48f743f3",
+    "record_id": "ragtruth_16390",
+    "policy": "E12-source"
+  },
+  {
+    "item_id": "A-03cfa15b8b35a006037f",
+    "record_id": "ragtruth_16390",
+    "policy": "E13"
+  },
+  {
+    "item_id": "A-8dad4f201c5e3a03803f",
+    "record_id": "ragtruth_16390",
+    "policy": "E16"
+  }
+]

@@ -21,6 +21,11 @@ from critic.correction import filter_claims
 
 
 def main():
+    import sys
+    if '--historical' not in sys.argv:
+        from experiments.run_paired import main as paired_main
+        return paired_main()
+    sys.argv.remove('--historical')
     ap = argparse.ArgumentParser(
         description="Run FiQA RAG with a critic pass and save auditable per-question/claim records"
     )

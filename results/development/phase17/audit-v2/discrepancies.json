@@ -1,0 +1,26 @@
+[
+  {
+    "finding": "All reported principal confusion counts and character-union scores reproduce independently",
+    "status": "confirmed"
+  },
+  {
+    "finding": "Detection projections include bad labels, while correction withholds UNCERTAIN too; E8 removes a summary sentence containing gold but reports zero summary detection recall",
+    "status": "confirmed distinct estimands; report deletion coverage separately"
+  },
+  {
+    "finding": "Broad source-anchor overlap falsely suggests parking-lot proposition coverage in ragtruth_6306; normalized claims omit the parking-lot assertion",
+    "status": "verified omission of phrase/concept in common claims; human semantic review pending"
+  },
+  {
+    "finding": "Summary labels are 16 implicit_true Celsius characters and91 burglary characters with plausible literal source support; zero automated bad labels is not by itself proof of verifier failure",
+    "status": "source inspection; annotation disagreement unresolved"
+  },
+  {
+    "finding": "Several Gemma rationales support the proposition while emitting CONTRADICTED, e.g. Mad Dogs reservations:false",
+    "status": "verified label/rationale inconsistency, not a replacement human label"
+  },
+  {
+    "finding": "Phase16 fallback provenance uses deterministic-source-only, not source-sentence-fallback",
+    "status": "new audit parser corrected before immutable output finalization; prior Phase16 unchanged"
+  }
+]

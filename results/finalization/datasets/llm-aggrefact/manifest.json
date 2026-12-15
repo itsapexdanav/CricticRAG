@@ -1,0 +1,2819 @@
+{
+  "dataset": "llm-aggrefact",
+  "repo": "lytang/LLM-AggreFact",
+  "revision": "981dfd0bd8e58e7238a9ab92b2e6ea44bce918e4",
+  "license": "cc-by-nd-4.0",
+  "usage": "evaluation only; not for training",
+  "protocol_sha256": "4d073bd90bcfd48e3b6d23139fc95aafcddd6b16908aa0fdf7bd75db00cb9237",
+  "raw_sha256": {
+    "data/dev-00000-of-00001.parquet": "ca9a5bda9561bbc6f7327ef81ab41727fa10e96f96e9dc74ef32ba3af3c1d8a8",
+    "data/test-00000-of-00001.parquet": "ba6976c3da990a9d7b11670efaf4e3c93c1bd0530061ec742afd6b2d5bce698c"
+  },
+  "public_hash": "5899703104d7cb25c5ef48ee802fb779b58790ec7ba321fbbdd2f4d576e15d8e",
+  "evaluation_hash": "29ee7e5197851e65086ec2d3040dd32b13f8663c2c418c16132887c76f801b78",
+  "records": [
+    {
+      "id": "aggrefact_c1c219d4ea03a2dae2ceabda",
+      "source_id": "cb2bc491640b76e135347be56249b371b238074af129729dfd6631d3c8d4f4b8",
+      "pair_hash": "4a3d8866d24d9e00d3f2d30d815407cad40c40ec032fd209dfdca3782397b8e9",
+      "population": "development",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_b62f396a00aae463387f1101",
+      "source_id": "2821509a95c7b73e209d3bb93877d66a8f4ba031a06138fb41a525d24156f631",
+      "pair_hash": "a7180cd9538fb1d7f663b6e55fb331be347e130dbd5dc88a6a7d4b7a05563305",
+      "population": "development",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_f215298cbb9ca1efbb787411",
+      "source_id": "bf6af7411c49c2ba27a04218425365a124541b3b082c7a03925ef260f22e0da9",
+      "pair_hash": "472b74c57ea218332d4d3b6019c8c1a991916408edb55b38c071eb91e51d648d",
+      "population": "development",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_5ea712f15a34352107cb4d28",
+      "source_id": "fd8b3a4694240dfdc7a6b07e6075346abaf0b7e8ce0f2a05e51865e4def5a1c4",
+      "pair_hash": "14065627ca13e32da3272d099db084001428d23652b5281b0953089be18028ba",
+      "population": "development",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_d0367d086c85dcedec216e78",
+      "source_id": "cbd9b6184cfceacd51d4bf9965bbaa7e944268dd13ecfe393a8daf915572653a",
+      "pair_hash": "f7f9b4c7b5af06938b3103c1c5220d06086e71c715798965507217d0fc1c94eb",
+      "population": "development",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_adc7fbc3e47f7aec8b24a4f0",
+      "source_id": "f3b0b33d50573d2b4609882127bf94c6da00727d9dd69708da58d24b254fefb2",
+      "pair_hash": "42b54a10c80ad99869211248342cbfd2caf6a5c9d0754bfa136962a89397a0e5",
+      "population": "development",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_cdfd17b0fa342fc862928057",
+      "source_id": "68c1bb33a1e9d5df3dee24ce3b1ca0175f45e4c339f5a988880bcfda04b0cd6e",
+      "pair_hash": "ca4f94876044ee0d1f4b1740b1826a15e8b00242eefe1af6208c672f5bca783b",
+      "population": "development",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_25fe7b546b5cbe991f8d4ec6",
+      "source_id": "03b1bd1de2bb174eab2c7c4fc0a4df5b21025c36c8736f2b35715243e4c6574e",
+      "pair_hash": "3afcab025052d1e70a6523cb4cda757f2c96f325eba8dcf503f0e5a35100601b",
+      "population": "development",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_6e681b0ffc5b3754c017790d",
+      "source_id": "da90191ed03c949582a6c5ebce81029ab263527205cf862ffb06c23ff9eb6b9d",
+      "pair_hash": "124029b7c6d492d61602cac0c64a7f6ca51f7885c80ff3e47e7ab31c2ab65e10",
+      "population": "development",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_08da4df856de5f08acb884f5",
+      "source_id": "f391b3c0f95fdd805c468a7f3100494ace2cc9c9f3e12b8a6e9ed31b5cb4d5d5",
+      "pair_hash": "9c6b09cba05337fd70386e06d73d51549138b32de56362432da3f10811522212",
+      "population": "development",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_685f164a3d697f5973de36b5",
+      "source_id": "971afcc3d62ef6ab4de254911a442c95f4676ed22698b0768451064e17f01308",
+      "pair_hash": "1dc30e8d34fc1e5af825b8c29ed91623c350347e51a1bd0117895c413011734a",
+      "population": "development",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_960b81f0c81eaf3f8ba5485d",
+      "source_id": "94dd3adafdb0023ddb81faf4cb6dc126a6e15739c5f02f4b7892b3db8c5e425f",
+      "pair_hash": "725803e6aac5ee8b2d0487bfc7c08710959a7abe6481db57929aedd5e8194fb9",
+      "population": "development",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_7af1d4ae60c62e99934d5ff6",
+      "source_id": "0c4591b300a7c7358e4f82bf4e2954fca256ce888cfd6612d6acdbca46dc8ed0",
+      "pair_hash": "5fd26c33f3171e96ab1005c8c06a18bd027e01ec7b726ea7f3a17fa2e2ffe301",
+      "population": "development",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_1ff4a89aa93e7e24fa5330ce",
+      "source_id": "11240fce860f1e867139cc714774286cfb88d4a43102f5c5f750ecb317427881",
+      "pair_hash": "a1a800b926d916b9f255d2a804952672b98be475e600f7dc3a8968a5b91a0a33",
+      "population": "development",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_6983b2f20587ee6b503517c4",
+      "source_id": "89a958699d47a187e0d4491b06d56d720fe874ce67f43eca1b27b8696bdf22e3",
+      "pair_hash": "3f07b588b5f0234be85798a691ff8d4dd45801edd216fa854f0091f7bb00fd4b",
+      "population": "development",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_9392f71ea2146aaf644e19b9",
+      "source_id": "6b715f2e09eb8747eebb3f5da20d2d84ef4a1cad4516a7250bb898de9eda6390",
+      "pair_hash": "e38f2276c24f7f9031ebb4db2ef54b3e4e1437f29d3e1425e616a0f73170e44f",
+      "population": "development",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_5a9b816ac38e5832198913c5",
+      "source_id": "19c2ede42cb56213333fc5204e4777d7806c68166283a420073ecd9037a0e0b3",
+      "pair_hash": "610d7f612f9369e0a5b6c02f6e1a1e770527fb5318a3bc44594ee6147413bf24",
+      "population": "development",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_713c3c262a83d4b7ac4c51be",
+      "source_id": "bfd3fdac7aa27f52f35266c0fc5892f49305df9826e1944cc1d2d30064c57654",
+      "pair_hash": "0ec6e3bf4c4fc509ea17df5e8d3ae1cb82c29aaa39e1e98938d9d4575088990c",
+      "population": "development",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_9418951e4252ea74f88cccc9",
+      "source_id": "96c5193f512401e5bfe3813faf7f42d9d2013d758f9a87f969f3ad0ff58989ba",
+      "pair_hash": "679bcc194ce8ebed2e8931b82e84f27f36b1f63bd05580d8bef7ddf21a446555",
+      "population": "development",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_a55b1d844c4779a5cd088d0b",
+      "source_id": "2f78962caaa6525a5ef3faa24e05ca5cdea2612aedc1cb9237b9ac2810a102b7",
+      "pair_hash": "59f3194e374a39c55094f2a622bc47aa47cd4f0a750febbba58db2557ecc090e",
+      "population": "development",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_350c927a0fb90d2bf91af107",
+      "source_id": "4fdf04a1b199d5dc168d74685ed471e92772a5744a52bdeee856446d76734b79",
+      "pair_hash": "b30a77318e311fbeecd19782a93ef320a61e82ff627d3119e772434d8e720953",
+      "population": "development",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_44db9273c20fdc2695c2782f",
+      "source_id": "2ec8ed11fce60be35a317ce2a8e3fae67d4a4ab1ab9127bd2d3cce433ffa46c4",
+      "pair_hash": "8e1653477ac78030fef2a41043f1be8cc7c87209f18ac83739bb212005216fd7",
+      "population": "development",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_bfe133ee8bad63560d209ace",
+      "source_id": "c7ad6e078ad310e76ddb29c79f52bfe8efa8ffa47d0a54e4440d22232942b322",
+      "pair_hash": "802b64e60b286a172b21928148470633ab5258a3aaa35bb82f433ad99b6dcd4b",
+      "population": "development",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_87ea5ff9b31fb923e47b4f0d",
+      "source_id": "5ee133e1517ac1d613177e6689c3d4b1cd4fc84914b708c0845342e3ec17482c",
+      "pair_hash": "3268db9a020e362a2a480519b020b73ff6d18dbf82d23a3e1598cb461c042cf4",
+      "population": "development",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_616f28bbabdb45d7d02bf0fe",
+      "source_id": "e331b58cb8bad1752cc3d95f08c82f39c2ba9e58ebbd7093d6b581cce58d32c9",
+      "pair_hash": "bea3c4aab2eb4d07cc47c1ddb942e9804ca0820a79f3d372e9d13aadba6bf770",
+      "population": "development",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_78546c0d773e40f061e7af49",
+      "source_id": "eb97542b46a1b89f267c5a927ad184cb1d506454f6188a4d57eff5e9663cc343",
+      "pair_hash": "cf205cd40cb27f8683a8c3be3c69447eb00c36cc08efc1cc992cfcd95b2c665f",
+      "population": "development",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_01a06e15e5c13742d55a8476",
+      "source_id": "ca9044bbd617d27fd078856efd2837cbd9d8c58d96594ba1d71644401b7ffd8e",
+      "pair_hash": "a31e7a7316d5cab2987912a4fe74051a6a291d26a30a3f4ae1637f4f1482552b",
+      "population": "development",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_40f6c6b50c30ecd29749c4ba",
+      "source_id": "88c77000298c488ef87115af3c1c7f3dbfe7f70fb1c883d4cfdf018ec9348185",
+      "pair_hash": "95cf2474679d8043764dfd2a164c3a185568d71c0b53d34ab8c81e89fff4e8b2",
+      "population": "development",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_8325025c82899c901fa6e12f",
+      "source_id": "9cdb2866672b0186b1521e9a8cba687ea39a4823642448bd143517bd88837475",
+      "pair_hash": "5c503519060d128ebd7e7ccca7797b737c29c5b39d8e4de268ac7af2598b276b",
+      "population": "development",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_024ceea83a35f82a51c34b13",
+      "source_id": "f28bffc4d4a47a557bd3d9e38541ddd0950cf5e300cfa2831ebe820eb1880787",
+      "pair_hash": "7647999692d47ee4e131fa958da2618bc8d3a09fe0cc814c8a823be716aab1aa",
+      "population": "development",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_44d5e6d71e7fc99f4fe4617a",
+      "source_id": "b6f86b3c5f69527a3e85b67f640bb369255f36469ce28f20bc2602879c22354e",
+      "pair_hash": "c616e19ce2b0a8a599a719c0bd226048c932b076af732f81cbacf3d962e6b922",
+      "population": "development",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_3a9b24c7ac35b56233d47b4e",
+      "source_id": "5575fb7a5887da47a9245b006c4f6d74682a87050a021b4c4cdf5c9ce21bc34d",
+      "pair_hash": "5bc4d8cd592171ec911d1acb058a8f5769bd3a0d79e1fb11ec36d23c3399ec24",
+      "population": "development",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_0feeea9e8763404f95205f9f",
+      "source_id": "0f87d6c751637e2ccd498a62df888ec58c53ff0429ff95d60bb53ccc972fbe7e",
+      "pair_hash": "2901b32da7e5ebc8898ade3a33d6eba9d0f32d6612e82370c2c20f2ffd47f55d",
+      "population": "development",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_36d76b5a5ed2126c73d464af",
+      "source_id": "e1c0f16c6972d82315cdb8b53f497e090d703141d5e2f910437e9c8ca77b64fb",
+      "pair_hash": "f13c39ec86cd3448fdcfc99d39dab4af442dda26b39416fea12918cc0f82ba2a",
+      "population": "development",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_3c8805871f83da6b89db91bd",
+      "source_id": "857a9972e3b7c510dbe2f85b92d59d6a9369d5492b6003d950261cb402cc771a",
+      "pair_hash": "85fa78c332855e4279c1cdf327cb2da8015152afc78b6e5954d6aecc9ab70ad1",
+      "population": "development",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_7e9fb0ab8dc562654ab1d690",
+      "source_id": "97fd36f6447891da914772c448296960d3298aeefbf939d53fb3760d7a55bb6a",
+      "pair_hash": "c6aed71f02836e8ec88ed6770116c1d0452703839128fa725395d23c93cdddcd",
+      "population": "development",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_ca6bab299b766dd06c7e9859",
+      "source_id": "e89e6155278ae3ee7e5c2e4ec72490021779cd00f07488897889c2f3f82dc53a",
+      "pair_hash": "435c26b99d338db8ba4efbca937c762db5351a846dd23f0b5af60f962509b49d",
+      "population": "development",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_d0468e926a49cb0fb5e099a9",
+      "source_id": "feebfb79a586da2934211132884f4206993840c34f78c6e353a90dc2452d8d3a",
+      "pair_hash": "16f67e809d40d58fed9e2d2d3d99e20bacce05eb424dfc3582c8e4a285b37dca",
+      "population": "development",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_14183740a324b4698412bb35",
+      "source_id": "2d5a2366d1a5fff8a1496f7f2d89a0db3e75ab106199707235f4e11f5fdb60bc",
+      "pair_hash": "01ccfdd784ad2afc70beff5ecec24be4ffd9707914979d62a3f0f0053b5228ff",
+      "population": "development",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_8663b8163bd076b5947126cf",
+      "source_id": "c8f5581241094c86b26c9e24ad2aa774e892a39ca849351fbc8aaeee52a4d3b6",
+      "pair_hash": "0d7f8d738b228bfe295f679f0e5915742ab731e28660d77f70e19eb22401d20d",
+      "population": "development",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_bcdf8a952416f9cebd1ede66",
+      "source_id": "9cef5ebe4d85730ca7fd3b943ab2272e86589a331aebe44b13ea8e4b102e7d88",
+      "pair_hash": "2dfdbdaa970446def2cc604384ca1671069cd526327d4e05cbf7baf4493589ce",
+      "population": "development",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_d7d09c36a9ce4970d23b415a",
+      "source_id": "b9bf0506c671b68afe7cb5a0c6760f8bf7aa54805a2f1559e8ae94ee8edc1b47",
+      "pair_hash": "2d5b72ab63a3e8150ce37cbadf10eaae258225861ae2b850ee748171bd645152",
+      "population": "development",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_7f9b378719a437d3f43fdaeb",
+      "source_id": "f15b33b2cb54bdbd5fac655d2a2a770aa6a208899bc233a5eefe5946a34e8452",
+      "pair_hash": "3ae8ce20e8ccebc4fc762aa2aa9c0ab6a8e00fe2de62d139a9723edcdac6247a",
+      "population": "development",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_50d80bb8fd075e7af4d0d795",
+      "source_id": "f10e9718407ce8a0866bcf033a041ba19bb2f712abd4fac931280ac014922ae1",
+      "pair_hash": "e3007efe35e400075eec959a09f1a1f41751fbe8c42ccceb9b04a72c555a777e",
+      "population": "development",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_78de3319025509d64220f002",
+      "source_id": "5714d10166ec851fe1e23d872a078527d0cefc11deaddeb9be7c6f729383e17d",
+      "pair_hash": "42496a14bceac368c6e4673170a0626a3c5dbf6ea383942ad25289718a64d766",
+      "population": "development",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_2cf2dcbb754787be94db0088",
+      "source_id": "016016a04075f3b3dd5d628c9f15f34602b45e465e929e1bc5270b66ec94186b",
+      "pair_hash": "910d56f858986820f4c3d4490b8a58aae4eecfe84c82e8b5645dfddf52b7e104",
+      "population": "development",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_7c369b980f66619c01bf06cc",
+      "source_id": "df984fced73c76af9254d48a2bfdc801ad089fa8c2bc12c3905437094cd1bc73",
+      "pair_hash": "e326c006bf9bc51e486f972ddc0470305418fae0d0dc9cb9e90cf4ce0d4f96bb",
+      "population": "development",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_95095f60cdadf1f2c8d91125",
+      "source_id": "b809b9bf52d62f53cfb36d7221cdaa6d9fdd1d92cb5b5c7355e23ba1ba371e3e",
+      "pair_hash": "f467c59299e1c63061e5cc4f9c650cd54f02c3ecf992b82f489e69296357a5bf",
+      "population": "development",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_2bb2cde0412862caab776ade",
+      "source_id": "9ec2377ae78703d843e092817f44c1461811446aa2f6e5a93b5e468df97ca09b",
+      "pair_hash": "7833963bb91b72e16c69fc9a4265a2da2d41520e8232c06e74dc10568d7c1e1b",
+      "population": "development",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_7f662e63f8c2ddafc9cc9547",
+      "source_id": "b6a3fa9b3add54b496f30530e77071d122a22eb67592ae84dfbf357fe9c7e6f5",
+      "pair_hash": "9411fd4aaf3b3c3f6872e6b15c6a940f8ce7f83985b25a37c55d58839307edf1",
+      "population": "development",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_36266b96affff307f0fc3210",
+      "source_id": "71fd1090e868639c7ca8fe522b17d69e0655dd45fa349195b6b08f75d5272b6e",
+      "pair_hash": "69db479364d1335b8bbf06098870170a91a145288a6beb54b29197139a13987f",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_03716693842c6851939797a1",
+      "source_id": "3232539d2a058ed1aa9997134050bb083f34ff0732eadc8d1cb78cc3e89bc037",
+      "pair_hash": "741fd6699bad2dab21bd7195c184433c3907e8ae302881c78d900c3c26916d3f",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_01f62a7cbd16c686d71837c1",
+      "source_id": "673952c586c6d3008df9d06120430d9c09df19d401f925d13ea7d0dd255467c8",
+      "pair_hash": "e7774185d0c4c74a305c2d8d0be78d05e5fd309e03cd995c02dafded02bd78aa",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_ebf70b6de896545e6f1d4631",
+      "source_id": "aaf46c0b42da28ed65878b3099213ca734af28b3dbf95dff5929d9d5bec13f0a",
+      "pair_hash": "2a14fd40ae18e403200ac4bd0ea9ef993d61dae16532860d07c6e5e4667eebd9",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_22a6748221c20b27ef1e5c62",
+      "source_id": "c85ac849cd945b7940df6080d8a796400301fc0892bed5a15121af3173efcfad",
+      "pair_hash": "0e362b0148d3edd7c1603eb6f99a8eac2388b973ff5f94016f1e611ff3ee6dca",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_6e9e193c98fbf85335fbcdb4",
+      "source_id": "27c294b92f8fa588d141767fdc9ce9207744d6bfffb64de92a6716d03c79bdbb",
+      "pair_hash": "1bf5a4686eb8558e6d177698b4af12b56d984f36b7055457f23f5879a633d049",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_67ab93b545e907771eb4a6fe",
+      "source_id": "a31a90d43a26e82c7c0bab4b2dd122406164a0355e18da2164f213b14577f90e",
+      "pair_hash": "8715e6d456396def7c088ba0a768bc904088791967ef13a69587d7a742722a63",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_ebd173871eaef5c59799fac1",
+      "source_id": "ecf9bb3b3a210188363f4cc78a8e56d9987624afb59b94c6e20170716c8e6a53",
+      "pair_hash": "11f6ddaac1e4fc75a9bbc748a3f38fbc89cd64870d2edf1bddb5b9b637187318",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_dd242b94b2020d2a568cb75e",
+      "source_id": "651f4a48de6311c30983b956bc411f488391904c98bab3f38fe817158d74e790",
+      "pair_hash": "3ae97610bf968c4f0d9212742fb50d0f82597aa29efdaf87b948c9d3cbc22b18",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_ce3389b81366c3be2a0cf3c4",
+      "source_id": "76070393b9abcba80bbb00af26e1afeae990654a8e6c4e06042e26e999944d3e",
+      "pair_hash": "a076b675508e59dd344f72a457590cd18f4621789d52fb4c5f31b59e56fcaf54",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_b67e18b3b3d5d6aedefd8d81",
+      "source_id": "d2c9893d5494c5bf0987cb3dfcec06bdc9686bbd80639d45c770db0af1cc2cf7",
+      "pair_hash": "0abcae32a096e9bd07c305e4ffefadc771daea05e02f5c1f04e7dbc96064f06f",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_fc2e6103ef743f82a85ce8e0",
+      "source_id": "405e13a1ba3780f4e3c36eb960bbac9d1d1a845463014af090c6a3a823a0e07a",
+      "pair_hash": "c6e0e6680cdbda89124196df12038a5276cfb44ca10896591e781c8a363e9ebf",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_ffd09f18ef835b96ff360fe5",
+      "source_id": "b1c31f2abe396f88d0ff387b34521b775caf36eeae2f1b87806a9ca19a1d5093",
+      "pair_hash": "777e053aefb81c2507feef5895966ece4a733a0660004361093e6ef432157fff",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_c6e8785c346bffdf1a471113",
+      "source_id": "a084a8d14fe13241cd7be563a494c371da96d0fa64d5642572d48841404d955e",
+      "pair_hash": "a9a222ec07ca0ec7ecf0c6f400c1fc927f08c417019c0d087b76047ac8862957",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_fed1574ce0f546e0d3f99429",
+      "source_id": "6c81b38383faec72832f0af45cf195e00b5739ef607d10ad82836486881f7eec",
+      "pair_hash": "1c7f718eac54adc90a33f9760f6aeccfbdc3528ff6002d0b7825011ea602035f",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_e7347790f16dcbc6c5a2a684",
+      "source_id": "c42d31356cbece5c7023b6392f56c0e7b9e67eb056c40d24d702afffb5307f5d",
+      "pair_hash": "3e05e4ed465bdcb01d468514a857ae60eec3d9c20725d15d79a7a0f1aaf42097",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_c48bdd7e23af110380aa04fb",
+      "source_id": "9b7707504605e028dd2dfde474da1fbd88c041af8ad332368110fd8af4d836ad",
+      "pair_hash": "1077c20b8b1f5fd9f5ff0f59b19d1710620383378b3dd2720d6c38dbb821ea7b",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_3b7a4af152a51b26ef4c7829",
+      "source_id": "eb9ffcff056acb750881cbd25096713ae7d670f23a3135c392056297bd578c8f",
+      "pair_hash": "b57227496d73fce6d0d7fcf0fa4613a6058f7dd68c00a9aa2174c37677ad8e5a",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_f392c5cec54be2fdae083834",
+      "source_id": "76ef6c42cf1285b408e687c6a9601a9c0fcf52a3d13ecd4911350ddb12d67889",
+      "pair_hash": "2ee2e9c8ec4456efb8607a4ced37ea0516ef00994b9639592b07b317a0e70023",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_49c072a82518dee67a4f66d6",
+      "source_id": "59124a36e86f223998b712fc69bdebdc9e0c615185e4b0657e9027eaa43f53ff",
+      "pair_hash": "bbbcd0b4dd1f19d765720f36c7d015b6fb257a3c9cb82c88d36e7daeabac8e66",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4ece089ca1eb5f769a0a6a0d",
+      "source_id": "7d68ef4804bd92b43a7b28bd717b47530e4892af7832e47e263b8c3f64d020ce",
+      "pair_hash": "92faed6f83c43668b48466dff537f089cb5acaa1a5318254ad62ebe19a498f0e",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_b3c987fb2b6e7e229651434c",
+      "source_id": "a3599a0c8595c680db60b11bcb5804e0123f56831992debecbf317bbb8c4b826",
+      "pair_hash": "26e8f231606d4129e29a51b5e2b0fb23d2f4ce1e7fc634fe631dc54e7e00b904",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_fef47412755d8ffdc36915ee",
+      "source_id": "af7b31b190cc39690aca6b74e92bc413896ffdefc18a590b92e7fde078b4573c",
+      "pair_hash": "ffe745798e66071f9d3b19fc493b96e9d99a70774bffbc5e9f5f188f7eadc9b5",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_3c36046c322b39f6f6014a3b",
+      "source_id": "21af95b28795f9a6f74d76224c517a0932261059973dbe22748f396f2e90006f",
+      "pair_hash": "470b14b11498b09730c049ff1b7434df6ab32ce69d09955062ce2812b961a2d4",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_152c4f9e93b44bfda53d6a4a",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00",
+      "pair_hash": "555b03a471871d1b9ae3ab660eb8526c5efc09c60d75a1c1162107044f08b394",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_cba56b1cc3eb2d1feb9bd157",
+      "source_id": "f87bc052f43348a663866120ba4c072980dc25b5338d90650aa38fd76abd8b05",
+      "pair_hash": "5b0f84069568a07be6830f308e67a5de4df28da30e5474722a970950d0b825bf",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_7f73c6f8c54596adb45f9e34",
+      "source_id": "696e04effd148b716a68210694925162794ab8dab7a1a37741ab0a0682151658",
+      "pair_hash": "601a91841de376806fc0fcca1c7d1577f288c57297c4cbebb8c490506264ae12",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4894f1951b54ba51e926a66e",
+      "source_id": "109ecda2a409a55cfc05c21921716bbee95479a7e4c17a0a285019d1e9d5bcfe",
+      "pair_hash": "5dbce8669cab558b66124664f7695e2db1ad819b228b6fe94cf7d8991a35b056",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_00323357822d8698fb2e2ac9",
+      "source_id": "81969b9eef1f6f925a22f4b19cbf7694ab0087a27496dd92bac29a66bce0b91f",
+      "pair_hash": "06f6a8e5847002eec777f14e877499865b1a101fa5438eb1a7d1b3c0d589c186",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_ba81fc060d9b1ea56e306a4b",
+      "source_id": "15416203bfc00c0501dd779c09b5e2ee336cea27255043a5342ab2300acd71ad",
+      "pair_hash": "a9ceddeb1621336f18930b7a5930eac4dd9c9d942039154afa50c215434a62dc",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_6d2f23a671f7d5a7d3708613",
+      "source_id": "90691d3b2e1edceda3cd2cf75c2a7ef790a52766f7d55b88c24bfa3b4d371241",
+      "pair_hash": "90934c9f261853a6927ae0e3c500518e88c76a13d5a2e4ba9bcbc06837520e31",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_05bc43717a5dad06b7ce26f5",
+      "source_id": "1ecbcb5ee2d1dc105778257abb313674face5b4fd3d4cef5b17cac2440d761ec",
+      "pair_hash": "db07345c81379b3f202bc883073bcf10d23cacddf5e2cb33b315e29e6a998ce6",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_da5dba9d9a4eea63ee71f926",
+      "source_id": "8be2827ef787b3046be040ee3e9b0d0d06145f632ff532759128d518ee92f081",
+      "pair_hash": "e167bf667c6485cdc429797347b3111eef4290a9a70b4db385c7a9ee5c33e477",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_1e72fb33152f7ecced3597a5",
+      "source_id": "dac6d8c2c4b9d23ccc0e996f2a85cfef11befcb83159df0a90376fa2d93cf9e8",
+      "pair_hash": "c2dcdb85c0d3e4769392427b32e31e790ee6cc0710666cc25039d31a3f30f4c8",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_777f3cbf614c8f05fa3496e0",
+      "source_id": "6c81b38383faec72832f0af45cf195e00b5739ef607d10ad82836486881f7eec",
+      "pair_hash": "6c3f92023dbdbc96aee95692e4f5a5d16bd3d36ef565722730d2b1976c3be266",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_66c6c51a05a0c026411de6f1",
+      "source_id": "2ac67a15c637f0a1a3c07da1f44c85e542acd7a3152c3262fc4c2dd135e9d0a9",
+      "pair_hash": "04fa44a21d1398682bc46240b33b43df6aaeb192396c576adc7da47ccaf8b429",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_5aac3dc8998493d4a1cfdc5b",
+      "source_id": "68b163b3beb27006cc8bbb36b2bc41bef7a0e9bbba247c682cdc7d6e22f5e406",
+      "pair_hash": "db4fe2fbb65f28a6860709a2274c9ba8be06ed8d9bc3ba84365b11476274564d",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_a7b4831ae0189519fea14754",
+      "source_id": "84b65ed6e75c26b4d5d5c7414eefbdb5f935e9281f74676e311ebc89ec0011be",
+      "pair_hash": "f9def322a5b641e240657b50a7eb3817fbc9a83d19323752d3cc04b4d1a873f4",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_65aef78bf4eeae1eebce4051",
+      "source_id": "3439f6b07f6878cdf23fcb0a6d0a27b5a3fb3c20a38b51b39550b202a7ed42da",
+      "pair_hash": "06ec91c274e25f1c8100d8b3a55e6c33d99bac8dfe8244f651b5412caf83fa61",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_832fd2abd2373536d3cd367b",
+      "source_id": "9a14f8d83a6b78f0d8aff22aef763c2d8b62f256190bc496c22d31b70e314501",
+      "pair_hash": "1c8d02a29a801a8794d5ddfce77e58f53ef441639ba90133205897f5904fe46b",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_37bcfc0651b435da480994b2",
+      "source_id": "893055ea356f0c03a8a1904524905f84ae3389a5ad8b405de3dfef2d5afea89a",
+      "pair_hash": "3a5b63806150237fcdc4e33bfd93bb8ca99128f62e738905adc3b723407dd9fa",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_2959847fed13a6e71b908e67",
+      "source_id": "f83691857703112c3d26975eafd4b2b0201f09c22037de7321100df44f88b8c0",
+      "pair_hash": "cb30b0d409c2e848e225e23c218d1fcabaa74f9acd298ecb6e9f4a30a145eaba",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_d55a55eb4f550c87c93d9d37",
+      "source_id": "2b4540b268858ec5fc06a4d7f1c9ec3c4bbd55ae78660625ab7fbc6d49ff68ad",
+      "pair_hash": "93d2ffaeb7378cf29b576377baa9f6e1d7d7cdce66c33fa526d66753b8d8c9d6",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_29a6cf3b5e7c938bad4f54c2",
+      "source_id": "7f97b67fde12aa1894f5bf1b854cfcb450cd43dff88932890e96bfaadb7b3121",
+      "pair_hash": "26c12c68443120b054889cdfc62da925a40fb972702f2f93bf7ab89063bd77c1",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_e10d4f88da62235c53186b3d",
+      "source_id": "6c81b38383faec72832f0af45cf195e00b5739ef607d10ad82836486881f7eec",
+      "pair_hash": "eca0614c23478d58ef8832b8bc7fcbf07d4ff6f428cce1ad04b1be5234d4c970",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_3dad673d3d01be5f830dae1b",
+      "source_id": "ca6a854e0ad10e5ce4b86a9f6038b0de14e76270b033af5e8b12106a75da3437",
+      "pair_hash": "18bb7447526019b84badcf42ff64bf772f9e5a9aed113d6b99b92363693b89ad",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_3f128da8f3d99a989eb87068",
+      "source_id": "eae90c88e261dfa4b545d0c01bf4a2efeace0d95675631f46860fc7c578e891e",
+      "pair_hash": "d0ed855cf6848394b03c23af65234073e2fbd366bbd5b40e67f528d254f5be3b",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_0e9c229c1d157140fb2f18f0",
+      "source_id": "2c1b05557e35c4b589ec55bcd6aafc759535c5a51e0c12b41c96f8f0bbfa2889",
+      "pair_hash": "ea2e04191af5d9ddf885c1e86731acea040e5deefaa676abb19dac4dd12ca2b7",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_997e945096d84f97c743a932",
+      "source_id": "c304d9dbdb2d29c071c53e433d96e6ae7a277a5a84ff669c495c37b34d7bec5d",
+      "pair_hash": "a6664c54c67c1e98fd9f5f64e91256980454ce73c440c75f35bc6adb5e458236",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_190e8254a9380ca03f07c911",
+      "source_id": "658bbe5f628143394aa6729134fcefcba10e85cbd198a4023a2580ea18fde2c9",
+      "pair_hash": "60a23b69cc07ce7989f85d2abd5e4c435c2728098df8a5fead73135c5c4d3510",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_a9a0c3cdf60654b51169ed48",
+      "source_id": "e109e8cf3ddb48571ea7b05a8c5de2b9a2d2571822714c595e3d71344e87e6c8",
+      "pair_hash": "b29ac6dbaa3b1f941b4d1ce238dd5f1a00ac51be95ee007f744ca489c0c6708a",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_b7bfc88ce59e553ff905c769",
+      "source_id": "ff8e7c7b92569612b390967652d1374117e36481eb2caa6ab8958d7b731c4706",
+      "pair_hash": "72ca00d86c0cbe94dfa9458d38ad84b6091fbca4616327ac9bdc24198950d59b",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_a289c4c8c66e8b2aa060b32c",
+      "source_id": "d4d48e4b5761ed68ac23a416acc472cdeefcf1813a365874f6aa49bd4aaa453e",
+      "pair_hash": "6178e3bdedcd6c6a5b385133f487ea9a8a9bdfc39e78c2a3389761e8dedd9ae3",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_fa577edc6ee1abdc852613aa",
+      "source_id": "4d065c7963cbdac95a11e0acff9af50a8d8ba121ff5937def7e553ded1d6795d",
+      "pair_hash": "ed3541eac238f296c568b521ee98bf51c0a534754b618a550ad906bdeabf3b97",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4b9c5174dbc45cb9e4b35a2c",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00",
+      "pair_hash": "ac83e8c29bf9712da62de73849c3c58c97a54cecaaed8c3575bd6193f67f9413",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_c25cc9b018806391d7a31663",
+      "source_id": "6b895f453671476e47339e9b1c2ac73dc4ca6ee33f1b09c65c3b9e3534305394",
+      "pair_hash": "a1adcfb60d1a4353f2d1c10d06aaad30cb8c59f3964b80b06ba15cd0cb4b6634",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_036ac8d73bb8ca423a378f92",
+      "source_id": "80be0829471f4d82303598c85a1bcad1dae2da30ad99f6a16cc194795ad6346a",
+      "pair_hash": "134efc5982fb99b73aa34aab1c4487e0ab92fcaba0742e904eff34ca8782f83f",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4a52902dd13e5d2a0747c5bb",
+      "source_id": "ecf9bb3b3a210188363f4cc78a8e56d9987624afb59b94c6e20170716c8e6a53",
+      "pair_hash": "a9a599d8c12c95885c677493291ee11d9309e47502fd881708adffde5104fd9c",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_40e2f64a581eea3ee5eb302d",
+      "source_id": "a8e878b67da251164786bd829e17ac6d03e7c9285445f7bd323849661d330e53",
+      "pair_hash": "0c1b2ac9c43a6efdc9eb816d6ebb749eaaea730a578bbd3e8950a1507c68e21e",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_2f7b775ab58c63f39046a391",
+      "source_id": "1b9ec761c69add07da645103df07a84cf059145a4044c77a6f7428409a85018d",
+      "pair_hash": "4990b513e75d7fd67f289aab0f6d0bce33801a0ef485391e5b33e18ad43c62ec",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_791b14e3af78984eb9fbe27b",
+      "source_id": "89ca67bfe7a0de29e55d23fe41853de408ccd41d5297753253ba5ec06dd486b6",
+      "pair_hash": "5de8a3c48e40e917e2b2be3b4766b7f337e684138c790741597dac6dc29e0372",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_b4fede54d2c5f29680e15430",
+      "source_id": "2744482909847c5af95563560d78f73f2ccd376d1690abe83bcd687f9b5b804e",
+      "pair_hash": "ca4e2b2ee27c566197ec72e8293ecd4be0782af3d2cbbc88f19c6584630b4670",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_2fb8bb69a1103111a38a5e80",
+      "source_id": "4e2d81391097f3875332505ec2642d04b6962ebda028204040b779b281a28dfb",
+      "pair_hash": "d77b595261643cdd7cc763e7f298a1ff61ae6a9c267d3998896a682a8878f9a4",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_a18836e3fe92cdcffea2d28d",
+      "source_id": "3122ca32ade31dc04146914df9729b47278a31fc1e3e577daaf708bbb33f641e",
+      "pair_hash": "87961fedd627bfb963983a7d5a61c83e95f1cf5181be6b6271b96a8242ebda99",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_bb66483215e1174222610aea",
+      "source_id": "ddbda11b0cd787eeee8e51be99d489e734961f623294edd7ee044ead8b5d84c9",
+      "pair_hash": "eb20985474fc7dd9515aba5f939f4340c3c496a5f21f0ae1ce29bf8f9d262e73",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_eae3ee67bece02589bd1c39d",
+      "source_id": "5ad2d79cfb6fd3adfb5d93a38328de383090eac988c2701071c018520d6fc2d3",
+      "pair_hash": "a911f31147b9e05bac971b03df3bf67e4107f52d321ed64334db5236060debaa",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4b8e44cf5960fd1a66598be9",
+      "source_id": "cd7b99ca211cd3850016f14c6cf76047cf381a00ad1142cd31806e8bdaf4d1b3",
+      "pair_hash": "f599296911cb04ebdd73fe352b4f5bdcc50d72d188e26f31cbcc67f645b94bf9",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_304279dba8d703a463b60eb9",
+      "source_id": "52fc27b18d7fb63d63c84e5f30de07e2b5300d94d3cd6a311d2a8bd361b67a44",
+      "pair_hash": "3aefcd0d078551f0eaa1f199bcb5e667d206f669e138a1b920cc5b7394979a15",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_2f1ff49c62de9dcbd12ebad4",
+      "source_id": "b97b2508360166a8ab7c5808cc90c61d3de4c587d3237417c90f96847941fa69",
+      "pair_hash": "f805709fb5203b07c2ad149f6f2f56644930d00061661d5428c2605b5b9f9f77",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_2b3d96d93d8474a0d4b100b3",
+      "source_id": "95563aa9b32d6493fb2ff50127fffaeaf57f3e9cd02b1a9f89d5e94f7c8d6ecd",
+      "pair_hash": "4e1be8a7d683da9dac7080dad8432cb038921b2d23f02c0168dce39666a6b199",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_f3bb6ced83b6522d023e0296",
+      "source_id": "6addbc92c06c1eed293aabeae72f3be4177b8960a7182d90d7971739c6ca766e",
+      "pair_hash": "619b0dd12c920e52a6b60b25bf9a3b071cee192fdd9b21d02b12264ccbef900d",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_6f3dea6918d410873e9e73b2",
+      "source_id": "03e58339a958878e4e0165094513caa5791d7481ad21e0f90b69e137d31ac784",
+      "pair_hash": "04bde083167b8e242436069b83f49009613dd2d0c31c917d207d08c7e346bc53",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_7460b358b98469ce88823a10",
+      "source_id": "8f826c80e4bd7c0c4ba2ff2d51b1385cc121d50d318bdb7379d724e1435c0f66",
+      "pair_hash": "d2454f89b67eea84ccfc53c00c4b52591c8c5193c927b93756ac22d65d79fb91",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_742bdbefc414f06aaf9df2b4",
+      "source_id": "3bf5e6d74020ec24f4ebc82c058bb046d252170f2ce42b22c92c93cca8f5cfda",
+      "pair_hash": "9bd9c33c62048c18abe91fe2916814373c3a4cb6743a01af55f278664d66efe8",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_bebcfefd008db6278e496d03",
+      "source_id": "ac041b30b3484d48d094e7ecc0d0cddc98acfd043d8157520771ce537e84dc64",
+      "pair_hash": "01ee0dd3c3d9821e5d87f283aa46b225ab0e2843ffa65b4721e015bea8f54130",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_76738a6a9a06b88ccabfb700",
+      "source_id": "70b49a0d7895d0d1dd8997cdb90d0b5a72e9b9a4259b4c41323c6f4970f7e131",
+      "pair_hash": "af53481aa7db98a6678afdb5e47dd197397c31ae2e10b8d4ef27222ca34bd23b",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_20a756f8ae3ecdb1baa43184",
+      "source_id": "3750000038bc9e67c3c8a3a674a86ec54112d0a45c5c10a0db87cfdff5e27e00",
+      "pair_hash": "a9eff2bc20d221a3956d7716b45d5aa904fd5a8ba734970cfe02757d2dba8283",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_628acc9a91fba496568cddf0",
+      "source_id": "eb9ffcff056acb750881cbd25096713ae7d670f23a3135c392056297bd578c8f",
+      "pair_hash": "7470080bea74ef8fc2cfc902a626498d55dc47268ae572b144495fdbd02d516d",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4db455f43630402724c7c51e",
+      "source_id": "438f3d4959d935dfb9e2fd18c0d87af114283c9bf92922473e4375d10fd475db",
+      "pair_hash": "dca279d29c05db0664ed7f37cad9cb0956ec1845131b9bce8b1cfe295d548a37",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4774ba06e554115e926e317e",
+      "source_id": "e89ad738927da9a57d10028c938e8fde54cb2cbe6673bacf7d2cb8a1291d18cd",
+      "pair_hash": "468ec57ceba6d608314837503a6a15d02323e448c84583cbf5b4f05c86a684d8",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4b8a80f0bfa8ea2730d4037b",
+      "source_id": "2844455d2f007a56eb035b1699b301913487e124c0f8391ea0744b354e6616ed",
+      "pair_hash": "60ea04bb04677fbb52794c20de6bbab8db087d73f97f1cd4ff0e2b2ee110a590",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_d2d63b03de7df0c89f0833b4",
+      "source_id": "af7d4ec91a65d7ce896c6c13a0c96977c13efcf5daf7d579574bb15b1a0858ff",
+      "pair_hash": "b182362d9f843855c497a963386a9ff8bf2750e1ca5f71b19c929847661156f9",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_0a2326a3a053bd1de165ecca",
+      "source_id": "c7bbba175c27ab729b93a623bb2395fca6925f6a53dad66222611c3aab471114",
+      "pair_hash": "56c1eeb7273c900323ecc65f22c8c9a63827b64a0ae7794af0893f9f6b07b851",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_067e9cb985ac1627131ba5bf",
+      "source_id": "cf84e8414b4170669dd10d817b641c82220e16f14540e3e2075be198992a5acf",
+      "pair_hash": "c77448ee27c8cfcfccd61eb3ff577df787a692f39e51d3ef2ab9f5e5a227dff8",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4cfc94576b042a1ce8d2a6ec",
+      "source_id": "c3b0f97a5df074b8b141edb17c37e4d4fc4b4864fb82a3c0174f6ab249a008dc",
+      "pair_hash": "3ee3e0ae6525246121ea166aa50396d546599f0c9d74afb43ef63e305c0244fe",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_310846723476e64334fbe343",
+      "source_id": "e4e141a907c81dd382587463d396feaaff20933c6aa61782e453daa23c520472",
+      "pair_hash": "ee90df278a6541ee522f755a3dfc82bf788ee3bb88d5b9819f7cda91f8fa44b0",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_3bc17aa4ee9f00beae867e52",
+      "source_id": "54f2ecdfd2197da9563fe10bae47c32bc3d5255093e39a0edc8b26c4bed298b9",
+      "pair_hash": "00eb0f6eb502ba73e5b42c24db872edd7aacd87fca59a7bfd77f2104ab80e6d8",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_07d5a3377768f7157d9e44ac",
+      "source_id": "b6690494a9e57d35f853d38a0a3e265c8a51ebab273e9e29c1756f5a252c1380",
+      "pair_hash": "320f086134c575c15ea933c5e29d93410ea6496173e2528ba8f93096bca5fa65",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_3bea084c65495ebfacaa42e2",
+      "source_id": "f8f468354f36eb1ccb4f511181dcbcdd69786e3e7793b1186d4d4dade3cfe9f1",
+      "pair_hash": "28990eb5cc85cd09adf27971d1b50dbddbc09afb5a70bcb013112e722cbff88e",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_aa6368d4d69afb30a0093cde",
+      "source_id": "84aed4edb1f82f2141b89de1f40e76656e22ec2039b0e1d3211336a65cc30183",
+      "pair_hash": "0b4d187a5f5cadefc5c3de4ca308ba5510ee286441e497cf2fd488ec66aeaaed",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_b1869d759a6e35f03acb4525",
+      "source_id": "a20653e5c65b1ea7cfd32aa38a77910cda77b7ddf191571830be066e8e3ecf24",
+      "pair_hash": "ec09616093bc0235821daed551046783717a6031aecbd1ac0522b95e8bd02d6d",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_3d36253d37f976dd1bd8936c",
+      "source_id": "7feb1023dc411a2c9ecac5e15fcdb9d45c46657d364b1758182d11679922db2a",
+      "pair_hash": "e7488b6f1577457ab1e4e31b41c0f9ec76a69d51ce74485db5989a26c48c8c7a",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_46b976c505708aad0f7963ed",
+      "source_id": "78b6debb33fd0fba4dc203799ab8630798eeed2b55b83314054df3a2f17561c3",
+      "pair_hash": "e2ddfb54a6e2d9becbcbee6dc9dd38e2ba886eaf1577b26421b9e8b2af24d5fa",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_dbf344a024f86a38e39728c6",
+      "source_id": "4407afaf1f8d9e105e3c444597c8c47e14eda9d0c5b9d73caf0f5e9b4376403c",
+      "pair_hash": "8b956ed2c4549f6a1ef50d2edc874c20da23f99585d215ecdb3a1f5265b12cba",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_6109c72b7646e0902863cd8d",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00",
+      "pair_hash": "4afe36c8486711ff44939e32bc295df117e6fe70344a56a690fc440fdd37a782",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_f12dd0db2ff5fe6fd130d31c",
+      "source_id": "dcc24f796b1a11c2f570a3f19a59b5ba750916cc2d14292bcc533f5eb7790b44",
+      "pair_hash": "8b8884db5bc518e2e084df13f8e946dfeefec45948c1f4f3bbcebc7e7a6daeac",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_643726b7c18ab944f73dfeb0",
+      "source_id": "51afa26fd17cf5c4fe17c726a978bac3a312d6ae145d1932d86b90983b00cda1",
+      "pair_hash": "fdf118797b5a3ba18eda300ce902a27cf7130d6a70aa7f89b882a52e5283cbd6",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_e146a59acc49da13a0747926",
+      "source_id": "ecf9bb3b3a210188363f4cc78a8e56d9987624afb59b94c6e20170716c8e6a53",
+      "pair_hash": "4a1a4c384b0edc6259b826bf71cc00137e6a800f11a5a1d7c86a9570c164ddc2",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_254a506c1a28a3aa10027a28",
+      "source_id": "0d1e5258aa1ccf58440d792d8d75558c343f91a3fdeaa85fd157acb1099d8d42",
+      "pair_hash": "7db7c3fb51740e00d6e0c34f9842f4b5a248b23f0bf599cc335d872e869e674c",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_877dbd1c701ec67ea37465b4",
+      "source_id": "a2791cf784311783bb323e8d5b0c341ac5651f40f60d730650b7f9c3914cd265",
+      "pair_hash": "4944b1326c4ebc01eaad40f6e7cebbf26c0b14089c1b79ba0619b5b243341a4b",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_360b3736e8406ba993b61e93",
+      "source_id": "370fb5a11eb7a925780f8d427d24db3f9490d758e3a0b688295b16c238a37c87",
+      "pair_hash": "67d8e4be0b62b75d76bded31befea4f165bfa1ae814e8835fa17cc5e0c00a018",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_f84e2ed3b94880c92e6a0805",
+      "source_id": "c30c43d924c9a04b5b5fe3c728b6ff9fb71c9ac09129da19782ff4e40e4ac100",
+      "pair_hash": "012dc6f91abbf010b67ac73f54edb143066cf87063588c301740a7c221d9eba3",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_3f1bc4f940ca4e168a4f7cfe",
+      "source_id": "e1ff8e61be9259784d76ae80919fad93b43d56b8a8ec0b19e7bb01ca29387dc3",
+      "pair_hash": "5967de2b0a938f329172e282b51b0f8875c24dcca93aa35eeae4d2395ed84065",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_7f3dc24d9074f20408ad6dee",
+      "source_id": "682893e67c21fe60ffcb5a979d3c4722567740f9cae2d5ce8bde82eb767f4758",
+      "pair_hash": "76c8c2b9a4e2814fb15e26845ab54390eaa0ac97fa6b96f75f1a1daba6650224",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_d165e019da61cddfd2d4b813",
+      "source_id": "ac041b30b3484d48d094e7ecc0d0cddc98acfd043d8157520771ce537e84dc64",
+      "pair_hash": "de672ad96c776d066c3fc10a38691dccfdf7852fa9748d5ed7d6f8b95a0afd78",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_acd263a3c2f4a5b8faff13d1",
+      "source_id": "ac67c3b62085a05a4d59bf1da3e5f0838a1c978ba081f9eb142972461dc61c5b",
+      "pair_hash": "3bdfe9825135f61fb2f088874de58f5f8e057e74b14879ed69b4b6596169caf7",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_fc7e8b80c779f6dcfce636c4",
+      "source_id": "a154aba7f4888cb9915169e51c473c9638670b500f064b63aebbcf6d9cee3ada",
+      "pair_hash": "7bb05b88bb899627717e98e031b52aa04099cb5cc00e274661fbfcfda9c0c68a",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_ba8e3658110b0184733ae6e8",
+      "source_id": "bb9bb496cc89dfba8b9218fe4473efa55a19bf370b0011387b79fe8f2b2b76f9",
+      "pair_hash": "9981afe74235ef07e33292fa033cd15082793d1c9a01f8a26d52f671a3b6f404",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_b51273c867849c4e990bcef1",
+      "source_id": "a44eeba304f9fa9f4a6a427d8c242bf96daa626f5101b0b7d8027934ec8fa6d8",
+      "pair_hash": "9f1331547382e85328f37c3be7ec0bd48db436d03d8600e39f63bd40f93a97d0",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_acddd5b0b89e1273e52a7957",
+      "source_id": "4796482e3274bf974c1216f7ca453dd509dbc12ffebe529a8cb43e6d473bbffd",
+      "pair_hash": "e797c2e5036cefab5ee966df2923a64099e94c6348015f91e003da50d76f6245",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_6d2c0877e1a379a5cd81c6e7",
+      "source_id": "1b5b75b5f7d943b3ccaaa61a46de3a745af7d96cf08821510db629ceb26a9064",
+      "pair_hash": "91489c3126a8e89fc31903ca5dfcce18b607d442581e2c2a850ca4360d75092e",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_1a96a98ccf59f5db88dde1bc",
+      "source_id": "bfc8397269b521d6c1350e55a389ff56010fe91d2199da994f9705ff8866a90d",
+      "pair_hash": "be81fcf91128636922f770141d5d32858a78588be01488755cff4c8b913a54bc",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_8524e35d59996f60298f5884",
+      "source_id": "4e2d81391097f3875332505ec2642d04b6962ebda028204040b779b281a28dfb",
+      "pair_hash": "9044ba71d0b65a63d98c454974eabacd4dab769dbcae25ad41912a05753a50dd",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_0bad4554042b95800a9748e5",
+      "source_id": "2ea40cc07e00ef13f2a82a8437d9b67fbe0d0a23e1a8cebd007b5bee3da45224",
+      "pair_hash": "0bb0e595c262a14db713c8a81d4e6da8d699247d2c4dd3f6954654823b535340",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_7108d118ccf7fcb250bde9d7",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00",
+      "pair_hash": "62d841061671e4a374b19487e229c93dfa59b1f1474824ea571ae0b1a009f5b5",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_99ec3c97a3352fd14f6ee889",
+      "source_id": "a59a40e3a7ef208395e03acc20053188b3c5cb83392559be2e53521463f0e647",
+      "pair_hash": "ba17daf4f20c5bcee18fc0a9139d2416da08fa5920e4685281f38af3d96dd512",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_739e8c6b623f664d76f28013",
+      "source_id": "012d2f1ab73b38a6cfce1ae1b87df5e878a2526f011bd39371e3974af160fc8b",
+      "pair_hash": "ea716a6a47658b1ad11383f2633e7a56a0095ebd4321af792dd18d0f793b4391",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_e1a1b9f1307a6cf04e25f778",
+      "source_id": "dd7d9bda495643b40572fcf5a845713c96f423c608f24834b5cb57e6e93abc5f",
+      "pair_hash": "3647e90df2fc816a2bd806a55c4ae3094f5c6a5750aae2b20c78a0734f10f644",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_ffddd751c3f4348cee1536a3",
+      "source_id": "840ef0992a13087c14cd40b9e143d327d06c865d7d8f42ca56a5073c6cc1f37d",
+      "pair_hash": "6e12eebf3816c4b60f532bf1a2ffb20702697b29ec7ac5e412089ee973c49b14",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_e0d63d8eb48fc19147b19417",
+      "source_id": "7123fd5b142d70cf5590c84709822669499031a0eaa0240516dc4a8220f8870a",
+      "pair_hash": "431c524efec2da9401a88d7ac6a621a1e69fa25c16e972cee7d0779a376d215f",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_b7fc220bc694b3bc991fb007",
+      "source_id": "703d7ce7a636e38c6182d6db3deeca28921bb5cc08bf2e71341368f0a7674bfd",
+      "pair_hash": "797c7dd4e0eb7c404aa61973056f1d2c6bc89e51460ad6f43ebdaf3316989afd",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_1a9f561ed605027d4e734199",
+      "source_id": "14f273c9ce53027a42745f91a54ee8c4646eb4dd870782e2365fb0d92bc6d5f7",
+      "pair_hash": "cc44b367c9d7d730ae947451e4e4d249f9bf244afd0efa891e5f30b1e3adc11c",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_314ac23022cc245c5784ce14",
+      "source_id": "cff5aaae16d59dc0767f252ef67cc1e5a7d33acdec99ee50bd71b16f0587cdd8",
+      "pair_hash": "b402f51cdb1ef7e35a22e2c6eb90303fc50bbf96576c09aaec59f2f5fe6faca5",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_a602982f9f56858c08e87ba7",
+      "source_id": "a03f4842a5098dda895fed155d78a026ec6c8766117568c971d5f531ae20ff3a",
+      "pair_hash": "ff20aec01983ddfd1a9400b857aae0f57d718cf019addf073a268bd2852822b2",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_d3c07f07e6813698621fd474",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00",
+      "pair_hash": "4a160e109090c9b67b8f5fa4f169bd46bf3f1977b5ca9d65a308c8c5e5cfd514",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_1220032b6cb153202e20c1f1",
+      "source_id": "56adb16836efee6b59f7aac82f70f7e7243fca561682d7b55cc68cbd03c3a4b9",
+      "pair_hash": "e44e3a6b16426e17f6bb0bf5be46918d68694d27dbf2d4a13111bbe28fa5f169",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_14f8bcd3ded917a4acbc0e5f",
+      "source_id": "c7e848cab8db086a6941b97956d2f5120240c1c523faa11c5db3d28db19f821e",
+      "pair_hash": "105745e3b97598599b95e90ab838690dfc51c7c1966a500f9b9554a2ce6c2813",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_6e34dba5758b2912318c9b90",
+      "source_id": "2c1b05557e35c4b589ec55bcd6aafc759535c5a51e0c12b41c96f8f0bbfa2889",
+      "pair_hash": "1be954727498f2316973d20a7eeedfd9e2831c2a4cd144bd040be2e699df3ff0",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_ce89208858870250b194b6cf",
+      "source_id": "19d9dfd325741828d56df734bbc09d7fa57847e11e0369aa062d96233cabff42",
+      "pair_hash": "5407ce481942d0a71072dc827309e4617b89b10984c86ec4be4a3ad68bc9c8c7",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_77dccb82d9c995ad40892146",
+      "source_id": "827a4996a983cc38072871939068f007e6ac9e89d387de61ba2c408039e1fdff",
+      "pair_hash": "1835206aa1afaa1d3b7c237ce1f9f7cb3016b2422a327a71c8dd080b8443f8fb",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_2559c31c80ebda3a909de3f9",
+      "source_id": "7487b85c00d0599209ca465cd5eed7b6f7467cc3af927171d93909e50c1131a4",
+      "pair_hash": "de2a38c567ac30c779219a53c095d773af7127b9887cc22253c2aac43a4bea8d",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_d1fdb5570fde34f79bbf7944",
+      "source_id": "5b2d406d45db31ef7ed2faedc2c44d2ffa05338725d767b988649299da85e757",
+      "pair_hash": "e87cf13f4f249c1c859ff071e0ed0b934d5d216c374a81d192977048191bd7af",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4ad0599eb3472ae72d6ed96c",
+      "source_id": "7794143ac0d886935777e803b6c3c206205b416375133c56bb354df4c1bd6ab4",
+      "pair_hash": "631ab44032c98af9ee12295ca3dfde466f408b643d1b3887adedb7dd818bb05c",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_d0cd946d143a59fd149dd579",
+      "source_id": "1a773ff79f198dd7e69bf73e7b656a4f6667df1d3040bb45fc184a8b4c0ba0a9",
+      "pair_hash": "9c381d80b2bf9c52feef621be06ed1a2e353aaba5f5900ec4acad5947e8214ea",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_a2aae23673c668290739058c",
+      "source_id": "8fe3a6ca61d65cf0f96a3af8e072a6ff230139f8f99c744e72facfed0e990979",
+      "pair_hash": "58b253b07af0524bb6ec1fb62848c2ca6274cc672c912bd406001cfea1e70f2b",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_b22199edb1f62c64b65b0081",
+      "source_id": "133ed5c48d4ea19716fe18c46603a256dd780b7a4d3d431516545699a77be2d7",
+      "pair_hash": "19a6f2a37764155491d095db960a55baa5b8002c4aa77a02be4a22d9dac24de3",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_681eeff837724e3191e3a96e",
+      "source_id": "9f63ca9499e72d0fb83e82ba31ba1455343df0250e691917ec08a8096a97c87e",
+      "pair_hash": "9c2b756a60344aa6c7c39dbbc75b9b92be898bfac4a395bce4d80c3347b5bd38",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_98817915275e1064b1e8791b",
+      "source_id": "5b93e00abb7411308f39d277455ce1cf0ad5d6914814b25d8ff3157480c4b875",
+      "pair_hash": "3edfc8988a23224f3e561336dee377b17428a14e20da3fc1b23ba04ab73894d1",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_8b38fe0ad74d851697c60a26",
+      "source_id": "748d1dc927c1737abd2ccd8bf5838c00523ec1f0ceb82539406ac2e77f425c49",
+      "pair_hash": "3212a511e449fc7b4955dfea9263126358b1330fe7b4b02976f2239f6a7e5c75",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_6d29517ca7d1c9f95c0d5f39",
+      "source_id": "f6a8e80708a23ad09700cd5ef96bc393866400e7f9d1e6de801a4a0cca722615",
+      "pair_hash": "26a5e7f9202180d2aba39e027b6839336eb7254cbb286cd28cbb4e948436a414",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_53a7eb6726c75ce10ef2fff1",
+      "source_id": "32e0872d2374ad83958bae7b04799a4115d6f9eeef97f6fd728c64bc8bd9c023",
+      "pair_hash": "736c032dce5e1b62eb22d0061a6b2c3bf635ea9dca28ec2af683cfaaf79d016d",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_1c30d5a31e5e57ecf7dc99f0",
+      "source_id": "65b1bd6413e9f82716d04a7f60ae22e36828f0a286b15b0674454386fb352e9e",
+      "pair_hash": "1bbfdfed5a9fd6d3cc05f51077efa728182a0fcc75bb938b8514e63d7820de9f",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_dd2eb93c0119939e28a08ca8",
+      "source_id": "e5aa5dae0b3abee51b9c594431d83a876f6ba66094aa6d51cac58106f2407f9f",
+      "pair_hash": "29c4afb1b0cf18315313d044ee974c5bc9f3e853c1fac9acd554f1d68a790e4d",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_fabc7765dbc9afd646bf2290",
+      "source_id": "998e8be62282ea960cac0e0f9c9059532529083485c84a744e60fe56661438a2",
+      "pair_hash": "4203c36cb3b07db08e4a75774580202131bc479dcd14ca5e4c26554241819901",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_752ad45953ec2fab80eb2c53",
+      "source_id": "ddbda11b0cd787eeee8e51be99d489e734961f623294edd7ee044ead8b5d84c9",
+      "pair_hash": "34c04cf44aafdfee7f2c64d701d4d3a7f242ef271ecb5af2b08ccea5a20e3946",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_aab9123c7ea54c6a59f23196",
+      "source_id": "8056461b40200583a97c38e12c33430041a54bd6eb37306f1e687b4a76a18c75",
+      "pair_hash": "4cfd067a786639751219dfc6b7c855557ebacda246cf4ce81f50a42607189673",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_c6f39a70140f7c587afa7ceb",
+      "source_id": "159dfee0082216e883e31c35047d84e9af42d73c57f8013138129b48aa60b73c",
+      "pair_hash": "76e477da01977df7030d1a3ee7333ed385e857235d72e73b3e76752a8d396e62",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_e6fe79ed0f1296202448a1fa",
+      "source_id": "eb9ffcff056acb750881cbd25096713ae7d670f23a3135c392056297bd578c8f",
+      "pair_hash": "71739047ec2514c209bf31e4154f37a0dc9c2d7f3951938d98792144c906946f",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_0b0346a275af8b28906e8863",
+      "source_id": "b3a620c4eb8a6e2fd95c0522ef6786ddc424e1bc35cd1ee5975cc8372c5b9ad6",
+      "pair_hash": "a23dc5b7512c264ab49e9021069352e22936b0c104eea4705856b57545fc453a",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_4142d0e9b3d0e1be758d88ef",
+      "source_id": "bba81f5c431d3ee11940c6330ef1fc92767465a5434095148887c5d6512798a6",
+      "pair_hash": "1ca2356814206a8285b047d33101f076e03111c92188e7b4bf4edd19c6726556",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 0
+    },
+    {
+      "id": "aggrefact_fef5ce08ae26e45fc5499497",
+      "source_id": "622f0f9d50f518160d0c0ec27f2b290e20047aac50de9bca5444bb87a5bac0ae",
+      "pair_hash": "a22aea4ffe981fe2804808960f5221a3db41008ee1cb4eb7927643ab28bd9488",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_bf35b4b6c299db4d1774b0f8",
+      "source_id": "a3599a0c8595c680db60b11bcb5804e0123f56831992debecbf317bbb8c4b826",
+      "pair_hash": "4ea20b4cf915dc7241a5f3e4a5e4d52913b1256e7766807e06b25c79e36a0228",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_d2924cc09b422ebfdd57a92e",
+      "source_id": "52fc27b18d7fb63d63c84e5f30de07e2b5300d94d3cd6a311d2a8bd361b67a44",
+      "pair_hash": "54ef46294b24e3bc0e1ee1882114610c1304183bf507cd53afb5dae29f61d0fb",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_1a3a63561d44bd5d82db6ec8",
+      "source_id": "2037720f70f1eac8928d51a7413c47e70fc792d1039023d9a4855b4d0cec0d94",
+      "pair_hash": "7443653a53892d582374da95a1ceade4695a1ffe863178b9a1f8c9655c8f2591",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_32032907874bd284e6b676c9",
+      "source_id": "4f8050f87a6971ddc0923355fa37c87cf80f0f4d8c4b4f560d724ad0281ec02d",
+      "pair_hash": "fcaafc476155c724b5d7363d2c2ce2622891406418d02cdb153a5df075a85612",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_3e7ed6f1ec5e906b2f5bcea2",
+      "source_id": "1142e6183d7022220ef376c7239376e990e7aa037bdd4c25dc93b6dac98223c8",
+      "pair_hash": "bdecd38e8b0c1b999507442d47228214b14c7d5046ba83f30dbf339fc656ab77",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_4415608dd3219862a14e74c0",
+      "source_id": "5978c862dc7f9a7da79a56235bbae23537e010be5fd797e5edc9a730f72864bd",
+      "pair_hash": "734f58583495533694e5ebe7cdc908e1b260b43f19a80b9293e569bbeda46187",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_183399f0daff4c5d32988907",
+      "source_id": "ed47648cbf9f46748ddd6db5d061adc97be7f6fb57833a66fe400bc04a9684c9",
+      "pair_hash": "f7f83f430658d137ea05e7396184312259d23a76890b19a49d11b05cea66a37b",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_73753787928f9cb3b2a21623",
+      "source_id": "0cfdfe4f8204f171d1073e2f045c0fb6183c8f1240d9bef600d372d743b492fd",
+      "pair_hash": "540c75c6349c3ac3a764e06435c9ae68d10148c7fd5373fb778e138e907bc377",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_0a27dc4aae44bf5b02047efa",
+      "source_id": "ddbda11b0cd787eeee8e51be99d489e734961f623294edd7ee044ead8b5d84c9",
+      "pair_hash": "c413d72f82a51f506f7fea6b3dc089e143fe37590bc5b2132c16631a12927e30",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_d17c49ee8dc9a5d117a0ec32",
+      "source_id": "80c88f9aadaca6f7a8dc25d0aede80526b773987eef0ec4e630447c7263e93ef",
+      "pair_hash": "8bad54d031074833421c5d49dd1ea66e2cdb66795f629c5b41757a62195080fc",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_2e585dcfb83b416c6d49fd41",
+      "source_id": "d99e51e708d8553802e9a0f39b64df4f07183ac2980b6e10e19a1b76b1970fd1",
+      "pair_hash": "f3a837dfb1f4e1bae96777b9fb45ebd3b8a1a269416e6b3bc35a193c86d6ff71",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_e8eeb673e7692ae0f610036a",
+      "source_id": "ef5cb9dd4832b4c85dacb72c15070da2685b9e815409a41c7f2ef4dcbfc27e46",
+      "pair_hash": "b628ca08534b7b8b45886104ecbbb48564b8d5c9d544f526d1f6d896e3461dd2",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_de17ac1924d14a97cd1b40c3",
+      "source_id": "807ca8a6cd4a2a1abbd9ca797d0e4cb2a13cc771ad62b00a65bca0e55c95297e",
+      "pair_hash": "a9795e6e707b4eb25ac5979bc18325b7c52a68f893ed71fe45f812c10022704b",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_2805fc9bc9f2cd01009e300d",
+      "source_id": "2019641727f88e00133a163cf287e0356287d65209cd1c273f766a3c48aed888",
+      "pair_hash": "fd5cfb34a26b9852e626c774f75dc38a3bd54644bb3989bd51a1d6f2d5cb6e4e",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_7d8d934459119447ff549d60",
+      "source_id": "26386f69f92ec3cec991428a787c105f8f0aa09e944a2c7a13c029b5176709ab",
+      "pair_hash": "4b0cb52d7a74e06e1fbf6e6d4afd4592e9d6d334c58ce0b5b3b2800f931f8312",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_109246fe4b7bace14c99776b",
+      "source_id": "b312cde9e7e92d56ae78b1f7dd812cc8bf54d3ba20ee3884cd99d2d16c9a6772",
+      "pair_hash": "5ffd38c84fe07443ce1530cceae37bb9fd9e5256a57f685f4ff8d6456aa8ee68",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_14c0a68244481eaa28e1d58a",
+      "source_id": "7a61d8ce1dd9d7c4d70e0669c92571582335163589219c7650105fca2967dfc7",
+      "pair_hash": "8e9235138bd534cd99364efbe27ffc33debac100a57f23294eb12bd412d1f838",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_a2d6cefcf3f654e58a9fd08a",
+      "source_id": "b15274c19eba8c2c2da7e5271648a2430516802cebd992a3d74f9e13daa11678",
+      "pair_hash": "cad451d5905c75570c2d8ad5e5b8bb9bc2b1af0fdfc081ccca9f68ec2c9fb4e8",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_2f33c0595f8a466317d22deb",
+      "source_id": "d0f3181edcc9f3afa3e509a5aebb411de874622fdc8c566e7bd25ece6e58d078",
+      "pair_hash": "6c64499518a0c2147740c5c45bd371209600e5cc43fde8376321fd643b4a84d0",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_feb0de3683e16edfcc4876a1",
+      "source_id": "3f40ae118b472cfb5d872940dc55974f045836f47809117c2ba2a30476b9e2e2",
+      "pair_hash": "7bf3a5184876fd76681ad90a6bc75d899fabe21f67c914ba8c2eaa53ffa7a9dd",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_c3efc165fb15f6a153b884cc",
+      "source_id": "cdcd02425c778e8ac8688bc6f698a6db21dd92acae4cd80c16e22c0ed268b189",
+      "pair_hash": "93f0302072b4a991d602276793747ce7c4605ae9dd1139df17c159ac190c58d0",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_6c648b5db8535ec319e4b269",
+      "source_id": "ecf9bb3b3a210188363f4cc78a8e56d9987624afb59b94c6e20170716c8e6a53",
+      "pair_hash": "67b2c4fc4c9054d1be987b5f796cfd619a67ace4971d55c0827cb949839449d2",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_e57ebcc3c8c452d15588589a",
+      "source_id": "15a3076694f58e7804be80bacdfe95ffb001ab2165a40931afc926a2e0ea02fb",
+      "pair_hash": "ff077393fb5ad45fb0d9ce7c6e2f105edde09ac1e5e3a176476a72d51a6c8c4f",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_05239cb862cbb88372336734",
+      "source_id": "1a24bc478451f5129a9b6450e6a66e0ed776dee184269f3e7709413061a76896",
+      "pair_hash": "1d2a99268cda95bfce5dfc0ee8a33faaf85620cd9a7a9fdc5ace6b8be05acf19",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_5d908e316daaa09e1918c44a",
+      "source_id": "81535bd6eca44c4c28852dc6ed5151f1632323fabeed9450a1e266bb91970a1e",
+      "pair_hash": "f13bd133ee060efab6a4d2bb1f8876478dcbb6b9fda2812318271ac02f3b7fbb",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_2e2fce82365c628fc0902402",
+      "source_id": "acd39c81b8f3e5751759c01e1066aac4bcc8c69011290bc1512b5d0264abbd9b",
+      "pair_hash": "5c19e1f3cc164da06792a427796bd5b5ab9ed44797adb0e4a17e67b0397c2c5f",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_6dc24e0488c9dfa05ae4aaa2",
+      "source_id": "1b96dd9772b7b011bea67b34f8c987c0673973389341a30841e6d195b9a73a4d",
+      "pair_hash": "7cd2d29c5f906408ef2e8e5ca398e28a8080be4afd1d03a63dcd6be57df70273",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_b899e1c02c9e81671409391b",
+      "source_id": "2e19c1d0fe98526fc6a52a314e52b272d0133a2fabca774f4cf19136102207f2",
+      "pair_hash": "a2c246035bfd7cc783bb6867e7c3f54df3517e470a1a1a7c6477b66fa069c5ca",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_f0e3ce9e3661685535487b2d",
+      "source_id": "ddbda11b0cd787eeee8e51be99d489e734961f623294edd7ee044ead8b5d84c9",
+      "pair_hash": "716fe6a555f1ea4f007d63179f24242bb98ea26cccd885bdb47a3d047112dbeb",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_42fc462bd6207e23f529cf2d",
+      "source_id": "66edcefcdbb9d850c34712d2c668772cc4c42a40c762fb9cb8dbaeb4d9d4d745",
+      "pair_hash": "92e75d88daad0dfed7684134b9f332dd2c1db06159767333ef6d28bf79b59116",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_a032687437742bdb152a09d4",
+      "source_id": "b63d331f2d4d3f6ab022cbb56502a2464ab727ce99207539308bc204cccd4195",
+      "pair_hash": "c9131dc2a207eaaa7bf08976e132beb2e2ad8a65092bad49b17fa453dfa95192",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_707d32f8d662904416b11681",
+      "source_id": "eb9ffcff056acb750881cbd25096713ae7d670f23a3135c392056297bd578c8f",
+      "pair_hash": "0dc33d2cac3c9d8ed7ead7e83362287e67986ed52a21b53f48593b8064b1bcd0",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_60e055a10653003964fc38b3",
+      "source_id": "480b9a9e2620c655122fb4acf49f23f1856158f5f17975695ef432d913569524",
+      "pair_hash": "065e3f3a661155d8e990aa67d38cd5368ff75951343114c4ef5585111ed2df16",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_2c23a3fc859dcc3be05fe00b",
+      "source_id": "97b812ffb422a960ca74cf441697bf76d2f0fa738a183cb21e0c19acbb6ffda6",
+      "pair_hash": "949c28e5056cb2df5acbe0532709acf6ca7e3c25ba22a61fe1c473630221324d",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_b72d08a377de43740975713a",
+      "source_id": "ea3f92b042061960286fe516f3ec571e48d6c114e26054aec12e31abdfa90145",
+      "pair_hash": "bc0e30ba5e662a304bd4aa5e476d0ba3c633cb3c270470784183ffe9108c205c",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_94cf25552df031ed520fd85f",
+      "source_id": "28c70495ce2adeec4142adec7481d1a5e2482312757fc97840978bdc4f07c1e4",
+      "pair_hash": "f22ff9f184a88c7f24cf601370bd6d73289c25890b8a54c4d251c145f69a4c65",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_466ddc330bb3476eecb3cf0d",
+      "source_id": "a4974a140f3feaf912cabc42b82fcebd83d1af6ff8b9bddda45764f872c3bde8",
+      "pair_hash": "f1562f595beee499e601aa789dcda12a45f75d728ba7ac9422644934d6b536b5",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_5436b54a43771be341569e86",
+      "source_id": "11089d2b4e5f4a65884d5c92b3d84970b27dda951206807bd717814c70360c2d",
+      "pair_hash": "50b8960d28d33c66129e4f5e4e64960837ccb3ffd44830fc98f713e7600d3591",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_58ede3c0f88c5918cc052792",
+      "source_id": "8fe3a6ca61d65cf0f96a3af8e072a6ff230139f8f99c744e72facfed0e990979",
+      "pair_hash": "00a9b53ee8f7f79a0e2188fe7f204b54f1996f674308499afc942238d4e4a5da",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_aa80e2cac33c8da841b8b197",
+      "source_id": "2401d9044dfbba7b3be638b5cb0a86c7fe4153eb4bfc738a53025aa191d64b80",
+      "pair_hash": "65eaf4e80a6baaf6cc523cbe6bf38d7ab0c952b0e53156015bcd4842ec047744",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_d2565fa4496ce752186ec439",
+      "source_id": "b5fba2e91d516ee51d57e0f1fba700cd15e612e04342f7d8b9f5779febb37a6a",
+      "pair_hash": "0366ee5321371010e58f12e21e7f662caa2ae4e38ac6557bd16999b3ee597bf7",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_05a6bd4e2bff85f753983e1d",
+      "source_id": "9f0ee125bf9a7b29f1b714023d77f692899e9f21fcdf6d2af8e7193102fad618",
+      "pair_hash": "399538f3aaf119df2c18cf38f286e0098a52f49dad04d86a73b70638d33213dd",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_85cf1f8a4354a7cf3edbbbc0",
+      "source_id": "04f9e4a4f9df13843702784b6e38a34083b8c445bdcb63dc25cae4304ba9b5ff",
+      "pair_hash": "8a397c6dd6388943f57e96c54626d321f83ba5f4835c251b9da2d10421b55260",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_745987eafe2ea7005d87d8e1",
+      "source_id": "4381e0ec6918697a70ae328856c10e05643bbe178a2699d9f76987a4bac77f48",
+      "pair_hash": "ecc0e9dec28863d2b4a3406054c7e4a037261b9d3f35bbe528bf357af457957a",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_1040461a563fa68cde1c162b",
+      "source_id": "cc518a1dfab48c3163c081ae72c078a2063a48d844f3fc8b23ad3614ea24eecb",
+      "pair_hash": "2359d5c7916e185d09fe9b79d71f6ef0742352736dbdf03c8eeda9c8a5aaead5",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_50d069af4e807750827eb252",
+      "source_id": "1de1d03e037ecbd9fed1dfbffc82864d6f718b1046c7c60891e0ab7973a740f1",
+      "pair_hash": "e6e5ca418d1e0bb72038789ee95520ea7be83a46f8d911520bbd4a05dc72f02d",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_a1b3ec74144c91ddacc4f133",
+      "source_id": "09887921758e5ef00f96f31bac044c041dda21a9ea44c929f274874bbf33e190",
+      "pair_hash": "562743ceced2ba380afbd2fa06a9f089f2d404c1d6242727fd88a3ab7e8b6e4b",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_21b6885867d82aa5110ffcca",
+      "source_id": "e779ffe4de2ab06ebfa14c1a9e61d546cb220f194882f874e4f9394cdf85f132",
+      "pair_hash": "23f0419aceea10829e26254412fca827485fa1887280b2766c11201911fd7920",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_2325043386d7e0e7df89ff73",
+      "source_id": "d0f3181edcc9f3afa3e509a5aebb411de874622fdc8c566e7bd25ece6e58d078",
+      "pair_hash": "b617df8111866a34bc08869a3417278dfc49d4c6833c960a2b92b91172e6fbde",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_e60234f716eb2a7cf73127f4",
+      "source_id": "c86df6e1ba43e280a51129cea5b18e396025d2e3e40a0946c59ace0ca7bcd255",
+      "pair_hash": "18b0396c3bff72841d6e70d663220b87f7e1b6689d2397d253cdb521a154561a",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_bc154d37b542fb45ae7d7cbc",
+      "source_id": "558d278e5bfa70e5ba797553a44d0be7f75e72dd67ae21aba9159b5bd6900045",
+      "pair_hash": "ced217041e1b51406b1df4a8d0d6fe5e506287c2bbbf9856d990e3e810d84753",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_85002aa5775d292b392b2dbb",
+      "source_id": "84b65ed6e75c26b4d5d5c7414eefbdb5f935e9281f74676e311ebc89ec0011be",
+      "pair_hash": "b4641aa8c19d224f425cf7184b7c62cf0d9b7849f64a0ca7fbb3ea7f2d225f6a",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_37adb9e24395d4e689edfb94",
+      "source_id": "df3bc80dffa96ac64761a07a6e9b2ca9b0bff036bddbd1d46014bfd451fd04f5",
+      "pair_hash": "8e7d795afd04d561b62d15d3e63e9f058f1b412b8e8eef8c4509b7ed0749d7d1",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_20f5ab29e4a726975be30ca2",
+      "source_id": "30c37f4a6caa8aed6f7bb48b77ce75599af3305612142c26f5a95f0bba1f5135",
+      "pair_hash": "25fbbb0f5f54cc30c023950593932cc99747b03c906952d123e441d9797bb915",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_5ebe63b5610715ec5c3a4e20",
+      "source_id": "02d62f0e7413a499001f96c6f5543efc5ffe84be91a17e4dad17edc3be4f96c5",
+      "pair_hash": "cd9c1cbc1fe6afb89beff95f3eb30ea746009e39cc51293d6bf24f54107e2157",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_cc7a8c54e656917eab03bac9",
+      "source_id": "6e35959f99fc2978f3666aa3b9fbad8af955b7e898ef9482c61ffd74b7c5d63b",
+      "pair_hash": "647bcff21bb62f82585a20100dfd04f5d0942354ba6c35b3c522341b6f68c0de",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_9c1504d0a5144a316997dd86",
+      "source_id": "8f12239204483916033fb4eb899675320f5dd1589532c23c2f13c0f87a4b93b9",
+      "pair_hash": "09b13de46d3938d3564ae33ba913a0a71b29c62c27772ff5199fb8d678f41219",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_87680bf02509022cfa830d9b",
+      "source_id": "68f767a2bd3207b0e78503bdc5566eff207716a71b21ff78ce6cf86013b72366",
+      "pair_hash": "26aa2c051c928760e1a4125988ec200c6139d50717561ece749a1debc4734424",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_d253ca6f9829075014122fd8",
+      "source_id": "93440e6a8b52267c7630e5886a252bd543c6dcc802cc670f9327cde69b89297f",
+      "pair_hash": "1647fa5165cda845504d66947c443166f5d33ee29b9aec70920d7e69111ca0ad",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_f9b0de5671dc11b93b114e7a",
+      "source_id": "240dbe143f8aeee267c6eda1b567bbddaf1c84e3d78a96979a43da2f0660aefd",
+      "pair_hash": "41e697420476236fd7ed58bfd4c0c08a15b6cd006f9912224b68e962613a5d77",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_28a2892e80b2a964dafde5e7",
+      "source_id": "cdcd02425c778e8ac8688bc6f698a6db21dd92acae4cd80c16e22c0ed268b189",
+      "pair_hash": "399bce00c78e7d6e603f4632c5ea86d3c73e6b27e243c4dc4362d95f391a18c1",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_3a7353059707ba4e9a9d24e8",
+      "source_id": "109ecda2a409a55cfc05c21921716bbee95479a7e4c17a0a285019d1e9d5bcfe",
+      "pair_hash": "09ef6a04e25c31230d4c034068123e7526a23046db5446e8ebdef986c7949c5c",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_1eebba539b750c33e11ed45c",
+      "source_id": "b3377f311cc8decedb4b542aeb6bbac987ec3bcda38f49c8a6199959c3dc0c04",
+      "pair_hash": "281fc250370631e50bef44d4c9abb2d9f6d1e242505c1ad946c2ea5e5ff1afdd",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_f27b3ea1a2421acd510b00d9",
+      "source_id": "9986d3bb05741cda1758b3bf0461da9e2d96f66ffdb25e7f047a7b6432fbb68a",
+      "pair_hash": "5734371b57b7421f498b116e321ee3354b3b99bec75fd256ce31634b9d9d8b77",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_1c19d345e3bc2e2b0b6651de",
+      "source_id": "523c3abbbec5dd818fdccad02c7543400a5df46ec084f2f5ed6744debe936ea8",
+      "pair_hash": "530951cebb9e6f1bc46c6967ce1bf460261ed2c9f34f27b73250cc926d22a18d",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_984f7aecfe4ec2c8241a0522",
+      "source_id": "4095a05967ec65ff57abde033f38f2facf889f1d50c92469528320838801d967",
+      "pair_hash": "713922f49cd2e03016f254f294501f2ff0271e70838d2ff1d4980a809babb1bc",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_d21c1826169dd7dbe22a1671",
+      "source_id": "91bc877af0292a7be3771228717fec5b0e238fab39d2b172948ba33a2efc1c99",
+      "pair_hash": "e3a8ead5fe9b52aa8f5460743b026dca44c7924090a3b89f8c6dd0cd5f10a2bb",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_58cf269a573f834cc950d428",
+      "source_id": "4f0efa216cf45283787083bce16c01383af5e64a5e597e2a3724dd87b084f7ae",
+      "pair_hash": "d50ed868a857763f1ec27b15249e51b24f943c1d44bdcc33bd462af4ea7f298f",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_4d2d3e43c59695dc436648eb",
+      "source_id": "afc206db8f02e456a42a7842b1051c721c641c524970ac03ecdeb8deb7f22981",
+      "pair_hash": "a40d0f5cd696c767a572e39aa7dee04b02dca22770c91f99d1650be4ede76525",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_f8c8ff1248826a117867aa0a",
+      "source_id": "2c8ddbcddeda7f69e297f1cfca89161caeae579a2c194cf410cdd30fd0867738",
+      "pair_hash": "25eba5cfe566126450ce9d8a7cabdf8667634c6ba6aa0f6b251110b183f8483f",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_9be7eb5bc49e5cd5f85e7e2b",
+      "source_id": "9ee6dd76363add07033c6e6003433992fed19ceced747c3db00e9bf862853283",
+      "pair_hash": "56bc42018b9cad6ee56f69d92dcbbdc82bed315eea564fc70626928aadc0bedc",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_6ba583feae3d39eeb915dec5",
+      "source_id": "bb9bb496cc89dfba8b9218fe4473efa55a19bf370b0011387b79fe8f2b2b76f9",
+      "pair_hash": "dfe72d5c783b151c31190d98e2e83c585cadc55dfebe3961888c049b3c8be8be",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_5fc92317a33ed1cf9f9833cc",
+      "source_id": "0667ae5115c3b002075c2f7c9c8b8afdc86815ff1116f5b739edbe58bb67f6f1",
+      "pair_hash": "b0a89edcc7411fd265a49cdfddbbef7f0bf3cf3d009a1f1a8f0b46e5afe53fcd",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_b6f96dafcc607ce645c5cc00",
+      "source_id": "3a7ba1920bf97dc1c19455c14cf10602c039fd38530e968e802270e587dfea45",
+      "pair_hash": "3bada924d230569f2b8338d5794edd31f7b613881faa22a769dbbc63b52eee3b",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_85a00c20c13dacec9c3984ac",
+      "source_id": "0399474883bdaef4b39d3c396318662e9b61551995062e3859291159d4ec47f2",
+      "pair_hash": "736511b3392286a7f4f6c0c9daa48b564808029066f651838e57b1bb21d55061",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_74c529d7ee0d6da5c08f93ff",
+      "source_id": "f4f5fa4e84b8cad2bd74f713a621c4d6f395407b903e4addb9402d57e57bcf1d",
+      "pair_hash": "91b7f8166413db30663fe864b4eec44bf853c95b16fd8c4b5fc974ef20326fbb",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_d8dc6ae12407e9adaba71e4b",
+      "source_id": "99cd5139d2467e0923312253a246f135deeea50fc5bce2b2c8125a15e66944b0",
+      "pair_hash": "061994a6980f4e6f32426f27b3d99da42d5eda87edceea6d5f176955cbc59e6d",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_77d0f50698ae2c19d75fc378",
+      "source_id": "59b79982648620641acd74effb5d1f3f7d79cd46b8f051c807a8eebecfb9f108",
+      "pair_hash": "8013822c21be21774eb2d6db4d52e0eb11eef4e1c1ae31520afce79e7b1d735a",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_a479a3a092ba086c14e7bdbc",
+      "source_id": "8782180e8ae8e5d58b609f9e9bfdd9948a77db1a12906f3e8437934229790828",
+      "pair_hash": "4cd5f8622951c799eebd9ebfbc00b0b14f2e303dafe1f7e99e2cf519dd50efe1",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_0905bf70c7ecf3105623a35c",
+      "source_id": "d57991c92ec2a7bca85920151c5b623f1ec32fcd133d4a09b89f66bdcdc85102",
+      "pair_hash": "7f52bfeefd324baa99946fc13e440c82de1c8cf7008ff6cbdd0087b149f33609",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_3f3d38e7db8ff316f44ba115",
+      "source_id": "aa54d549da7953ba9878a3f04c75b5bbc4ea0d3d2e8fd62d855ad78ce1e8f80d",
+      "pair_hash": "eabf162ca713a31c2ef554a990e10562f08a931eada808dc563740747d4b9585",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_9c1ddff9b48854d374ffa084",
+      "source_id": "ff35bf30cef8f8c268a4ff8306570128012294d1baafc062de8e8b7d09126fa6",
+      "pair_hash": "3f22fdd755487fd4f79d3bee683b381320a28d7a590b8bc0571192dbeec1f16f",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_17b03f485699886a65b19e6c",
+      "source_id": "0d86337f80d06facdd55c2ca0a4df283b2b1e9202fbf90bf9f3dfbba798b580b",
+      "pair_hash": "85150d6f76dabf3657d72e775df6d1344bcdec479fe9361dd029c698498cc526",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_06deeb6e2646b1f2e8a0844b",
+      "source_id": "58a2e281de38ed71ff67e8f38b8b4e7982ac160c9240440f8bee9cba8adaa654",
+      "pair_hash": "06dc2c4f0c086652deeb1a4322b7f675c4c9544467635efe4f60b1afefbca67c",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_0b157eb2775afc63ea1ae07e",
+      "source_id": "92a6d9ed7136ebee1d1ecbd11d45143aa12c16fc44e84380f17e784ebc7d370b",
+      "pair_hash": "dba578d08bd72d8b18284f7d19e313d3ff276f06e962f4b361f787a202261533",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_47af09a9ebf4259329ee3f98",
+      "source_id": "936d3ed39bca7e57464050f2990c9f7a19fc0ab5ae5fd2372a9257cb1e2cdb47",
+      "pair_hash": "9ed06927214180095219b182a1f69e71c79e96f66e10f96559039c3fa766cd87",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_16082aa90d6d7ca4b2087de4",
+      "source_id": "6936f332a61e680fa703712e4af08c091531b2ef445867c8e386237a5386f6a1",
+      "pair_hash": "516977d80601a0a5d66490c21240d83aa89c038a32c8a99ba815819c89c54674",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_1e44542f9a22619447599b8b",
+      "source_id": "1531bbe47565cf6f57d1ea967cbdad1f356b3106528883a0eb59e26cf5ea9dcb",
+      "pair_hash": "9eae690877b62e8cdbef4120387a17e9b275cf0674415512d9ff078febf54809",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_f2132deb92a826421b4f247c",
+      "source_id": "d0f3181edcc9f3afa3e509a5aebb411de874622fdc8c566e7bd25ece6e58d078",
+      "pair_hash": "ba6bd3573e47356d7913631ccae74f0837f2490ae9ae12e6d8be1cbdbc1de392",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_481ca039eefdedc2e40e399f",
+      "source_id": "ba8bea38133016fac001f69f6310e85602965537e76c9345c06004f7986ac9b8",
+      "pair_hash": "ae8994fd16f478edb117c656411c426c015d4c17abe38ba449030a15e754ba45",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_3e03c4276a29cd42a28f6b32",
+      "source_id": "146157e47beb57df1d7600820541bef65184e535f26a26dc217fefac83c82774",
+      "pair_hash": "76b5771cffd5523f013a024cd7d14e0287e08744fa0cd7542702f12b1859379c",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_07a4aadb54e526656f3a994c",
+      "source_id": "83cc0bdecf19c654289b168093f901b1012c74add1dd6ddf2d498cc108f4ef21",
+      "pair_hash": "8190c864146e3f4b9bbc2a25d2ed7cb792b5fe358f8b45547357ebee94cf1869",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_555b10846aeeb0098f31a39d",
+      "source_id": "c2f71c448fdef97d2afe25477cfb03a8d8fd39a79ad96ca76e90d75730c82df7",
+      "pair_hash": "3bdeb0cbad06b7798b1fe2b8cd1555710fc55dc592c5be0bc1f0ec363fc99c0e",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_1eba540f7afe138e994e2426",
+      "source_id": "c2ce9c2ebfbc477a0240cecc677636967759bb1f22e0bc4224a3da802e143f59",
+      "pair_hash": "91a8b5dbbd055ce11574080598462b717b95ba561cebddf963beea1f7de3f3f3",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_0e922f48ff9cf8396675385f",
+      "source_id": "80bce13d904258e008a36c4449d6a57babf1e4afefaf8e63332d732893e52e71",
+      "pair_hash": "0ecac3478e113749f7a38aca79045789c61a21e45bd4ee609b749d6a38c0a549",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_7f7dd298746017630d94fb7e",
+      "source_id": "35819f947e91748d479740a7a38ecc4b86b42742e5afc79d05b12ea52b7ceb69",
+      "pair_hash": "c9940aacc9f1edded90081d8016dba1f7fb959b8a322a613ac133361e239800f",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_5a3e68a9aae65cd312b96894",
+      "source_id": "9401ac254168d4654f23fbe90701630204855b495e2b773bd8a7ae4eca0c4709",
+      "pair_hash": "bcb8436d547ae5a209f867a6cc79e77eafb2c85b2dc6cd86512955abdddb122c",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_fe4f2016ba1af0f127df87a9",
+      "source_id": "1746b71a8eddca3eb607c3c0d8efe5544f71ca2dc95920af8221bfb5ae6bc75b",
+      "pair_hash": "4cdda03a5fe517bb35d2a401b6404f84ab51218ef5a7069136a676ead1bdf7da",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_8c8c0b579228fafbda4c65e2",
+      "source_id": "b6775c7ea52ae905058d8c54f677000ac0f5dcbcf1479ac45a14cdd42010ca7a",
+      "pair_hash": "cb11457280f56b99a2f165a68d83f8f746acb3ae76ad471a3a53a08cf092c8f1",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_a4c41abdfc3220b1922238ee",
+      "source_id": "2513ee2b45fda733a8979de8192251ffed2601dc11ef884a8eb5b49a20bd7b0a",
+      "pair_hash": "dbfda6894bd5bd19f37c518961952bdba3af564c9cb331f4344cde48dd5b7743",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_08f599d3e9df9507262aef72",
+      "source_id": "a45782aa541af997a71f6de205a2632ad2b1a35daf734d94cf0082e156f7ba5d",
+      "pair_hash": "7ae227b339f38b0fd8f3560cc80057a0a7ea516443e75a2e2780c88ada183162",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_9d62ab05d4340a2d9c0d705d",
+      "source_id": "52fc27b18d7fb63d63c84e5f30de07e2b5300d94d3cd6a311d2a8bd361b67a44",
+      "pair_hash": "d97bbc75e2ae28a0f071c874d310e48542e594421388ff8ffcb127649df809ac",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_6310f6f85aec549b2339976a",
+      "source_id": "7acdf12fac3a6a6d0efb39ab1194d93471047a94772aec6be7a870d7c8c08e86",
+      "pair_hash": "3527b5aed3bbfd6b2934d653b06a2dedecf3f71a19e8bb15370eb4a198585c08",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_03323697f45973a3baeec731",
+      "source_id": "f1a75eededabd30a888635798016e0c6cb237378d835677aa7c2da452b2bbb95",
+      "pair_hash": "a1e627338c390ac965cbf8dfa2d1d3d34756363a440b82ad2097a087294fc475",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_8e284ae704f147ac66e8a980",
+      "source_id": "8517b74784d6ef1fb2d5f3458e7930bfe6e2719ad50063d67beaa57742dfdac7",
+      "pair_hash": "6f54c21071198b1db16cc5e56c60d11789a7c51de733ba41c6eb3a4821231cf4",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_8c54913f3df561733c52f3eb",
+      "source_id": "9ee9a036df4fb30a476aa2f4915f995a32b8ab53fda790b23c82ad03473146de",
+      "pair_hash": "c29a2f5fcbd44dd3101fcb17c63b1088930748fea56e6d764de9224fb5821b22",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_485f3963288231d32a9ee524",
+      "source_id": "880761fd7369ce54bdd11d52e754f357b575612c5b765b8d15331b48165a0020",
+      "pair_hash": "da9414c052009d5161dcaed79686cf8e3433778d0701cffd7e8b967e2acc9501",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_844022e05e906c86f774c895",
+      "source_id": "4f91e8481ef9f8a0e9944d1e1e9b5c34871593bfdf3c8f3707493e315e61f5e8",
+      "pair_hash": "b794cdf8ff9d0ff5fbfa4e0aa18a2d132950321bd61a70790f013c7066edf74d",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_b9d4bf7175201c99c4fdba57",
+      "source_id": "c3b0f97a5df074b8b141edb17c37e4d4fc4b4864fb82a3c0174f6ab249a008dc",
+      "pair_hash": "12e3643284779bb3a05869166ec644d9d683c79342ccff543fdfc7608705c34e",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_18277d4cc9ce561fd96b8c47",
+      "source_id": "cd227b9b913ecff5569e110cf83c2649924db58a876728dbd1b6c0ec120dadcb",
+      "pair_hash": "40261977d6efb503346f89d2fa0c196fb78340ad2b55cd50c2ec6b75ef102301",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_ec34b1544c1aa8763dd9b7b7",
+      "source_id": "f61640f3c2958e5e6f4d3550b2b914b241a8a52711f5a72a434f1ad06ea56553",
+      "pair_hash": "b15564e4ac3a8a1a8d1252588a2b1d79618c05d3b95df4f3a74ba17b2810c071",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_a1c82ef7d17f5cbf9e6c2be9",
+      "source_id": "84b65ed6e75c26b4d5d5c7414eefbdb5f935e9281f74676e311ebc89ec0011be",
+      "pair_hash": "f00ff3597de13712995ecfcc98fa28b6de194fe7fe9225d523c3df3ba6380051",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_309f4bee2ea08d61632b73ee",
+      "source_id": "10850eea4623c14d466a822715031247abc9fe7aa003c0c8e395135ebc884629",
+      "pair_hash": "2683933fac3350948e775edd263f46eb61d929708be252b1523b1fc81ab1ab69",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_bd82e36b383ebef45c4eea7b",
+      "source_id": "967517fd49a644409fb320d81072a0d10cde0d130e063edcb43787951bed5a1c",
+      "pair_hash": "7c223e6faf5af6a4c6119b9328a4f85bc0e658e38cf064169c5235ee1e38559b",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_140a154fdedc1f631fde2d15",
+      "source_id": "5918064996963fd6ee6e25e5f4ee472ebb028aa495a8ba73e65346f2ec855de4",
+      "pair_hash": "2868b77ddbdc84ca51618f452fe6fc66037401f978a5036a1f9393e15770fb26",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_d6938c6182fd30efffbf3595",
+      "source_id": "fcfe427524d31ec323fee8d3c15b065c64dc8894b5625018ab84e84bc75950b6",
+      "pair_hash": "f3fb2bc590d56742b2a4d74aa4b655ca01bb658290b63aae39d8cfa1fbd6a7f8",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_60762ea4fac640b822838292",
+      "source_id": "5d4c2aa6fad49a9653ca02f07b282a4d2ec5b7d3bc26129b3700961a4b9046f3",
+      "pair_hash": "914d76c2c311c6bda8abe9a08cb9b80ad466e52408c1b4417124a3dd8b455d83",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_6dec21667e21449faacedc4f",
+      "source_id": "5788bd32c644cc3dc45f4cb65d3154b88823922c636ce20d684daa5a3f5e7918",
+      "pair_hash": "891ce92d7f691a1338bd66416c8704d0c2d1174768cf0922c9debeab4929ab69",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_5da4b28e31f48c14267b038d",
+      "source_id": "c85ac849cd945b7940df6080d8a796400301fc0892bed5a15121af3173efcfad",
+      "pair_hash": "779c0ef57f18874af62f9ac50f1a3861829c84c56ef6cea45a6aa1093ac1e1f5",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_cbcc7035797ead2b90a3949d",
+      "source_id": "84ee8296e113a1ff31888909b533e353ca8cb4d3f60dcdcba8efb27990c0d275",
+      "pair_hash": "73d9ecc598fdc8213c068a06d06dbca6e87867aa35ef9f981d01ad226568a507",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_ba15acbb2e93a8e4931e9e57",
+      "source_id": "a3599a0c8595c680db60b11bcb5804e0123f56831992debecbf317bbb8c4b826",
+      "pair_hash": "08d7c5a51c272b99a0d9ccce1a208588a5ebfaef4ead952da108198a9180d2a2",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_a02dbf87c0b64596707cc565",
+      "source_id": "d83b4648820c1134347a9300aadc32106a6052e6d2aab8743e777d940de557f9",
+      "pair_hash": "a62c6110c8f9a07be34c01f3e10b887c7402bdd64c682c9e36c0193a4b3740e5",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_a884f19f6e77c48d51c15355",
+      "source_id": "289528dee353dd5b0c96777c702cf510ada43a61658ccbd2cbd31827aba7a9e3",
+      "pair_hash": "85a0ca3f06b0a4ee96638fc0439ea8289b7e7786d5e907fbe9ba47903bc17980",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_2e6494083a43c94bad74debe",
+      "source_id": "6baa0b5a94468d2d93d3fb241459af424654078fefec9abf7f445d62c9fb3af2",
+      "pair_hash": "b2a939f30c788fda834da7717889b375092a873887c5cb6e953b3c22f9851fea",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_b808f294999a6198e9d67739",
+      "source_id": "37295a89fe26fd0b54d810609123452d175eda3737189cd38aa120d3eb62af58",
+      "pair_hash": "97f75994ed6afc6a33ab5c32e3eab41b288a9375945dac75d504c8eb07373bb5",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_0258fc627d7f9726426f47f6",
+      "source_id": "d13df822a448f1962ba20adb05ae551c2c14e2533f2a0e268f94210d50ef5783",
+      "pair_hash": "54b34a0fddbe201671e1f45f070ae511370f044243c3a0412f5c48482a01730e",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_b4501d002c4348bb57aa2ce4",
+      "source_id": "8dd296b76f5116f79d8092b4caa66a9554b5e19a0975b7212c20f2e75518b892",
+      "pair_hash": "b8133811d9cfe65803e4ecc6367a5c526abb5e837223c2d3204f7ca51423b332",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_be618de46c0e35dbd10fac5e",
+      "source_id": "d5a21be74ee6152c2d0094573b464a37102e395cc9cdf27ced630859ad9f4c4e",
+      "pair_hash": "e2b51dd1a30459ccc8cf23205ec0facd8c2614caf9a9dada6c31b462db37351d",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_a0d4233d080b8bae285cd9fa",
+      "source_id": "93440e6a8b52267c7630e5886a252bd543c6dcc802cc670f9327cde69b89297f",
+      "pair_hash": "8fb30cfb2f205b0931f71d045465453d6a58a5c4438e0af533f0769fc9df6841",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_831d3108232b251ccc2d403d",
+      "source_id": "a6745a2d25d8ac722f22c85c8a38c927e04620106165214b7d7d7acd82291c3e",
+      "pair_hash": "41d39251777dcee7f37a2f9e6e29fe59316c1fa524ca4e8424138ed2df9630be",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_9b35c1de10ea1d7a1de572bf",
+      "source_id": "4a7eeff93ec642142f6cb7058ede09310751d413e275ff4033dba8612c5d8505",
+      "pair_hash": "f64694163b4ab3b60253ac480baf45423eb82f6ae3f2db7c8aa441b11765f711",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_b01f142c62cd2a397d58a4bb",
+      "source_id": "b6690494a9e57d35f853d38a0a3e265c8a51ebab273e9e29c1756f5a252c1380",
+      "pair_hash": "33e2379c9ac4b510435b89244607413c6044552a24d049d6f0ee4b67de574431",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_bb6585ecf52df6dea7dc2e46",
+      "source_id": "e4c123426281a67b52eb44e349aee38d0458922adf8c28f75f6eea1c547b523d",
+      "pair_hash": "06c1f1041568f54ea8bdd2f6c426a7df7bbbcc474fcc1b0d5e92770fa2f1ccb1",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_ecc5bc4424ae1dac9b678909",
+      "source_id": "d91a69db781ce94573af3ac67a54749ab83bafc519840993843f7b83c338e3ff",
+      "pair_hash": "d5c8ea617feb3a4e45c06e4d0875f5c8c3cc0eb4e51c0c262c2d3ef1e7f1003f",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_9f30123df24461e036185d71",
+      "source_id": "0e60c0b25fe0f43681d337f10f6bd778a0cb577771e0c833069cb4033f68afe7",
+      "pair_hash": "c66135af1c381c04b4ba096eb4c10c6bf0a182426aeb370003e2cc4effa6b83a",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_5e46a8d3f462339cf830d464",
+      "source_id": "a35617660c00cb51c7a7c3b323631eecc5c4347d0c90656dbdc43af126b9be68",
+      "pair_hash": "672dbd98104b7260c6b2d0733206ac3b37c6b57c08abcf50ec2c3956cc3ec701",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_cf156a067f7f4632ac49e564",
+      "source_id": "69d9fd42a0c225531bd79554cea0b55fe0076abc80bad42860367ae4842a2c23",
+      "pair_hash": "a108e26ae9fdb3f76d7a77fa088ee393392b52b14aac3ccc9582f2e77b1d6305",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_7a8ed886892a7004b1f7e54d",
+      "source_id": "e55a82b0d4d930c20ff6924628dad26e83774c6388b3be62f1dc8902fbde9cfb",
+      "pair_hash": "771bfdb27cc01f2676ac9fafbe536823630785c3db455125a008f991109bcd0c",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_3e4888b27dd524135960cc97",
+      "source_id": "0e6f14857444a10e24d8c954aa436c00786063a72b27966808698baeaaca52f0",
+      "pair_hash": "5c2973473701b6119f507cb255eaa565fe859569e4a1b13bd0ed531d4128bba8",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_79c387da3a7525169ad6bc65",
+      "source_id": "6b0e0b11177b2cc7d1867d3104b75fc787e7346b2c58cb93d94f1ee33072082b",
+      "pair_hash": "efe1adf529210228000f68d71e1eca6ea97073eecfa602363afad8300d2163f1",
+      "population": "test",
+      "constituent": "ExpertQA",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_6a0e099cbf7121ceeae64a3a",
+      "source_id": "7feb1023dc411a2c9ecac5e15fcdb9d45c46657d364b1758182d11679922db2a",
+      "pair_hash": "d27cd7b449675bf9732bf9d2782c99cd2fba9e0d6036dbdb8c6e88d2162bde2c",
+      "population": "test",
+      "constituent": "Lfqa",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_3e098b2394ce53c723b3c2ed",
+      "source_id": "ef5cb9dd4832b4c85dacb72c15070da2685b9e815409a41c7f2ef4dcbfc27e46",
+      "pair_hash": "bee12d15b6bbd1a02d5f8f4db1d1601c9a652ffa549b8d8ceffbe5676108bc25",
+      "population": "test",
+      "constituent": "TofuEval-MeetB",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_7a9cce9dfbaadc3ca2408fc0",
+      "source_id": "551d2e5c09a4f7fea08d8dac9d2a1478e63376d6165c09859fe1a43963d30be1",
+      "pair_hash": "8fd0841e7d2d89374f7e1cad15d0251532bf0cb6612b09fbd7adf1098f024348",
+      "population": "test",
+      "constituent": "FactCheck-GPT",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_bbcfa3e8cf52695defc6ab48",
+      "source_id": "c1a4ff19a93e7dddbbd6f5d28f6b835a247496490058f431b026e4274f049403",
+      "pair_hash": "b13f79aa4140234b2748fc68eea40e72ae84c64931f11b0443e12ce30ce1b83a",
+      "population": "test",
+      "constituent": "Reveal",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_053c35cb25f3f611b085997b",
+      "source_id": "131992557b5a039f541766b1d2f925c71399e11979753a8d3edf58b329a6452c",
+      "pair_hash": "66cf34853cbca4673532cdcb2bde32d1bd8fd9ac57ecb5b5c30997f23458424c",
+      "population": "test",
+      "constituent": "AggreFact-XSum",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_0e2ba735e4d621ce5e5d6e5b",
+      "source_id": "8b56f2cf5d1bba4044cb35df10ff90edd4473de886fcb3ee9bdb7f167b37e536",
+      "pair_hash": "b0c4bce89b089ffdfda25c67b1b48950b8f2e1750f457817bad9e0aea8dce0bf",
+      "population": "test",
+      "constituent": "AggreFact-CNN",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_bb6d91cd9144556bb702c988",
+      "source_id": "96b7046d0159e77680f8825769728b1de9e8f1b68d7015d3bb89eaf6e319ddbc",
+      "pair_hash": "c2509a7b6f551b003a92ab8622fc2ea81567d33b4da43a4cb6f6c62c8c3d5f0a",
+      "population": "test",
+      "constituent": "Wice",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_5a51186f193ba4de815eef04",
+      "source_id": "39af6554436afa8a287db59eab7fe6cff4612c55c99c87c021a40bc6e3fb64c6",
+      "pair_hash": "c4fea6981b3a57094c0c517ff46227061f9bb74caff2800c3b1483fa68bfa6c8",
+      "population": "test",
+      "constituent": "ClaimVerify",
+      "official_label_for_sampling": 1
+    },
+    {
+      "id": "aggrefact_21f224f1cf3532b6de9b50b0",
+      "source_id": "8fe3a6ca61d65cf0f96a3af8e072a6ff230139f8f99c744e72facfed0e990979",
+      "pair_hash": "5af8c9c617b16ece1c1060f5a89d0a8cb774b8703e02a605930329d45665e9fb",
+      "population": "test",
+      "constituent": "TofuEval-MediaS",
+      "official_label_for_sampling": 1
+    }
+  ],
+  "excluded": "RAGTruth constituent; duplicate doc/claim; dev documents present anywhere in official test",
+  "scope": "50balanceddev+300balancedtest; approximately equal constituent allocation; sampled evaluation, not official leaderboard",
+  "contamination": "Identifiers retained for audit. MiniCheck authors state training excludes this benchmark; exact upstream model-pretraining overlap unknown; no guaranteed contamination-free claim."
+}

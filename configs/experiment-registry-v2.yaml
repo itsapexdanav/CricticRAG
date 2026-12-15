@@ -1,0 +1,65 @@
+schema_version: '2.0'
+primary_run: results/smoke/paired/smoke-20261206-v2r2
+scope: Phase 1.5 development complete on same ten smoke records; scientific validity
+  and pilot readiness not established
+conditions:
+  E0:
+    definition: historical three-state sentence algorithm replay under pinned current
+      transport
+    status: implemented; offline fixture validation only; live execution pending
+  E1:
+    definition: immutable draft baseline on original atomic population
+    status: executed on five FiQA and five original RAGTruth responses
+  E2:
+    definition: same-model original sentence verification with exact source-span projection
+    status: executed on same five FiQA and five RAGTruth development records; diagnostic
+      only
+  E3:
+    definition: cross-model original sentence verification with exact source-span
+      projection
+    status: executed on same five FiQA and five RAGTruth development records; diagnostic
+      only
+  E4:
+    definition: replay original atomic critic without NLI gate
+    status: executed on same five FiQA and five RAGTruth development records; diagnostic
+      only
+  E5:
+    definition: atomic extraction, critic and NLI assisted selective correction
+    status: executed; structural checks passed; severe supported-information loss
+  E6:
+    definition: separate FiQA additional retrieval with original and expanded evidence
+      evaluation
+    status: implemented; offline expansion validation only; stronger gate and live
+      validation pending
+  E4-P:
+    definition: revised critic prompt with full original evidence
+    status: executed on same five FiQA and five RAGTruth development records; diagnostic
+      only
+  E4-S:
+    definition: same revised prompt with selected original evidence
+    status: executed on same five FiQA and five RAGTruth development records; diagnostic
+      only
+  E5-A:
+    definition: audited selected-unit NLI with strict agreement policy
+    status: executed on same five FiQA and five RAGTruth development records; diagnostic
+      only
+  E5-B:
+    definition: bounded secondary full-evidence review of disagreements
+    status: executed on same five FiQA and five RAGTruth development records; diagnostic
+      only
+  E5-C:
+    definition: same review with explicit unresolved qualification
+    status: executed on same five FiQA and five RAGTruth development records; diagnostic
+      only
+  E7:
+    definition: constrained factual revision
+    status: deferred; no live execution justified while verification unreliable
+human_review:
+  final_selected_fiqa: 50
+  final_selected_ragtruth: 50
+  actual_new_annotations: pending
+pilot: not authorized
+final: not authorized
+lab_deployment: not authorized
+phase15_comparison: results/development/phase15/comparison-v2
+candidate: E4 provisional architecture; pilot not recommended yet

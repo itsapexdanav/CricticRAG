@@ -1,0 +1,1729 @@
+{
+  "created_at": "2026-12-06T13:36:34.219780+00:00",
+  "branch": "research/criticrag-v2",
+  "git_head": "d91d4ddaefe79276d91726b0254c81e5357ed32d",
+  "working_tree": " M .gitignore\n M README.md\n M configs/dataset.yaml\n M configs/retrieval.yaml\n M critic/correction.py\n M experiments/ablations.py\n M experiments/calculate_metrics.py\n M experiments/model_comparison.py\n M experiments/run_baseline.py\n M experiments/run_critic.py\n M experiments/run_rag.py\n M generation/claim_extractor.py\n M generation/generator.py\n M ingestion/fiqa.py\n M pipeline/critic_rag.py\n M pyproject.toml\n M retrieval/bm25.py\n M retrieval/dense_search.py\n M retrieval/hybrid.py\n M retrieval/reranker.py\n M retrieval/rrf.py\n M test_verifier_model.py\n?? .streamlit/\n?? CHANGELOG.md\n?? configs/experiment-registry-v2.yaml\n?? configs/model_artifacts/\n?? configs/model_candidates/\n?? configs/phase_approvals.json\n?? configs/smoke-v2.yaml\n?? critic/audited_verification.py\n?? critic/development_correction.py\n?? critic/evidence_selection.py\n?? critic/nli.py\n?? critic/verification.py\n?? dashboard/\n?? data/manifests/\n?? distributed/\n?? docs/ARCHITECTURE.md\n?? docs/DATASET_PROTOCOL.md\n?? docs/DISTRIBUTED_EXECUTION.md\n?? docs/ERROR_ANALYSIS.md\n?? docs/EXISTING_PROJECT_AUDIT.md\n?? docs/EXPERIMENT_LEDGER.md\n?? docs/EXPERIMENT_LOG.md\n?? docs/EXPERIMENT_PROTOCOL.md\n?? docs/GPU_SETUP.md\n?? docs/HARDWARE_INVENTORY.md\n?? docs/HUMAN_ANNOTATION.md\n?? docs/HUMAN_ANNOTATION_PROTOCOL.md\n?? docs/IMPLEMENTATION_PLAN.md\n?? docs/ISSUE_RESOLUTION_MATRIX.md\n?? docs/METHODOLOGY.md\n?? docs/METHODOLOGY_V2.md\n?? docs/METRICS.md\n?? docs/METRIC_DEFINITIONS_AND_VALIDATION.md\n?? docs/MODEL_AND_VERIFICATION_VALIDATION.md\n?? docs/MODEL_SELECTION.md\n?? docs/PAPER_DRAFT.md\n?? docs/PHASE1_5_VALIDATION_REPORT.md\n?? docs/PHASE1_FILE_INVENTORY.txt\n?? docs/PHASE1_IMPLEMENTATION_REPORT.md\n?? docs/PROBLEM_ANALYSIS.md\n?? docs/REPRODUCIBILITY.md\n?? docs/RESEARCH_LOG.md\n?? docs/SCIENTIFIC_ROOT_CAUSE_ANALYSIS.md\n?? docs/SMOKE_TEST_REPORT.md\n?? docs/STATISTICAL_ANALYSIS.md\n?? evaluation/answer_metrics.py\n?? evaluation/development_metrics.py\n?? evaluation/human_annotations.py\n?? evaluation/independent.py\n?? evaluation/paired_metrics.py\n?? evaluation/run_summary.py\n?? evaluation/semantic_citations.py\n?? experiments/export_run.py\n?? experiments/freeze_protocol.py\n?? experiments/phase15_audit.py\n?? experiments/phase15_fixtures.py\n?? experiments/phase15_nli_probe.py\n?? experiments/phase15_qualify.py\n?? experiments/phase15_run.py\n?? experiments/qualify_encoders.py\n?? experiments/run_extension.py\n?? experiments/run_paired.py\n?? experiments/sampling.py\n?? experiments/storage.py\n?? generation/audited_extraction.py\n?? generation/source_alignment.py\n?? generation/token_budget.py\n?? gpu/\n?? ingestion/ragtruth.py\n?? metrics/\n?? pipeline/additional_retrieval.py\n?? pipeline/paired.py\n?? pipeline/schemas.py\n?? pipeline/spans.py\n?? requirements-v2.lock.txt\n?? requirements-v2.txt\n?? results/development/\n?? results/infrastructure/\n?? results/qualification/\n?? results/smoke/\n?? scripts/\n?? tests/\n",
+  "phase15_source_files_verified": 172,
+  "historical_files_verified": 87,
+  "reviewed_documents": {
+    "SCIENTIFIC_ROOT_CAUSE_ANALYSIS": "a1d5ddafc2f0aac9c8fa46984a0db51f69d35233ebae97f41dc9bf5bee4303ff",
+    "METHODOLOGY_V2": "a35759e2cdb120383b296cc4d69c15bc2153416ba578024111d15dee71fe5912",
+    "MODEL_AND_VERIFICATION_VALIDATION": "b3e118dc07df5568bd402be162a68d76f93b620b3c8e09cbaae2565a44c8f3df",
+    "EXPERIMENT_LEDGER": "3a925397e7ec0c9e66680e5cd9ec4677fc2f9c33cd02d469d399f2462d7228b0",
+    "METRIC_DEFINITIONS_AND_VALIDATION": "7689d40065af3a7e1b721164159eeb9f9b8df78ac9573a9eee9caa444ebdd669",
+    "HUMAN_ANNOTATION_PROTOCOL": "0af67d21fd9ea554a1fc35aa815681789cb0c554c6d9e4c320165a2f18819c47",
+    "PHASE1_5_VALIDATION_REPORT": "cf4341cc66524539d9a8ff92cae9967ae02372acc06d161c6c2c64de756f6997",
+    "RESEARCH_LOG": "e9ef36d832eb100d09a4e698699203518e0fdc9b5613ef8060f917bc1e2b32a6"
+  },
+  "ten_policies": {
+    "E1": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "macro": 0.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "macro": null,
+          "eligible_records": 0,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 0,
+            "denominator": 12,
+            "value": 0.0
+          },
+          "macro": 0.0,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 0,
+            "denominator": 12,
+            "value": 0.0
+          },
+          "macro": 0.0,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "macro": null,
+          "eligible_records": 0,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 0,
+            "denominator": 12,
+            "value": 0.0
+          },
+          "macro": 0.0,
+          "eligible_records": 4,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "fn": 12,
+        "tn": 30
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "empty_answers": 0,
+      "qualified": 0,
+      "retained": 42,
+      "completeness": 3.2,
+      "paired_residual_difference": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    },
+    "E2": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 25,
+            "denominator": 30,
+            "value": 0.8333333333333334
+          },
+          "macro": 0.82,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 5,
+            "denominator": 30,
+            "value": 0.16666666666666666
+          },
+          "macro": 0.18,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 25,
+            "denominator": 30,
+            "value": 0.8333333333333334
+          },
+          "macro": 0.82,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 9,
+            "denominator": 34,
+            "value": 0.2647058823529412
+          },
+          "macro": 0.2577777777777778,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 9,
+            "denominator": 42,
+            "value": 0.21428571428571427
+          },
+          "macro": 0.18882783882783882,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 3,
+            "denominator": 8,
+            "value": 0.375
+          },
+          "macro": 0.2777777777777778,
+          "eligible_records": 3,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 3,
+            "denominator": 12,
+            "value": 0.25
+          },
+          "macro": 0.15476190476190477,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 6,
+            "denominator": 20,
+            "value": 0.3
+          },
+          "macro": 0.17424242424242425,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 3,
+            "denominator": 8,
+            "value": 0.375
+          },
+          "macro": 0.2777777777777778,
+          "eligible_records": 3,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 6,
+            "denominator": 20,
+            "value": 0.3
+          },
+          "macro": 0.17424242424242425,
+          "eligible_records": 4,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 9,
+        "tn": 25
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "empty_answers": 0,
+      "qualified": 0,
+      "retained": 34,
+      "completeness": 3,
+      "paired_residual_difference": {
+        "estimate": -0.05576923076923076,
+        "ci95": [
+          -0.1173076923076923,
+          0.0
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    },
+    "E3": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 27,
+            "denominator": 30,
+            "value": 0.9
+          },
+          "macro": 0.8866666666666667,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 3,
+            "denominator": 30,
+            "value": 0.1
+          },
+          "macro": 0.11333333333333334,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 27,
+            "denominator": 30,
+            "value": 0.9
+          },
+          "macro": 0.8866666666666667,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 9,
+            "denominator": 36,
+            "value": 0.25
+          },
+          "macro": 0.17435897435897435,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 9,
+            "denominator": 42,
+            "value": 0.21428571428571427
+          },
+          "macro": 0.16959706959706958,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 3,
+            "denominator": 6,
+            "value": 0.5
+          },
+          "macro": 0.3,
+          "eligible_records": 2,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 3,
+            "denominator": 12,
+            "value": 0.25
+          },
+          "macro": 0.25,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 6,
+            "denominator": 18,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.1875,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 3,
+            "denominator": 6,
+            "value": 0.5
+          },
+          "macro": 0.3,
+          "eligible_records": 2,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 6,
+            "denominator": 18,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.1875,
+          "eligible_records": 4,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "tp": 3,
+        "fp": 3,
+        "tn": 27,
+        "fn": 9
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "empty_answers": 0,
+      "qualified": 0,
+      "retained": 36,
+      "completeness": 3,
+      "paired_residual_difference": {
+        "estimate": -0.075,
+        "ci95": [
+          -0.225,
+          0.0
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    },
+    "E4": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 28,
+            "denominator": 30,
+            "value": 0.9333333333333333
+          },
+          "macro": 0.95,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 30,
+            "value": 0.06666666666666667
+          },
+          "macro": 0.05,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 28,
+            "denominator": 30,
+            "value": 0.9333333333333333
+          },
+          "macro": 0.95,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 10,
+            "denominator": 38,
+            "value": 0.2631578947368421
+          },
+          "macro": 0.2278138528138528,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 10,
+            "denominator": 42,
+            "value": 0.23809523809523808
+          },
+          "macro": 0.21382783882783882,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5
+          },
+          "macro": 0.5,
+          "eligible_records": 2,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 12,
+            "value": 0.16666666666666666
+          },
+          "macro": 0.07142857142857142,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 4,
+            "denominator": 16,
+            "value": 0.25
+          },
+          "macro": 0.08888888888888888,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5
+          },
+          "macro": 0.5,
+          "eligible_records": 2,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 4,
+            "denominator": 16,
+            "value": 0.25
+          },
+          "macro": 0.08888888888888888,
+          "eligible_records": 5,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "fn": 10,
+        "tn": 28,
+        "fp": 2,
+        "tp": 2
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "empty_answers": 0,
+      "qualified": 0,
+      "retained": 38,
+      "completeness": 3,
+      "paired_residual_difference": {
+        "estimate": -0.03076923076923076,
+        "ci95": [
+          -0.09230769230769229,
+          0.0
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    },
+    "E4-P": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 24,
+            "denominator": 30,
+            "value": 0.8
+          },
+          "macro": 0.78,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 6,
+            "denominator": 30,
+            "value": 0.2
+          },
+          "macro": 0.22,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 24,
+            "denominator": 30,
+            "value": 0.8
+          },
+          "macro": 0.78,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 7,
+            "denominator": 31,
+            "value": 0.22580645161290322
+          },
+          "macro": 0.23333333333333334,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 7,
+            "denominator": 42,
+            "value": 0.16666666666666666
+          },
+          "macro": 0.14844322344322344,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 5,
+            "denominator": 11,
+            "value": 0.45454545454545453
+          },
+          "macro": 0.3333333333333333,
+          "eligible_records": 3,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 5,
+            "denominator": 12,
+            "value": 0.4166666666666667
+          },
+          "macro": 0.2738095238095238,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 10,
+            "denominator": 23,
+            "value": 0.43478260869565216
+          },
+          "macro": 0.25,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 5,
+            "denominator": 11,
+            "value": 0.45454545454545453
+          },
+          "macro": 0.3333333333333333,
+          "eligible_records": 3,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 10,
+            "denominator": 23,
+            "value": 0.43478260869565216
+          },
+          "macro": 0.25,
+          "eligible_records": 4,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "tp": 5,
+        "fp": 6,
+        "fn": 7,
+        "tn": 24
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "empty_answers": 0,
+      "qualified": 0,
+      "retained": 31,
+      "completeness": 2.8,
+      "paired_residual_difference": {
+        "estimate": -0.09615384615384615,
+        "ci95": [
+          -0.19615384615384615,
+          0.0
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    },
+    "E4-S": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 27,
+            "denominator": 30,
+            "value": 0.9
+          },
+          "macro": 0.9083333333333333,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 3,
+            "denominator": 30,
+            "value": 0.1
+          },
+          "macro": 0.09166666666666666,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 27,
+            "denominator": 30,
+            "value": 0.9
+          },
+          "macro": 0.9083333333333333,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 11,
+            "denominator": 38,
+            "value": 0.2894736842105263
+          },
+          "macro": 0.2569047619047619,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 11,
+            "denominator": 42,
+            "value": 0.2619047619047619
+          },
+          "macro": 0.2292124542124542,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 1,
+            "denominator": 4,
+            "value": 0.25
+          },
+          "macro": 0.16666666666666666,
+          "eligible_records": 2,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 1,
+            "denominator": 12,
+            "value": 0.08333333333333333
+          },
+          "macro": 0.03571428571428571,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 16,
+            "value": 0.125
+          },
+          "macro": 0.04,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 1,
+            "denominator": 4,
+            "value": 0.25
+          },
+          "macro": 0.16666666666666666,
+          "eligible_records": 2,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 16,
+            "value": 0.125
+          },
+          "macro": 0.04,
+          "eligible_records": 5,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "fn": 11,
+        "tn": 27,
+        "fp": 3,
+        "tp": 1
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "empty_answers": 0,
+      "qualified": 0,
+      "retained": 38,
+      "completeness": 3,
+      "paired_residual_difference": {
+        "estimate": -0.015384615384615375,
+        "ci95": [
+          -0.04615384615384612,
+          0.0
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    },
+    "E5": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 8,
+            "denominator": 30,
+            "value": 0.26666666666666666
+          },
+          "macro": 0.26666666666666666,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333
+          },
+          "macro": 0.7333333333333333,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 8,
+            "denominator": 30,
+            "value": 0.26666666666666666
+          },
+          "macro": 0.26666666666666666,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 1,
+            "denominator": 9,
+            "value": 0.1111111111111111
+          },
+          "macro": 0.16666666666666666,
+          "eligible_records": 2,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 1,
+            "denominator": 42,
+            "value": 0.023809523809523808
+          },
+          "macro": 0.015384615384615385,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 11,
+            "denominator": 33,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.42833333333333334,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 11,
+            "denominator": 12,
+            "value": 0.9166666666666666
+          },
+          "macro": 0.9642857142857143,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 22,
+            "denominator": 45,
+            "value": 0.4888888888888889
+          },
+          "macro": 0.5074102368220015,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 11,
+            "denominator": 33,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.42833333333333334,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 22,
+            "denominator": 45,
+            "value": 0.4888888888888889
+          },
+          "macro": 0.5074102368220015,
+          "eligible_records": 5,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "tp": 11,
+        "fp": 22,
+        "fn": 1,
+        "tn": 8
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 3,
+        "denominator": 5,
+        "value": 0.6
+      },
+      "empty_answers": 0,
+      "qualified": 0,
+      "retained": 9,
+      "completeness": 1.2,
+      "paired_residual_difference": {
+        "estimate": -0.2292124542124542,
+        "ci95": [
+          -0.3804945054945054,
+          -0.08571428571428572
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    },
+    "E5-A": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 10,
+            "denominator": 30,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.345,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 20,
+            "denominator": 30,
+            "value": 0.6666666666666666
+          },
+          "macro": 0.655,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 10,
+            "denominator": 30,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.345,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 1,
+            "denominator": 11,
+            "value": 0.09090909090909091
+          },
+          "macro": 0.05,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 1,
+            "denominator": 42,
+            "value": 0.023809523809523808
+          },
+          "macro": 0.02857142857142857,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 11,
+            "denominator": 31,
+            "value": 0.3548387096774194
+          },
+          "macro": 0.2689393939393939,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 11,
+            "denominator": 12,
+            "value": 0.9166666666666666
+          },
+          "macro": 0.75,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 22,
+            "denominator": 43,
+            "value": 0.5116279069767442
+          },
+          "macro": 0.36464646464646466,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 11,
+            "denominator": 31,
+            "value": 0.3548387096774194
+          },
+          "macro": 0.2689393939393939,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 22,
+            "denominator": 43,
+            "value": 0.5116279069767442
+          },
+          "macro": 0.36464646464646466,
+          "eligible_records": 5,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "tp": 11,
+        "fp": 20,
+        "tn": 10,
+        "fn": 1
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 1,
+        "denominator": 5,
+        "value": 0.2
+      },
+      "empty_answers": 0,
+      "qualified": 0,
+      "retained": 11,
+      "completeness": 1.2,
+      "paired_residual_difference": {
+        "estimate": -0.216025641025641,
+        "ci95": [
+          -0.39871794871794874,
+          -0.03333333333333333
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    },
+    "E5-B": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333
+          },
+          "macro": 0.7433333333333334,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 8,
+            "denominator": 30,
+            "value": 0.26666666666666666
+          },
+          "macro": 0.25666666666666665,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333
+          },
+          "macro": 0.7433333333333334,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 8,
+            "denominator": 30,
+            "value": 0.26666666666666666
+          },
+          "macro": 0.26666666666666666,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 8,
+            "denominator": 42,
+            "value": 0.19047619047619047
+          },
+          "macro": 0.17344322344322344,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 4,
+            "denominator": 12,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.23214285714285715,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 4,
+            "denominator": 12,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.19047619047619047,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 8,
+            "denominator": 24,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.1657142857142857,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 4,
+            "denominator": 12,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.23214285714285715,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 8,
+            "denominator": 24,
+            "value": 0.3333333333333333
+          },
+          "macro": 0.1657142857142857,
+          "eligible_records": 5,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "tp": 4,
+        "fp": 8,
+        "fn": 8,
+        "tn": 22
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "empty_answers": 0,
+      "qualified": 0,
+      "retained": 30,
+      "completeness": 2.8,
+      "paired_residual_difference": {
+        "estimate": -0.07115384615384615,
+        "ci95": [
+          -0.16346153846153844,
+          0.0
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    },
+    "E5-C": {
+      "metrics": {
+        "supported_retention": {
+          "micro": {
+            "numerator": 28,
+            "denominator": 30,
+            "value": 0.9333333333333333
+          },
+          "macro": 0.9416666666666667,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "supported_loss": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 30,
+            "value": 0.06666666666666667
+          },
+          "macro": 0.058333333333333334,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "unqualified_supported_retention": {
+          "micro": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333
+          },
+          "macro": 0.7433333333333334,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "baseline_unsupported_rate": {
+          "micro": {
+            "numerator": 12,
+            "denominator": 42,
+            "value": 0.2857142857142857
+          },
+          "macro": 0.2445970695970696,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "final_unsupported_rate": {
+          "micro": {
+            "numerator": 10,
+            "denominator": 38,
+            "value": 0.2631578947368421
+          },
+          "macro": 0.2369047619047619,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "fixed_denominator_residual_rate": {
+          "micro": {
+            "numerator": 10,
+            "denominator": 42,
+            "value": 0.23809523809523808
+          },
+          "macro": 0.21382783882783882,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "evaluation_coverage": {
+          "micro": {
+            "numerator": 42,
+            "denominator": 42,
+            "value": 1.0
+          },
+          "macro": 1.0,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_evaluable": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5
+          },
+          "macro": 0.3333333333333333,
+          "eligible_records": 2,
+          "planned_records": 5
+        },
+        "removal_recall_evaluable": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 12,
+            "value": 0.16666666666666666
+          },
+          "macro": 0.07142857142857142,
+          "eligible_records": 4,
+          "planned_records": 5
+        },
+        "removal_f1_evaluable": {
+          "micro": {
+            "numerator": 4,
+            "denominator": 16,
+            "value": 0.25
+          },
+          "macro": 0.08,
+          "eligible_records": 5,
+          "planned_records": 5
+        },
+        "removal_precision_complete": {
+          "micro": {
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5
+          },
+          "macro": 0.3333333333333333,
+          "eligible_records": 2,
+          "planned_records": 5
+        },
+        "removal_f1_complete": {
+          "micro": {
+            "numerator": 4,
+            "denominator": 16,
+            "value": 0.25
+          },
+          "macro": 0.08,
+          "eligible_records": 5,
+          "planned_records": 5
+        }
+      },
+      "confusion_evaluable": {
+        "fn": 10,
+        "tn": 28,
+        "fp": 2,
+        "tp": 2
+      },
+      "unknown_removed": 0,
+      "abstention": {
+        "numerator": 0,
+        "denominator": 5,
+        "value": 0.0
+      },
+      "empty_answers": 0,
+      "qualified": 8,
+      "retained": 38,
+      "completeness": 2.6,
+      "paired_residual_difference": {
+        "estimate": -0.03076923076923076,
+        "ci95": [
+          -0.09230769230769229,
+          0.0
+        ],
+        "groups": 5,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "unknown_original": 0
+    }
+  },
+  "phase15_evidence_sha256": {
+    "results/development/phase15/dashboard-comparison-console.txt": "88cba83504f7d72fa73fd1397edec056112194126e80c86a5f99a66d75f5ed7a",
+    "results/development/phase15/dashboard-comparison-validation.json": "44db141c070ec62009600bc3703c2e1207882765c2343aaddf32c125f7871dc1",
+    "results/development/phase15/dashboard-final-console.txt": "59fe1a8c22b5f9b74022b1c7c810dd57dc252af16c18c7608021a581b6ff1194",
+    "results/development/phase15/dashboard-final-validation.json": "929cc9b5ba961040b8034dfba5b7ad399f7900c63713f8a587aecd818d9cae84",
+    "results/development/phase15/dashboard-historical-v2-console.txt": "887c73d5259e66fa803a691e9f546552a514f4279d774b500001aa6be56b6232",
+    "results/development/phase15/dashboard-historical-v2-validation.json": "114e15a181148f4f8feaffcb6ebef533fdf86de33fbe83af3e367c1d0ac5de43",
+    "results/development/phase15/dashboard-historical-validation.json": "62befe153669d1633f75fa8edba62c7408c8dbcaa5733c16ffc7365e622aa535",
+    "results/development/phase15/final-tests.xml": "393afda95490ce4d296ed7fc5f1b4a47ff6de1b15a91e78d3faf774a7bd1a327",
+    "results/development/phase15/human-material-audit.json": "0c998c42a0f279252c5dba0181856853284e0089ec550acf6e77372a266536d4",
+    "results/development/phase15/human-review-preparation.json": "824de0e10ce172bfcf2c9ca4976ad3e85721e2c860e59ba4839d69573c0409bb",
+    "results/development/phase15/metric-v2-tests.xml": "e8dfaa450fd52b3ecca6ee05384d4c3b61431883309b62f32b1a01612edfcd61",
+    "results/development/phase15/tests.xml": "39379f22160a2eba09b315513d0f9660f9d119035b4536d37e9f5b9d031f24ea",
+    "results/development/phase15/answer-rubric-v1/events.json": "02cd46facb0bb022a3dd10d4732c7c6394c6510724464566debbd235e1d39164",
+    "results/development/phase15/answer-rubric-v1/gpu_telemetry.json": "873aec4421d3ebd8bbe6cb96f0e2bb217f8f2b9605deb878ddc8bea58abd5dd4",
+    "results/development/phase15/answer-rubric-v1/manifest.json": "17e14ace1ee0988ae664ed8eceec1fff6de2f25abfe669c715f45b520b99f752",
+    "results/development/phase15/answer-rubric-v1/scores.json": "e47f3604c33303f727241b1ece50eafb22318782c9f699ef929da56dfe49b7f4",
+    "results/development/phase15/answer-rubric-v1/state.sqlite": "c7f0861aa73ec631af306de644b8622e144e96cef47bbc1d79aa19385d2e7079",
+    "results/development/phase15/audit-v1/claim-forensics.jsonl": "eeccef5c99e0a6b3c16bdd11a1da9c18b5de6f9728873c06791552b273cf8cb9",
+    "results/development/phase15/audit-v1/historical-sha256.json": "3a4cca7f5b471b8225fb3a9fd4c380cd8d7e06c0be1a4dea2f319d68c6e63452",
+    "results/development/phase15/audit-v1/reconstruction.json": "92c444d0b814c5352aa6b55a08c5f40520f40af37300b999f806fc43cc5c64e1",
+    "results/development/phase15/comparison-v1/analysis.json": "263727043f6e814e68199fadb299ea019a45f5f50fe61162a710dcc1c70ec08f",
+    "results/development/phase15/comparison-v1/events.json": "e6b25613e713e9ab38e3c08d8819f5da1d6e0329e1902bf487cddb202501d9af",
+    "results/development/phase15/comparison-v1/gpu_telemetry.json": "d2137e1d29c22b8a48c8bb68384fbc0c63e3894f28f96b2628b648c0400df077",
+    "results/development/phase15/comparison-v1/manifest.json": "caab9fce8ef31b7291ca3bf15406345dff9370c513249c36944c51778384a1b7",
+    "results/development/phase15/comparison-v1/result.json": "7cf3ac9cfd26304382442e5f8aec3e2096d0a76fd3625a09b8643b1ccfaf6f4d",
+    "results/development/phase15/comparison-v1/summary-frozen-reference.json": "ccd6e5b746b8d1c876c1d9980860565746a6aa4512d2520407a0f238574601c3",
+    "results/development/phase15/comparison-v1/summary-v3.json": "9231bd00c1abc38d8ee71467c318dfe7f27bc929c60113d692fd3c8d4a1525d6",
+    "results/development/phase15/comparison-v1/fiqa/policy-metrics.csv": "244746b45cb39a2155f835bc0fdd2984ba813633ff7aa18512187589d363fb41",
+    "results/development/phase15/comparison-v1/fiqa/policy-metrics.tex": "278ae3f4eefa2fd4ef21f0f462b8478b1731f1e494abee0142f68f8fd13552d1",
+    "results/development/phase15/comparison-v1/fiqa/queries.json": "54441107cbe42474d80bdd548b95a123614fbf17d2a93f775f40a7ad0ef07f7d",
+    "results/development/phase15/comparison-v1/fiqa/tradeoff.png": "b03b6efbe9ddc5bc367a4a4f01779d6d592e5223f3b88eacb4a185183680353a",
+    "results/development/phase15/comparison-v1/fiqa/tradeoff.svg": "c63bf9dead6586123db56b11da22636e867792195068a663ef5d9d10864b3b64",
+    "results/development/phase15/comparison-v1/ragtruth/policy-metrics.csv": "95094b5121e1b7cccdb8297873f9704c43f708fccc8af20331c611305f5101d4",
+    "results/development/phase15/comparison-v1/ragtruth/policy-metrics.tex": "0f710b844aa50e36e5f83e28b611fd8a7414bbd8c5baf6ebd9edbcf3d594eafe",
+    "results/development/phase15/comparison-v1/ragtruth/queries.json": "85a26880ad41116df2d5dba74bb175e193c10ccfca176971605f39bd37bbb3cf",
+    "results/development/phase15/comparison-v1/ragtruth/tradeoff.png": "b6281514d521387b8055b4996f20fbe3b7a4a2fcfe415dced45fa513d21c5be5",
+    "results/development/phase15/comparison-v1/ragtruth/tradeoff.svg": "a5311f483d721f989ef729f43cc1f2f0697eb60588531eaae051d998cd47c251",
+    "results/development/phase15/comparison-v2/analysis.json": "730cdba60a946d74803aaee5498af3bcd5dfac21ee1ae5460f1170ce86690596",
+    "results/development/phase15/comparison-v2/events.json": "e6b25613e713e9ab38e3c08d8819f5da1d6e0329e1902bf487cddb202501d9af",
+    "results/development/phase15/comparison-v2/gpu_telemetry.json": "d2137e1d29c22b8a48c8bb68384fbc0c63e3894f28f96b2628b648c0400df077",
+    "results/development/phase15/comparison-v2/manifest.json": "3a690e4581aef3eaa92692f91a40d4f1200baeea099b15497194be20911e6ad8",
+    "results/development/phase15/comparison-v2/result.json": "d191c2019bd14d555b93e4892675ee746013e184b20bfc7ce548814dc9269470",
+    "results/development/phase15/comparison-v2/summary-frozen-reference.json": "99645e9ec4f02cc55faf79ddb20a8d34b909dddd94a4365823dfe6758899d4af",
+    "results/development/phase15/comparison-v2/summary-v3.json": "4f55a593c5788d0aee4595a2dea5289836c2a5b65cbc7e59db57a549bf9baec3",
+    "results/development/phase15/comparison-v2/fiqa/policy-metrics.csv": "244746b45cb39a2155f835bc0fdd2984ba813633ff7aa18512187589d363fb41",
+    "results/development/phase15/comparison-v2/fiqa/policy-metrics.tex": "278ae3f4eefa2fd4ef21f0f462b8478b1731f1e494abee0142f68f8fd13552d1",
+    "results/development/phase15/comparison-v2/fiqa/queries.json": "6a7dfab91a58f800034c6ade274f445a8520581f2969c4e40dbd2652305b5c80",
+    "results/development/phase15/comparison-v2/fiqa/tradeoff.png": "b03b6efbe9ddc5bc367a4a4f01779d6d592e5223f3b88eacb4a185183680353a",
+    "results/development/phase15/comparison-v2/fiqa/tradeoff.svg": "66ee31d1976de2cb708a622ab97bff0e9411afa945d91f59e4ccddcd03ea2002",
+    "results/development/phase15/comparison-v2/ragtruth/policy-metrics.csv": "95094b5121e1b7cccdb8297873f9704c43f708fccc8af20331c611305f5101d4",
+    "results/development/phase15/comparison-v2/ragtruth/policy-metrics.tex": "0f710b844aa50e36e5f83e28b611fd8a7414bbd8c5baf6ebd9edbcf3d594eafe",
+    "results/development/phase15/comparison-v2/ragtruth/queries.json": "d430e86116099c45db3dcdc05f8b4ef08d074b5857cb54e51af683b99d389b19",
+    "results/development/phase15/comparison-v2/ragtruth/tradeoff.png": "b6281514d521387b8055b4996f20fbe3b7a4a2fcfe415dced45fa513d21c5be5",
+    "results/development/phase15/comparison-v2/ragtruth/tradeoff.svg": "2c4e4fe5579085b38b947e40d72fb4495bce6e4aa974e80d9308fcc66b6220d0",
+    "results/development/phase15/controlled-v1/events.json": "6f104030d2fdd5fd90a33955fc666769c36838daee15b0d21f53792e18287b71",
+    "results/development/phase15/controlled-v1/gpu_telemetry.json": "c265ad7a29139a126b8a6157b512384cf8ea803e2c6c57d6d0ea6d086ffbb6c7",
+    "results/development/phase15/controlled-v1/manifest.json": "cd8dd5cf5832ce2fa806111547155da8458569a6059dd3f286799defb6bf633f",
+    "results/development/phase15/controlled-v1/qualification.json": "bb1f4b8a589589af64de114acd6b1cc420e9c51068df75749e700b1b7a3d0244",
+    "results/development/phase15/controlled-v1/result.json": "edc41e2c1b2eb292c5902f0493b9250cae0b00180d259ab8728df3c68bc67996",
+    "results/development/phase15/controlled-v1/source.zip": "72be473d3329f7d24fbb3f072bbe62f8b90f045a85969f2f0442c9f07e59bfd7",
+    "results/development/phase15/controlled-v1/state.sqlite": "790fb15426117c3e9a0be03e11f90c866246488f3e8711f18a0912a1c849d83f",
+    "results/development/phase15/controlled-v1/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/development/phase15/controlled-v1/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/development/phase15/controlled-v1/summary-frozen-reference.json": "0a7b635742c5a32a36d2a55a93eb600792cf6519400b70db13459f5b0597b706",
+    "results/development/phase15/controlled-v1/summary-v3.json": "5d8d7c4d58ba802b53ddc15f826604479849da0679ee2d92124b410f00dbc671",
+    "results/development/phase15/controlled-v1/fiqa/queries.json": "1954cb6d4eaeb9c89f83a9a37494a85b1113fe9d362fb2378d6b3edad6beb507",
+    "results/development/phase15/controlled-v1/ragtruth/queries.json": "422490611b8bad459479a2f01bb273e1dbc7601138e6bd4dedaa9a66de0e1327",
+    "results/development/phase15/evaluator-bias-v1/bias.json": "32ac55a5e40d63bb12f1ab8afd0401fb3f421e809a89bcbc896c7d7b0a9f98af",
+    "results/development/phase15/extraction-v1/events.json": "e7fd0f0cb83a8af0ee933467b521bb82732065cbc30413baf3dfda59b7fcde5d",
+    "results/development/phase15/extraction-v1/extraction.json": "2e92b9eade87a24e4a89f7337c81420269801c05e46770ae42a39647937e24c2",
+    "results/development/phase15/extraction-v1/gpu_telemetry.json": "7252c2f7598a57501c91d1039ff5788bd1adcbea4cf50f948581eaa21ef290f8",
+    "results/development/phase15/extraction-v1/manifest.json": "1c3fb10a1e3153d2c10330b6e4b4ad7820da0b6fca6606a5dcbd54581737eae0",
+    "results/development/phase15/extraction-v1/state.sqlite": "5c53abe7c6819398e59bfda0b3208cdb7d9c0482318bdd10927ace059f1de54b",
+    "results/development/phase15/nli-probe-v1/probe.json": "8e34e941e494a7164d5fc3ef1bb3317b976901fa3e8dd7547602de3aa58c81eb",
+    "results/development/phase15/prompt-control-v1/branches.json": "df4cfa96ac6172482ade60bf53c59be78863191215d95f6fe7278fe3a7c32875",
+    "results/development/phase15/prompt-control-v1/events.json": "66bc12084d3d5e42712bfa9c05dc8ceded74535ebeae9c0cf79b6ebca9013169",
+    "results/development/phase15/prompt-control-v1/gpu_telemetry.json": "e3f00a31622ff18d46cb5f7b0c9b52e4ab002a6780046b1fc55013cee951542d",
+    "results/development/phase15/prompt-control-v1/manifest.json": "a5c4469e0298c76db194169fdc4831b0dd79f850c92a0b6e3d66816ab344d31f",
+    "results/development/phase15/prompt-control-v1/state.sqlite": "fb2b94cf721d07ee3e92aaa8f215741556fe3c1018819dd534cfb1804cc29cb9",
+    "results/development/phase15/qualification-critic-v1/qualification.json": "ac6e62f108aa2d49adf577f527d1d63eb23334e78944f9502b16d952f47ca8aa",
+    "results/development/phase15/qualification-critic-v3/qualification.json": "96c7860c3cfed11bce3ff08f797a9b50c4d5206da5fb83f16a866eea664c56ba",
+    "results/development/phase15/qualification-evaluator-v1/qualification.json": "a74d243b82c59213c7da42ac948822f3b277178e9491fb63fba4b3518a403aea",
+    "results/development/phase15/qualification-evaluator-v2/qualification.json": "12473b4e660b3d54c22cb25aff296cdc7cb373754046ae5d010ce1f827f55a4a",
+    "results/development/phase15/qualification-evaluator-v3/qualification.json": "17bb18a72a4f57a12478f5fda6a7d0bf13cf784fb94c3835f2fe80b51769a0ce",
+    "results/development/phase15/qualification-extractor-v1/qualification.json": "0bf80d407e7d4ec70e911367c893d114317e6ae5199cdc4894d05f90bb03c8e7",
+    "results/development/phase15/qualification-extractor-v2/qualification.json": "0f2e9cef08f0655c58c745b5971898bead8a801089de5be70717be8c7b8bbd1c",
+    "results/development/phase15/qualification-extractor-v3/qualification.json": "9cd63d90c3b7a8d2fefa1f501909c876a4dcc5b1e37dccd83c2103d215750312",
+    "results/development/phase15/qualification-secondary-v1/qualification.json": "d3afa3453e25281d7be806b3f46bda39bc8b07635ec638681564c1449c7ea874",
+    "results/development/phase15/qualification-secondary-v3/qualification.json": "2c5506db096272f199e0d728729f4c6f0358312f730b222756b5d6e9ce8e7d58",
+    "results/development/phase15/sentence-ablations-v1/branches.json": "ac79e8fa5f5d20819f3dc0c15f89445fe825038b94a0a774b6d6042d173b0b2f",
+    "results/development/phase15/sentence-ablations-v1/events.json": "30d7b9edc0cd53813c432f0f78186b13e114c77ef21c4d1ceb4c92dbbf61f57c",
+    "results/development/phase15/sentence-ablations-v1/gpu_telemetry.json": "4fb84fc555cb03ba3ab1d51d48896fccb98dff26bde685144600146e6fcade14",
+    "results/development/phase15/sentence-ablations-v1/manifest.json": "3507264599fe8f581e99078331298e4bc96debd9267ce37fee2fabbf79e6d827",
+    "results/development/phase15/sentence-ablations-v1/state.sqlite": "95339e0ac06ff728ea45b28f441b21e9b70eabf92061fc173cddfdc3c1287027",
+    "results/development/phase15/validation/closeout.json": "e80862f2fd371ae7a3bddf9f74a9104b90d6ca57f8267b3bf35963a611895012",
+    "results/development/phase15/validation/final-source-phase15.zip": "831f4c1d5f40477f55cc07da7fed5fbdd819982a808ff049f916ef2a836678c1",
+    "results/development/phase15/validation/final-source-sha256.json": "f6b060754a7adbc313b52174ce1dcf29fcde4a1915796ce4d1c3e7a0ec9f807b",
+    "results/development/phase15/validation/source-phase15.zip": "bde306d748e215415e0b8e292ae5a1775b01f9449918b14d5dcc0ec458f2590b",
+    "results/development/phase15/validation/source-sha256.json": "61230e4e63c3b0de440d35beb28336608ef56d15bf9724a515413406135a2ee0",
+    "results/development/phase15/validation/validation.json": "87e747060ab08758e92acf38fe96894110211a65eecfdaeb3be8d87d409f83ec",
+    "results/smoke/paired/smoke-20261206-v2/events.json": "cb1ec1693f8bcb877fa926f35ee4966cb58fe49b8b0ed57994bf83079608e349",
+    "results/smoke/paired/smoke-20261206-v2/gpu_telemetry.json": "aa81ec722fbcc37b8204daa7b938f3afdcae31c091bfb3b03d39991af2660aca",
+    "results/smoke/paired/smoke-20261206-v2/manifest.json": "3f4a2a41df315878c62fcf0729bc67748ba202742c7eebaf59a0dc43235cc130",
+    "results/smoke/paired/smoke-20261206-v2/result.json": "e763733d0e18e6041687995190527db03e36b87ed0ce2c048df9d92ad0d64b68",
+    "results/smoke/paired/smoke-20261206-v2/source.zip": "2d69a430c11f212f513b7282aaad915a23ae632f5ede97c38a0d8256ada0da03",
+    "results/smoke/paired/smoke-20261206-v2/state.sqlite": "703f66d24fd1c79c7ca605bf9e59f6499a9e5a408317d195c41854a099930e5c",
+    "results/smoke/paired/smoke-20261206-v2/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/smoke/paired/smoke-20261206-v2/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/smoke/paired/smoke-20261206-v2/summary.json": "9d5afeff87cd24144c18ea499d87ea505aac01a4be3ea7ee427bca69223809eb",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/claims.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/claims.jsonl": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/metrics.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/metrics.tex": "c6732af8888ae1075036a88f28abc701a967461e0620c092a791bb1c7b0df44a",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/queries.json": "b98dd5001938971a682e86bafc1935cca5497be3958ab373778ab3ea1b75e191",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/queries.jsonl": "0925687b322765fb28b5769d49eeffa5969a0ecc3d81dba4f2608169fcc3b711",
+    "results/smoke/paired/smoke-20261206-v2/fiqa/summary.json": "b5c4763abba11df748d718843668f449611a86f0cb94aff22ed9314619499d47",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/claims.csv": "85a034140ce45c077ba43aeb0c2dac47128b930653ad4c333e76d6c3f25b6d7b",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/claims.jsonl": "ae35f0ecc3b7d33cd500944294ed52ca1d58c53a95bcec553689652500ba5a6a",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/metrics.csv": "ade8bb99bf8a2849ebb996f326cd16e5ee6dc5ab420582b1e14d5c287460f542",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/metrics.tex": "ff724401276bc4112b3628a543fdef9ccd8ac79ba5ecf2e3f68e07b8bd84de2d",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/queries.json": "74b82776ccfbbd97aef83e3d5ac6e79fe0671028b8f99a78924eeca8e0e90d06",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/queries.jsonl": "a2069d2ce7c86f42ceef947b175426739668d5d6bdf4098418ea057ee9035219",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/residual-rates.png": "6b1773218d3e47ce8a67839e26d345e0d6c61ece60234544a83b89bc5df33da5",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/residual-rates.svg": "d51224581097129648583ef9b91b73a59d181eaa012c585cd32159a658e5203d",
+    "results/smoke/paired/smoke-20261206-v2/ragtruth/summary.json": "0a8ffaff09da99ae95ddc442d523af586c4ad9b53353964260fafef593fd330c",
+    "results/smoke/paired/smoke-20261206-v2r1/events.json": "70cf2c76897417d6bc1d95a220512a3d4f64af0ca14d4c77324a06871edd5ca8",
+    "results/smoke/paired/smoke-20261206-v2r1/gpu_telemetry.json": "0fa63fe664695d3787da125f740bc594a31ff9973c49a3ab82803b8f2b4d21a2",
+    "results/smoke/paired/smoke-20261206-v2r1/manifest.json": "a94dfdebfd8f3fba9ce1119348d339fe3da3c21db811034c60d613bed62f81eb",
+    "results/smoke/paired/smoke-20261206-v2r1/result.json": "c51b2b8727249ddf78262ffc659938cf66c7365088e2590db0be762ea28e11f9",
+    "results/smoke/paired/smoke-20261206-v2r1/source.zip": "87a0af2e0e778600205fd6cd3bc034ce4e44e524d447be4aa450e28bc6e37d16",
+    "results/smoke/paired/smoke-20261206-v2r1/state.sqlite": "5b283d7d35b27ab3856adb3aebb4fe5fa34b547b452efa2ae89ac4f636667f97",
+    "results/smoke/paired/smoke-20261206-v2r1/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/smoke/paired/smoke-20261206-v2r1/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/smoke/paired/smoke-20261206-v2r1/summary.json": "069315ec14e2b670f026fae4ae1754592c756d1629e80dea5fb80352e03a6ad0",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/claims.csv": "7d4ab752b974fc28a7d487fd0d3f780b8fd1ead0f58d45f065b5d2b5a70696db",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/claims.jsonl": "4f2953fca931838b9d49cb3d8f139f6f5bf57de5177b789f31e554d9af31a696",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/metrics.csv": "f3f0dadf96695e9f9593951445a00d86c66392ed95baaabb74f698e1e197751f",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/metrics.tex": "6b67b95bec8e1df57e5edee2541505ec3927e14124b0bd6c4d34d13cede24296",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/queries.json": "7ea081de6e63733bb41f553f8b9e1657f7578c0cdc9362eca2744083996d5d19",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/queries.jsonl": "d0a1de17227b57ff48ca959b8f675a490f85e019b194ed08a3959b79d5b352eb",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/residual-rates.png": "d88ba89da42ce31359adacd7f4b36e4ffdc1b1e6b1649e08f6ebee1886a6c4a3",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/residual-rates.svg": "d3cd9061da3b6ec468096f4fddb0c26c1c11dd4157ad94672ac0d139c2cf432e",
+    "results/smoke/paired/smoke-20261206-v2r1/fiqa/summary.json": "5e15931580cf666d79fc79f8d23228bba0e21ca6d555ae1cbb5389ccc9cab9c3",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/claims.csv": "ca07774b3affa50cbc32496085a45e51e8a24322ce3f5287dab70d72eda307a8",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/claims.jsonl": "39c22dff86bfecc0a6c3fa2680b9440e1a2318fb36d7094a9a881b90be96929d",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/metrics.csv": "e69696c549e4310631a491a2b57e06d0d79a55b4b90eea992ed8323312868bec",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/metrics.tex": "0b1e64e5fc4c61270f229d9de73390cace1492cb2b248e5b4fa3d1b397bf728f",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/queries.json": "de06a532a4ba4a0019086de26692a7761a21edaa07f48e49134edbab588680fd",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/queries.jsonl": "5970800d2f9af056109eaa201c654f7dcddff15bf9e350c29ac3bf57b2999b59",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/residual-rates.png": "4edad6c29e34b3e004d68f2eb33d136aa2397d70dd9735ac8817531de7144a1e",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/residual-rates.svg": "2d5922be049786d796f4e7476d5efdb6e780418402d72f6feec05df61dbe541b",
+    "results/smoke/paired/smoke-20261206-v2r1/ragtruth/summary.json": "e70466dbfbb2548ed990001b8a634180f05c61ae32cddda5c31926e73e3a8312",
+    "results/smoke/paired/smoke-20261206-v2r2/acceptance.json": "5c642015e2f5b2c3ee67b6148234ac00ffa311e63319cfd06c4e05af06bc477f",
+    "results/smoke/paired/smoke-20261206-v2r2/analysis.json": "f9c42bf01b6ebda854c107351030c559580e62f93c6de6f6b3d46c741f64810a",
+    "results/smoke/paired/smoke-20261206-v2r2/dashboard_validation.json": "f429464dbbfe825909f1d2277849bd2b3b182ab75ed6f4b1a72a182aabac07bd",
+    "results/smoke/paired/smoke-20261206-v2r2/events.json": "f3662c8e17037e400e0841da7706389251c90a140218c872f8b2e11260732b39",
+    "results/smoke/paired/smoke-20261206-v2r2/gpu_telemetry.json": "5aaf3450dfbd0e7b27566c641fa9f69bd5818714bdfeb6ceb87ee829b0f7ceee",
+    "results/smoke/paired/smoke-20261206-v2r2/manifest.json": "aa714a47f73ae8469fa847e270b2f8585752f9e4d25568bf59c7d53aa485f533",
+    "results/smoke/paired/smoke-20261206-v2r2/result.json": "8759ad5c34d4c227fae2f941aa0b5eadbb8cb491f5ae449fa24fcf14649f78a6",
+    "results/smoke/paired/smoke-20261206-v2r2/resume.log": "eae7579aaa6930ac18c9cd57ac5591b976380cb9749d27ec37012da19667465b",
+    "results/smoke/paired/smoke-20261206-v2r2/resume_validation.json": "d868b59dde1f4209bdc2bb0a80d32a1330e9208b5f1c0a39e6263346cf65a582",
+    "results/smoke/paired/smoke-20261206-v2r2/source.zip": "07be42856513153357b8ca30d68ce2b8be5ce315661324c9c9060fb7af47240f",
+    "results/smoke/paired/smoke-20261206-v2r2/state.sqlite": "a30cc161d9eaab85ba9bc7b3d09e7cea17c2d914be9be139334c9301f10040af",
+    "results/smoke/paired/smoke-20261206-v2r2/state.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    "results/smoke/paired/smoke-20261206-v2r2/state.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/smoke/paired/smoke-20261206-v2r2/summary.json": "6d825d0d075c0a3b73826c1afcffc179fdeb2d4d3187c585e0251e43b35198fe",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/claims.csv": "2f79c7502e5d8c9a506052adf0fb8f326f371ed5dfdfefaa363fb8af28b4c99e",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/claims.jsonl": "8f3f7c08a4dcc28764e4d3fb7f73d73c7267fca03b7c7c4f528c72801df809c2",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/metrics.csv": "a2bf49b06802f9dd516a317f34d59f3df16d0cb6bd765f87282774baa2e3eec3",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/metrics.tex": "2cecb0b673dddf6ebef6d06074c4d255ae56f50e8bb96533d75c486b89f577d0",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/queries.json": "7b3433b8ca4ccb572b6763e90463bbaea0e8ad456e56c351d0b96074288e6eee",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/queries.jsonl": "887ef7399d8df3ee2ef58b1f3a6d4c1b3123fa825c2c6f77f57ba9bd6a92f11d",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/residual-rates.png": "69575fe4510ef88645cce8a53285b603dacd6b2c2bd7dd0cfa4463aa24f1c6cd",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/residual-rates.svg": "2f058c7eb20df80c1e0f19fe20db18048eab360541553fd31e946f95844cce36",
+    "results/smoke/paired/smoke-20261206-v2r2/fiqa/summary.json": "af3f29f9acd07b22a7d4387996efa2a6a8d8cd8e89687cafb2970a089bea424d",
+    "results/smoke/paired/smoke-20261206-v2r2/human-review/ADMIN-answer-key.jsonl": "63309275761b1c0610c25768bc0c10399ee0ff215f71037da69aa9c398a3bd64",
+    "results/smoke/paired/smoke-20261206-v2r2/human-review/answer-review-template.jsonl": "2d1bf1d6548dddea4367c129b9ba12ab3c303590251336eba5ab5d785afe66cf",
+    "results/smoke/paired/smoke-20261206-v2r2/human-review/claim-review-template.jsonl": "53b9a088617a8f1471df6982a92e8a22d6f5a3be078e5319900702d49bd82840",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/claims.csv": "ffecb3f89a830ce58b5abb227cf1542187b0efc323c6b60ea58daa9e7b7cd7c6",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/claims.jsonl": "5fdeef4ec3806f0153bd04ec7e978c7b9cf6b5a21b730dc51ed0f1ae5cd29d7e",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/metrics.csv": "b453d681d57ff867622b2b4c9f56c8c257e0b7c68665888dba1c7cd6a9d4e33b",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/metrics.tex": "9c6a2fcb8c82e1759b51bde3ea9c8e74c45ced249eb079ff66eadf848d2448de",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/queries.json": "796c9c641908b45725ebc8192a8514e2f2a88dcedc0d87b952e9ab9a199433a0",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/queries.jsonl": "342d2038a158dfa5a24e5c28c6f7feead575f1f602d017ce4d4e20850a504649",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/residual-rates.png": "07d5a33b91568cd696cd512f06b386cc093d7c0607e88467aeb0b9a78b671a1e",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/residual-rates.svg": "6f5b72bd788877fe7e3bcff4e9c5084f4dea920c9d33562c051a7e7b1764ae7f",
+    "results/smoke/paired/smoke-20261206-v2r2/ragtruth/summary.json": "235a5a5cd9d2b765e54437153760f77091b8e3ca14a9d8daf966b39edad354ba"
+  },
+  "authorization": "Phase1.6 RAGTruth-only development20; pilot/final/lab forbidden",
+  "next_step": "Commit recorded Phase1.5 source inventory and this checkpoint; freeze metadata-only RAGTruth sampling and capability fixtures."
+}

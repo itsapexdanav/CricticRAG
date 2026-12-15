@@ -1,0 +1,9 @@
+{
+  "actual_answer_items": 101,
+  "reviewers": 2,
+  "genuine_annotations": 0,
+  "agreement": null,
+  "adjudicated": 0,
+  "blinding": "Explicit policies/model/reference hidden; length and formatting may reveal treatment",
+  "fidelity": "186 independent claim-fidelity items in human-v1; previous40paired extractor forms remain available"
+}

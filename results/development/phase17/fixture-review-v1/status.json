@@ -1,0 +1,6 @@
+{
+  "semantic_items": 48,
+  "independent_reviews": 0,
+  "labels_authoritative": false,
+  "answer_fixture_review": "30 authored answer cases with rubric bounds in fixtures-v1/answers.json need independent review too"
+}

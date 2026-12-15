@@ -1,0 +1,289 @@
+2026-12-06 18:35:03.332 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:05.396 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:05.617 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:05.810 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:06.084 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:06.309 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:06.640 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:06.856 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:07.056 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:07.649 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:07.942 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+mkdir -p failed for path C:\Users\nirma\.matplotlib: [WinError 5] Access is denied: 'C:\\Users\\nirma\\.matplotlib'
+Matplotlib created a temporary cache directory at C:\Users\nirma\AppData\Local\Temp\matplotlib-o9h11d_4 because there was an issue with the default path (C:\Users\nirma\.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+2026-12-06 18:35:11.165 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:12.261 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-06 18:35:12.770 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+{
+  "run": "results\\development\\phase15\\comparison-v2",
+  "network_allowed": false,
+  "checks": [
+    {
+      "view": "overview",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "ragtruth",
+      "reference": "revised",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "query_explorer",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "query_explorer",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "query_explorer",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "evidence_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "evidence_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "evidence_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "claims_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "claims_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "claims_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "citations_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "citations_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "citations_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "models_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "models_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "models_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ablations_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ablations_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ablations_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "errors_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "errors_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "errors_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "gpu_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "gpu_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "gpu_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "human_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "human_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "human_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "export_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "export_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "export_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "policy_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "policy_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "policy_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "policy_view",
+      "dataset": "ragtruth",
+      "reference": "revised",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "disagreement_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "disagreement_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "disagreement_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "localization_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "localization_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "localization_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

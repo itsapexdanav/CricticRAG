@@ -1,0 +1,15 @@
+{
+  "reason": "The actual completed Phase1.6 resume closed its database and SQLite removed its empty WAL and shared-memory cache. Scientific database/output bytes did not change. Restore only missing transient sidecars from extant byte-identical checkpoint sidecars, verified against the pre-run inventory.",
+  "restored": [
+    {
+      "path": "results/development/phase16/controlled-v2/state.sqlite-shm",
+      "byte_identical_source": "results\\development\\phase16\\benchmark\\gemma3-v2\\state.sqlite-shm",
+      "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+    },
+    {
+      "path": "results/development/phase16/controlled-v2/state.sqlite-wal",
+      "byte_identical_source": "results\\development\\phase16\\benchmark\\gemma3-v2\\state.sqlite-wal",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

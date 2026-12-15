@@ -1,0 +1,663 @@
+{
+    "removed_files":  [
+                          {
+                              "bytes":  39,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\.gitignore"
+                          },
+                          {
+                              "bytes":  191,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\CACHEDIR.TAG"
+                          },
+                          {
+                              "bytes":  310,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\README.md"
+                          },
+                          {
+                              "bytes":  2,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\v\\cache\\lastfailed"
+                          },
+                          {
+                              "bytes":  7473,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\v\\cache\\nodeids"
+                          },
+                          {
+                              "bytes":  430,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\__pycache__\\test_verifier_model.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  5823,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\audited_verification.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  6920,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\correction.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  6200,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\development_correction.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  1279,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\evidence_checker.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  8016,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\evidence_selection.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  8201,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\nli.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  8427,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\verification.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  8248,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\verifier.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  233,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  17226,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\development.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  1349,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\exports.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  6763,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\loaders.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  11108,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\phase16.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  16590,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\phase17.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  258,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  5158,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\distributed\\__pycache__\\controller.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  9511,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\distributed\\__pycache__\\queue.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  252,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\distributed\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4700,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\aggregate.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3622,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\answer_metrics.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4829,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\citation_metrics.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  14820,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\development_metrics.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  10315,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\human_annotations.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  913,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\independent.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  15322,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\paired_metrics.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  1076,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\retrieval_metrics.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  11834,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\run_summary.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3510,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\semantic_citations.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  2256,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\statistical_tests.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  242,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  1428,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\ablations.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3847,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\calculate_metrics.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  6800,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\export_run.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  9868,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\model_comparison.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  15638,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_audit.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  2213,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_fixtures.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7263,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_nli_probe.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  10067,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_qualify.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  32162,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_run.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7709,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\qualify_encoders.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  8784,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\run_baseline.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  1216,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\run_critic.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  54504,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\run_paired.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  13059,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\run_rag.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  9024,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\sampling.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  9989,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\storage.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  225,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  48301,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\aggregate.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4751,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\cli.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  15407,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\closeout.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  6257,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\dashboard_validate.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  22033,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\data.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  30458,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\package.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  64146,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\publication.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  19320,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\runner.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7592,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\runtime.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  2305,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\status.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  32293,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\validate.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  246,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4058,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\audited_extraction.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  12614,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\claim_extractor.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  15920,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\generator.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3476,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\source_alignment.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4064,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\token_budget.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  237,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3808,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\discovery.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7827,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\lifecycle.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  5821,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\policy.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4923,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\telemetry.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  245,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7450,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\ingestion\\__pycache__\\fiqa.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  6196,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\ingestion\\__pycache__\\ragtruth.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  224,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\ingestion\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3056,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\metrics\\__pycache__\\phase15.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  266,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\metrics\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  2827,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\data.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  10238,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\evaluation.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7351,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\localization.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  5743,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\verification.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  238,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  15699,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\evaluation.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  11189,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\human.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3505,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\io.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  12972,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\mechanisms.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  259,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3452,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\additional_retrieval.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4113,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\paired.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7894,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\schemas.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  1504,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\spans.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  222,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  8102,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\bm25.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  9192,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\dense_search.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  2527,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\hybrid.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  5215,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\reranker.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4587,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\rrf.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  223,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  5958,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\scripts\\__pycache__\\phase16_extraction_guard.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  39,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\.gitignore"
+                          },
+                          {
+                              "bytes":  191,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\CACHEDIR.TAG"
+                          },
+                          {
+                              "bytes":  310,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\README.md"
+                          },
+                          {
+                              "bytes":  94,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\v\\cache\\lastfailed"
+                          },
+                          {
+                              "bytes":  2756,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\v\\cache\\nodeids"
+                          },
+                          {
+                              "bytes":  14841,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\evaluation\\__pycache__\\development_metrics.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  15343,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\evaluation\\__pycache__\\paired_metrics.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  263,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\evaluation\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  10010,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\experiments\\__pycache__\\storage.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  246,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\experiments\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  5848,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__\\audited_verification.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  6945,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__\\correction.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  8452,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__\\verification.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  258,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  48348,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\aggregate.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4773,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\cli.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  22055,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\data.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  19342,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\runner.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7614,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\runtime.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  268,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4083,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__\\audited_extraction.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  12639,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__\\claim_extractor.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  15945,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__\\generator.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  262,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3833,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\discovery.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7852,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\lifecycle.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  5846,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\policy.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  4948,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\telemetry.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  270,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  3081,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\metrics\\__pycache__\\phase15.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  291,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\metrics\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  10263,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\phase16\\__pycache__\\evaluation.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  5768,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\phase16\\__pycache__\\verification.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  263,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\phase16\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  7919,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\pipeline\\__pycache__\\schemas.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  1529,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\pipeline\\__pycache__\\spans.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  247,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\pipeline\\__pycache__\\__init__.cpython-311.pyc"
+                          },
+                          {
+                              "bytes":  787,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__\\conftest.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  42578,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__\\test_contracts.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  19223,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__\\test_failure_boundaries.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  28734,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__\\test_submission.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  10789,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_additional_retrieval.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  46283,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_contracts.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  7893,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_dashboard.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  20447,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_failure_boundaries.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  8301,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_gpu_retrieval.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  31594,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_phase15.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  32853,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_phase16.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  49287,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_phase17.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  23395,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_runner.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  28722,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_submission.cpython-311-pytest-8.4.2.pyc"
+                          },
+                          {
+                              "bytes":  20994,
+                              "path":  "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_workflows.cpython-311-pytest-8.4.2.pyc"
+                          }
+                      ],
+    "directories":  [
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\distributed\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\ingestion\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\metrics\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\scripts\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\evaluation\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\experiments\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\metrics\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\phase16\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\pipeline\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__",
+                        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__"
+                    ],
+    "files":  155,
+    "protected":  "Virtual environment, Git, model/dataset caches, SQLite and scientific artifacts retained",
+    "policy":  "Verified first-party Python/test caches only",
+    "status":  "completed",
+    "bytes":  1478461,
+    "review_required":  [
+
+                        ]
+}

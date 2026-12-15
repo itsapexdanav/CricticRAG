@@ -1,0 +1,1220 @@
+{
+  "role": "extractor",
+  "artifact": {
+    "role": "extractor",
+    "tag": "phi3.5:3.8b-mini-instruct-q4_K_M",
+    "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "phi3",
+      "families": [
+        "phi3"
+      ],
+      "parameter_size": "3.8B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    },
+    "model_info": {
+      "general.architecture": "phi3",
+      "general.basename": "Phi-3.5",
+      "general.file_type": 15,
+      "general.finetune": "instruct",
+      "general.languages": [
+        "multilingual"
+      ],
+      "general.license": "mit",
+      "general.license.link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+      "general.parameter_count": 3821079648,
+      "general.quantization_version": 2,
+      "general.size_label": "mini",
+      "general.tags": [
+        "nlp",
+        "code",
+        "text-generation"
+      ],
+      "general.type": "model",
+      "phi3.attention.head_count": 32,
+      "phi3.attention.head_count_kv": 32,
+      "phi3.attention.layer_norm_rms_epsilon": 1e-05,
+      "phi3.attention.sliding_window": 262144,
+      "phi3.block_count": 32,
+      "phi3.context_length": 131072,
+      "phi3.embedding_length": 3072,
+      "phi3.feed_forward_length": 8192,
+      "phi3.rope.dimension_count": 96,
+      "phi3.rope.freq_base": 10000,
+      "phi3.rope.scaling.attn_factor": 1.1902381,
+      "phi3.rope.scaling.original_context_length": 4096,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.ggml.add_eos_token": false,
+      "tokenizer.ggml.bos_token_id": 1,
+      "tokenizer.ggml.eos_token_id": 32000,
+      "tokenizer.ggml.model": "llama",
+      "tokenizer.ggml.padding_token_id": 32000,
+      "tokenizer.ggml.pre": "default",
+      "tokenizer.ggml.scores": [],
+      "tokenizer.ggml.token_type": [],
+      "tokenizer.ggml.tokens": [],
+      "tokenizer.ggml.unknown_token_id": 0
+    },
+    "license": "MIT License\n\nCopyright (c) Microsoft Corporation.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "parameters": "stop                           \"<|system|>\"\nstop                           \"<|user|>\"\nstop                           \"<|end|>\"\nstop                           \"<|assistant|>\"",
+    "template": "{{ if .System }}<|system|>\n{{ .System }}<|end|>\n{{ end }}{{ if .Prompt }}<|user|>\n{{ .Prompt }}<|end|>\n{{ end }}<|assistant|>\n{{ .Response }}<|end|>\n",
+    "size_bytes": 2393234077
+  },
+  "hardware": {
+    "timestamp": "2026-12-05T20:26:13.707641+00:00",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+    "os": "Windows-10-10.0.26300-SP0",
+    "gpus": [
+      {
+        "index": "0",
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "uuid": "GPU-2f52a94c-6c60-edb1-5816-452b89d3d5a0",
+        "memory_total_mib": "6144",
+        "memory_used_mib": "137",
+        "utilization_percent": "0",
+        "driver": "610.60",
+        "compute_capability": "8.6"
+      }
+    ],
+    "torch": "2.7.1+cu128",
+    "torch_cuda_build": "12.8",
+    "cuda_available": true,
+    "cuda_count": 1,
+    "ram": {
+      "total": 16849256448,
+      "available": 2550947840,
+      "percent": 84.9,
+      "used": 14298308608,
+      "free": 2550947840
+    },
+    "disk": {
+      "total": 483211079680,
+      "used": 415642755072,
+      "free": 67568324608
+    }
+  },
+  "timestamp": "2026-12-05T20:26:14.077474+00:00",
+  "fixture_only": true,
+  "warm": {
+    "warm_load_seconds": 15.318845699977828,
+    "placement": {
+      "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "size": 4027402157,
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-06T02:26:29.9372223+05:30",
+      "size_vram": 4027402157,
+      "context_length": 4096,
+      "runner": "llamacpp"
+    }
+  },
+  "extraction": [
+    {
+      "claim_id": "6eb62ff86b16-C0001",
+      "answer_id": "6eb62ff86b1674aa991766700961e05119439658ddb3ec07109bcda03c2bd943",
+      "original_text": "The company was founded in 2010",
+      "text": "The company was founded in 2010",
+      "start": 0,
+      "end": 31,
+      "source_sentence": "The company was founded in 2010, operates in 15 countries, and earns $5 million annually.",
+      "citations": [],
+      "claim_type": "factual",
+      "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "extraction_prompt_version": "atomic-v2.1"
+    },
+    {
+      "claim_id": "6eb62ff86b16-C0002",
+      "answer_id": "6eb62ff86b1674aa991766700961e05119439658ddb3ec07109bcda03c2bd943",
+      "original_text": "operates in 15 countries",
+      "text": "The company operates in 15 countries",
+      "start": 33,
+      "end": 57,
+      "source_sentence": "The company was founded in 2010, operates in 15 countries, and earns $5 million annually.",
+      "citations": [],
+      "claim_type": "factual",
+      "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "extraction_prompt_version": "atomic-v2.1"
+    },
+    {
+      "claim_id": "6eb62ff86b16-C0003",
+      "answer_id": "6eb62ff86b1674aa991766700961e05119439658ddb3ec07109bcda03c2bd943",
+      "original_text": "earns $5 million annually",
+      "text": "The company earns $5 million annually",
+      "start": 63,
+      "end": 88,
+      "source_sentence": "The company was founded in 2010, operates in 15 countries, and earns $5 million annually.",
+      "citations": [],
+      "claim_type": "factual",
+      "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "extraction_prompt_version": "atomic-v2.1"
+    }
+  ],
+  "checks": {
+    "three_atomic_claims": true,
+    "correct_offsets": true,
+    "dates_preserved": true,
+    "country_count_preserved": true,
+    "revenue_preserved": true
+  },
+  "passed": true,
+  "responses": [
+    {
+      "text": "{\n  \"claims\": [\n    {\n      \"text\": \"The company was founded in 2010\",\n      \"source_text\": \"The company was founded in 2010\",\n      \"source_start\": null,\n      \"citations\": [],\n      \"claim_type\": \"factual\"\n    },\n    {\n      \"text\": \"The company operates in 15 countries\",\n      \"source_text\": \"operates in 15 countries\",\n      \"source_start\": null,\n      \"citations\": [],\n      \"claim_type\": \"factual\"\n    },\n    {\n      \"text\": \"The company earns $5 million annually\",\n      \"source_text\": \"earns $5 million annually\",\n      \"source_start\": null,\n      \"citations\": [],\n      \"claim_type\": \"factual\"\n    }\n  ]\n}",
+      "latency_seconds": 24.315272899984848,
+      "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "usage": {
+        "prompt_tokens": 204,
+        "completion_tokens": 217
+      },
+      "load_seconds": 0.0260692,
+      "tokens_per_second": 57.42422450172577,
+      "placement_before": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 4027402157,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T02:26:29.9372223+05:30",
+        "size_vram": 4027402157,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      },
+      "placement_after": {
+        "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "size": 4027402157,
+        "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "phi3",
+          "families": [
+            "phi3"
+          ],
+          "parameter_size": "3.8B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T02:26:54.2655051+05:30",
+        "size_vram": 4027402157,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      },
+      "context": 4096,
+      "input_byte_bound": 1046,
+      "done_reason": "stop",
+      "backend": {
+        "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+        "created_at": "2026-12-05T20:26:54.2655051Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"claims\": [\n    {\n      \"text\": \"The company was founded in 2010\",\n      \"source_text\": \"The company was founded in 2010\",\n      \"source_start\": null,\n      \"citations\": [],\n      \"claim_type\": \"factual\"\n    },\n    {\n      \"text\": \"The company operates in 15 countries\",\n      \"source_text\": \"operates in 15 countries\",\n      \"source_start\": null,\n      \"citations\": [],\n      \"claim_type\": \"factual\"\n    },\n    {\n      \"text\": \"The company earns $5 million annually\",\n      \"source_text\": \"earns $5 million annually\",\n      \"source_start\": null,\n      \"citations\": [],\n      \"claim_type\": \"factual\"\n    }\n  ]\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 24291487600,
+        "load_duration": 26069200,
+        "prompt_eval_count": 204,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 20471568000,
+        "eval_count": 217,
+        "eval_duration": 3778893000
+      }
+    }
+  ],
+  "lifecycle": [
+    {
+      "stage": "qualification_extractor",
+      "seconds": 40.282944600010524,
+      "baseline_bytes": 368775168,
+      "released_bytes": 392237056,
+      "samples": [
+        {
+          "timestamp": "2026-12-05T20:26:14.170512+00:00",
+          "used_bytes": 368775168,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 10
+        },
+        {
+          "timestamp": "2026-12-05T20:26:14.171455+00:00",
+          "used_bytes": 368775168,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 10
+        },
+        {
+          "timestamp": "2026-12-05T20:26:14.436866+00:00",
+          "used_bytes": 368775168,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 10
+        },
+        {
+          "timestamp": "2026-12-05T20:26:14.699759+00:00",
+          "used_bytes": 368775168,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:14.952344+00:00",
+          "used_bytes": 368775168,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:15.217477+00:00",
+          "used_bytes": 368775168,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:15.469433+00:00",
+          "used_bytes": 368775168,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:15.720866+00:00",
+          "used_bytes": 368775168,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 1
+        },
+        {
+          "timestamp": "2026-12-05T20:26:15.981481+00:00",
+          "used_bytes": 381911040,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 1
+        },
+        {
+          "timestamp": "2026-12-05T20:26:16.244257+00:00",
+          "used_bytes": 368775168,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 2
+        },
+        {
+          "timestamp": "2026-12-05T20:26:16.495881+00:00",
+          "used_bytes": 377716736,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 2
+        },
+        {
+          "timestamp": "2026-12-05T20:26:16.746024+00:00",
+          "used_bytes": 2783150080,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 9
+        },
+        {
+          "timestamp": "2026-12-05T20:26:16.996674+00:00",
+          "used_bytes": 2783150080,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 9
+        },
+        {
+          "timestamp": "2026-12-05T20:26:17.249026+00:00",
+          "used_bytes": 2783150080,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 15
+        },
+        {
+          "timestamp": "2026-12-05T20:26:17.499339+00:00",
+          "used_bytes": 2783150080,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 15
+        },
+        {
+          "timestamp": "2026-12-05T20:26:17.764360+00:00",
+          "used_bytes": 2783150080,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 16
+        },
+        {
+          "timestamp": "2026-12-05T20:26:18.028968+00:00",
+          "used_bytes": 2783150080,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 16
+        },
+        {
+          "timestamp": "2026-12-05T20:26:18.281410+00:00",
+          "used_bytes": 2783150080,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 18
+        },
+        {
+          "timestamp": "2026-12-05T20:26:18.531481+00:00",
+          "used_bytes": 4475551744,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 18
+        },
+        {
+          "timestamp": "2026-12-05T20:26:18.784652+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 18
+        },
+        {
+          "timestamp": "2026-12-05T20:26:19.039496+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 18
+        },
+        {
+          "timestamp": "2026-12-05T20:26:19.291251+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:19.543023+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:19.794985+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:20.048888+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:20.299905+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:20.551536+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:20.801743+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:21.054644+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:21.304989+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:21.555962+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:21.806064+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:22.069879+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:22.333974+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:22.598834+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:22.848987+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:23.111862+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:23.363501+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:23.615741+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:23.870584+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:24.122828+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:24.374744+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:24.627779+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:24.879549+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:25.131272+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:25.384225+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:25.638330+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:25.889501+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:26.141418+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:26.393592+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:26.645595+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:26.898220+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:27.150229+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:27.400756+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:27.651562+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:27.915768+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:28.166866+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:28.418976+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:28.669187+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:28.920005+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:29.171684+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:29.423749+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:29.674978+00:00",
+          "used_bytes": 4488134656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 100
+        },
+        {
+          "timestamp": "2026-12-05T20:26:29.926476+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 100
+        },
+        {
+          "timestamp": "2026-12-05T20:26:30.178083+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:30.430977+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:30.685545+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:30.938900+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:31.204346+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:31.469542+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:31.720242+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:31.971010+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:32.222082+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:32.472977+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:32.736832+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:32.987236+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:33.252336+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:33.517044+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:33.767745+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:34.032136+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:34.297065+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:34.547072+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:34.798937+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:35.052004+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:35.305051+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:35.556110+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:35.820404+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:36.085346+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:36.336883+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:36.588684+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:36.841256+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:37.096328+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:37.361154+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:37.613100+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:37.866364+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:38.119464+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:38.384744+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:38.636342+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:38.888437+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:39.141050+00:00",
+          "used_bytes": 4492328960,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:39.391187+00:00",
+          "used_bytes": 4596334592,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:39.642020+00:00",
+          "used_bytes": 4594434048,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 33
+        },
+        {
+          "timestamp": "2026-12-05T20:26:39.893112+00:00",
+          "used_bytes": 4599349248,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 33
+        },
+        {
+          "timestamp": "2026-12-05T20:26:40.143717+00:00",
+          "used_bytes": 4601249792,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 5
+        },
+        {
+          "timestamp": "2026-12-05T20:26:40.395792+00:00",
+          "used_bytes": 4601643008,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 5
+        },
+        {
+          "timestamp": "2026-12-05T20:26:40.647316+00:00",
+          "used_bytes": 4601643008,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 6
+        },
+        {
+          "timestamp": "2026-12-05T20:26:40.912585+00:00",
+          "used_bytes": 4602298368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 6
+        },
+        {
+          "timestamp": "2026-12-05T20:26:41.166726+00:00",
+          "used_bytes": 4602298368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:41.416892+00:00",
+          "used_bytes": 4602298368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:41.671979+00:00",
+          "used_bytes": 4604395520,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:41.922919+00:00",
+          "used_bytes": 4604395520,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:42.173987+00:00",
+          "used_bytes": 4604395520,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:42.489627+00:00",
+          "used_bytes": 4604919808,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:42.773301+00:00",
+          "used_bytes": 4604919808,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:43.035199+00:00",
+          "used_bytes": 4606164992,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:43.298373+00:00",
+          "used_bytes": 4606164992,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 10
+        },
+        {
+          "timestamp": "2026-12-05T20:26:43.548661+00:00",
+          "used_bytes": 4606164992,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 10
+        },
+        {
+          "timestamp": "2026-12-05T20:26:43.800148+00:00",
+          "used_bytes": 4606164992,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:44.052224+00:00",
+          "used_bytes": 4606164992,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:44.305741+00:00",
+          "used_bytes": 4601708544,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:44.560215+00:00",
+          "used_bytes": 4601708544,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:44.810676+00:00",
+          "used_bytes": 4601708544,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:45.075711+00:00",
+          "used_bytes": 4601708544,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:45.340655+00:00",
+          "used_bytes": 4487086080,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:45.602659+00:00",
+          "used_bytes": 4487610368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:45.864385+00:00",
+          "used_bytes": 4487610368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:46.125323+00:00",
+          "used_bytes": 4487610368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:46.383360+00:00",
+          "used_bytes": 4487610368,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:46.642382+00:00",
+          "used_bytes": 4501110784,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 34
+        },
+        {
+          "timestamp": "2026-12-05T20:26:46.903882+00:00",
+          "used_bytes": 4501110784,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 34
+        },
+        {
+          "timestamp": "2026-12-05T20:26:47.161712+00:00",
+          "used_bytes": 4530536448,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 18
+        },
+        {
+          "timestamp": "2026-12-05T20:26:47.421438+00:00",
+          "used_bytes": 4530536448,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 18
+        },
+        {
+          "timestamp": "2026-12-05T20:26:47.680128+00:00",
+          "used_bytes": 4523982848,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:47.943527+00:00",
+          "used_bytes": 4523982848,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:48.202968+00:00",
+          "used_bytes": 4516118528,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:48.461547+00:00",
+          "used_bytes": 4516118528,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:48.721239+00:00",
+          "used_bytes": 4515790848,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:48.978920+00:00",
+          "used_bytes": 4515790848,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:49.238999+00:00",
+          "used_bytes": 4515790848,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:49.499247+00:00",
+          "used_bytes": 4515790848,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:49.759676+00:00",
+          "used_bytes": 4515790848,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:50.018825+00:00",
+          "used_bytes": 4515790848,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:50.276596+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:50.536397+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T20:26:50.798117+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 93
+        },
+        {
+          "timestamp": "2026-12-05T20:26:51.057399+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 93
+        },
+        {
+          "timestamp": "2026-12-05T20:26:51.316727+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T20:26:51.577570+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T20:26:51.836594+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-05T20:26:52.094818+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-05T20:26:52.356528+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-05T20:26:52.614836+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T20:26:52.874849+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T20:26:53.135741+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-05T20:26:53.393307+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 97
+        },
+        {
+          "timestamp": "2026-12-05T20:26:53.651143+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T20:26:53.911067+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T20:26:54.170336+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        },
+        {
+          "timestamp": "2026-12-05T20:26:54.282308+00:00",
+          "used_bytes": 4517888000,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 98
+        }
+      ],
+      "sample_errors": [],
+      "peak_device_used_bytes": 4606164992,
+      "peak_gpu_utilization_percent": 100,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    }
+  ],
+  "cpu_fallback_count": 0
+}

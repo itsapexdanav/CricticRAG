@@ -1,0 +1,482 @@
+[
+  {
+    "id": "D-negation-0",
+    "split": "development",
+    "category": "negation",
+    "premise": "The museum did not lend the vase.",
+    "claim": "The museum lent the vase.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-negation-1",
+    "split": "qualification",
+    "category": "negation",
+    "premise": "The judge rejected the claim that the bridge was unsafe.",
+    "claim": "The judge declared the bridge unsafe.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-negation-2",
+    "split": "qualification",
+    "category": "negation",
+    "premise": "No application without a signature was accepted.",
+    "claim": "Unsigned applications were not accepted.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-entity_binding-0",
+    "split": "development",
+    "category": "entity_binding",
+    "premise": "Olin edits the journal; Mara publishes the newsletter.",
+    "claim": "Mara edits the journal.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-entity_binding-1",
+    "split": "qualification",
+    "category": "entity_binding",
+    "premise": "The red boat belongs to Nia. Nia rents the blue boat from Arun.",
+    "claim": "Arun owns the red boat.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-entity_binding-2",
+    "split": "qualification",
+    "category": "entity_binding",
+    "premise": "Dara succeeded the departing chair, Ivo, who now serves as treasurer.",
+    "claim": "Dara is the new chair.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-numeric-0",
+    "split": "development",
+    "category": "numeric",
+    "premise": "There are 18 sealed crates and 7 open crates.",
+    "claim": "There are 25 crates in total.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-numeric-1",
+    "split": "qualification",
+    "category": "numeric",
+    "premise": "The initial shipment was 40 cases; 9 were returned and no replacement cases arrived.",
+    "claim": "31 cases from the shipment remain unreturned.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-numeric-2",
+    "split": "qualification",
+    "category": "numeric",
+    "premise": "The plan called for 90 seats, but the finished room has 72.",
+    "claim": "The finished room has 90 seats.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-units-0",
+    "split": "development",
+    "category": "units",
+    "premise": "The cable is 2 metres long.",
+    "claim": "The cable is 200 centimetres long.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-units-1",
+    "split": "qualification",
+    "category": "units",
+    "premise": "A tank contains 1.5 litres. Each vial holds 250 millilitres.",
+    "claim": "The tank can fill six vials.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-units-2",
+    "split": "qualification",
+    "category": "units",
+    "premise": "The trip lasted 90 minutes, not 90 seconds.",
+    "claim": "The trip lasted one and a half minutes.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-percentage-0",
+    "split": "development",
+    "category": "percentage",
+    "premise": "The rate rose from 20% to 30%.",
+    "claim": "The rate rose by ten percentage points.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-percentage-1",
+    "split": "qualification",
+    "category": "percentage",
+    "premise": "Of 80 devices, 20 failed.",
+    "claim": "One quarter of the devices failed.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-percentage-2",
+    "split": "qualification",
+    "category": "percentage",
+    "premise": "A discount reduced the price from 200 to 150.",
+    "claim": "The price fell by 50 percent.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-temporal-0",
+    "split": "development",
+    "category": "temporal",
+    "premise": "The ferry ran until 2018. A new operator restarted it in2021.",
+    "claim": "The ferry ran continuously through2019.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-temporal-1",
+    "split": "qualification",
+    "category": "temporal",
+    "premise": "The license expired before the inspection, and was renewed only after the inspection.",
+    "claim": "The license was valid at the inspection.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-temporal-2",
+    "split": "qualification",
+    "category": "temporal",
+    "premise": "A survey preceded the vote; construction began after the vote.",
+    "claim": "The survey occurred before construction began.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-quantifier-0",
+    "split": "development",
+    "category": "quantifier",
+    "premise": "At least one sample reacted.",
+    "claim": "Every sample reacted.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-quantifier-1",
+    "split": "qualification",
+    "category": "quantifier",
+    "premise": "Every listed applicant except Sol passed the examination.",
+    "claim": "Sol did not pass the examination.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-quantifier-2",
+    "split": "qualification",
+    "category": "quantifier",
+    "premise": "Exactly two of the five lamps are broken.",
+    "claim": "All five lamps work.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-conditional-0",
+    "split": "development",
+    "category": "conditional",
+    "premise": "If a storm arrives, the match will be cancelled. No forecast is supplied.",
+    "claim": "The match is cancelled.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-conditional-1",
+    "split": "qualification",
+    "category": "conditional",
+    "premise": "Refunds are issued only if the receipt is provided. Leena supplied a receipt.",
+    "claim": "Leena must receive a refund.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-conditional-2",
+    "split": "qualification",
+    "category": "conditional",
+    "premise": "If the valve is open the light glows. The valve is open.",
+    "claim": "The light glows.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-modality-0",
+    "split": "development",
+    "category": "modality",
+    "premise": "The committee may extend the deadline.",
+    "claim": "The committee will extend the deadline.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-modality-1",
+    "split": "qualification",
+    "category": "modality",
+    "premise": "The ministry is considering a proposal to abolish the fee; no decision has been made.",
+    "claim": "The fee has been abolished.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-modality-2",
+    "split": "qualification",
+    "category": "modality",
+    "premise": "The engineer estimates the repair could take up to three days.",
+    "claim": "A three-day repair is a possibility in the estimate.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-missing-0",
+    "split": "development",
+    "category": "missing",
+    "premise": "The store sells boots. No hours are given.",
+    "claim": "The store opens at nine.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-missing-1",
+    "split": "qualification",
+    "category": "missing",
+    "premise": "The archive lists the composer and date of a score, with no information about its first performance.",
+    "claim": "The score premiered in Paris.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-missing-2",
+    "split": "qualification",
+    "category": "missing",
+    "premise": "The article reports only that the search continues and gives no cause for the disappearance.",
+    "claim": "The supplied article does not establish the cause of the disappearance.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-explicit_contradiction-0",
+    "split": "development",
+    "category": "explicit_contradiction",
+    "premise": "The medal is silver, not gold.",
+    "claim": "The medal is gold.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-explicit_contradiction-1",
+    "split": "qualification",
+    "category": "explicit_contradiction",
+    "premise": "The official result records a draw after extra time.",
+    "claim": "One team won the match in extra time.",
+    "expected": "CONTRADICTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-explicit_contradiction-2",
+    "split": "qualification",
+    "category": "explicit_contradiction",
+    "premise": "The sign states that dogs are prohibited, with guide dogs explicitly exempted.",
+    "claim": "Guide dogs are permitted under this sign.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-irrelevant-0",
+    "split": "development",
+    "category": "irrelevant",
+    "premise": "The lake is deep.",
+    "claim": "The mayor resigned.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-irrelevant-1",
+    "split": "qualification",
+    "category": "irrelevant",
+    "premise": "A report documents bicycle sales in the capital. It contains no account of election results.",
+    "claim": "The incumbent won the election.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-irrelevant-2",
+    "split": "qualification",
+    "category": "irrelevant",
+    "premise": "The first paragraph is about rainfall; the second states the train departs at noon.",
+    "claim": "The train departs at noon.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-multipassage-0",
+    "split": "development",
+    "category": "multipassage",
+    "premise": "Paragraph1: All members of Team A wear green. Paragraph2: Noor is a member of Team A.",
+    "claim": "Noor wears green.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-multipassage-1",
+    "split": "qualification",
+    "category": "multipassage",
+    "premise": "Register: all ceramic pieces are fragile. Manifest: crate B contains only ceramic pieces.",
+    "claim": "Every piece in crate B is fragile.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-multipassage-2",
+    "split": "qualification",
+    "category": "multipassage",
+    "premise": "Report1: Taro visited Osaka. Report2: Mila photographed a bridge in Kyoto.",
+    "claim": "Taro photographed the Kyoto bridge.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-conflict-0",
+    "split": "development",
+    "category": "conflict",
+    "premise": "Equally authoritative logs for the same event give incompatible start times:10:00 and11:00. No resolution is supplied.",
+    "claim": "The event started at10:00.",
+    "expected": "UNCERTAIN",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-conflict-1",
+    "split": "qualification",
+    "category": "conflict",
+    "premise": "Two unreconciled final counts for the same ballot give respectively 48 and52 votes for Ada. Neither source has priority.",
+    "claim": "Ada received52votes in the ballot.",
+    "expected": "UNCERTAIN",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-conflict-2",
+    "split": "qualification",
+    "category": "conflict",
+    "premise": "A draft said nine passengers. A later official correction explicitly supersedes it and says eight.",
+    "claim": "The corrected official passenger count is eight.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-null-0",
+    "split": "development",
+    "category": "null",
+    "premise": "{\"parking\":null,\"takeout\":false}",
+    "claim": "The business does not provide parking.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-null-1",
+    "split": "qualification",
+    "category": "null",
+    "premise": "{\"entity\":\"Cafe Moss\",\"reservations\":false,\"music\":null}",
+    "claim": "Cafe Moss does not accept reservations.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-null-2",
+    "split": "qualification",
+    "category": "null",
+    "premise": "{\"entity\":\"Hotel Vale\",\"wifi\":null,\"pool\":true}",
+    "claim": "Hotel Vale has no Wi-Fi.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "D-attribution-0",
+    "split": "development",
+    "category": "attribution",
+    "premise": "A witness speculated the noise came from a truck. Police have not identified its cause.",
+    "claim": "Police identified a truck as the cause.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-attribution-1",
+    "split": "qualification",
+    "category": "attribution",
+    "premise": "The opposition alleges that the dam leaked. Engineers deny the allegation; the investigation remains open.",
+    "claim": "The opposition alleges a leak, which engineers deny.",
+    "expected": "SUPPORTED",
+    "critical": false,
+    "label_authority": "agent-authored provisional, independent review pending"
+  },
+  {
+    "id": "Q-attribution-2",
+    "split": "qualification",
+    "category": "attribution",
+    "premise": "The scientist said the result might reflect contamination, not that contamination had been established.",
+    "claim": "The scientist confirmed contamination caused the result.",
+    "expected": "UNSUPPORTED",
+    "critical": true,
+    "label_authority": "agent-authored provisional, independent review pending"
+  }
+]

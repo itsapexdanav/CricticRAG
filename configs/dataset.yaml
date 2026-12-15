@@ -1,9 +1,9 @@
 name: FiQA-2018 (BEIR)
 source: https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/fiqa.zip
 license: See FiQA and BEIR source records; verify terms before redistribution.
-corpus: data/raw/fiqa/corpus.jsonl
-queries: data/raw/fiqa/queries.jsonl
-qrels: data/raw/fiqa/qrels
+corpus: data/raw/fiqa/fiqa/corpus.jsonl
+queries: data/raw/fiqa/fiqa/queries.jsonl
+qrels: data/raw/fiqa/fiqa/qrels
 default_split: test
 answerability_labels: unavailable
 gold_answers: unavailable

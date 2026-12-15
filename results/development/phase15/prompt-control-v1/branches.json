@@ -1,0 +1,3027 @@
+{
+  "fiqa_dev_5508": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-6a4a5afd773936b1049cb1f2",
+        "C-687cd2d5c34267273d604876",
+        "C-418b08583a5259da82d266b0",
+        "C-2cbd60139f2fcf5319938078",
+        "C-a305a31fa2a4f1d6deb0155f",
+        "C-34306aa532e901bc50024592",
+        "C-c4aacb5f29fe52d8cadfe1eb",
+        "C-9193e252f353d806a2266de5",
+        "C-1d09658c2efbcfca0865c045",
+        "C-5956f79ba99f488d150e685d"
+      ],
+      "answer": "Shareholders' equity in a balance sheet represents the amount invested by shareholders.\nShareholders' equity is made up of the initial capitalization of the company and retained earnings.\nShareholders' equity is not an asset or a liability but rather a measure of assets minus liabilities.\nShareholders' equity is the residual interest in the assets of a business after deducting liabilities.\nShareholders' equity is the amount of money that would be returned to shareholders if all assets were liquidated and all liabilities were settled.\nShareholders' equity includes the initial capitalization of the company and subsequent increases in equity due to share issues.\nShareholders' equity represents the firm's total equity financing.\nShareholders' equity is a critical component of the balance sheet.\nRetained earnings are the cumulative net income of the company that has not been distributed to shareholders as dividends.\nRetained earnings contribute to the increase in shareholders' equity.",
+      "draft_hash": "accee1c49668a4aea5aaecf28cf9be29ac6e66c6dbda9e4417886b3559ac6639",
+      "initial_evidence_hash": "679466c75d924464d05bf1ea317258500515788e25520fdd0faf376ef518d84c",
+      "latency_seconds": 21.971989799989387,
+      "ledger": [
+        {
+          "action": "retained",
+          "claim_id": "C-6a4a5afd773936b1049cb1f2",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-687cd2d5c34267273d604876",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-418b08583a5259da82d266b0",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-2cbd60139f2fcf5319938078",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-a305a31fa2a4f1d6deb0155f",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-34306aa532e901bc50024592",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-c4aacb5f29fe52d8cadfe1eb",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-9193e252f353d806a2266de5",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-1d09658c2efbcfca0865c045",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-5956f79ba99f488d150e685d",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-6a4a5afd773936b1049cb1f2",
+        "C-687cd2d5c34267273d604876",
+        "C-418b08583a5259da82d266b0",
+        "C-2cbd60139f2fcf5319938078",
+        "C-a305a31fa2a4f1d6deb0155f",
+        "C-34306aa532e901bc50024592",
+        "C-c4aacb5f29fe52d8cadfe1eb",
+        "C-9193e252f353d806a2266de5",
+        "C-1d09658c2efbcfca0865c045",
+        "C-5956f79ba99f488d150e685d"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-6a4a5afd773936b1049cb1f2",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Shareholders' equity in a balance sheet represents the amount invested by shareholders.",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": " Shareholders' equity is the amount invested by shareholders."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Retained earnings is the amount earned by the business on behalf of the shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": "Shareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants)."
+            },
+            {
+              "evidence_id": "217499",
+              "quote": "  Your capital stock is a component of Equity."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-687cd2d5c34267273d604876",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Shareholders' equity is made up of the initial capitalization of the company and retained earnings.",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": " Equity is (simply put) made up of 2 parts: shareholders' equity and retained earnings."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Shareholders' equity is the amount invested by shareholders."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Retained earnings is the amount earned by the business on behalf of the shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": "Shareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants)."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-418b08583a5259da82d266b0",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Shareholders' equity is not an asset or a liability but rather a measure of assets minus liabilities.",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": " Shareholders' equity is the amount invested by shareholders."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Retained earnings is the amount earned by the business on behalf of the shareholders."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Retained earnings is directly affected by your net income (which is income minus expenses)."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " An increase in income will result in an increase in retained earnings."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " This must be balanced somewhere."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Usually an increase in an asset."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-2cbd60139f2fcf5319938078",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Shareholders' equity is the residual interest in the assets of a business after deducting liabilities.",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": " Shareholders' equity is the amount invested by shareholders."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Retained earnings is the amount earned by the business on behalf of the shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": "Shareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants)."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " Shareholder's Equity is neither an asset nor a liability: it is used to purchase assets and to reduce liabilities, and is simply a measure of assets minus liabilities that is necessary to make the accounting equation balance: Since the book value of stocks doesn't change that often (because it represents the price the company sold it for, not the current value on the stock market, and would therefore only change when there were new share issues), almost all changes in total assets or in total liabilities are reflected in Retained Earnings."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-a305a31fa2a4f1d6deb0155f",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Shareholders' equity is the amount invested by shareholders.",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": " Shareholders' equity is the amount invested by shareholders."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-34306aa532e901bc50024592",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Shareholders' equity includes the initial capitalization of the company and subsequent increases in equity due to share issues.",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": "The accounting equation, in short, is: This can be further broken down into: Which can be further broken down into: The GnuCash equation is right, though I would substitute the word equity in that equation with a more-specific paid-in capital."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Equity is (simply put) made up of 2 parts: shareholders' equity and retained earnings."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Shareholders' equity is the amount invested by shareholders."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Retained earnings is the amount earned by the business on behalf of the shareholders."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Retained earnings is directly affected by your net income (which is income minus expenses)."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " An increase in income will result in an increase in retained earnings."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-c4aacb5f29fe52d8cadfe1eb",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Shareholders' equity represents the firm's total equity financing.",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": " Equity is (simply put) made up of 2 parts: shareholders' equity and retained earnings."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": "Shareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants)."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " Shareholder's Equity is neither an asset nor a liability: it is used to purchase assets and to reduce liabilities, and is simply a measure of assets minus liabilities that is necessary to make the accounting equation balance: Since the book value of stocks doesn't change that often (because it represents the price the company sold it for, not the current value on the stock market, and would therefore only change when there were new share issues), almost all changes in total assets or in total liabilities are reflected in Retained Earnings."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-9193e252f353d806a2266de5",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": "The accounting equation, in short, is: This can be further broken down into: Which can be further broken down into: The GnuCash equation is right, though I would substitute the word equity in that equation with a more-specific paid-in capital."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Equity is (simply put) made up of 2 parts: shareholders' equity and retained earnings."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Shareholders' equity is the amount invested by shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": "Shareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants)."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " Shareholder's Equity is neither an asset nor a liability: it is used to purchase assets and to reduce liabilities, and is simply a measure of assets minus liabilities that is necessary to make the accounting equation balance: Since the book value of stocks doesn't change that often (because it represents the price the company sold it for, not the current value on the stock market, and would therefore only change when there were new share issues), almost all changes in total assets or in total liabilities are reflected in Retained Earnings."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-1d09658c2efbcfca0865c045",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Shareholders' Equity is the amount invested by shareholders.",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": " Shareholders' equity is the amount invested by shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": "Shareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants)."
+            },
+            {
+              "evidence_id": "599414",
+              "quote": "Shareholders are the equity holders."
+            },
+            {
+              "evidence_id": "599414",
+              "quote": " They mean the same thing."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-5956f79ba99f488d150e685d",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Retained earnings contribute to the increase in shareholders' equity.",
+          "supporting": [
+            {
+              "evidence_id": "187586",
+              "quote": " Equity is (simply put) made up of 2 parts: shareholders' equity and retained earnings."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " Retained earnings is directly affected by your net income (which is income minus expenses)."
+            },
+            {
+              "evidence_id": "187586",
+              "quote": " An increase in income will result in an increase in retained earnings."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": "Shareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants)."
+            },
+            {
+              "evidence_id": "509939",
+              "quote": " Shareholder's Equity is neither an asset nor a liability: it is used to purchase assets and to reduce liabilities, and is simply a measure of assets minus liabilities that is necessary to make the accounting equation balance: Since the book value of stocks doesn't change that often (because it represents the price the company sold it for, not the current value on the stock market, and would therefore only change when there were new share issues), almost all changes in total assets or in total liabilities are reflected in Retained Earnings."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-6a4a5afd773936b1049cb1f2",
+        "C-687cd2d5c34267273d604876",
+        "C-418b08583a5259da82d266b0",
+        "C-2cbd60139f2fcf5319938078",
+        "C-a305a31fa2a4f1d6deb0155f",
+        "C-34306aa532e901bc50024592",
+        "C-c4aacb5f29fe52d8cadfe1eb",
+        "C-9193e252f353d806a2266de5",
+        "C-1d09658c2efbcfca0865c045",
+        "C-5956f79ba99f488d150e685d"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  },
+  "fiqa_dev_4670": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-4f7f660701011f063bdf0439",
+        "C-1388451a80c2202a8fdb55a4",
+        "C-e86fdfb8b6b3353a08145a00",
+        "C-7a22890d941be2caf52db3cd",
+        "C-459bdbd01d5dc79ff22840a4",
+        "C-b474ebe1ef77acd7d65392a2",
+        "C-965e148b2740a16cf6d5c9fc",
+        "C-40aa16a596cc92064d8e3a7b"
+      ],
+      "answer": "Everyone should know the basics of accounting.\nAccounting is the foundation for understanding finance. [334592]\nUnderstanding a balance sheet, income statement, cashflow statement, and statement of shareholders equity is crucial for comprehending most articles in FT or Economist.\nA basic understanding of finance is necessary for various roles, not necessarily deep expertise. [429652]\nKnowing what one wants to achieve in finance is important.\nHaving a clear understanding of one's goals in finance is beneficial. [345536]\nEngaging in discussions and learning about finance is beneficial, especially for those in high school.\nLearning about finance through discussions can cover topics like budgeting, compounding interest, retirement accounts, credit scores, and credit in general.",
+      "draft_hash": "0bb0f781d5e6a19c1ef0a86d98ea2df146600a99d37d4ffa5e42b08a85a6bd32",
+      "initial_evidence_hash": "dc1e9eac3b93633a440b54169a0f7796958f80ca3cc8cd01fe9933cabaeaf22f",
+      "latency_seconds": 13.642976300005103,
+      "ledger": [
+        {
+          "action": "retained",
+          "claim_id": "C-4f7f660701011f063bdf0439",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-1388451a80c2202a8fdb55a4",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-e86fdfb8b6b3353a08145a00",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-7a22890d941be2caf52db3cd",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-459bdbd01d5dc79ff22840a4",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-b474ebe1ef77acd7d65392a2",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-965e148b2740a16cf6d5c9fc",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-40aa16a596cc92064d8e3a7b",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-4f7f660701011f063bdf0439",
+        "C-1388451a80c2202a8fdb55a4",
+        "C-e86fdfb8b6b3353a08145a00",
+        "C-7a22890d941be2caf52db3cd",
+        "C-459bdbd01d5dc79ff22840a4",
+        "C-b474ebe1ef77acd7d65392a2",
+        "C-965e148b2740a16cf6d5c9fc",
+        "C-40aa16a596cc92064d8e3a7b"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-4f7f660701011f063bdf0439",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "334592",
+              "quote": "Buy an accounting for MBA's book and go through that."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  It's the absolute base of finance."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "    This is absolutely a requirement for any understanding of the finance sector, or you'll become just another schmoe on CNBC."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-1388451a80c2202a8fdb55a4",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "334592",
+              "quote": "Buy an accounting for MBA's book and go through that."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  It's the absolute base of finance."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "    This is absolutely a requirement for any understanding of the finance sector, or you'll become just another schmoe on CNBC."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-e86fdfb8b6b3353a08145a00",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "334592",
+              "quote": "  It's the absolute base of finance."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "    This is absolutely a requirement for any understanding of the finance sector, or you'll become just another schmoe on CNBC."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-7a22890d941be2caf52db3cd",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "429652",
+              "quote": "  In general I second your understanding and the commenters here in that you should get a grip on basic areas and concepts, and I also agree that CFA level 1 is an excellent resource."
+            },
+            {
+              "evidence_id": "429652",
+              "quote": " Maybe you don't need to plow through every concept in detail but it gives you a general outline of the topics that are considered basic knowledge."
+            },
+            {
+              "evidence_id": "429652",
+              "quote": "  Just anecdotally, I am currently browsing through CVs for an opening in my team (I work at a credit rating agency) and I see the same profile tons of times (masters in finance or MBAs) whereas yesterday I flagged a guy for interviews because he has an academic background in engineering in addition to his credit experience from previous jobs."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  It's the absolute base of finance."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "    This is absolutely a requirement for any understanding of the finance sector, or you'll become just another schmoe on CNBC."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-459bdbd01d5dc79ff22840a4",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "345536",
+              "quote": "In my opinion, it's all about knowing what you want to do."
+            },
+            {
+              "evidence_id": "345536",
+              "quote": " I know too many people who are in finance for the money who could've been doctors or engineers and enjoyed that life a lot more."
+            },
+            {
+              "evidence_id": "345536",
+              "quote": " That's not to say they aren't successful, money is a powerful motivator, but for the rest of us, you should really know what you're getting into."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-b474ebe1ef77acd7d65392a2",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "429652",
+              "quote": "  Just anecdotally, I am currently browsing through CVs for an opening in my team (I work at a credit rating agency) and I see the same profile tons of times (masters in finance or MBAs) whereas yesterday I flagged a guy for interviews because he has an academic background in engineering in addition to his credit experience from previous jobs."
+            },
+            {
+              "evidence_id": "345536",
+              "quote": "In my opinion, it's all about knowing what you want to do."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-965e148b2740a16cf6d5c9fc",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "429652",
+              "quote": " Do you have leadership experience?"
+            },
+            {
+              "evidence_id": "429652",
+              "quote": "  Just anecdotally, I am currently browsing through CVs for an opening in my team (I work at a credit rating agency) and I see the same profile tons of times (masters in finance or MBAs) whereas yesterday I flagged a guy for interviews because he has an academic background in engineering in addition to his credit experience from previous jobs."
+            },
+            {
+              "evidence_id": "429652",
+              "quote": " It's ok to not know certain things, but you've got to own it."
+            },
+            {
+              "evidence_id": "429652",
+              "quote": " Don't self depreciate yourself by letting them find that out by catching you talking about stuff you don't know anything about."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "Buy an accounting for MBA's book and go through that."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-40aa16a596cc92064d8e3a7b",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "334592",
+              "quote": "Buy an accounting for MBA's book and go through that."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  It's the absolute base of finance."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "  I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is."
+            },
+            {
+              "evidence_id": "334592",
+              "quote": "    This is absolutely a requirement for any understanding of the finance sector, or you'll become just another schmoe on CNBC."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-4f7f660701011f063bdf0439",
+        "C-1388451a80c2202a8fdb55a4",
+        "C-e86fdfb8b6b3353a08145a00",
+        "C-7a22890d941be2caf52db3cd",
+        "C-459bdbd01d5dc79ff22840a4",
+        "C-b474ebe1ef77acd7d65392a2",
+        "C-965e148b2740a16cf6d5c9fc",
+        "C-40aa16a596cc92064d8e3a7b"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  },
+  "fiqa_dev_10061": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-4c4f12be2ea3c02af8a83b27",
+        "C-5ada0602eaefc2a6f432e6b9",
+        "C-a04c6d22e74f6287332306b2",
+        "C-89be7e76aeeef55f06cec266",
+        "C-0d5facb60b1c70d7c2f9cf72",
+        "C-cb863139f2503adc9e8ac650",
+        "C-4b5022dea6367766610e4905",
+        "C-a10dec1e2094ee2ac2dd082e"
+      ],
+      "answer": "Companies may choose to be listed on multiple exchanges to increase their liquidity. [198101]\nMany companies are listed on two or more exchanges around the world.\nThe price on one exchange does not have to match or track the price on the other exchange.\nLiquidity could dry up in one exchange, resulting in a trading discount.\nCompanies may comply with different regulatory requirements by being listed on multiple exchanges.\nCompanies may choose to be listed on multiple exchanges to gain access to different investor bases.\nAll the exchange does is facilitate the sale of stock from one entity to another. [225877]\nThe shares outstanding and market cap for a company are set regardless of how many exchanges the stock is listed on.",
+      "draft_hash": "c4705457379de3b34902e3c903216430513df9e5e8dbbd42a9baa5a70d08a883",
+      "initial_evidence_hash": "f34f8b0b677e132601a5cd31864ea3f728339bd696f1366d708511298a480034",
+      "latency_seconds": 22.614583899994614,
+      "ledger": [
+        {
+          "action": "retained",
+          "claim_id": "C-4c4f12be2ea3c02af8a83b27",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-5ada0602eaefc2a6f432e6b9",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-a04c6d22e74f6287332306b2",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-4b096f47bad403b0e5cd69dd",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-89be7e76aeeef55f06cec266",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-0d5facb60b1c70d7c2f9cf72",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-cb863139f2503adc9e8ac650",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-4b5022dea6367766610e4905",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-a10dec1e2094ee2ac2dd082e",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-4c4f12be2ea3c02af8a83b27",
+        "C-5ada0602eaefc2a6f432e6b9",
+        "C-a04c6d22e74f6287332306b2",
+        "C-4b096f47bad403b0e5cd69dd",
+        "C-89be7e76aeeef55f06cec266",
+        "C-0d5facb60b1c70d7c2f9cf72",
+        "C-cb863139f2503adc9e8ac650",
+        "C-4b5022dea6367766610e4905",
+        "C-a10dec1e2094ee2ac2dd082e"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-4c4f12be2ea3c02af8a83b27",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The comparison is between the liquidity of a stock on different exchanges. The evidence suggests that the liquidity of a stock can vary between exchanges, with some exchanges having more liquidity than others. This is supported by [V0012] and [V0013].",
+          "supporting": [
+            {
+              "evidence_id": "295445",
+              "quote": " The stock could be very liquid in 1 exchange but not in another."
+            },
+            {
+              "evidence_id": "295445",
+              "quote": " When times get bad, liquidity could dry up 1 one exchange, which results in a trading discount."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-5ada0602eaefc2a6f432e6b9",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "198101",
+              "quote": "They don't have to track each other, it could just be listed on more than one exchange."
+            },
+            {
+              "evidence_id": "198101",
+              "quote": " This is actually quite common, as many companies are listed on two or more exchanges around the world."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-a04c6d22e74f6287332306b2",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The comparison is between the prices on different exchanges, and the evidence suggests that the prices do not have to match or track each other.",
+          "supporting": [
+            {
+              "evidence_id": "198101",
+              "quote": "They don't have to track each other, it could just be listed on more than one exchange."
+            },
+            {
+              "evidence_id": "198101",
+              "quote": "  The price on one exchange does not have to match or track the price on the other exchange."
+            },
+            {
+              "evidence_id": "198101",
+              "quote": " This is actually quite common, as many companies are listed on two or more exchanges around the world."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-4b096f47bad403b0e5cd69dd",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The comparison is between the reasons a company would want to be listed on one exchange vs. another. The evidence suggests that the number of shares outstanding and market capitalization are not affected by the number of exchanges a company is listed on. This implies that a company may not necessarily capitalize on different market conditions by being listed",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-89be7e76aeeef55f06cec266",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The comparison is between the liquidity of a stock in one exchange versus another. The evidence suggests that the liquidity of a stock can vary between exchanges, with the stock being very liquid in one exchange but not in another (V0012). This can result in a trading discount when times get bad (V0013).",
+          "supporting": [
+            {
+              "evidence_id": "295445",
+              "quote": " The stock could be very liquid in 1 exchange but not in another."
+            },
+            {
+              "evidence_id": "295445",
+              "quote": " When times get bad, liquidity could dry up 1 one exchange, which results in a trading discount."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-0d5facb60b1c70d7c2f9cf72",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The comparison is between the exchanges' role in facilitating the sale of stock and the company's role in reporting shares outstanding. The evidence suggests that the exchanges do not hold or track shares outstanding, but rather report whatever the company publishes. Therefore, the claim that companies may comply with different regulatory requirements by be",
+          "supporting": [
+            {
+              "evidence_id": "225877",
+              "quote": "Keep in mind that the exchanges do not hold, buy, or sell the stock - people (or funds) do."
+            },
+            {
+              "evidence_id": "225877",
+              "quote": "  The company typically indicates the number of shares outstanding in its financial statements."
+            },
+            {
+              "evidence_id": "225877",
+              "quote": "  I do not know if the exchange itself keeps track of shares outstanding; it may just report whatever the company publishes."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-cb863139f2503adc9e8ac650",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The comparison is between the reasons a company would want to be listed on one exchange vs. another. The evidence suggests that the number of shares outstanding and market capitalization are not affected by the number of exchanges a company is listed on. The evidence also highlights the differences in liquidity and the ability to access different investor b",
+          "supporting": [
+            {
+              "evidence_id": "225877",
+              "quote": "Keep in mind that the exchanges do not hold, buy, or sell the stock - people (or funds) do."
+            },
+            {
+              "evidence_id": "225877",
+              "quote": " So the shares outstanding (and market cap) for a company are set regardless of how many exchanges the stock is listed on."
+            },
+            {
+              "evidence_id": "225877",
+              "quote": "  The company typically indicates the number of shares outstanding in its financial statements."
+            },
+            {
+              "evidence_id": "225877",
+              "quote": " So theoretically, if you wanted to buy all of the stock of a company, you could do it all in one exchange, provided that all the existing holders of the stock were willing to sell you their shares."
+            },
+            {
+              "evidence_id": "198101",
+              "quote": "They don't have to track each other, it could just be listed on more than one exchange."
+            },
+            {
+              "evidence_id": "198101",
+              "quote": " This is actually quite common, as many companies are listed on two or more exchanges around the world."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-4b5022dea6367766610e4905",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "225877",
+              "quote": "  All the exchange does is facilitate the sale of stock from one entity to another."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-a10dec1e2094ee2ac2dd082e",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The shares outstanding and market cap for a company are set regardless of how many exchanges the stock is listed on.",
+          "supporting": [
+            {
+              "evidence_id": "225877",
+              "quote": " So the shares outstanding (and market cap) for a company are set regardless of how many exchanges the stock is listed on."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [
+        "C-4b096f47bad403b0e5cd69dd"
+      ],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-4c4f12be2ea3c02af8a83b27",
+        "C-5ada0602eaefc2a6f432e6b9",
+        "C-a04c6d22e74f6287332306b2",
+        "C-89be7e76aeeef55f06cec266",
+        "C-0d5facb60b1c70d7c2f9cf72",
+        "C-cb863139f2503adc9e8ac650",
+        "C-4b5022dea6367766610e4905",
+        "C-a10dec1e2094ee2ac2dd082e"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  },
+  "fiqa_dev_505": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-a6d635bd125519c2d92ac584",
+        "C-34734438f8d1768bbcf145b1",
+        "C-ca5f724ef480213600ebac2c",
+        "C-65fc4f80cbe77b89fc5d9dea"
+      ],
+      "answer": "Hedge funds are private investment funds with limited access and are subject to fewer regulations.\nMutual funds are generally accessible to anyone and are managed by firms.\nData like NAV (Net Asset Value) and dividend distributions for mutual funds are available from sources like the Nasdaq Mutual Fund Quotation Service.\nMutual funds' NAV and dividend data are used as proxies for index performance.",
+      "draft_hash": "14c8931bfa70ad7c3623be33a52b6426e6796d17b3638a63a75678a04b5b83fc",
+      "initial_evidence_hash": "720761b285cef9d91dd831fb105ae546443d1d56e4c9a9df44eace6f50fa2956",
+      "latency_seconds": 11.838809800014133,
+      "ledger": [
+        {
+          "action": "removed",
+          "claim_id": "C-deca2199afcb4b3dbd5e2ddc",
+          "critic_verdict": "CONTRADICTED",
+          "nli_verdict": null,
+          "reason": "Explicit conflicting evidence recorded",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-a6d635bd125519c2d92ac584",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-34734438f8d1768bbcf145b1",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-ca5f724ef480213600ebac2c",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-9a6ec246d7f2bb39586d6375",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-65fc4f80cbe77b89fc5d9dea",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-deca2199afcb4b3dbd5e2ddc",
+        "C-a6d635bd125519c2d92ac584",
+        "C-34734438f8d1768bbcf145b1",
+        "C-ca5f724ef480213600ebac2c",
+        "C-9a6ec246d7f2bb39586d6375",
+        "C-65fc4f80cbe77b89fc5d9dea"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-deca2199afcb4b3dbd5e2ddc",
+          "conflicting": [
+            {
+              "evidence_id": "154014",
+              "quote": "  For example, this site quotes: The product maintains comprehensive static data records including assets,       depositories, accounts, settlement instructions and a wide range of       supporting data...\""
+            },
+            {
+              "evidence_id": "346345",
+              "quote": " MFQS is designed to facilitate the collection and dissemination of daily price, dividends and capital distributions data for mutual funds, money market funds, unit investment trusts (UITs), annuities and structured products."
+            }
+          ],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [],
+          "verdict": "CONTRADICTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-a6d635bd125519c2d92ac584",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "static data for mutual funds/hedge funds",
+          "supporting": [
+            {
+              "evidence_id": "154014",
+              "quote": "\"It's not really my field, but I believe it's all the information that doesn't change (i.e."
+            },
+            {
+              "evidence_id": "154014",
+              "quote": " isn't \"\"real-time\"\") about the business of hedge funds."
+            },
+            {
+              "evidence_id": "154014",
+              "quote": "  For example, this site quotes: The product maintains comprehensive static data records including assets,       depositories, accounts, settlement instructions and a wide range of       supporting data...\""
+            },
+            {
+              "evidence_id": "271997",
+              "quote": "Mutual funds are funds composed of financial assets and the funds of investors, and are managed by a firm, usually a large wealth management firm."
+            },
+            {
+              "evidence_id": "271997",
+              "quote": " They are generally accessible to anyone."
+            },
+            {
+              "evidence_id": "271997",
+              "quote": "  Hedge funds are private investment funds with limited access, and are subject to fewer regulations."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-34734438f8d1768bbcf145b1",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Mutual funds are generally accessible to anyone and are managed by firms.",
+          "supporting": [
+            {
+              "evidence_id": "271997",
+              "quote": " They are generally accessible to anyone."
+            },
+            {
+              "evidence_id": "271997",
+              "quote": "  Hedge funds are private investment funds with limited access, and are subject to fewer regulations."
+            },
+            {
+              "evidence_id": "271997",
+              "quote": " They are usually legally set up as their own firm."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-ca5f724ef480213600ebac2c",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "static data for mutual funds/hedge funds",
+          "supporting": [
+            {
+              "evidence_id": "154014",
+              "quote": "\"It's not really my field, but I believe it's all the information that doesn't change (i.e."
+            },
+            {
+              "evidence_id": "154014",
+              "quote": " isn't \"\"real-time\"\") about the business of hedge funds."
+            },
+            {
+              "evidence_id": "154014",
+              "quote": "  For example, this site quotes: The product maintains comprehensive static data records including assets,       depositories, accounts, settlement instructions and a wide range of       supporting data...\""
+            },
+            {
+              "evidence_id": "281763",
+              "quote": "A general mutual fund's exact holdings are not known on a day-to-day basis, and so technical tools must work with inexact data."
+            },
+            {
+              "evidence_id": "281763",
+              "quote": " Furthermore, the mutual fund shares' NAV depends on lots of different shares that it holds, and the  results of the kinds of analyses that one can do for a single stock must be commingled to produce something analogous for the fund's NAV."
+            },
+            {
+              "evidence_id": "281763",
+              "quote": " In other words, there is plenty of shooting in the dark going on."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-9a6ec246d7f2bb39586d6375",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "static data for mutual funds/hedge funds",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-65fc4f80cbe77b89fc5d9dea",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "static data for mutual funds/hedge funds",
+          "supporting": [
+            {
+              "evidence_id": "154014",
+              "quote": " isn't \"\"real-time\"\") about the business of hedge funds."
+            },
+            {
+              "evidence_id": "154014",
+              "quote": "  For example, this site quotes: The product maintains comprehensive static data records including assets,       depositories, accounts, settlement instructions and a wide range of       supporting data...\""
+            },
+            {
+              "evidence_id": "346345",
+              "quote": "If you want to go far upstream, you can get mutual fund NAV and dividend data from the Nasdaq Mutual Fund Quotation Service (MFQS)."
+            },
+            {
+              "evidence_id": "21103",
+              "quote": "\"Instead of using the actual index, use a mutual fund as a proxy for the index."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [
+        "C-deca2199afcb4b3dbd5e2ddc",
+        "C-9a6ec246d7f2bb39586d6375"
+      ],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-a6d635bd125519c2d92ac584",
+        "C-34734438f8d1768bbcf145b1",
+        "C-ca5f724ef480213600ebac2c",
+        "C-65fc4f80cbe77b89fc5d9dea"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  },
+  "fiqa_dev_7838": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-ce06f3dfbec4926bc9fbee2c",
+        "C-487a4ac5126b8a7f26db2bfd",
+        "C-303cfe8f2c43fa3abfa21f7a",
+        "C-d739488673962779dad417ba",
+        "C-d9ed5e6dbf6559e4360658c0",
+        "C-1d6ddd62d0f06e36c5161025"
+      ],
+      "answer": "To put borrowed money into an SIPP, you need to ensure the SIPP provider allows for \"Execution Only\" transfers from your existing pension scheme.\nSome low-cost SIPPs, such as Best Invest, allow for Execution Only transfers without additional fees.\nThe process involves applying for a pension fund with your new provider and filling out a transfer form, which sets up the scheme and transfers the funds.\nOnce the money arrives in your pension account, you can fill out another form to take the lump sum and set up regular withdrawals from the fund.\nTransferring pension funds into an SIPP does not require independent financial advice, although it is advisable to seek it.\nIt is essential to understand the process, potential risks, and tax implications when putting borrowed money into an SIPP.",
+      "draft_hash": "41cc8b28bab5c740462426f4f48c5232431210a3113f6f4ec6b4303c3ffcb6ac",
+      "initial_evidence_hash": "6394b77e1c2cb93832862cfaaf7c4cde89885842a6c9ee815fba409cb7eaffe2",
+      "latency_seconds": 17.37900359998457,
+      "ledger": [
+        {
+          "action": "retained",
+          "claim_id": "C-ce06f3dfbec4926bc9fbee2c",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-487a4ac5126b8a7f26db2bfd",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-303cfe8f2c43fa3abfa21f7a",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-d739488673962779dad417ba",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-d9ed5e6dbf6559e4360658c0",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-85ea4155f6fbe0015509d0d5",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-d6fe79fc5f6edf9b9e0bd280",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-1d6ddd62d0f06e36c5161025",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-cc7a795df8edc4ee6992d210",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-ce06f3dfbec4926bc9fbee2c",
+        "C-487a4ac5126b8a7f26db2bfd",
+        "C-303cfe8f2c43fa3abfa21f7a",
+        "C-d739488673962779dad417ba",
+        "C-d9ed5e6dbf6559e4360658c0",
+        "C-85ea4155f6fbe0015509d0d5",
+        "C-d6fe79fc5f6edf9b9e0bd280",
+        "C-1d6ddd62d0f06e36c5161025",
+        "C-cc7a795df8edc4ee6992d210"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-ce06f3dfbec4926bc9fbee2c",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "3481",
+              "quote": " I have successfully done exactly what you're proposing earlier this year, transferring most of the value from my employer's group personal pension scheme - also Aviva!"
+            },
+            {
+              "evidence_id": "30935",
+              "quote": "  Several \"\"low cost\"\" SIPPs allow an \"\"Execution Only\"\" transfer from some pensions (generally not occupational or defined benefits schemes [where transfers are generally a bad idea anyway] but FAVCs such as mine are ok)."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " [Added after I carried out my plan] I found the process very straightforward; I needed to apply for a pension fund with my new provider and fill in a transfer form, which set up the scheme and transferred the funds with no expense required."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": "  Once the money arrived in my pension account I filled in another form to take the lump sum and set up regular withdrawals from the fund."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " I had my lump sum within a couple of months of initiating the transfer."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-487a4ac5126b8a7f26db2bfd",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "3481",
+              "quote": " I have successfully done exactly what you're proposing earlier this year, transferring most of the value from my employer's group personal pension scheme - also Aviva!"
+            },
+            {
+              "evidence_id": "30935",
+              "quote": "  Several \"\"low cost\"\" SIPPs allow an \"\"Execution Only\"\" transfer from some pensions (generally not occupational or defined benefits schemes [where transfers are generally a bad idea anyway] but FAVCs such as mine are ok)."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " [Added after I carried out my plan] I found the process very straightforward; I needed to apply for a pension fund with my new provider and fill in a transfer form, which set up the scheme and transferred the funds with no expense required."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": "  Once the money arrived in my pension account I filled in another form to take the lump sum and set up regular withdrawals from the fund."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " I had my lump sum within a couple of months of initiating the transfer."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-303cfe8f2c43fa3abfa21f7a",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "3481",
+              "quote": " I have successfully done exactly what you're proposing earlier this year, transferring most of the value from my employer's group personal pension scheme - also Aviva!"
+            },
+            {
+              "evidence_id": "3481",
+              "quote": " There's a bit more on the affair in a thread here."
+            },
+            {
+              "evidence_id": "181961",
+              "quote": " This would apply whether you withdraw your pension as cash or buy the property within a SIPP."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " [Added after I carried out my plan] I found the process very straightforward; I needed to apply for a pension fund with my new provider and fill in a transfer form, which set up the scheme and transferred the funds with no expense required."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": "  Once the money arrived in my pension account I filled in another form to take the lump sum and set up regular withdrawals from the fund."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " I had my lump sum within a couple of months of initiating the transfer."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-d739488673962779dad417ba",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "3481",
+              "quote": "  Transfer paperwork was initiated from the SIPP end but I was careful to make clear to HR people and Aviva's rep (or whatever group-scheme/employee benefits middleman organization he was from) that I was not exiting the company scheme and expected my employee and matching employer contributions to continue unchanged (and that I'd not be happy if some admin mess up led to me missing a month's contributions)."
+            },
+            {
+              "evidence_id": "181961",
+              "quote": " This would apply whether you withdraw your pension as cash or buy the property within a SIPP."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " [Added after I carried out my plan] I found the process very straightforward; I needed to apply for a pension fund with my new provider and fill in a transfer form, which set up the scheme and transferred the funds with no expense required."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": "  Once the money arrived in my pension account I filled in another form to take the lump sum and set up regular withdrawals from the fund."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " I had my lump sum within a couple of months of initiating the transfer."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-d9ed5e6dbf6559e4360658c0",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "3481",
+              "quote": " I have successfully done exactly what you're proposing earlier this year, transferring most of the value from my employer's group personal pension scheme - also Aviva!"
+            },
+            {
+              "evidence_id": "181961",
+              "quote": " This would apply whether you withdraw your pension as cash or buy the property within a SIPP."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " [Added after I carried out my plan] I found the process very straightforward; I needed to apply for a pension fund with my new provider and fill in a transfer form, which set up the scheme and transferred the funds with no expense required."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": "  Once the money arrived in my pension account I filled in another form to take the lump sum and set up regular withdrawals from the fund."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " I had my lump sum within a couple of months of initiating the transfer."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-85ea4155f6fbe0015509d0d5",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "UNSUPPORTED",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-d6fe79fc5f6edf9b9e0bd280",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "UNSUPPORTED",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-1d6ddd62d0f06e36c5161025",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "3481",
+              "quote": "\"Yes it's entirely possible; see below."
+            },
+            {
+              "evidence_id": "3481",
+              "quote": " I have successfully done exactly what you're proposing earlier this year, transferring most of the value from my employer's group personal pension scheme - also Aviva!"
+            },
+            {
+              "evidence_id": "181961",
+              "quote": " If your pension is a self invested personal pension (a SIPP) you could buy property within the pension wrapper itself which would avoid the income tax hit."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " [Added after I carried out my plan] I found the process very straightforward; I needed to apply for a pension fund with my new provider and fill in a transfer form, which set up the scheme and transferred the funds with no expense required."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": "  Once the money arrived in my pension account I filled in another form to take the lump sum and set up regular withdrawals from the fund."
+            },
+            {
+              "evidence_id": "30935",
+              "quote": " I had my lump sum within a couple of months of initiating the transfer."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-cc7a795df8edc4ee6992d210",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "UNSUPPORTED",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [
+        "C-85ea4155f6fbe0015509d0d5",
+        "C-d6fe79fc5f6edf9b9e0bd280",
+        "C-cc7a795df8edc4ee6992d210"
+      ],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-ce06f3dfbec4926bc9fbee2c",
+        "C-487a4ac5126b8a7f26db2bfd",
+        "C-303cfe8f2c43fa3abfa21f7a",
+        "C-d739488673962779dad417ba",
+        "C-d9ed5e6dbf6559e4360658c0",
+        "C-1d6ddd62d0f06e36c5161025"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  },
+  "ragtruth_8655": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-1e5324adcaf5b467b58c42a0",
+        "C-985b26e1dd1ce9af363d866a",
+        "C-7855d265e6de00cddffffe46"
+      ],
+      "answer": "Fox Wine is a wine bar and tasting room located in Santa Barbara, California.\nCustomers have complained about poor service at Fox Wine, including confusing orders and small pours.\nAnother customer was disappointed with the warmer temperature of one of the wines served during their tasting at Fox Wine.",
+      "draft_hash": "c1ced77c82100b8acabba81cbdc67e3466cae1afa4db834cafda7b1570c0d1c4",
+      "initial_evidence_hash": "49ec667731f5f2d98af4b14c653878556e1cff744aa9bb1dee9f0f05e1c55e91",
+      "latency_seconds": 15.365432199992938,
+      "ledger": [
+        {
+          "action": "retained",
+          "claim_id": "C-1e5324adcaf5b467b58c42a0",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-50db7234b3dcd70d5e29bf74",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-985b26e1dd1ce9af363d866a",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-8ff168f136e0f2c4dc7dc966",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-7855d265e6de00cddffffe46",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-c675da2ce11299ced8594de1",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-b91b5092871692e80efa4f0d",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-cc57cb9c9ec1040e25fbe657",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-1e5324adcaf5b467b58c42a0",
+        "C-50db7234b3dcd70d5e29bf74",
+        "C-985b26e1dd1ce9af363d866a",
+        "C-8ff168f136e0f2c4dc7dc966",
+        "C-7855d265e6de00cddffffe46",
+        "C-c675da2ce11299ced8594de1",
+        "C-b91b5092871692e80efa4f0d",
+        "C-cc57cb9c9ec1040e25fbe657"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-1e5324adcaf5b467b58c42a0",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_14529",
+              "quote": "{\"address\": \"120 Santa Barbara St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": false, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": false, \"RestaurantsGoodForGroups\": true, \"RestaurantsReservations\": null, \"RestaurantsTakeOut\": false, \"WiFi\": null}, \"business_stars\": 4.5, \"categories\": \"Wine Bars, Arts & Entertainment, Wine Tasting Room, Nightlife, Bars, Food, Wineries\", \"city\": \"Santa Barbara\", \"hours\": {\"Friday\": \"12:0-22:0\", \"Monday\": \"12:0-20:0\", \"Saturday\": \"12:0-22:0\", \"Sunday\": \"12:0-20:0\", \"Thursday\": \"12:0-20:0\", \"Tuesday\": \"12:0-20:0\", \"Wednesday\": \"12:0-20:0\"}, \"name\": \"Fox Wine\", \"review_info\": [{\"review_date\": \"2022-01-17 07:39:15\", \"review_stars\": 2.0, \"review_text\": \"Terrible experience at Fox, and Yelp let me down on this one."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": "  \\n\\nFunky set up as space is shared with a food spot (Nook) and a brewery (Topa Topa)."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": "  And they don't seem to play together well."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": " It's like a stupid TV show or movie where cohabitants draw a line in the middle of a room and pretend the other doesn't exist."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": " Both are WIDE OPEN, and you can see one side from the other, but Topa is the focus when you walk in."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": " We said we wanted a tasting, and they asked what beers we wanted."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-50db7234b3dcd70d5e29bf74",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-985b26e1dd1ce9af363d866a",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_14529",
+              "quote": "  \\n\\nFunky set up as space is shared with a food spot (Nook) and a brewery (Topa Topa)."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": " It's like a stupid TV show or movie where cohabitants draw a line in the middle of a room and pretend the other doesn't exist."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": " We said we wanted a tasting, and they asked what beers we wanted."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": "  We walked outside to walk around, but it was literally RIGHT THERE inside the same space and divided by a 3-foot wall."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": " \\n\\nApparently, there is a liquor license issue, and there are very strict rules about beer and wine comingling."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": "  Stupid, but again, whatever."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-8ff168f136e0f2c4dc7dc966",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "UNSUPPORTED",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-7855d265e6de00cddffffe46",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_14529",
+              "quote": " We said we wanted a tasting, and they asked what beers we wanted."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": " They were out of Savignon Blanc and GSM for first, so I opted for a Chardonnay and 4 Pinot Noirs."
+            },
+            {
+              "evidence_id": "source_14529",
+              "quote": "  The temperature of the viognier was too warm."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-c675da2ce11299ced8594de1",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "UNSUPPORTED",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-b91b5092871692e80efa4f0d",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "UNSUPPORTED",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-cc57cb9c9ec1040e25fbe657",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "UNSUPPORTED",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [
+        "C-50db7234b3dcd70d5e29bf74",
+        "C-8ff168f136e0f2c4dc7dc966",
+        "C-c675da2ce11299ced8594de1",
+        "C-b91b5092871692e80efa4f0d",
+        "C-cc57cb9c9ec1040e25fbe657"
+      ],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-1e5324adcaf5b467b58c42a0",
+        "C-985b26e1dd1ce9af363d866a",
+        "C-7855d265e6de00cddffffe46"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  },
+  "ragtruth_14078": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-45deec3c105fb84a7da1effb",
+        "C-918ff23722495f51cb67274a",
+        "C-d4f683cf0690c586804c1aa8",
+        "C-faedeaac62bee8cea8576642",
+        "C-46a2cacf2f71729fc78aba22",
+        "C-0c700c14e0dc5ebbf722f8c1",
+        "C-7314c5c0b592fb019246b6d3",
+        "C-856ce24f6ff03066d9c33e2b"
+      ],
+      "answer": "To make your hair grow longer, perform a hot oil massage regularly.\nMassage your scalp with oil such as coconut, rosemary, castor, or olive oil at least once a week.\nUse mayonnaise treatment by mixing mayonnaise with water and applying it to your hair.\nMix minced onion with a mild shampoo and allow the mixture to sit for 15 days.\nAvoid using chemicals on your hair.\nExercise regularly to support hair health.\nGet enough sleep to promote hair growth.\nMaintain a healthy diet for hair growth.",
+      "draft_hash": "8b3b9c4f6db16c4e4e11b237ac808933abfdd96f62959b2178e778180078cb0b",
+      "initial_evidence_hash": "a8b62fa70b7464f90e1d5b13496347f8bc032aa250febda9d6dc21895af05e39",
+      "latency_seconds": 10.380268300010357,
+      "ledger": [
+        {
+          "action": "retained",
+          "claim_id": "C-45deec3c105fb84a7da1effb",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-918ff23722495f51cb67274a",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-d4f683cf0690c586804c1aa8",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-faedeaac62bee8cea8576642",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-46a2cacf2f71729fc78aba22",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-0c700c14e0dc5ebbf722f8c1",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-7314c5c0b592fb019246b6d3",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-856ce24f6ff03066d9c33e2b",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-45deec3c105fb84a7da1effb",
+        "C-918ff23722495f51cb67274a",
+        "C-d4f683cf0690c586804c1aa8",
+        "C-faedeaac62bee8cea8576642",
+        "C-46a2cacf2f71729fc78aba22",
+        "C-0c700c14e0dc5ebbf722f8c1",
+        "C-7314c5c0b592fb019246b6d3",
+        "C-856ce24f6ff03066d9c33e2b"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-45deec3c105fb84a7da1effb",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15266",
+              "quote": "{\"passages\": \"passage 1:Home Remedies to make Hair Grow Faster."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " • Regular hot oil massage (at least once a week) serves as a highly effective home treatment for hair growth as it improves blood circulation and nourishes the hair shafts."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " Massaging promotes blood flow to the scalp, which in turn stimulates the hair follicles."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " 1  Apply the oil (preferably warm) or conditioner to your hair.2  Gently rub your fingers on your scalp in a circular motion for three to five minutes."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-918ff23722495f51cb67274a",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15266",
+              "quote": " • Regular hot oil massage (at least once a week) serves as a highly effective home treatment for hair growth as it improves blood circulation and nourishes the hair shafts."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " Massaging promotes blood flow to the scalp, which in turn stimulates the hair follicles."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " 1  Apply the oil (preferably warm) or conditioner to your hair.2  Gently rub your fingers on your scalp in a circular motion for three to five minutes."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-d4f683cf0690c586804c1aa8",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15266",
+              "quote": " My frtiaove home remedy is mayonnaise."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " Mayo has oil and eggs in it, which is really good for moisturizing your hair."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " Just put some mayo in your hair, cover with a plastic shower cap and leave it in for about 25 min or so.\\n\\npassage 2:Cool and strain the mixture and use it to wash your hair regularly to promote hair growth."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-faedeaac62bee8cea8576642",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "source_15266",
+              "quote": " Allow the mixture stand for about 15 days and then use the shampoo regularly."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " These home remedies will be effective only when you eat a healthy diet, sleep well, exercise regularly and avoid using chemicals on your hair."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-46a2cacf2f71729fc78aba22",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "source_15266",
+              "quote": " These home remedies will be effective only when you eat a healthy diet, sleep well, exercise regularly and avoid using chemicals on your hair."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-0c700c14e0dc5ebbf722f8c1",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "source_15266",
+              "quote": " 2  As hair grows more when you are taking rest, it is important to enjoy a sound sleep of 6 to 7 hours daily to make your hair grow faster.\\n\\npassage 3:3."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-7314c5c0b592fb019246b6d3",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "source_15266",
+              "quote": " 2  As hair grows more when you are taking rest, it is important to enjoy a sound sleep of 6 to 7 hours daily to make your hair grow faster.\\n\\npassage 3:3."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " 2  Finally, rinse it out and shampoo your hair as usual."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-856ce24f6ff03066d9c33e2b",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15266",
+              "quote": "{\"passages\": \"passage 1:Home Remedies to make Hair Grow Faster."
+            },
+            {
+              "evidence_id": "source_15266",
+              "quote": " These home remedies will be effective only when you eat a healthy diet, sleep well, exercise regularly and avoid using chemicals on your hair."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-45deec3c105fb84a7da1effb",
+        "C-918ff23722495f51cb67274a",
+        "C-d4f683cf0690c586804c1aa8",
+        "C-faedeaac62bee8cea8576642",
+        "C-46a2cacf2f71729fc78aba22",
+        "C-0c700c14e0dc5ebbf722f8c1",
+        "C-7314c5c0b592fb019246b6d3",
+        "C-856ce24f6ff03066d9c33e2b"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  },
+  "ragtruth_2968": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-4b1055e6fec562af987934b7",
+        "C-ec3abc473519bd0bbfa24854",
+        "C-bc41b07a420e789c56eaa126",
+        "C-4473b937500f71a099bd37e2",
+        "C-819821d45d64a78d89771068",
+        "C-d317186958e1e3d6b0cdeb5c"
+      ],
+      "answer": "Five young men were arrested in Melbourne, Australia for allegedly planning an \"ISIS-inspired\" terror attack.\n18-year-old Sevdet Besim was charged with conspiring to commit a terrorist act.\nTwo have been released from arrest.\nA second person was charged.\nThe plan involved attacks on police officers.\nThe suspects were acting alone and not representing any religious or cultural group.",
+      "draft_hash": "ed225cf6a23a4a6853441dd6c7e9b19bdc4af1fbf914105618e59086debe1fa9",
+      "initial_evidence_hash": "e82d48ab7c368ee517836cf1c9fe1918af6ce64c9ccceca8bde4751be8c3345c",
+      "latency_seconds": 10.063853900006507,
+      "ledger": [
+        {
+          "action": "retained",
+          "claim_id": "C-4b1055e6fec562af987934b7",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-ec3abc473519bd0bbfa24854",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-bc41b07a420e789c56eaa126",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-4473b937500f71a099bd37e2",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-819821d45d64a78d89771068",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-d317186958e1e3d6b0cdeb5c",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-4b1055e6fec562af987934b7",
+        "C-ec3abc473519bd0bbfa24854",
+        "C-bc41b07a420e789c56eaa126",
+        "C-4473b937500f71a099bd37e2",
+        "C-819821d45d64a78d89771068",
+        "C-d317186958e1e3d6b0cdeb5c"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-4b1055e6fec562af987934b7",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "source_11960",
+              "quote": " Five young men were arrested Saturday in Melbourne, Australia, in what police called a major counterterrorism operation."
+            },
+            {
+              "evidence_id": "source_11960",
+              "quote": " Sevdet Besim, 18, was charged with conspiring to commit a terrorist act, and was denied bail Saturday."
+            },
+            {
+              "evidence_id": "source_11960",
+              "quote": " The person charged Monday is accused of conspiring to commit acts done in preparation for, or planning, terrorist acts."
+            },
+            {
+              "evidence_id": "source_11960",
+              "quote": " Police said the suspects were targeting a ceremony on Anzac Day (Australia and New Zealand Army Corps Day), which is April 25 and this year is the centennial of the Gallipoli Campaign in World War I."
+            },
+            {
+              "evidence_id": "source_11960",
+              "quote": " The men \"are individuals acting by themselves."
+            },
+            {
+              "evidence_id": "source_11960",
+              "quote": " \"I think the entire Australian community should be concerned about the young age of those particular men,\" Neil Gaughan, acting deputy commissioner of the Australian Federal Police, said."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-ec3abc473519bd0bbfa24854",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "SUPPORTED",
+          "supporting": [
+            {
+              "evidence_id": "source_11960",
+              "quote": " Sevdet Besim, 18, was charged with conspiring to commit a terrorist act, and was denied bail Saturday."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-bc41b07a420e789c56eaa126",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Two have been released from arrest.",
+          "supporting": [
+            {
+              "evidence_id": "source_11960",
+              "quote": " Five young men were arrested Saturday in Melbourne, Australia, in what police called a major counterterrorism operation."
+            },
+            {
+              "evidence_id": "source_11960",
+              "quote": " Two of the teens, 18 and 19, have been released \"pending further inquiries,\" Australia's Federal Police said."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-4473b937500f71a099bd37e2",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_11960",
+              "quote": " Sevdet Besim, 18, was charged with conspiring to commit a terrorist act, and was denied bail Saturday."
+            },
+            {
+              "evidence_id": "source_11960",
+              "quote": " The person charged Monday is accused of conspiring to commit acts done in preparation for, or planning, terrorist acts."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-819821d45d64a78d89771068",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The plan involved attacks on police officers.",
+          "supporting": [
+            {
+              "evidence_id": "source_11960",
+              "quote": " \"The act that we believe was in preparation involved attacks against police officers,\" he said."
+            },
+            {
+              "evidence_id": "source_11960",
+              "quote": " Abbott avoided the term ISIS -- or Islamic State -- to call out those who authorities believed influenced the suspects."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-d317186958e1e3d6b0cdeb5c",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The comparison is between the claim and the evidence. The claim states that the suspects were acting alone and not representing any religious or cultural group. The evidence supports this claim through the statements made by Victoria Police Acting Deputy Commissioner Shane Patton (V0014) and Acting Deputy Commissioner of the Australian Federal Police Neil Ga",
+          "supporting": [
+            {
+              "evidence_id": "source_11960",
+              "quote": " The men \"are individuals acting by themselves."
+            },
+            {
+              "evidence_id": "source_11960",
+              "quote": " They are not representatives of any religious, cultural or national group,\" Victoria Police Acting Deputy Commissioner Shane Patton said."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-4b1055e6fec562af987934b7",
+        "C-ec3abc473519bd0bbfa24854",
+        "C-bc41b07a420e789c56eaa126",
+        "C-4473b937500f71a099bd37e2",
+        "C-819821d45d64a78d89771068",
+        "C-d317186958e1e3d6b0cdeb5c"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  },
+  "ragtruth_11702": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-da77097b0f1fbf5bd0ff18a1",
+        "C-1514f836561eaa285190dc54",
+        "C-e3bf5af003c6d20cf2f2d444",
+        "C-e18176bea7e04ee0a5838803",
+        "C-613fbb27a8fc8a0d4de6f646",
+        "C-062927bc2fd56116ec717873",
+        "C-fa9eff1393338e59362e6058",
+        "C-8ed08a94d24d33effcc15c87"
+      ],
+      "answer": "Mad Dogs is a restaurant located on 505 State St in Santa Barbara, California.\nMad Dogs offers hot dogs.\nMad Dogs does not list hours on their website.\nMad Dogs does not offer Wi-Fi.\nMad Dogs does not have a music or ambiance section.\nMad Dogs is a popular late-night spot for drinks and food.\nSome customers have had negative experiences with Mad Dogs, including issues with overcharging and poor quality hot dogs.\nMad Dogs may not be the best choice for those looking for a high-quality dining experience.",
+      "draft_hash": "cdc47c70b1468b10b0f89ab972d95aa61217df1d6587cf64528ba8bf25e8e8e1",
+      "initial_evidence_hash": "eb478dd3e945dae9ac94615ed69322892a8a8734334252567bd4b424f664e0b4",
+      "latency_seconds": 33.18824499999755,
+      "ledger": [
+        {
+          "action": "retained",
+          "claim_id": "C-da77097b0f1fbf5bd0ff18a1",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-1514f836561eaa285190dc54",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-e3bf5af003c6d20cf2f2d444",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-2c3e3b44de9505e81e1b0de4",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-ba539208e41c09a6d36b96bf",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-e18176bea7e04ee0a5838803",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-613fbb27a8fc8a0d4de6f646",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-8c684183004ad9dfd85919e6",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-3145a9210f91d1df1f8ab5a0",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-062927bc2fd56116ec717873",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-fa9eff1393338e59362e6058",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-93cf8c1c5c4f22c24d4b23d2",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-8ed08a94d24d33effcc15c87",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-da77097b0f1fbf5bd0ff18a1",
+        "C-1514f836561eaa285190dc54",
+        "C-e3bf5af003c6d20cf2f2d444",
+        "C-2c3e3b44de9505e81e1b0de4",
+        "C-ba539208e41c09a6d36b96bf",
+        "C-e18176bea7e04ee0a5838803",
+        "C-613fbb27a8fc8a0d4de6f646",
+        "C-8c684183004ad9dfd85919e6",
+        "C-3145a9210f91d1df1f8ab5a0",
+        "C-062927bc2fd56116ec717873",
+        "C-fa9eff1393338e59362e6058",
+        "C-93cf8c1c5c4f22c24d4b23d2",
+        "C-8ed08a94d24d33effcc15c87"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-da77097b0f1fbf5bd0ff18a1",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The evidence provided is a JSON object containing information about a business, including its address, attributes, and reviews. The address is explicitly stated as \"505 State St\" in the \"address\" field, which matches the claim. Therefore, the claim is SUPPORTED by the evidence.",
+          "supporting": [
+            {
+              "evidence_id": "source_15064",
+              "quote": "{\"address\": \"505 State St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": true, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": true, \"RestaurantsGoodForGroups\": false, \"RestaurantsReservations\": false, \"RestaurantsTakeOut\": true, \"WiFi\": \"no\"}, \"business_stars\": 3.0, \"categories\": \"Hot Dogs, Restaurants\", \"city\": \"Santa Barbara\", \"hours\": null, \"name\": \"Mad Dogs\", \"review_info\": [{\"review_date\": \"2015-09-20 05:20:41\", \"review_stars\": 3.0, \"review_text\": \"At 2 AM on State Street, anything tastes good when you're all liquered up friends, even hot dogs from AM PM, USA Gas Station or Mad Dogs."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-1514f836561eaa285190dc54",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The evidence suggests that Mad Dogs offers hot dogs.",
+          "supporting": [
+            {
+              "evidence_id": "source_15064",
+              "quote": "{\"address\": \"505 State St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": true, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": true, \"RestaurantsGoodForGroups\": false, \"RestaurantsReservations\": false, \"RestaurantsTakeOut\": true, \"WiFi\": \"no\"}, \"business_stars\": 3.0, \"categories\": \"Hot Dogs, Restaurants\", \"city\": \"Santa Barbara\", \"hours\": null, \"name\": \"Mad Dogs\", \"review_info\": [{\"review_date\": \"2015-09-20 05:20:41\", \"review_stars\": 3.0, \"review_text\": \"At 2 AM on State Street, anything tastes good when you're all liquered up friends, even hot dogs from AM PM, USA Gas Station or Mad Dogs."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " If there was a place to waste your drunken dollar..."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Ordered 2 chili dogs, 2 plain dogs, an order of rings, and an \\\"LA\\\" dog..."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-e3bf5af003c6d20cf2f2d444",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The claim is that Mad Dogs does not list hours on their website. The evidence provided is a JSON object containing information about the business, including its categories, city, and review information. The review information includes several reviews with text and ratings, but none of them mention the business's hours. Therefore, the claim is SUPPORTED by a ",
+          "supporting": [
+            {
+              "evidence_id": "source_15064",
+              "quote": "{\"address\": \"505 State St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": true, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": true, \"RestaurantsGoodForGroups\": false, \"RestaurantsReservations\": false, \"RestaurantsTakeOut\": true, \"WiFi\": \"no\"}, \"business_stars\": 3.0, \"categories\": \"Hot Dogs, Restaurants\", \"city\": \"Santa Barbara\", \"hours\": null, \"name\": \"Mad Dogs\", \"review_info\": [{\"review_date\": \"2015-09-20 05:20:41\", \"review_stars\": 3.0, \"review_text\": \"At 2 AM on State Street, anything tastes good when you're all liquered up friends, even hot dogs from AM PM, USA Gas Station or Mad Dogs."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Probably was a 2 star joint but on extacy and bourbon all things seem better, but obviously my enebriated mind was no match for reality, the bastard got shut down."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Scianara hot dog memories."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " I take my hat off for your dubius efforts."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Now that I am sober I doubt that I will need to frequent the likes of your kind!"
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " No lips and buttholes for me mom!"
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-2c3e3b44de9505e81e1b0de4",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Comparison: The evidence suggests that Mad Dogs does provide outdoor seating.",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-ba539208e41c09a6d36b96bf",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Mad Dogs does not provide parking validation.",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-e18176bea7e04ee0a5838803",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The claim is that Mad Dogs does not offer Wi-Fi. The evidence shows that the business's WiFi attribute is set to 'no'. This suggests that the claim is SUPPORTED.",
+          "supporting": [
+            {
+              "evidence_id": "source_15064",
+              "quote": "{\"address\": \"505 State St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": true, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": true, \"RestaurantsGoodForGroups\": false, \"RestaurantsReservations\": false, \"RestaurantsTakeOut\": true, \"WiFi\": \"no\"}, \"business_stars\": 3.0, \"categories\": \"Hot Dogs, Restaurants\", \"city\": \"Santa Barbara\", \"hours\": null, \"name\": \"Mad Dogs\", \"review_info\": [{\"review_date\": \"2015-09-20 05:20:41\", \"review_stars\": 3.0, \"review_text\": \"At 2 AM on State Street, anything tastes good when you're all liquered up friends, even hot dogs from AM PM, USA Gas Station or Mad Dogs."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-613fbb27a8fc8a0d4de6f646",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The claim is that Mad Dogs does not have a music or ambiance section. The evidence shows that the business has an 'Ambience' attribute with various values, but it does not have a 'Music' attribute. Therefore, the claim is SUPPORTED.",
+          "supporting": [
+            {
+              "evidence_id": "source_15064",
+              "quote": "{\"address\": \"505 State St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": true, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": true, \"RestaurantsGoodForGroups\": false, \"RestaurantsReservations\": false, \"RestaurantsTakeOut\": true, \"WiFi\": \"no\"}, \"business_stars\": 3.0, \"categories\": \"Hot Dogs, Restaurants\", \"city\": \"Santa Barbara\", \"hours\": null, \"name\": \"Mad Dogs\", \"review_info\": [{\"review_date\": \"2015-09-20 05:20:41\", \"review_stars\": 3.0, \"review_text\": \"At 2 AM on State Street, anything tastes good when you're all liquered up friends, even hot dogs from AM PM, USA Gas Station or Mad Dogs."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-8c684183004ad9dfd85919e6",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "UNSUPPORTED",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-3145a9210f91d1df1f8ab5a0",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Unsupported",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-062927bc2fd56116ec717873",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The claim suggests that Mad Dogs is a popular late-night spot for drinks and food. The evidence suggests that Mad Dogs has outdoor seating, takes out orders, and has a casual atmosphere, which aligns with the claim. Additionally, the reviews mention that the business is open late, with some reviews mentioning that it is open until 2 AM, which supports the 'l",
+          "supporting": [
+            {
+              "evidence_id": "source_15064",
+              "quote": "{\"address\": \"505 State St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": true, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": true, \"RestaurantsGoodForGroups\": false, \"RestaurantsReservations\": false, \"RestaurantsTakeOut\": true, \"WiFi\": \"no\"}, \"business_stars\": 3.0, \"categories\": \"Hot Dogs, Restaurants\", \"city\": \"Santa Barbara\", \"hours\": null, \"name\": \"Mad Dogs\", \"review_info\": [{\"review_date\": \"2015-09-20 05:20:41\", \"review_stars\": 3.0, \"review_text\": \"At 2 AM on State Street, anything tastes good when you're all liquered up friends, even hot dogs from AM PM, USA Gas Station or Mad Dogs."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Probably was a 2 star joint but on extacy and bourbon all things seem better, but obviously my enebriated mind was no match for reality, the bastard got shut down."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Scianara hot dog memories."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " I take my hat off for your dubius efforts."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Now that I am sober I doubt that I will need to frequent the likes of your kind!"
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " No lips and buttholes for me mom!"
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-fa9eff1393338e59362e6058",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Comparison: The evidence suggests that some customers have had negative experiences with Mad Dogs, including issues with overcharging and poor quality hot dogs.",
+          "supporting": [
+            {
+              "evidence_id": "source_15064",
+              "quote": " And when confronting the registry clerk, she turned a blind eye on us and didn't even acknowledge our complaint on her possible \\\"accidental\\\" overcharge."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Are you serious?\"}, {\"review_date\": \"2013-11-22 18:52:57\", \"review_stars\": 2.0, \"review_text\": \"These hot dogs are unfortunately very basic but not very good."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-93cf8c1c5c4f22c24d4b23d2",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The comparison is based on the review texts and ratings provided. The reviews are mixed, with some praising the affordability and others criticizing the quality and value. The overall rating is 3.0 stars, which is average. Therefore, the claim is UNSUPPORTED.",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-8ed08a94d24d33effcc15c87",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "The comparison is based on the review texts and stars. The majority of the reviews are negative, with some mentioning overcharging, poor quality, and not being worth the price. The highest rating is 3 stars, which is not exceptional. Therefore, the claim is SUPPORTED.",
+          "supporting": [
+            {
+              "evidence_id": "source_15064",
+              "quote": "{\"address\": \"505 State St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": true, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": true, \"RestaurantsGoodForGroups\": false, \"RestaurantsReservations\": false, \"RestaurantsTakeOut\": true, \"WiFi\": \"no\"}, \"business_stars\": 3.0, \"categories\": \"Hot Dogs, Restaurants\", \"city\": \"Santa Barbara\", \"hours\": null, \"name\": \"Mad Dogs\", \"review_info\": [{\"review_date\": \"2015-09-20 05:20:41\", \"review_stars\": 3.0, \"review_text\": \"At 2 AM on State Street, anything tastes good when you're all liquered up friends, even hot dogs from AM PM, USA Gas Station or Mad Dogs."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Probably was a 2 star joint but on extacy and bourbon all things seem better, but obviously my enebriated mind was no match for reality, the bastard got shut down."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " If there was a place to waste your drunken dollar..."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " $45 (they overcharged us $8, by the way..."
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " I know we're here in SB, where $45 is no big deal, but WOW!!!"
+            },
+            {
+              "evidence_id": "source_15064",
+              "quote": " Are you serious?\"}, {\"review_date\": \"2013-11-22 18:52:57\", \"review_stars\": 2.0, \"review_text\": \"These hot dogs are unfortunately very basic but not very good."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [
+        "C-2c3e3b44de9505e81e1b0de4",
+        "C-ba539208e41c09a6d36b96bf",
+        "C-8c684183004ad9dfd85919e6",
+        "C-3145a9210f91d1df1f8ab5a0",
+        "C-93cf8c1c5c4f22c24d4b23d2"
+      ],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-da77097b0f1fbf5bd0ff18a1",
+        "C-1514f836561eaa285190dc54",
+        "C-e3bf5af003c6d20cf2f2d444",
+        "C-e18176bea7e04ee0a5838803",
+        "C-613fbb27a8fc8a0d4de6f646",
+        "C-062927bc2fd56116ec717873",
+        "C-fa9eff1393338e59362e6058",
+        "C-8ed08a94d24d33effcc15c87"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  },
+  "ragtruth_15043": {
+    "E4-P": {
+      "abstained": false,
+      "actual_present_ids": [
+        "C-e8b55fa2af3c604f9ddeb399",
+        "C-fe837c0a3251da98fd6fc0d6",
+        "C-bdaa04b32ef250351f2f5f24",
+        "C-850760396011074ebee39940",
+        "C-d2d0df9cbb2b65e7115d5f52",
+        "C-6cfc1c482806c3c2ff0fb6ae"
+      ],
+      "answer": "In a small saucepan, place prunes, water, and orange juice.\nBring to boil.\nCover and simmer for 30 minutes.\nPrunes will absorb most of the water, and the remaining water will thicken into a consistency of syrup.\nIf there is a lot of liquid remaining, simmer, uncovered, for a few minutes until sauce reduces.\nTransfer hot prunes and syrup to a bowl.",
+      "draft_hash": "bda8c822c9736827d20fc0ee8491db3fbb0ffa26946d8e75bae9768b322c6176",
+      "initial_evidence_hash": "7e9106927d65e0982cc3ae5e19aaa9a35c708177d91661d0d5e131d285e8c486",
+      "latency_seconds": 9.919905399990967,
+      "ledger": [
+        {
+          "action": "retained",
+          "claim_id": "C-e8b55fa2af3c604f9ddeb399",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-fe837c0a3251da98fd6fc0d6",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-bdaa04b32ef250351f2f5f24",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-850760396011074ebee39940",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-d2d0df9cbb2b65e7115d5f52",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "retained",
+          "claim_id": "C-6cfc1c482806c3c2ff0fb6ae",
+          "critic_verdict": "SUPPORTED",
+          "nli_verdict": null,
+          "reason": "Primary support established under configured NLI agreement policy",
+          "technical_failure": false
+        },
+        {
+          "action": "removed",
+          "claim_id": "C-a8a53dfc2cee34320098c8e5",
+          "critic_verdict": "UNSUPPORTED",
+          "nli_verdict": null,
+          "reason": "Insufficient evidence under configured removal policy",
+          "technical_failure": false
+        }
+      ],
+      "original_claim_ids": [
+        "C-e8b55fa2af3c604f9ddeb399",
+        "C-fe837c0a3251da98fd6fc0d6",
+        "C-bdaa04b32ef250351f2f5f24",
+        "C-850760396011074ebee39940",
+        "C-d2d0df9cbb2b65e7115d5f52",
+        "C-6cfc1c482806c3c2ff0fb6ae",
+        "C-a8a53dfc2cee34320098c8e5"
+      ],
+      "primary_judgments": [
+        {
+          "attempts": 1,
+          "claim_id": "C-e8b55fa2af3c604f9ddeb399",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15428",
+              "quote": "{\"passages\": \"passage 1:1 In a small saucepan, place prunes, water, and orange juice."
+            },
+            {
+              "evidence_id": "source_15428",
+              "quote": " 1  In a small saucepan, place prunes, water, and orange juice."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-fe837c0a3251da98fd6fc0d6",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15428",
+              "quote": " 2  Bring to boil, cover, and simmer for 30 minutes."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-bdaa04b32ef250351f2f5f24",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15428",
+              "quote": " 2  Bring to boil, cover, and simmer for 30 minutes."
+            },
+            {
+              "evidence_id": "source_15428",
+              "quote": " 2  Bring to boil, cover, and simmer for 30 minutes."
+            },
+            {
+              "evidence_id": "source_15428",
+              "quote": " 3  Prunes will absorb most of the water, and the remaining water will thicken into a consistency of syrup."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-850760396011074ebee39940",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15428",
+              "quote": " 3  Prunes will absorb most of the water, and the remaining water will thicken into a consistency of syrup."
+            },
+            {
+              "evidence_id": "source_15428",
+              "quote": " 3  Prunes will absorb most of the water, and the remaining water will thicken into a consistency of syrup."
+            },
+            {
+              "evidence_id": "source_15428",
+              "quote": " 2  If there is a lot of liquid remaining, simmer, uncovered, for a few minutes until sauce reduces."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-d2d0df9cbb2b65e7115d5f52",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15428",
+              "quote": " 4  If there is a lot of liquid remaining, simmer, uncovered, for a few minutes until sauce reduces.\\n\\npassage 3:1 Prunes will absorb most of the water, and the remaining water will thicken into a consistency of syrup."
+            },
+            {
+              "evidence_id": "source_15428",
+              "quote": " 3  Transfer hot prunes and syrup to a bowl."
+            },
+            {
+              "evidence_id": "source_15428",
+              "quote": " 4  Pour cold milk over the prunes to cover.\\n\\n\", \"question\": \"how to eat prunes for constipation\"}"
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-6cfc1c482806c3c2ff0fb6ae",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Supported",
+          "supporting": [
+            {
+              "evidence_id": "source_15428",
+              "quote": " 3  Transfer hot prunes and syrup to a bowl."
+            }
+          ],
+          "verdict": "SUPPORTED"
+        },
+        {
+          "attempts": 1,
+          "claim_id": "C-a8a53dfc2cee34320098c8e5",
+          "conflicting": [],
+          "parse_errors": [],
+          "prompt_version": "phase15-verification-v2-bounded-reasoning",
+          "rationale": "Comparison: The claim suggests pouring cold milk over the prunes, whereas the evidence suggests simmering the prunes in water and orange juice. The evidence does not support the claim.",
+          "supporting": [],
+          "verdict": "UNSUPPORTED"
+        }
+      ],
+      "qualified_claim_ids": [],
+      "removed_claim_ids": [
+        "C-a8a53dfc2cee34320098c8e5"
+      ],
+      "rendering": "verified normalized propositions only; no answer regeneration",
+      "retained_claim_ids": [
+        "C-e8b55fa2af3c604f9ddeb399",
+        "C-fe837c0a3251da98fd6fc0d6",
+        "C-bdaa04b32ef250351f2f5f24",
+        "C-850760396011074ebee39940",
+        "C-d2d0df9cbb2b65e7115d5f52",
+        "C-6cfc1c482806c3c2ff0fb6ae"
+      ],
+      "technical_failures": 0,
+      "withheld_claim_ids": []
+    }
+  }
+}

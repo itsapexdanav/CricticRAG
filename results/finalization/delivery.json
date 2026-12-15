@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "submission": {
+    "path": "submission_dist\\CriticRAG_Submission.zip",
+    "sha256": "0e63e18ddaac4bc6d19f7b6d9053e0fda70fbf55c0268effb6ddfaf1b4b4672b",
+    "bytes": 23091624,
+    "files": 213,
+    "excluded": "venv,Git,large model caches,credentials,Python/test caches",
+    "scope": "Clean project, selected benchmark artifacts and simple methodology/metrics paper"
+  },
+  "history": {
+    "path": "submission_history\\criticrag-historical-research.zip",
+    "sha256": "652eef5305e9eb02c5cf24d01f3b867e65be1120b45e1331183098af853fed9c",
+    "files": 968,
+    "bytes": 86988965,
+    "verification": "ZIP CRC and every archived member SHA256 verified"
+  },
+  "preflight_archive_retained": "submission_history/criticrag-historical-research-preflight.zip",
+  "paper_sha256": "ca70e5dee12c0adcc3f1fa726f1e7b4a9a02c256228017d1babc886140e16c86",
+  "checks_passed": true,
+  "inventory_files": 212,
+  "clean_project_bytes": 225614278,
+  "disk_free_bytes": 26264612864
+}

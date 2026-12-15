@@ -1,0 +1,57 @@
+Reused completed parent checkpoints without inference
+independent ragtruth_1382 6
+independent ragtruth_687 8
+independent ragtruth_13839 6
+independent ragtruth_6306 22
+independent ragtruth_2748 5
+independent ragtruth_14538 3
+independent ragtruth_9224 11
+independent ragtruth_2807 8
+independent ragtruth_13323 5
+independent ragtruth_8849 21
+independent ragtruth_3880 5
+independent ragtruth_13415 6
+independent ragtruth_10897 11
+independent ragtruth_889 20
+independent ragtruth_16390 7
+E10 ragtruth_8655
+E10 ragtruth_14078
+E10 ragtruth_2968
+E10 ragtruth_11702
+E10 ragtruth_15043
+E10 ragtruth_1382
+E10 ragtruth_687
+E10 ragtruth_13839
+E10 ragtruth_6306
+E10 ragtruth_2748
+E10 ragtruth_14538
+E10 ragtruth_9224
+E10 ragtruth_2807
+E10 ragtruth_13323
+E10 ragtruth_8849
+E10 ragtruth_3880
+E10 ragtruth_13415
+E10 ragtruth_10897
+E10 ragtruth_889
+E10 ragtruth_16390
+rubric ragtruth_8655
+rubric ragtruth_14078
+rubric ragtruth_2968
+rubric ragtruth_11702
+rubric ragtruth_15043
+rubric ragtruth_1382
+rubric ragtruth_687
+rubric ragtruth_13839
+rubric ragtruth_6306
+rubric ragtruth_2748
+rubric ragtruth_14538
+rubric ragtruth_9224
+rubric ragtruth_2807
+rubric ragtruth_13323
+rubric ragtruth_8849
+rubric ragtruth_3880
+rubric ragtruth_13415
+rubric ragtruth_10897
+rubric ragtruth_889
+rubric ragtruth_16390
+Completed inference-only run; human evaluation remains separate

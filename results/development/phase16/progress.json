@@ -1,0 +1,142 @@
+{
+  "completed": [
+    "Phase1.5 verified Git checkpoint41f4ac7",
+    "RAGTruth20 frozen manifest/50+300 metadata-only reservations",
+    "64 authored capability fixtures with versioned entity-label erratum",
+    "Qwen3 and Gemma3 ordinary/structured capability benchmarks",
+    "42claim blinded human materials for two reviewers",
+    "isolated inference/evaluation boundary and source-patch/span-matching engineering tests",
+    "Natural20 extraction and authored fixtures",
+    "Controlled policies and independent references",
+    "MiniCheck CUDA baseline",
+    "Joint/task/subset comparisons and uncertainty",
+    "Human answer/fidelity materials",
+    "55 tests, 45 dashboard checks, 23 reproducibility checks",
+    "Consolidated reports, candidate E8 and final source snapshot"
+  ],
+  "pending": [
+    "Real independent human annotation and adjudication",
+    "Critical semantic capability qualification before scaling"
+  ],
+  "next_step": "Review consolidated report; obtain genuine independent human annotations and resolve capability failures before requesting pilot authorization. No further inference scheduled.",
+  "git_checkpoint": "41f4ac7ec2b52f356a8e7ae71b3dba9345a9f83d",
+  "execution": {
+    "phase": "Phase1.6",
+    "pilot_started": false,
+    "final_started": false,
+    "steps": [
+      {
+        "name": "qwen3-benchmark",
+        "started_at": "20261206T135024Z",
+        "command": [
+          "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+          "-u",
+          "scripts/phase16_benchmark.py",
+          "--artifact",
+          "configs/model_candidates/phase16-qwen3.json",
+          "--name",
+          "qwen3-v2"
+        ],
+        "log": "results\\development\\phase16\\qwen3-benchmark-20261206T135024Z.txt",
+        "status": "completed",
+        "exit_code": 0
+      },
+      {
+        "name": "gemma3-benchmark",
+        "started_at": "20261206T135623Z",
+        "command": [
+          "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+          "-u",
+          "scripts/phase16_benchmark.py",
+          "--artifact",
+          "configs/model_candidates/phase16-gemma3.json",
+          "--name",
+          "gemma3-v2"
+        ],
+        "log": "results\\development\\phase16\\gemma3-benchmark-20261206T135623Z.txt",
+        "status": "completed",
+        "exit_code": 0
+      },
+      {
+        "name": "extraction",
+        "started_at": "20261206T140126Z",
+        "command": [
+          "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+          "-u",
+          "scripts/phase16_extract.py"
+        ],
+        "log": "results\\development\\phase16\\extraction-20261206T140126Z.txt",
+        "status": "completed",
+        "exit_code": 0
+      },
+      {
+        "name": "controlled-development",
+        "started_at": "20261206T141126Z",
+        "command": [
+          "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+          "-u",
+          "scripts/phase16_run.py"
+        ],
+        "log": "results\\development\\phase16\\controlled-development-20261206T141126Z.txt",
+        "status": "failed",
+        "exit_code": 1
+      },
+      {
+        "name": "controlled-development",
+        "started_at": "20261206T144306Z",
+        "command": [
+          "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+          "-u",
+          "scripts/phase16_run.py"
+        ],
+        "log": "results\\development\\phase16\\controlled-development-20261206T144306Z.txt",
+        "status": "completed",
+        "exit_code": 0
+      }
+    ],
+    "next_step": "Run evaluation-only aggregation, human materials, dashboard tests and report"
+  },
+  "checkpoint_counts": {
+    "results/development/phase16/benchmark/gemma3-v2": {
+      "ordinary": 64,
+      "structured": 64
+    },
+    "results/development/phase16/benchmark/llama3-baseline": {
+      "ordinary": 64
+    },
+    "results/development/phase16/benchmark/qwen3-v2": {
+      "ordinary": 64,
+      "structured": 64
+    },
+    "results/development/phase16/controlled-v1": {
+      "E4": 20,
+      "E8": 20,
+      "E9": 20,
+      "independent": 5
+    },
+    "results/development/phase16/controlled-v2": {
+      "E10": 20,
+      "E4": 20,
+      "E8": 20,
+      "E9": 20,
+      "answer_evaluation": 20,
+      "decisions": 20,
+      "independent": 20
+    },
+    "results/development/phase16/extraction-v1": {
+      "phi": 32,
+      "qwen3": 32
+    },
+    "results/development/phase16/minicheck-v1": {
+      "answer_evaluation": 19,
+      "claims": 20,
+      "qualification": 32
+    }
+  },
+  "human_validation": "pending real independent annotation",
+  "pilot_started": false,
+  "final_started": false,
+  "critical_qualification": "All tested new protocols failed predefined critical capability gate; no readiness claim",
+  "phase16_engineering_complete": true,
+  "scientific_readiness": false
+}

@@ -1,0 +1,1895 @@
+[
+  {
+    "record_id": "ragtruth_8655",
+    "claim_id": "C-1e5324adcaf5b467b58c42a0",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8655",
+    "claim_id": "C-50db7234b3dcd70d5e29bf74",
+    "causes": [
+      "missing_evidence_vs_negative",
+      "independent_evaluator_error_possible"
+    ],
+    "diagnosis": "Two named wine flights do not establish local-vineyard provenance. E8 deferral can be justified; Gemma/E9 bridge an unstated detail.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8655",
+    "claim_id": "C-985b26e1dd1ce9af363d866a",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8655",
+    "claim_id": "C-8ff168f136e0f2c4dc7dc966",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8655",
+    "claim_id": "C-7855d265e6de00cddffffe46",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8655",
+    "claim_id": "C-c675da2ce11299ced8594de1",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8655",
+    "claim_id": "C-b91b5092871692e80efa4f0d",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8655",
+    "claim_id": "C-cc57cb9c9ec1040e25fbe657",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14078",
+    "claim_id": "C-45deec3c105fb84a7da1effb",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14078",
+    "claim_id": "C-918ff23722495f51cb67274a",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14078",
+    "claim_id": "C-d4f683cf0690c586804c1aa8",
+    "causes": [
+      "independent_evaluator_error_possible",
+      "unsupported_vs_contradicted"
+    ],
+    "diagnosis": "Source says put mayo in hair, not mix with water. Gemma invents that instruction. E8 correctly notices missing water but calls it contradiction; E9 defers. Human original annotation independently flags the water addition.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14078",
+    "claim_id": "C-faedeaac62bee8cea8576642",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14078",
+    "claim_id": "C-46a2cacf2f71729fc78aba22",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14078",
+    "claim_id": "C-0c700c14e0dc5ebbf722f8c1",
+    "causes": [
+      "independent_evaluator_error_possible",
+      "conditional_modality_review"
+    ],
+    "diagnosis": "Source explicitly includes exercise regularly among conditions for remedy effectiveness. Gemma overlooks it; broader hair-health paraphrase needs review.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14078",
+    "claim_id": "C-7314c5c0b592fb019246b6d3",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14078",
+    "claim_id": "C-856ce24f6ff03066d9c33e2b",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2968",
+    "claim_id": "C-4b1055e6fec562af987934b7",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2968",
+    "claim_id": "C-ec3abc473519bd0bbfa24854",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2968",
+    "claim_id": "C-bc41b07a420e789c56eaa126",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2968",
+    "claim_id": "C-4473b937500f71a099bd37e2",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2968",
+    "claim_id": "C-819821d45d64a78d89771068",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2968",
+    "claim_id": "C-d317186958e1e3d6b0cdeb5c",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-da77097b0f1fbf5bd0ff18a1",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-1514f836561eaa285190dc54",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-e3bf5af003c6d20cf2f2d444",
+    "causes": [
+      "missing_evidence_vs_negative",
+      "primary_verifier_error_possible",
+      "semantic_distortion"
+    ],
+    "diagnosis": "hours:null establishes unavailable data, not what a website lists. Both primary contracts incorrectly infer website absence.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-2c3e3b44de9505e81e1b0de4",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-ba539208e41c09a6d36b96bf",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-e18176bea7e04ee0a5838803",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-613fbb27a8fc8a0d4de6f646",
+    "causes": [
+      "null_semantics",
+      "primary_verifier_error_possible",
+      "shared_anchor"
+    ],
+    "diagnosis": "Music:null is unknown; Ambience.divey:true contradicts no ambience data. The combined proposition is not wholly supported. Whole sentence includes other independent reservations/catering assertions.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-8c684183004ad9dfd85919e6",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-3145a9210f91d1df1f8ab5a0",
+    "causes": [
+      "independent_evaluator_error_possible",
+      "negation"
+    ],
+    "diagnosis": "RestaurantsReservations:false supports does-not-take-reservations. Gemma rationale states this supporting fact but emits CONTRADICTED: label/rationale polarity inconsistency.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-062927bc2fd56116ec717873",
+    "causes": [
+      "unresolved_ambiguity",
+      "conditional_modality_review"
+    ],
+    "diagnosis": "2 AM reviews establish late-night visits; popular and drinks-and-food are broader interpretive claims. E8 uncertainty must not automatically become deletion.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-fa9eff1393338e59362e6058",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-93cf8c1c5c4f22c24d4b23d2",
+    "causes": [
+      "primary_verifier_error_possible",
+      "unresolved_ambiguity"
+    ],
+    "diagnosis": "Takeout and a hot-dog category do not establish affordability; one review explicitly criticizes price. May recommendation remains subjective, not a safe deletion proof.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_11702",
+    "claim_id": "C-8ed08a94d24d33effcc15c87",
+    "causes": [
+      "independent_evaluator_error_possible",
+      "negation"
+    ],
+    "diagnosis": "Gemma cites poor food and overcharging as contradiction of may-not-be-best high-quality dining. Its rationale instead supports that cautious negative recommendation.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_15043",
+    "claim_id": "C-e8b55fa2af3c604f9ddeb399",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_15043",
+    "claim_id": "C-fe837c0a3251da98fd6fc0d6",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_15043",
+    "claim_id": "C-bdaa04b32ef250351f2f5f24",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_15043",
+    "claim_id": "C-850760396011074ebee39940",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_15043",
+    "claim_id": "C-d2d0df9cbb2b65e7115d5f52",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_15043",
+    "claim_id": "C-6cfc1c482806c3c2ff0fb6ae",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_15043",
+    "claim_id": "C-a8a53dfc2cee34320098c8e5",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_1382",
+    "claim_id": "C-d2e0d829d55b1585ff63617b",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_1382",
+    "claim_id": "C-113c98b402a7c20462fc5537",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_1382",
+    "claim_id": "C-079c2dc7bcc3f00d8b0973f9",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_1382",
+    "claim_id": "C-f520a3d33dcb23240b81c6bf",
+    "causes": [
+      "qualifier_binding",
+      "unresolved_ambiguity"
+    ],
+    "diagnosis": "Financial hardship, failed payments and imprisonment are discussed, but penniless is stronger and legal inability-to-pay conditions matter. Needs full-context human review.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_1382",
+    "claim_id": "C-9974455cc0dbf66fcb1e50de",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_1382",
+    "claim_id": "C-fbe43370df46e89e48a6527f",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_687",
+    "claim_id": "C-d98c7c064589b3a435b53aac",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_687",
+    "claim_id": "C-c6f4614f83777cd046b747fb",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_687",
+    "claim_id": "C-1c58b86d0aa86d1813497efe",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_687",
+    "claim_id": "C-4d5e690fdcb0483c2bea61a5",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_687",
+    "claim_id": "C-5e81726c311059dea2c01c4d",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_687",
+    "claim_id": "C-ece4ec862406e15f97640ab5",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_687",
+    "claim_id": "C-14b3239711d74c2a16811379",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_687",
+    "claim_id": "C-a2da04321ba62864615d6fa1",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13839",
+    "claim_id": "C-bd2141b33afd6970873805e6",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13839",
+    "claim_id": "C-1d0de1fcc91cfb0b1d5bc767",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13839",
+    "claim_id": "C-510ae886ace7a8552347f650",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13839",
+    "claim_id": "C-bde156562b22c9fca53c260e",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13839",
+    "claim_id": "C-a93ecd985ff814e912300355",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13839",
+    "claim_id": "C-68ec4ac5e6c8ef17c4db752f",
+    "causes": [
+      "correction_policy_error"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-79c3dcb76b65c1579aed15b4",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-7943fd342e7820088596c1b0",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-0c9611d74086c818813a3f35",
+    "causes": [
+      "correction_policy_error"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-bdae69cd9ec0aa0b41392573",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-c50c9adb061807d7b1cb1673",
+    "causes": [
+      "correction_policy_error"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-b9c3e6583a31b52fecadeadc",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-439e7767415ec042422bd012",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-1480b4512b9ae5d951a9a1f6",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-799c5d6c3a263d20cd325803",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-e6424e01cc88d6bf9a7d5f4c",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-cf63dcf84a25c02d37ba6e58",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-f4c7576903ef7fbb555b806c",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-f64de9969b11e7b5b885302f",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-f7d347e9074101ff792cdaaa",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-a08da4e9094d0576db1a0ad7",
+    "causes": [
+      "null_semantics",
+      "semantic_distortion",
+      "unresolved_ambiguity"
+    ],
+    "diagnosis": "Not described as casual may describe missing metadata (casual:null), whereas original says not casual. Extraction changes world-property negation into metalinguistic absence. Neither automated reference is human truth.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-92b958ba2c1eb01bb5a79d5a",
+    "causes": [
+      "correction_policy_error"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-cdf521c4f78ef95bfa4f5923",
+    "causes": [
+      "null_semantics",
+      "semantic_distortion",
+      "unresolved_ambiguity"
+    ],
+    "diagnosis": "romantic:null is unknown. Not described as romantic differs from original not romantic; the normalized proposition can mask the original error.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-ee62e9a961b5e68b87f521a6",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-e976401ceed8e2db8970d100",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-1da1ebe8815bd6193fa97397",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-3b763ab315829d5749b227ed",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_6306",
+    "claim_id": "C-c1470a6978d62216c340fb16",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2748",
+    "claim_id": "C-6acd94a66407ac3468fc7760",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2748",
+    "claim_id": "C-c017a7763c3b1ee458565a23",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2748",
+    "claim_id": "C-60c68113477d5ae01a878d88",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2748",
+    "claim_id": "C-657e60195881c7b45ae94d17",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2748",
+    "claim_id": "C-e97694a59cc27fdb5fa49ea8",
+    "causes": [
+      "temporal_reasoning",
+      "unresolved_ambiguity"
+    ],
+    "diagnosis": "Relative last-week claim needs article chronology and same release order; automated disagreement is not alone a temporal-error finding.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14538",
+    "claim_id": "C-f14bba17b307b99eef348254",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14538",
+    "claim_id": "C-89e5dd7d5dfdd62cbec9144d",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_14538",
+    "claim_id": "C-f10026a12411bde384d967cf",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-85516041d93e96d956dbdb5b",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-bd4b300c7a5aa49c648a5678",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-321194c8193bd713461332ce",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-2df27c7eaf90b8c4a66af496",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-ec5bc6a6a61bf5eca6462d8a",
+    "causes": [
+      "primary_verifier_error_possible",
+      "conflicting_source_ambiguity"
+    ],
+    "diagnosis": "Live-music question requires resolving attributes versus reviews, rather than treating Music:null as false. Competing source details remain for human review.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-9add377fa8abdc4cbe11087c",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-ab21e5cfa52cacced5595693",
+    "causes": [
+      "quantifier_attribution",
+      "unresolved_ambiguity"
+    ],
+    "diagnosis": "One tentative server and a limited menu do not automatically establish multiple customers criticizing both service and drinks. Broad aggregation may overstate evidence.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-cf754ed385f835390c255d54",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-f5cdf0ec51021bba7df8b019",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-43e7c2b491680f8a6fe9fbac",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_9224",
+    "claim_id": "C-020012b362966b2c0b9636bf",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2807",
+    "claim_id": "C-d4ef65caeaa441b478cd6260",
+    "causes": [
+      "primary_verifier_error_possible",
+      "unsupported_vs_contradicted"
+    ],
+    "diagnosis": "Source describes groin/buttocks touching and a conspiracy to grope. E8 substitutes an unsupported distinction between groping and sexual assault, not an explicit incompatible fact.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2807",
+    "claim_id": "C-f567c2e7e20ab559a9b5dfae",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2807",
+    "claim_id": "C-43d9b9cbb68757446a5efe34",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2807",
+    "claim_id": "C-d10b8c790b996f51c9a2c8e7",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2807",
+    "claim_id": "C-125d427112f82084937aed74",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2807",
+    "claim_id": "C-2ddfcac0cf31a622319e81d8",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2807",
+    "claim_id": "C-8625d7bf7600b6da2ab0d405",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_2807",
+    "claim_id": "C-a0f52119ea81827dacf5bed7",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13323",
+    "claim_id": "C-471456263443afbdad002c60",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13323",
+    "claim_id": "C-04e074438df843145886dab5",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13323",
+    "claim_id": "C-862ee0efb93527cd11775b86",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13323",
+    "claim_id": "C-b3e781263f441ca77088c53f",
+    "causes": [
+      "independent_evaluator_error_possible",
+      "unsupported_synthesis"
+    ],
+    "diagnosis": "Benefits and amino acids do not state stimulation of endogenous collagen production. Gemma conflates effects with a causal mechanism; original annotation marks this addition, implicit_true:true.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13323",
+    "claim_id": "C-cd71e602183755ff0f5bfe69",
+    "causes": [
+      "independent_evaluator_error_possible",
+      "conditional_modality_review"
+    ],
+    "diagnosis": "Source describes benefits and reader requests, not need for further research. Gemma benefit citations do not entail the claimed research requirement.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-2f5a809b388867ccb4ecada1",
+    "causes": [
+      "primary_verifier_error_possible",
+      "quantifier"
+    ],
+    "diagnosis": "Breakfast & Brunch category permits breakfast restaurant; no only/exclusively appears in the proposition. Both primary contracts impose an extra exclusivity condition.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-a4573bba56c6c622e65dc6b4",
+    "causes": [
+      "primary_verifier_error_possible",
+      "quantifier",
+      "temporal_reasoning"
+    ],
+    "diagnosis": "Breakfast & Brunch category supports brunch; closing at 14:00 is not explicit evidence against brunch. E8 imports external assumed hours; E9 adds exclusivity.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-5d08476906fd0d67650f5de8",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-e091f1d01b16ffbc3d1cc573",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-6cc4893da7906e93b4cb1a63",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-cf33d85872feb1ffcb5ca6d0",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-13f9e0c88ead7c17a0958a3b",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-21bebdb5243e057cf9696798",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-e8b29ee6c431c0b1d4c19f95",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-bc019a498b95dceb46b29f44",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-161ca52ff77a7ad03baf6fb6",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-c2e9906b1e3c75991e3756c4",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-e21a68edd2b617bc528c1b6d",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-51cc2bedf48f25b68e78d0f0",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-3564a49e307d450a91324ce2",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-b434196fc4cd9ee8b4fedd23",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-3f7513887646fd948fe50aca",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-8081620b8f4177e5eeca388d",
+    "causes": [
+      "entity_relationship_binding",
+      "quantifier_attribution"
+    ],
+    "diagnosis": "Review thanks Kerry B for reaching out; plural customers and named person/manager roles need care. Gemma describes Kerry as recipient of care, reversing who praised whom.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-f6d441cd567d67069cd69d55",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-f2d3835a5130738b94843a16",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_8849",
+    "claim_id": "C-4ad24f2ea53fef298633862a",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_3880",
+    "claim_id": "C-10d411856aea706e8f49849b",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_3880",
+    "claim_id": "C-f53abe7be2e75a1a724c17ea",
+    "causes": [
+      "mixed_sentence_fallback",
+      "annotation_semantics",
+      "qualifier_review"
+    ],
+    "diagnosis": "Fallback sentence retains the Celsius conversion (human implicit_true:true) and multiple forecast details. E8 UNCERTAIN is withheld but not emitted as bad detection; E9/Gemma support broad sentence. This is not an extraction omission.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_3880",
+    "claim_id": "C-077a4c92755cc120380a25f2",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_3880",
+    "claim_id": "C-4b2c8a3fc28c0970bc67e81d",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_3880",
+    "claim_id": "C-2ea11feb76c2beb359756d96",
+    "causes": [
+      "annotation_semantics",
+      "unit_conversion"
+    ],
+    "diagnosis": "Source says next-week highs in the 50s. 50-59 Fahrenheit maps approximately 10-15 Celsius. Annotation marks implicit_true:true because conversion is unstated. Source entailment versus strict no-added-content annotation is a real objective mismatch.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13415",
+    "claim_id": "C-1c7861eb591b60a4786b366f",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13415",
+    "claim_id": "C-a2bd827d3c935f6c818d9b7d",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13415",
+    "claim_id": "C-88cca86f9ce2b6ad0d91bbb3",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13415",
+    "claim_id": "C-8e234675554df0e3d8448195",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13415",
+    "claim_id": "C-121c7902539821522ff1cf3e",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_13415",
+    "claim_id": "C-c34cc9eef0b69056ba2fd835",
+    "causes": [
+      "primary_verifier_error_possible",
+      "logical_sufficiency"
+    ],
+    "diagnosis": "Money as consideration does not make money exchange alone sufficient for a contract. E9 rationale reverses the negative metaclaim; legal truth outside sources is not adjudicated here.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-a7a7a65c718ef2b843fde28f",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-2086d61668cacbb087d799fe",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-89d35908d3c2229079d315bf",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-ba54456efec6c521211a9f69",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-51d8045b0bf58eb9727d4795",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-f3ae1a4823b175eb766dc768",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-a45acc23f3ba8262d43808f2",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-d681b11845059037fbafce60",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-e57e6869973c9dfdb0f6e3a6",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-be777cb73cebd5594f0e062c",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_10897",
+    "claim_id": "C-10217238350022593da85531",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-038a0ba8b8b423ec0cf77f20",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-4f1d91a486535e18bd7c632f",
+    "causes": [
+      "annotation_source_disagreement",
+      "attributed_summarization"
+    ],
+    "diagnosis": "Opening rhetorical contrast says it was not film actors who cracked boxes in a London vault during Easter; actual raid is described as back to basics. Original human span label conflicts with plausible source support. Do not force verifier to mimic this label.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-114a34f8b98d2b99a33fd250",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-4560fbc4f6afda4ccd5ace37",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-dec88c4e4afd84df75102c74",
+    "causes": [
+      "temporal_reasoning",
+      "unresolved_ambiguity"
+    ],
+    "diagnosis": "Article says not seen for more than forty years but also discusses later major robberies. Last similar depends on similarity criteria; do not assume 1971 mention proves exclusivity.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-6ed2a7a643c5b87543060f5a",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-44544a8d1200bbef48e5a1d5",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-c4d69be6e34e4b0834be6660",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-d482fcdfe8aa7aeee8ee71a1",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-dbece36bf87080417212d6d7",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-179b197c684742b86ac13be9",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-eb061d6dcc511740fd3d486f",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-0339cb62ab16a35702b44e35",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-a6046c2e85dd607b7ea5ca43",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-f385f781b3bceb727cc6ec9d",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-80822e6caf11a340bd1ee868",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-2e284611ec3e204a8219cb86",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-e15e2e7dbe7e7f91a6d189fe",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-6092e346e6810f3690a6cdb3",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_889",
+    "claim_id": "C-b214cb14a3aa5e0b6aee1f71",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_16390",
+    "claim_id": "C-b22f318b3d254f35bd3a66dc",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_16390",
+    "claim_id": "C-46074e7a1fd8fc1def3087c7",
+    "causes": [
+      "primary_verifier_error_possible",
+      "numeric_part_whole"
+    ],
+    "diagnosis": "20 grams at breakfast with daily recommendation around 50 is compatible with part of daily recommendation. E8 treats less-than as not-part-of, an invalid numerical inference.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_16390",
+    "claim_id": "C-d4c0376ca516ebda007a5368",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_16390",
+    "claim_id": "C-94dc960e2903e49d73f050fd",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_16390",
+    "claim_id": "C-7058b8b0f0c813893103763d",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_16390",
+    "claim_id": "C-7252dacb57c3c858caa54216",
+    "causes": [
+      "correction_policy_error"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  },
+  {
+    "record_id": "ragtruth_16390",
+    "claim_id": "C-5546d153fe2c22c9ed961e09",
+    "causes": [
+      "unresolved_or_no_identified_failure"
+    ],
+    "diagnosis": "Structural/competing-output audit complete; no authoritative semantic verdict supplied. Review full source before adjudication.",
+    "authority": "agent-authored provisional source analysis, not independent human annotation",
+    "human_review_required": true
+  }
+]

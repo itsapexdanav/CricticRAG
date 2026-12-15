@@ -1,0 +1,22 @@
+{
+  "categories": [
+    "Atomic extraction omission",
+    "Semantic distortion during extraction",
+    "Entity or relationship misbinding",
+    "Numerical, unit, percentage error",
+    "Temporal reasoning error",
+    "Negation or quantifier error",
+    "Conditional or modality loss",
+    "Unsupported versus contradicted confusion",
+    "Missing evidence versus explicit negative evidence",
+    "Conflicting-source ambiguity",
+    "Evidence selection within supplied source",
+    "Primary verifier error",
+    "Independent evaluator error",
+    "Localization/source projection error",
+    "Correction-policy error",
+    "Unresolved or genuinely ambiguous"
+  ],
+  "structural_findings": "Offset mismatches, exact substring coverage, actions, protected overlaps and representation are mechanically verified.",
+  "semantic_findings": "Agent-authored provisional source diagnoses, not human ground truth; categories may overlap."
+}

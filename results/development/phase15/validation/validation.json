@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "actual_resume_exit",
+      "passed": true,
+      "details": "{\n  \"status\": {\n    \"completed\": 10\n  },\n  \"summary\": \"results\\\\development\\\\phase15\\\\controlled-v1\\\\summary-v3.json\"\n}\n"
+    },
+    {
+      "name": "resume_no_new_events_or_changed_checkpoints_or_exports",
+      "passed": true,
+      "details": {
+        "before_events": 489,
+        "after_events": 489,
+        "stages": 110
+      }
+    },
+    {
+      "name": "all_historical_files_unchanged",
+      "passed": true,
+      "details": {
+        "files": 87,
+        "changed": []
+      }
+    },
+    {
+      "name": "same_ten_records",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "same_84_claims_and_original_drafts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_ten_conditions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actual_text_representation_matches_all_100_branches",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "all_metrics_recompute_with_both_reference_versions",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "localization_exact_original_substrings",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "independent_references_cover_all_claims",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "full_task_rubrics_cover_all_conditions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_pilot_or_final_authorization",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_recorded_llm_calls_fully_gpu_resident",
+      "passed": true,
+      "details": {
+        "calls": 760
+      }
+    },
+    {
+      "name": "human_material_audit_passed",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "source_archive_sha256": "bde306d748e215415e0b8e292ae5a1775b01f9449918b14d5dcc0ec458f2590b",
+  "git_head": "d91d4ddaefe79276d91726b0254c81e5357ed32d",
+  "git_dirty": true
+}

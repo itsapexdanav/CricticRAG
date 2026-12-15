@@ -1,0 +1,13 @@
+# Human validation workflow
+
+Actual annotation is pending real annotators. No model output is stored as a human label.
+
+The actual smoke now has blank materials under `results/smoke/paired/smoke-20261206-v2r2/human-review/`: 84 claim-review items with the full original draft/task/evidence and 20 opaque answer-review items. `ADMIN-answer-key.jsonl` is a separate mapping for the coordinator; do not supply it to annotators. These are inputs for review, not completed annotations or the approved final 100-record sample. `scripts/export_human_review.py` creates new exports without overwriting existing materials. Claim templates use the validated claim importer/dashboard; supplemental answer-rubric forms remain separate human review materials and must not be presented as imported claim labels.
+
+The approved final subset is 50 FiQA and 50 RAGTruth records, preselected in `data/manifests/phases-v2.1.json`. Existing RAGTruth spans are used for their applicable original-response detection task. New review covers extraction completeness/atomicity, qualifiers/numbers, evidence and citation support, correction quality, answer completeness and information preservation. Dataset annotations do not automatically validate new corrected responses.
+
+Use `evaluation.human_annotations` to export blinded templates. They include original claim/source text and offsets, question, evidence and citations; they omit critic/independent labels and retention decisions. Labels are SUPPORTED, UNSUPPORTED, CONTRADICTED or UNCERTAIN. Missing evidence differs from explicit conflict. Factual correctness beyond context must be separately documented. Supplemental rubric fields distinguish completeness and preservation.
+
+Each annotator independently fills the template with a stable annotator ID and evidence references. Import rejects missing/unknown verdicts, unknown items, invalid evidence IDs and duplicate labels from the same annotator. Keep both originals. Calculate raw agreement and Cohen's kappa before adjudication, with paired-item coverage and null where undefined. The dashboard imports labels, displays disagreements and exports validated records.
+
+For adjudication, a real reviewer examines disagreement IDs and records a separate labeled import under a distinct adjudicator ID, with comments explaining the evidence-based resolution. Preserve original annotations; designate the adjudicated reference explicitly when comparing critic/evaluator outputs using `compare_to_human`. This workflow does not fabricate a consensus or automatically overwrite annotators. Additional review of correction/answer pairs should use randomized opaque answer IDs and conceal condition/action labels where practical.

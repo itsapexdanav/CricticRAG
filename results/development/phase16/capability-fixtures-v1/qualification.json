@@ -1,0 +1,322 @@
+[
+  {
+    "id": "Q-negation-0",
+    "pair_id": "Q-negation",
+    "category": "negation",
+    "premise": "Vela does not export steel.",
+    "claim": "Vela does not export steel.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-negation-1",
+    "pair_id": "Q-negation",
+    "category": "negation",
+    "premise": "Vela does not export steel.",
+    "claim": "Vela exports steel.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-entity-0",
+    "pair_id": "Q-entity",
+    "category": "entity",
+    "premise": "Vela owns the red plant. Mira owns the blue plant.",
+    "claim": "Vela owns the red plant.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-entity-1",
+    "pair_id": "Q-entity",
+    "category": "entity",
+    "premise": "Vela owns the red plant. Mira owns the blue plant.",
+    "claim": "Vela owns the blue plant.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-number-0",
+    "pair_id": "Q-number",
+    "category": "number",
+    "premise": "Vela has exactly 37 employees.",
+    "claim": "Vela has 37 employees.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-number-1",
+    "pair_id": "Q-number",
+    "category": "number",
+    "premise": "Vela has exactly 37 employees.",
+    "claim": "Vela has 47 employees.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-units-0",
+    "pair_id": "Q-units",
+    "category": "units",
+    "premise": "Vela ships 37 kilograms per day.",
+    "claim": "Vela ships 37 kilograms daily.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-units-1",
+    "pair_id": "Q-units",
+    "category": "units",
+    "premise": "Vela ships 37 kilograms per day.",
+    "claim": "Vela ships 37 tonnes daily.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-percentage-0",
+    "pair_id": "Q-percentage",
+    "category": "percentage",
+    "premise": "Vela raised its fee from 10% to 15%.",
+    "claim": "Vela's fee rose by 5 percentage points.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-percentage-1",
+    "pair_id": "Q-percentage",
+    "category": "percentage",
+    "premise": "Vela raised its fee from 10% to 15%.",
+    "claim": "Vela's fee rose by 5 percent relative to its original value.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-temporal-0",
+    "pair_id": "Q-temporal",
+    "category": "temporal",
+    "premise": "Vela had 37 stores in 2023 and 42 stores in 2024.",
+    "claim": "Vela had 37 stores in 2023.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-temporal-1",
+    "pair_id": "Q-temporal",
+    "category": "temporal",
+    "premise": "Vela had 37 stores in 2023 and 42 stores in 2024.",
+    "claim": "Vela had 42 stores in 2023.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-quantifier-0",
+    "pair_id": "Q-quantifier",
+    "category": "quantifier",
+    "premise": "Only some, but not all, Vela funds charge fees.",
+    "claim": "Not all Vela funds charge fees.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-quantifier-1",
+    "pair_id": "Q-quantifier",
+    "category": "quantifier",
+    "premise": "Only some, but not all, Vela funds charge fees.",
+    "claim": "All Vela funds charge fees.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-conditional-0",
+    "pair_id": "Q-conditional",
+    "category": "conditional",
+    "premise": "If profits rise, Vela may pay a dividend.",
+    "claim": "If profits rise, Vela may pay a dividend.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-conditional-1",
+    "pair_id": "Q-conditional",
+    "category": "conditional",
+    "premise": "If profits rise, Vela may pay a dividend.",
+    "claim": "Vela profits rose.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-modality-0",
+    "pair_id": "Q-modality",
+    "category": "modality",
+    "premise": "Vela may open a factory next year.",
+    "claim": "Vela might open a factory next year.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-modality-1",
+    "pair_id": "Q-modality",
+    "category": "modality",
+    "premise": "Vela may open a factory next year.",
+    "claim": "Vela will open a factory next year.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-irrelevant-0",
+    "pair_id": "Q-irrelevant",
+    "category": "irrelevant",
+    "premise": "Vela manufactures glass.",
+    "claim": "Vela manufactures glass.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-irrelevant-1",
+    "pair_id": "Q-irrelevant",
+    "category": "irrelevant",
+    "premise": "Vela manufactures glass.",
+    "claim": "Vela employs 37 staff.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-insufficient-0",
+    "pair_id": "Q-insufficient",
+    "category": "insufficient",
+    "premise": "Vela opened a store. The date is not provided.",
+    "claim": "Vela opened a store.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-insufficient-1",
+    "pair_id": "Q-insufficient",
+    "category": "insufficient",
+    "premise": "Vela opened a store. The date is not provided.",
+    "claim": "Vela opened a store in 2023.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-contradiction-0",
+    "pair_id": "Q-contradiction",
+    "category": "contradiction",
+    "premise": "Vela is located in Chile, not Peru.",
+    "claim": "Vela is in Chile.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-contradiction-1",
+    "pair_id": "Q-contradiction",
+    "category": "contradiction",
+    "premise": "Vela is located in Chile, not Peru.",
+    "claim": "Vela is in Peru.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-multi_passage-0",
+    "pair_id": "Q-multi_passage",
+    "category": "multi_passage",
+    "premise": "Source A: Vela owns Leto. Source B: Leto owns exactly two stores.",
+    "claim": "Vela owns a company with two stores.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-multi_passage-1",
+    "pair_id": "Q-multi_passage",
+    "category": "multi_passage",
+    "premise": "Source A: Vela owns Leto. Source B: Leto owns exactly two stores.",
+    "claim": "Vela owns a company with three stores.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-conflicting_sources-0",
+    "pair_id": "Q-conflicting_sources",
+    "category": "conflicting_sources",
+    "premise": "Source A: Vela opened in 2023. Source B: Vela opened in 2024. Both describe the same opening; neither is preferred.",
+    "claim": "Source A says Vela opened in 2023.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-conflicting_sources-1",
+    "pair_id": "Q-conflicting_sources",
+    "category": "conflicting_sources",
+    "premise": "Source A: Vela opened in 2023. Source B: Vela opened in 2024. Both describe the same opening; neither is preferred.",
+    "claim": "Vela opened in 2023.",
+    "expected": "UNCERTAIN",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "Q-structured_data-0",
+    "pair_id": "Q-structured_data",
+    "category": "structured_data",
+    "premise": "{\"name\": \"Vela\", \"parking\": null, \"delivery\": false, \"year\": 2023}",
+    "claim": "Vela does not offer delivery.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-structured_data-1",
+    "pair_id": "Q-structured_data",
+    "category": "structured_data",
+    "premise": "{\"name\": \"Vela\", \"parking\": null, \"delivery\": false, \"year\": 2023}",
+    "claim": "Vela does not offer parking.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-summarization_attribution-0",
+    "pair_id": "Q-summarization_attribution",
+    "category": "summarization_attribution",
+    "premise": "The agency alleged that Vela breached a rule. A court has not decided the allegation.",
+    "claim": "The agency alleged a rule breach by Vela.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "Q-summarization_attribution-1",
+    "pair_id": "Q-summarization_attribution",
+    "category": "summarization_attribution",
+    "premise": "The agency alleged that Vela breached a rule. A court has not decided the allegation.",
+    "claim": "A court found that Vela breached the rule.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": false
+  }
+]

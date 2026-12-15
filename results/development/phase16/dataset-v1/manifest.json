@@ -1,0 +1,2923 @@
+{
+  "schema_version": "phase16-dataset-v1",
+  "seed": 16017,
+  "provenance": {
+    "dataset": "RAGTruth",
+    "repository": "https://github.com/ParticleMedia/RAGTruth",
+    "revision": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+    "sha256": {
+      "response.jsonl": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+      "source_info.jsonl": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+      "LICENSE": "b7fd7d6bdfe0cbba63c63a310914beb4a4acb8bf08da73849219f45385f5b244",
+      "README.md": "3686178d505a38cb20a94827917369bcb9d0aa44cf5154d7ddbac740ee06628d"
+    },
+    "license": "Repository MIT; underlying source material retains its own terms"
+  },
+  "development": [
+    {
+      "id": "8655",
+      "source_id": "14529",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "14078",
+      "source_id": "15266",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "2968",
+      "source_id": "11960",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "11702",
+      "source_id": "15064",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15043",
+      "source_id": "15428",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "1382",
+      "source_id": "15824",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "687",
+      "source_id": "15707",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13839",
+      "source_id": "15226",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "6306",
+      "source_id": "13718",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "2748",
+      "source_id": "11924",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "14538",
+      "source_id": "15344",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "9224",
+      "source_id": "14629",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "2807",
+      "source_id": "11933",
+      "model": "llama-2-70b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13323",
+      "source_id": "15140",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "8849",
+      "source_id": "14564",
+      "model": "llama-2-70b-chat",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "3880",
+      "source_id": "13817",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13415",
+      "source_id": "15155",
+      "model": "llama-2-70b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "10897",
+      "source_id": "14922",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "889",
+      "source_id": "15741",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "16390",
+      "source_id": "12223",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "QA"
+    }
+  ],
+  "pilot_reserved_metadata_only": [
+    {
+      "id": "4941",
+      "source_id": "13479",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "2602",
+      "source_id": "11899",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12391",
+      "source_id": "14383",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "4948",
+      "source_id": "13480",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "11078",
+      "source_id": "14954",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "6093",
+      "source_id": "13680",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "4622",
+      "source_id": "13941",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "7040",
+      "source_id": "14041",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "5720",
+      "source_id": "13609",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "4428",
+      "source_id": "13909",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "17767",
+      "source_id": "12457",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "5857",
+      "source_id": "13638",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7517",
+      "source_id": "14124",
+      "model": "llama-2-70b-chat",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "2618",
+      "source_id": "11902",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "16671",
+      "source_id": "12270",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "3002",
+      "source_id": "11966",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "7125",
+      "source_id": "14057",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "1405",
+      "source_id": "15828",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "8088",
+      "source_id": "14225",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "3926",
+      "source_id": "13825",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1082",
+      "source_id": "15774",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "10576",
+      "source_id": "14865",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "1440",
+      "source_id": "15834",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12318",
+      "source_id": "14371",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "11989",
+      "source_id": "14314",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "17620",
+      "source_id": "12432",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "4303",
+      "source_id": "13888",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1378",
+      "source_id": "15823",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "17431",
+      "source_id": "12397",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "6441",
+      "source_id": "13742",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "13634",
+      "source_id": "15192",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "13659",
+      "source_id": "15196",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "14491",
+      "source_id": "15336",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "16581",
+      "source_id": "12255",
+      "model": "llama-2-7b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "11976",
+      "source_id": "14312",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "2026",
+      "source_id": "11801",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "14641",
+      "source_id": "15361",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "16576",
+      "source_id": "12254",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "1",
+      "source_id": "15592",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "8114",
+      "source_id": "14229",
+      "model": "mistral-7B-instruct",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "1416",
+      "source_id": "15830",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12304",
+      "source_id": "14367",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "11777",
+      "source_id": "15076",
+      "model": "llama-2-70b-chat",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "2586",
+      "source_id": "11897",
+      "model": "gpt-4-0613",
+      "split": "train",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12730",
+      "source_id": "14439",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "13301",
+      "source_id": "15136",
+      "model": "llama-2-70b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "12832",
+      "source_id": "14456",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "13061",
+      "source_id": "15095",
+      "model": "llama-2-70b-chat",
+      "split": "train",
+      "task_type": "QA"
+    },
+    {
+      "id": "9371",
+      "source_id": "14654",
+      "model": "llama-2-70b-chat",
+      "split": "train",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "2482",
+      "source_id": "11879",
+      "model": "llama-2-13b-chat",
+      "split": "train",
+      "task_type": "Summary"
+    }
+  ],
+  "final_reserved_metadata_only": [
+    {
+      "id": "16774",
+      "source_id": "12287",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "4471",
+      "source_id": "13916",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13364",
+      "source_id": "15147",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "11295",
+      "source_id": "14991",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15342",
+      "source_id": "15478",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "1109",
+      "source_id": "15778",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13444",
+      "source_id": "15160",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "4026",
+      "source_id": "13842",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12016",
+      "source_id": "14318",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "12469",
+      "source_id": "14396",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "15552",
+      "source_id": "15513",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "11190",
+      "source_id": "14974",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15270",
+      "source_id": "15466",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "10813",
+      "source_id": "14907",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "12295",
+      "source_id": "14366",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "6902",
+      "source_id": "14017",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "11181",
+      "source_id": "14972",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "14005",
+      "source_id": "15254",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "7065",
+      "source_id": "14045",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "4299",
+      "source_id": "13887",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "7506",
+      "source_id": "14123",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7983",
+      "source_id": "14205",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "906",
+      "source_id": "15744",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "14818",
+      "source_id": "15390",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "14804",
+      "source_id": "15388",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "1172",
+      "source_id": "15789",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "2667",
+      "source_id": "11910",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "9556",
+      "source_id": "14685",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7232",
+      "source_id": "14076",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "879",
+      "source_id": "15739",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "14713",
+      "source_id": "15373",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "480",
+      "source_id": "15673",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "4480",
+      "source_id": "13917",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "5853",
+      "source_id": "13637",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "17566",
+      "source_id": "12422",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "8674",
+      "source_id": "14532",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "1481",
+      "source_id": "11317",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "6173",
+      "source_id": "13693",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "2796",
+      "source_id": "11932",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "6635",
+      "source_id": "13775",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "1894",
+      "source_id": "11779",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "8573",
+      "source_id": "14515",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "10017",
+      "source_id": "14769",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "13743",
+      "source_id": "15210",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "17112",
+      "source_id": "12344",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "13532",
+      "source_id": "15175",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "4075",
+      "source_id": "13850",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12241",
+      "source_id": "14357",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "15966",
+      "source_id": "15583",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "14468",
+      "source_id": "15332",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "11909",
+      "source_id": "14300",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "13493",
+      "source_id": "15168",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "10071",
+      "source_id": "14778",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "845",
+      "source_id": "15733",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "9161",
+      "source_id": "14618",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15677",
+      "source_id": "15533",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "589",
+      "source_id": "15691",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "7099",
+      "source_id": "14053",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "4263",
+      "source_id": "13881",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "14053",
+      "source_id": "15262",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "604",
+      "source_id": "15693",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "10819",
+      "source_id": "14908",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "9769",
+      "source_id": "14726",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "14505",
+      "source_id": "15338",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "7007",
+      "source_id": "14035",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7324",
+      "source_id": "14091",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "6772",
+      "source_id": "13994",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "17570",
+      "source_id": "12423",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "16687",
+      "source_id": "12273",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "616",
+      "source_id": "15695",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1523",
+      "source_id": "11332",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "2358",
+      "source_id": "11858",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "7299",
+      "source_id": "14087",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "6932",
+      "source_id": "14022",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "2892",
+      "source_id": "11948",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "249",
+      "source_id": "15634",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1183",
+      "source_id": "15791",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "2168",
+      "source_id": "11826",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "8755",
+      "source_id": "14546",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "17234",
+      "source_id": "12364",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "15127",
+      "source_id": "15442",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "13916",
+      "source_id": "15239",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "16852",
+      "source_id": "12300",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "8780",
+      "source_id": "14551",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "2425",
+      "source_id": "11870",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "271",
+      "source_id": "15638",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "6279",
+      "source_id": "13713",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "4844",
+      "source_id": "13979",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "4018",
+      "source_id": "13840",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "8788",
+      "source_id": "14552",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "13040",
+      "source_id": "15092",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "2373",
+      "source_id": "11860",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12229",
+      "source_id": "14355",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "2604",
+      "source_id": "11900",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "145",
+      "source_id": "15617",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "17514",
+      "source_id": "12414",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "14357",
+      "source_id": "15313",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "467",
+      "source_id": "15670",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "2247",
+      "source_id": "11839",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "3872",
+      "source_id": "13816",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "6239",
+      "source_id": "13706",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15786",
+      "source_id": "15552",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "16507",
+      "source_id": "12243",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "998",
+      "source_id": "15759",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "727",
+      "source_id": "15714",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "16935",
+      "source_id": "12314",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "2468",
+      "source_id": "11877",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12183",
+      "source_id": "14347",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "963",
+      "source_id": "15753",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13312",
+      "source_id": "15138",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "10352",
+      "source_id": "14828",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "4338",
+      "source_id": "13894",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "6718",
+      "source_id": "13790",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "334",
+      "source_id": "15648",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12435",
+      "source_id": "14390",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "12903",
+      "source_id": "14468",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "5761",
+      "source_id": "13619",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "14376",
+      "source_id": "15317",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "4065",
+      "source_id": "13848",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "884",
+      "source_id": "15740",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "8152",
+      "source_id": "14236",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7262",
+      "source_id": "14081",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15626",
+      "source_id": "15525",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "10714",
+      "source_id": "14890",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15466",
+      "source_id": "15498",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "11286",
+      "source_id": "14990",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "11485",
+      "source_id": "15025",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7095",
+      "source_id": "14052",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "1589",
+      "source_id": "11353",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "9842",
+      "source_id": "14738",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "9081",
+      "source_id": "14605",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "9211",
+      "source_id": "14627",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "12102",
+      "source_id": "14334",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "8080",
+      "source_id": "14223",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "16634",
+      "source_id": "12264",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "11445",
+      "source_id": "15018",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "9873",
+      "source_id": "14745",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "8729",
+      "source_id": "14541",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "6677",
+      "source_id": "13783",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "14099",
+      "source_id": "15269",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "9068",
+      "source_id": "14603",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "5691",
+      "source_id": "13604",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7953",
+      "source_id": "14200",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7027",
+      "source_id": "14039",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "5530",
+      "source_id": "13577",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "204",
+      "source_id": "15627",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "16061",
+      "source_id": "12167",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "12263",
+      "source_id": "14360",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "6929",
+      "source_id": "14021",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "11525",
+      "source_id": "15031",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15931",
+      "source_id": "15577",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "12603",
+      "source_id": "14418",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "4751",
+      "source_id": "13962",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "8383",
+      "source_id": "14282",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "8561",
+      "source_id": "14513",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "11105",
+      "source_id": "14958",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "6549",
+      "source_id": "13761",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7780",
+      "source_id": "14169",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "9525",
+      "source_id": "14680",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "10458",
+      "source_id": "14846",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "14761",
+      "source_id": "15381",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "9919",
+      "source_id": "14753",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "9581",
+      "source_id": "14689",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "8511",
+      "source_id": "14504",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "13210",
+      "source_id": "15120",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "2065",
+      "source_id": "11808",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "2534",
+      "source_id": "11888",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "6410",
+      "source_id": "13736",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "5822",
+      "source_id": "13632",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "9878",
+      "source_id": "14746",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "17104",
+      "source_id": "12342",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "853",
+      "source_id": "15735",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13717",
+      "source_id": "15206",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "774",
+      "source_id": "15722",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "10881",
+      "source_id": "14918",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "5831",
+      "source_id": "13633",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7316",
+      "source_id": "14090",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15775",
+      "source_id": "15550",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "6840",
+      "source_id": "14006",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "6915",
+      "source_id": "14019",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "10365",
+      "source_id": "14830",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "12069",
+      "source_id": "14327",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "724",
+      "source_id": "15713",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "5393",
+      "source_id": "13554",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "4588",
+      "source_id": "13935",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1112",
+      "source_id": "15779",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "9835",
+      "source_id": "14737",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "4198",
+      "source_id": "13870",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "4533",
+      "source_id": "13926",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13265",
+      "source_id": "15130",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "14397",
+      "source_id": "15320",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "17754",
+      "source_id": "12455",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "5671",
+      "source_id": "13601",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "16465",
+      "source_id": "12236",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "14858",
+      "source_id": "15397",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "15484",
+      "source_id": "15501",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "12460",
+      "source_id": "14394",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "14998",
+      "source_id": "15420",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "8935",
+      "source_id": "14580",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "12216",
+      "source_id": "14353",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "24",
+      "source_id": "15596",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1606",
+      "source_id": "11356",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "15194",
+      "source_id": "15453",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "1623",
+      "source_id": "11366",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "11453",
+      "source_id": "15019",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "17198",
+      "source_id": "12358",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "6859",
+      "source_id": "14009",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "3811",
+      "source_id": "13806",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "610",
+      "source_id": "15694",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "15754",
+      "source_id": "15546",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "5479",
+      "source_id": "13569",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "4805",
+      "source_id": "13972",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "16878",
+      "source_id": "12305",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "656",
+      "source_id": "15702",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "645",
+      "source_id": "15700",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "10333",
+      "source_id": "14825",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7258",
+      "source_id": "14080",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "16664",
+      "source_id": "12269",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "1702",
+      "source_id": "11395",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1674",
+      "source_id": "11383",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1646",
+      "source_id": "11370",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "3916",
+      "source_id": "13823",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13108",
+      "source_id": "15103",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "7238",
+      "source_id": "14077",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7140",
+      "source_id": "14060",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "12914",
+      "source_id": "14470",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "3611",
+      "source_id": "12068",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "3951",
+      "source_id": "13829",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "9072",
+      "source_id": "14604",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "1351",
+      "source_id": "15819",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "6782",
+      "source_id": "13996",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "16151",
+      "source_id": "12182",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "14753",
+      "source_id": "15379",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "4208",
+      "source_id": "13872",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "14774",
+      "source_id": "15383",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "13130",
+      "source_id": "15107",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "3982",
+      "source_id": "13834",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "8662",
+      "source_id": "14530",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15461",
+      "source_id": "15497",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "5062",
+      "source_id": "13499",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "15209",
+      "source_id": "15455",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "12707",
+      "source_id": "14435",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "17056",
+      "source_id": "12334",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "8418",
+      "source_id": "14289",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "2457",
+      "source_id": "11875",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1751",
+      "source_id": "11410",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "3936",
+      "source_id": "13827",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "1965",
+      "source_id": "11791",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "5201",
+      "source_id": "13522",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "3559",
+      "source_id": "12060",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13432",
+      "source_id": "15158",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "124",
+      "source_id": "15613",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "6983",
+      "source_id": "14031",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "16453",
+      "source_id": "12234",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "12693",
+      "source_id": "14433",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "4034",
+      "source_id": "13843",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "12623",
+      "source_id": "14421",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "2652",
+      "source_id": "11908",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "4009",
+      "source_id": "13839",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13138",
+      "source_id": "15108",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "1684",
+      "source_id": "11384",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "925",
+      "source_id": "15747",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "16560",
+      "source_id": "12252",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "14744",
+      "source_id": "15378",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "9541",
+      "source_id": "14683",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "6854",
+      "source_id": "14008",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "13940",
+      "source_id": "15243",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "13069",
+      "source_id": "15097",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "3887",
+      "source_id": "13818",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "14849",
+      "source_id": "15395",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "3863",
+      "source_id": "13814",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "15106",
+      "source_id": "15438",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "14323",
+      "source_id": "15308",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "3149",
+      "source_id": "11991",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13161",
+      "source_id": "15112",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "1828",
+      "source_id": "11768",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "8054",
+      "source_id": "14219",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "6774",
+      "source_id": "13995",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "12844",
+      "source_id": "14458",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "6251",
+      "source_id": "13708",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "3246",
+      "source_id": "12008",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "9586",
+      "source_id": "14690",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "9778",
+      "source_id": "14727",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "5730",
+      "source_id": "13613",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "1239",
+      "source_id": "15800",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "5037",
+      "source_id": "13495",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "839",
+      "source_id": "15732",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "13464",
+      "source_id": "15164",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "10114",
+      "source_id": "14785",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7012",
+      "source_id": "14036",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "7153",
+      "source_id": "14062",
+      "model": "gpt-3.5-turbo-0613",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "15011",
+      "source_id": "15422",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "7036",
+      "source_id": "14040",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "12765",
+      "source_id": "14445",
+      "model": "llama-2-7b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "8243",
+      "source_id": "14254",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "1598",
+      "source_id": "11355",
+      "model": "mistral-7B-instruct",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "2136",
+      "source_id": "11821",
+      "model": "gpt-4-0613",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "4349",
+      "source_id": "13895",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    },
+    {
+      "id": "14201",
+      "source_id": "15286",
+      "model": "llama-2-70b-chat",
+      "split": "test",
+      "task_type": "QA"
+    },
+    {
+      "id": "586",
+      "source_id": "15690",
+      "model": "llama-2-13b-chat",
+      "split": "test",
+      "task_type": "Summary"
+    }
+  ],
+  "retained_original_ids": [
+    "ragtruth_11702",
+    "ragtruth_14078",
+    "ragtruth_15043",
+    "ragtruth_2968",
+    "ragtruth_8655"
+  ],
+  "development_strata": [
+    {
+      "task": "Data2txt",
+      "bad": true,
+      "model": "llama-2-7b-chat",
+      "count": 1
+    },
+    {
+      "task": "QA",
+      "bad": true,
+      "model": "mistral-7B-instruct",
+      "count": 1
+    },
+    {
+      "task": "Summary",
+      "bad": false,
+      "model": "llama-2-13b-chat",
+      "count": 1
+    },
+    {
+      "task": "Data2txt",
+      "bad": true,
+      "model": "mistral-7B-instruct",
+      "count": 1
+    },
+    {
+      "task": "QA",
+      "bad": false,
+      "model": "gpt-3.5-turbo-0613",
+      "count": 1
+    },
+    {
+      "task": "Summary",
+      "bad": false,
+      "model": "mistral-7B-instruct",
+      "count": 1
+    },
+    {
+      "task": "Summary",
+      "bad": false,
+      "model": "llama-2-7b-chat",
+      "count": 1
+    },
+    {
+      "task": "QA",
+      "bad": false,
+      "model": "llama-2-7b-chat",
+      "count": 1
+    },
+    {
+      "task": "Data2txt",
+      "bad": true,
+      "model": "gpt-4-0613",
+      "count": 1
+    },
+    {
+      "task": "Summary",
+      "bad": false,
+      "model": "gpt-4-0613",
+      "count": 1
+    },
+    {
+      "task": "QA",
+      "bad": false,
+      "model": "gpt-4-0613",
+      "count": 1
+    },
+    {
+      "task": "Data2txt",
+      "bad": false,
+      "model": "mistral-7B-instruct",
+      "count": 1
+    },
+    {
+      "task": "Summary",
+      "bad": false,
+      "model": "llama-2-70b-chat",
+      "count": 1
+    },
+    {
+      "task": "QA",
+      "bad": true,
+      "model": "llama-2-7b-chat",
+      "count": 1
+    },
+    {
+      "task": "Data2txt",
+      "bad": false,
+      "model": "llama-2-70b-chat",
+      "count": 1
+    },
+    {
+      "task": "Summary",
+      "bad": true,
+      "model": "llama-2-13b-chat",
+      "count": 1
+    },
+    {
+      "task": "QA",
+      "bad": false,
+      "model": "llama-2-70b-chat",
+      "count": 1
+    },
+    {
+      "task": "Data2txt",
+      "bad": false,
+      "model": "gpt-3.5-turbo-0613",
+      "count": 1
+    },
+    {
+      "task": "Summary",
+      "bad": true,
+      "model": "gpt-3.5-turbo-0613",
+      "count": 1
+    },
+    {
+      "task": "QA",
+      "bad": false,
+      "model": "llama-2-13b-chat",
+      "count": 1
+    }
+  ],
+  "old_reserved_groups_excluded_from_development": [
+    "11349",
+    "11356",
+    "11384",
+    "11400",
+    "11791",
+    "11808",
+    "11817",
+    "11870",
+    "11877",
+    "11932",
+    "12041",
+    "12060",
+    "12091",
+    "12177",
+    "12236",
+    "12238",
+    "12243",
+    "12252",
+    "12307",
+    "12342",
+    "12350",
+    "12391",
+    "12404",
+    "12423",
+    "12434",
+    "12455",
+    "12456",
+    "13481",
+    "13492",
+    "13495",
+    "13499",
+    "13601",
+    "13603",
+    "13604",
+    "13632",
+    "13636",
+    "13673",
+    "13688",
+    "13775",
+    "13785",
+    "13790",
+    "13814",
+    "13823",
+    "13829",
+    "13833",
+    "13834",
+    "13839",
+    "13842",
+    "13857",
+    "13872",
+    "13875",
+    "13881",
+    "13903",
+    "13911",
+    "13926",
+    "13972",
+    "13979",
+    "13996",
+    "13999",
+    "14009",
+    "14021",
+    "14040",
+    "14043",
+    "14045",
+    "14051",
+    "14053",
+    "14059",
+    "14062",
+    "14077",
+    "14084",
+    "14086",
+    "14157",
+    "14164",
+    "14200",
+    "14219",
+    "14223",
+    "14268",
+    "14300",
+    "14318",
+    "14319",
+    "14327",
+    "14355",
+    "14360",
+    "14366",
+    "14389",
+    "14396",
+    "14410",
+    "14421",
+    "14435",
+    "14468",
+    "14470",
+    "14498",
+    "14515",
+    "14530",
+    "14532",
+    "14536",
+    "14541",
+    "14603",
+    "14605",
+    "14680",
+    "14685",
+    "14691",
+    "14694",
+    "14719",
+    "14720",
+    "14727",
+    "14737",
+    "14753",
+    "14756",
+    "14767",
+    "14778",
+    "14785",
+    "14890",
+    "14908",
+    "14909",
+    "14974",
+    "14990",
+    "15013",
+    "15018",
+    "15025",
+    "15092",
+    "15111",
+    "15112",
+    "15138",
+    "15149",
+    "15158",
+    "15160",
+    "15175",
+    "15194",
+    "15206",
+    "15243",
+    "15275",
+    "15313",
+    "15315",
+    "15373",
+    "15379",
+    "15381",
+    "15397",
+    "15405",
+    "15453",
+    "15478",
+    "15497",
+    "15513",
+    "15533",
+    "15543",
+    "15546",
+    "15552",
+    "15572",
+    "15576",
+    "15583",
+    "15594",
+    "15601",
+    "15604",
+    "15617",
+    "15638",
+    "15661",
+    "15665",
+    "15667",
+    "15683",
+    "15690",
+    "15695",
+    "15700",
+    "15702",
+    "15713",
+    "15735",
+    "15744",
+    "15747",
+    "15753",
+    "15759",
+    "15768",
+    "15769",
+    "15786",
+    "15788",
+    "15798",
+    "15817"
+  ],
+  "source_group_disjoint": true,
+  "sampling": "20 train groups; task/model/clean status greedy balance; seeded tie order; final100/task nonrepresentative balanced test sample",
+  "git_checkpoint": "41f4ac7ec2b52f356a8e7ae71b3dba9345a9f83d",
+  "public_hash": "3fd57a4d1c8de35c5f492deb90473883c9eac2025e65d70139779215adf44d16",
+  "evaluation_only_hash": "a22132af6b6395e4994ec04582e196a65df4312606b1d692cdfb3e0c6e5bddaf"
+}

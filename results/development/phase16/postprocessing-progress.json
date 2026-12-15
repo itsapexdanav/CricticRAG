@@ -1,0 +1,49 @@
+{
+  "steps": [
+    {
+      "name": "MiniCheck",
+      "status": "completed",
+      "log": "results\\development\\phase16\\MiniCheck-20261206T145628Z.txt",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-u",
+        "scripts/phase16_minicheck.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "evaluation",
+      "status": "failed",
+      "log": "results\\development\\phase16\\evaluation-20261206T145803Z.txt",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-u",
+        "scripts/phase16_evaluate.py"
+      ],
+      "exit_code": 1
+    },
+    {
+      "name": "evaluation",
+      "status": "completed",
+      "log": "results\\development\\phase16\\evaluation-20261206T145850Z.txt",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-u",
+        "scripts/phase16_evaluate.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "human-answers",
+      "status": "completed",
+      "log": "results\\development\\phase16\\human-answers-20261206T145853Z.txt",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-u",
+        "scripts/phase16_human_answers.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "next_step": "Review consolidated report; obtain genuine independent human annotations and resolve capability failures before requesting pilot authorization. No further inference scheduled."
+}

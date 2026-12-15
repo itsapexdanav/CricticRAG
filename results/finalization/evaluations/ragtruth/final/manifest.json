@@ -1,0 +1,9 @@
+{
+  "dataset": "ragtruth",
+  "population": "final",
+  "exploratory": true,
+  "parent_sha256": "a84c1b7ee9f43db7704414a9721f4a9f1681210b8a2bd501c0c7a686f601a0f7",
+  "reference_sha256": "f470651b108e380a9fc85b00e3583d5bcdcce2667540d534c32f4dc231794d6f",
+  "protocol_sha256": "4d073bd90bcfd48e3b6d23139fc95aafcddd6b16908aa0fdf7bd75db00cb9237",
+  "aggregation_code_sha256": "ca93f8cf6697faee0ec3ac1895faf5d5ed29179f33049959dcbd3cc9b67d2f94"
+}

@@ -1,0 +1,1840 @@
+{
+  "schema_version": "2.0",
+  "run_id": "llm-aggrefact-test-exploratory-v1",
+  "phase": "exploratory-test",
+  "dataset": "llm-aggrefact",
+  "records": [
+    {
+      "id": "aggrefact_b9d4bf7175201c99c4fdba57",
+      "dataset": "llm-aggrefact",
+      "source_id": "c3b0f97a5df074b8b141edb17c37e4d4fc4b4864fb82a3c0174f6ab249a008dc"
+    },
+    {
+      "id": "aggrefact_00323357822d8698fb2e2ac9",
+      "dataset": "llm-aggrefact",
+      "source_id": "81969b9eef1f6f925a22f4b19cbf7694ab0087a27496dd92bac29a66bce0b91f"
+    },
+    {
+      "id": "aggrefact_b72d08a377de43740975713a",
+      "dataset": "llm-aggrefact",
+      "source_id": "ea3f92b042061960286fe516f3ec571e48d6c114e26054aec12e31abdfa90145"
+    },
+    {
+      "id": "aggrefact_f392c5cec54be2fdae083834",
+      "dataset": "llm-aggrefact",
+      "source_id": "76ef6c42cf1285b408e687c6a9601a9c0fcf52a3d13ecd4911350ddb12d67889"
+    },
+    {
+      "id": "aggrefact_b1869d759a6e35f03acb4525",
+      "dataset": "llm-aggrefact",
+      "source_id": "a20653e5c65b1ea7cfd32aa38a77910cda77b7ddf191571830be066e8e3ecf24"
+    },
+    {
+      "id": "aggrefact_47af09a9ebf4259329ee3f98",
+      "dataset": "llm-aggrefact",
+      "source_id": "936d3ed39bca7e57464050f2990c9f7a19fc0ab5ae5fd2372a9257cb1e2cdb47"
+    },
+    {
+      "id": "aggrefact_ba81fc060d9b1ea56e306a4b",
+      "dataset": "llm-aggrefact",
+      "source_id": "15416203bfc00c0501dd779c09b5e2ee336cea27255043a5342ab2300acd71ad"
+    },
+    {
+      "id": "aggrefact_0a27dc4aae44bf5b02047efa",
+      "dataset": "llm-aggrefact",
+      "source_id": "ddbda11b0cd787eeee8e51be99d489e734961f623294edd7ee044ead8b5d84c9"
+    },
+    {
+      "id": "aggrefact_9f30123df24461e036185d71",
+      "dataset": "llm-aggrefact",
+      "source_id": "0e60c0b25fe0f43681d337f10f6bd778a0cb577771e0c833069cb4033f68afe7"
+    },
+    {
+      "id": "aggrefact_85a00c20c13dacec9c3984ac",
+      "dataset": "llm-aggrefact",
+      "source_id": "0399474883bdaef4b39d3c396318662e9b61551995062e3859291159d4ec47f2"
+    },
+    {
+      "id": "aggrefact_745987eafe2ea7005d87d8e1",
+      "dataset": "llm-aggrefact",
+      "source_id": "4381e0ec6918697a70ae328856c10e05643bbe178a2699d9f76987a4bac77f48"
+    },
+    {
+      "id": "aggrefact_feb0de3683e16edfcc4876a1",
+      "dataset": "llm-aggrefact",
+      "source_id": "3f40ae118b472cfb5d872940dc55974f045836f47809117c2ba2a30476b9e2e2"
+    },
+    {
+      "id": "aggrefact_777f3cbf614c8f05fa3496e0",
+      "dataset": "llm-aggrefact",
+      "source_id": "6c81b38383faec72832f0af45cf195e00b5739ef607d10ad82836486881f7eec"
+    },
+    {
+      "id": "aggrefact_791b14e3af78984eb9fbe27b",
+      "dataset": "llm-aggrefact",
+      "source_id": "89ca67bfe7a0de29e55d23fe41853de408ccd41d5297753253ba5ec06dd486b6"
+    },
+    {
+      "id": "aggrefact_f8c8ff1248826a117867aa0a",
+      "dataset": "llm-aggrefact",
+      "source_id": "2c8ddbcddeda7f69e297f1cfca89161caeae579a2c194cf410cdd30fd0867738"
+    },
+    {
+      "id": "aggrefact_3e03c4276a29cd42a28f6b32",
+      "dataset": "llm-aggrefact",
+      "source_id": "146157e47beb57df1d7600820541bef65184e535f26a26dc217fefac83c82774"
+    },
+    {
+      "id": "aggrefact_752ad45953ec2fab80eb2c53",
+      "dataset": "llm-aggrefact",
+      "source_id": "ddbda11b0cd787eeee8e51be99d489e734961f623294edd7ee044ead8b5d84c9"
+    },
+    {
+      "id": "aggrefact_85002aa5775d292b392b2dbb",
+      "dataset": "llm-aggrefact",
+      "source_id": "84b65ed6e75c26b4d5d5c7414eefbdb5f935e9281f74676e311ebc89ec0011be"
+    },
+    {
+      "id": "aggrefact_8b38fe0ad74d851697c60a26",
+      "dataset": "llm-aggrefact",
+      "source_id": "748d1dc927c1737abd2ccd8bf5838c00523ec1f0ceb82539406ac2e77f425c49"
+    },
+    {
+      "id": "aggrefact_2559c31c80ebda3a909de3f9",
+      "dataset": "llm-aggrefact",
+      "source_id": "7487b85c00d0599209ca465cd5eed7b6f7467cc3af927171d93909e50c1131a4"
+    },
+    {
+      "id": "aggrefact_03323697f45973a3baeec731",
+      "dataset": "llm-aggrefact",
+      "source_id": "f1a75eededabd30a888635798016e0c6cb237378d835677aa7c2da452b2bbb95"
+    },
+    {
+      "id": "aggrefact_6e34dba5758b2912318c9b90",
+      "dataset": "llm-aggrefact",
+      "source_id": "2c1b05557e35c4b589ec55bcd6aafc759535c5a51e0c12b41c96f8f0bbfa2889"
+    },
+    {
+      "id": "aggrefact_5aac3dc8998493d4a1cfdc5b",
+      "dataset": "llm-aggrefact",
+      "source_id": "68b163b3beb27006cc8bbb36b2bc41bef7a0e9bbba247c682cdc7d6e22f5e406"
+    },
+    {
+      "id": "aggrefact_de17ac1924d14a97cd1b40c3",
+      "dataset": "llm-aggrefact",
+      "source_id": "807ca8a6cd4a2a1abbd9ca797d0e4cb2a13cc771ad62b00a65bca0e55c95297e"
+    },
+    {
+      "id": "aggrefact_fabc7765dbc9afd646bf2290",
+      "dataset": "llm-aggrefact",
+      "source_id": "998e8be62282ea960cac0e0f9c9059532529083485c84a744e60fe56661438a2"
+    },
+    {
+      "id": "aggrefact_e1a1b9f1307a6cf04e25f778",
+      "dataset": "llm-aggrefact",
+      "source_id": "dd7d9bda495643b40572fcf5a845713c96f423c608f24834b5cb57e6e93abc5f"
+    },
+    {
+      "id": "aggrefact_3a7353059707ba4e9a9d24e8",
+      "dataset": "llm-aggrefact",
+      "source_id": "109ecda2a409a55cfc05c21921716bbee95479a7e4c17a0a285019d1e9d5bcfe"
+    },
+    {
+      "id": "aggrefact_254a506c1a28a3aa10027a28",
+      "dataset": "llm-aggrefact",
+      "source_id": "0d1e5258aa1ccf58440d792d8d75558c343f91a3fdeaa85fd157acb1099d8d42"
+    },
+    {
+      "id": "aggrefact_5a3e68a9aae65cd312b96894",
+      "dataset": "llm-aggrefact",
+      "source_id": "9401ac254168d4654f23fbe90701630204855b495e2b773bd8a7ae4eca0c4709"
+    },
+    {
+      "id": "aggrefact_fed1574ce0f546e0d3f99429",
+      "dataset": "llm-aggrefact",
+      "source_id": "6c81b38383faec72832f0af45cf195e00b5739ef607d10ad82836486881f7eec"
+    },
+    {
+      "id": "aggrefact_20a756f8ae3ecdb1baa43184",
+      "dataset": "llm-aggrefact",
+      "source_id": "3750000038bc9e67c3c8a3a674a86ec54112d0a45c5c10a0db87cfdff5e27e00"
+    },
+    {
+      "id": "aggrefact_3e7ed6f1ec5e906b2f5bcea2",
+      "dataset": "llm-aggrefact",
+      "source_id": "1142e6183d7022220ef376c7239376e990e7aa037bdd4c25dc93b6dac98223c8"
+    },
+    {
+      "id": "aggrefact_9d62ab05d4340a2d9c0d705d",
+      "dataset": "llm-aggrefact",
+      "source_id": "52fc27b18d7fb63d63c84e5f30de07e2b5300d94d3cd6a311d2a8bd361b67a44"
+    },
+    {
+      "id": "aggrefact_681eeff837724e3191e3a96e",
+      "dataset": "llm-aggrefact",
+      "source_id": "9f63ca9499e72d0fb83e82ba31ba1455343df0250e691917ec08a8096a97c87e"
+    },
+    {
+      "id": "aggrefact_a2d6cefcf3f654e58a9fd08a",
+      "dataset": "llm-aggrefact",
+      "source_id": "b15274c19eba8c2c2da7e5271648a2430516802cebd992a3d74f9e13daa11678"
+    },
+    {
+      "id": "aggrefact_05a6bd4e2bff85f753983e1d",
+      "dataset": "llm-aggrefact",
+      "source_id": "9f0ee125bf9a7b29f1b714023d77f692899e9f21fcdf6d2af8e7193102fad618"
+    },
+    {
+      "id": "aggrefact_4b8a80f0bfa8ea2730d4037b",
+      "dataset": "llm-aggrefact",
+      "source_id": "2844455d2f007a56eb035b1699b301913487e124c0f8391ea0744b354e6616ed"
+    },
+    {
+      "id": "aggrefact_a9a0c3cdf60654b51169ed48",
+      "dataset": "llm-aggrefact",
+      "source_id": "e109e8cf3ddb48571ea7b05a8c5de2b9a2d2571822714c595e3d71344e87e6c8"
+    },
+    {
+      "id": "aggrefact_832fd2abd2373536d3cd367b",
+      "dataset": "llm-aggrefact",
+      "source_id": "9a14f8d83a6b78f0d8aff22aef763c2d8b62f256190bc496c22d31b70e314501"
+    },
+    {
+      "id": "aggrefact_dbf344a024f86a38e39728c6",
+      "dataset": "llm-aggrefact",
+      "source_id": "4407afaf1f8d9e105e3c444597c8c47e14eda9d0c5b9d73caf0f5e9b4376403c"
+    },
+    {
+      "id": "aggrefact_14c0a68244481eaa28e1d58a",
+      "dataset": "llm-aggrefact",
+      "source_id": "7a61d8ce1dd9d7c4d70e0669c92571582335163589219c7650105fca2967dfc7"
+    },
+    {
+      "id": "aggrefact_183399f0daff4c5d32988907",
+      "dataset": "llm-aggrefact",
+      "source_id": "ed47648cbf9f46748ddd6db5d061adc97be7f6fb57833a66fe400bc04a9684c9"
+    },
+    {
+      "id": "aggrefact_1e72fb33152f7ecced3597a5",
+      "dataset": "llm-aggrefact",
+      "source_id": "dac6d8c2c4b9d23ccc0e996f2a85cfef11befcb83159df0a90376fa2d93cf9e8"
+    },
+    {
+      "id": "aggrefact_18277d4cc9ce561fd96b8c47",
+      "dataset": "llm-aggrefact",
+      "source_id": "cd227b9b913ecff5569e110cf83c2649924db58a876728dbd1b6c0ec120dadcb"
+    },
+    {
+      "id": "aggrefact_8524e35d59996f60298f5884",
+      "dataset": "llm-aggrefact",
+      "source_id": "4e2d81391097f3875332505ec2642d04b6962ebda028204040b779b281a28dfb"
+    },
+    {
+      "id": "aggrefact_1220032b6cb153202e20c1f1",
+      "dataset": "llm-aggrefact",
+      "source_id": "56adb16836efee6b59f7aac82f70f7e7243fca561682d7b55cc68cbd03c3a4b9"
+    },
+    {
+      "id": "aggrefact_555b10846aeeb0098f31a39d",
+      "dataset": "llm-aggrefact",
+      "source_id": "c2f71c448fdef97d2afe25477cfb03a8d8fd39a79ad96ca76e90d75730c82df7"
+    },
+    {
+      "id": "aggrefact_5436b54a43771be341569e86",
+      "dataset": "llm-aggrefact",
+      "source_id": "11089d2b4e5f4a65884d5c92b3d84970b27dda951206807bd717814c70360c2d"
+    },
+    {
+      "id": "aggrefact_309f4bee2ea08d61632b73ee",
+      "dataset": "llm-aggrefact",
+      "source_id": "10850eea4623c14d466a822715031247abc9fe7aa003c0c8e395135ebc884629"
+    },
+    {
+      "id": "aggrefact_ebf70b6de896545e6f1d4631",
+      "dataset": "llm-aggrefact",
+      "source_id": "aaf46c0b42da28ed65878b3099213ca734af28b3dbf95dff5929d9d5bec13f0a"
+    },
+    {
+      "id": "aggrefact_99ec3c97a3352fd14f6ee889",
+      "dataset": "llm-aggrefact",
+      "source_id": "a59a40e3a7ef208395e03acc20053188b3c5cb83392559be2e53521463f0e647"
+    },
+    {
+      "id": "aggrefact_ce89208858870250b194b6cf",
+      "dataset": "llm-aggrefact",
+      "source_id": "19d9dfd325741828d56df734bbc09d7fa57847e11e0369aa062d96233cabff42"
+    },
+    {
+      "id": "aggrefact_f0e3ce9e3661685535487b2d",
+      "dataset": "llm-aggrefact",
+      "source_id": "ddbda11b0cd787eeee8e51be99d489e734961f623294edd7ee044ead8b5d84c9"
+    },
+    {
+      "id": "aggrefact_4d2d3e43c59695dc436648eb",
+      "dataset": "llm-aggrefact",
+      "source_id": "afc206db8f02e456a42a7842b1051c721c641c524970ac03ecdeb8deb7f22981"
+    },
+    {
+      "id": "aggrefact_74c529d7ee0d6da5c08f93ff",
+      "dataset": "llm-aggrefact",
+      "source_id": "f4f5fa4e84b8cad2bd74f713a621c4d6f395407b903e4addb9402d57e57bcf1d"
+    },
+    {
+      "id": "aggrefact_98817915275e1064b1e8791b",
+      "dataset": "llm-aggrefact",
+      "source_id": "5b93e00abb7411308f39d277455ce1cf0ad5d6914814b25d8ff3157480c4b875"
+    },
+    {
+      "id": "aggrefact_190e8254a9380ca03f07c911",
+      "dataset": "llm-aggrefact",
+      "source_id": "658bbe5f628143394aa6729134fcefcba10e85cbd198a4023a2580ea18fde2c9"
+    },
+    {
+      "id": "aggrefact_4894f1951b54ba51e926a66e",
+      "dataset": "llm-aggrefact",
+      "source_id": "109ecda2a409a55cfc05c21921716bbee95479a7e4c17a0a285019d1e9d5bcfe"
+    },
+    {
+      "id": "aggrefact_739e8c6b623f664d76f28013",
+      "dataset": "llm-aggrefact",
+      "source_id": "012d2f1ab73b38a6cfce1ae1b87df5e878a2526f011bd39371e3974af160fc8b"
+    },
+    {
+      "id": "aggrefact_b3c987fb2b6e7e229651434c",
+      "dataset": "llm-aggrefact",
+      "source_id": "a3599a0c8595c680db60b11bcb5804e0123f56831992debecbf317bbb8c4b826"
+    },
+    {
+      "id": "aggrefact_310846723476e64334fbe343",
+      "dataset": "llm-aggrefact",
+      "source_id": "e4e141a907c81dd382587463d396feaaff20933c6aa61782e453daa23c520472"
+    },
+    {
+      "id": "aggrefact_a7b4831ae0189519fea14754",
+      "dataset": "llm-aggrefact",
+      "source_id": "84b65ed6e75c26b4d5d5c7414eefbdb5f935e9281f74676e311ebc89ec0011be"
+    },
+    {
+      "id": "aggrefact_140a154fdedc1f631fde2d15",
+      "dataset": "llm-aggrefact",
+      "source_id": "5918064996963fd6ee6e25e5f4ee472ebb028aa495a8ba73e65346f2ec855de4"
+    },
+    {
+      "id": "aggrefact_0905bf70c7ecf3105623a35c",
+      "dataset": "llm-aggrefact",
+      "source_id": "d57991c92ec2a7bca85920151c5b623f1ec32fcd133d4a09b89f66bdcdc85102"
+    },
+    {
+      "id": "aggrefact_4b9c5174dbc45cb9e4b35a2c",
+      "dataset": "llm-aggrefact",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00"
+    },
+    {
+      "id": "aggrefact_77dccb82d9c995ad40892146",
+      "dataset": "llm-aggrefact",
+      "source_id": "827a4996a983cc38072871939068f007e6ac9e89d387de61ba2c408039e1fdff"
+    },
+    {
+      "id": "aggrefact_bb66483215e1174222610aea",
+      "dataset": "llm-aggrefact",
+      "source_id": "ddbda11b0cd787eeee8e51be99d489e734961f623294edd7ee044ead8b5d84c9"
+    },
+    {
+      "id": "aggrefact_eae3ee67bece02589bd1c39d",
+      "dataset": "llm-aggrefact",
+      "source_id": "5ad2d79cfb6fd3adfb5d93a38328de383090eac988c2701071c018520d6fc2d3"
+    },
+    {
+      "id": "aggrefact_304279dba8d703a463b60eb9",
+      "dataset": "llm-aggrefact",
+      "source_id": "52fc27b18d7fb63d63c84e5f30de07e2b5300d94d3cd6a311d2a8bd361b67a44"
+    },
+    {
+      "id": "aggrefact_4b8e44cf5960fd1a66598be9",
+      "dataset": "llm-aggrefact",
+      "source_id": "cd7b99ca211cd3850016f14c6cf76047cf381a00ad1142cd31806e8bdaf4d1b3"
+    },
+    {
+      "id": "aggrefact_7108d118ccf7fcb250bde9d7",
+      "dataset": "llm-aggrefact",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00"
+    },
+    {
+      "id": "aggrefact_58cf269a573f834cc950d428",
+      "dataset": "llm-aggrefact",
+      "source_id": "4f0efa216cf45283787083bce16c01383af5e64a5e597e2a3724dd87b084f7ae"
+    },
+    {
+      "id": "aggrefact_1eebba539b750c33e11ed45c",
+      "dataset": "llm-aggrefact",
+      "source_id": "b3377f311cc8decedb4b542aeb6bbac987ec3bcda38f49c8a6199959c3dc0c04"
+    },
+    {
+      "id": "aggrefact_a1c82ef7d17f5cbf9e6c2be9",
+      "dataset": "llm-aggrefact",
+      "source_id": "84b65ed6e75c26b4d5d5c7414eefbdb5f935e9281f74676e311ebc89ec0011be"
+    },
+    {
+      "id": "aggrefact_4774ba06e554115e926e317e",
+      "dataset": "llm-aggrefact",
+      "source_id": "e89ad738927da9a57d10028c938e8fde54cb2cbe6673bacf7d2cb8a1291d18cd"
+    },
+    {
+      "id": "aggrefact_5d908e316daaa09e1918c44a",
+      "dataset": "llm-aggrefact",
+      "source_id": "81535bd6eca44c4c28852dc6ed5151f1632323fabeed9450a1e266bb91970a1e"
+    },
+    {
+      "id": "aggrefact_73753787928f9cb3b2a21623",
+      "dataset": "llm-aggrefact",
+      "source_id": "0cfdfe4f8204f171d1073e2f045c0fb6183c8f1240d9bef600d372d743b492fd"
+    },
+    {
+      "id": "aggrefact_1040461a563fa68cde1c162b",
+      "dataset": "llm-aggrefact",
+      "source_id": "cc518a1dfab48c3163c081ae72c078a2063a48d844f3fc8b23ad3614ea24eecb"
+    },
+    {
+      "id": "aggrefact_d21c1826169dd7dbe22a1671",
+      "dataset": "llm-aggrefact",
+      "source_id": "91bc877af0292a7be3771228717fec5b0e238fab39d2b172948ba33a2efc1c99"
+    },
+    {
+      "id": "aggrefact_fe4f2016ba1af0f127df87a9",
+      "dataset": "llm-aggrefact",
+      "source_id": "1746b71a8eddca3eb607c3c0d8efe5544f71ca2dc95920af8221bfb5ae6bc75b"
+    },
+    {
+      "id": "aggrefact_8c54913f3df561733c52f3eb",
+      "dataset": "llm-aggrefact",
+      "source_id": "9ee9a036df4fb30a476aa2f4915f995a32b8ab53fda790b23c82ad03473146de"
+    },
+    {
+      "id": "aggrefact_a4c41abdfc3220b1922238ee",
+      "dataset": "llm-aggrefact",
+      "source_id": "2513ee2b45fda733a8979de8192251ffed2601dc11ef884a8eb5b49a20bd7b0a"
+    },
+    {
+      "id": "aggrefact_cba56b1cc3eb2d1feb9bd157",
+      "dataset": "llm-aggrefact",
+      "source_id": "f87bc052f43348a663866120ba4c072980dc25b5338d90650aa38fd76abd8b05"
+    },
+    {
+      "id": "aggrefact_831d3108232b251ccc2d403d",
+      "dataset": "llm-aggrefact",
+      "source_id": "a6745a2d25d8ac722f22c85c8a38c927e04620106165214b7d7d7acd82291c3e"
+    },
+    {
+      "id": "aggrefact_1c30d5a31e5e57ecf7dc99f0",
+      "dataset": "llm-aggrefact",
+      "source_id": "65b1bd6413e9f82716d04a7f60ae22e36828f0a286b15b0674454386fb352e9e"
+    },
+    {
+      "id": "aggrefact_60e055a10653003964fc38b3",
+      "dataset": "llm-aggrefact",
+      "source_id": "480b9a9e2620c655122fb4acf49f23f1856158f5f17975695ef432d913569524"
+    },
+    {
+      "id": "aggrefact_7a8ed886892a7004b1f7e54d",
+      "dataset": "llm-aggrefact",
+      "source_id": "e55a82b0d4d930c20ff6924628dad26e83774c6388b3be62f1dc8902fbde9cfb"
+    },
+    {
+      "id": "aggrefact_3e098b2394ce53c723b3c2ed",
+      "dataset": "llm-aggrefact",
+      "source_id": "ef5cb9dd4832b4c85dacb72c15070da2685b9e815409a41c7f2ef4dcbfc27e46"
+    },
+    {
+      "id": "aggrefact_2e2fce82365c628fc0902402",
+      "dataset": "llm-aggrefact",
+      "source_id": "acd39c81b8f3e5751759c01e1066aac4bcc8c69011290bc1512b5d0264abbd9b"
+    },
+    {
+      "id": "aggrefact_50d069af4e807750827eb252",
+      "dataset": "llm-aggrefact",
+      "source_id": "1de1d03e037ecbd9fed1dfbffc82864d6f718b1046c7c60891e0ab7973a740f1"
+    },
+    {
+      "id": "aggrefact_d2565fa4496ce752186ec439",
+      "dataset": "llm-aggrefact",
+      "source_id": "b5fba2e91d516ee51d57e0f1fba700cd15e612e04342f7d8b9f5779febb37a6a"
+    },
+    {
+      "id": "aggrefact_2b3d96d93d8474a0d4b100b3",
+      "dataset": "llm-aggrefact",
+      "source_id": "95563aa9b32d6493fb2ff50127fffaeaf57f3e9cd02b1a9f89d5e94f7c8d6ecd"
+    },
+    {
+      "id": "aggrefact_7d8d934459119447ff549d60",
+      "dataset": "llm-aggrefact",
+      "source_id": "26386f69f92ec3cec991428a787c105f8f0aa09e944a2c7a13c029b5176709ab"
+    },
+    {
+      "id": "aggrefact_1a9f561ed605027d4e734199",
+      "dataset": "llm-aggrefact",
+      "source_id": "14f273c9ce53027a42745f91a54ee8c4646eb4dd870782e2365fb0d92bc6d5f7"
+    },
+    {
+      "id": "aggrefact_b4501d002c4348bb57aa2ce4",
+      "dataset": "llm-aggrefact",
+      "source_id": "8dd296b76f5116f79d8092b4caa66a9554b5e19a0975b7212c20f2e75518b892"
+    },
+    {
+      "id": "aggrefact_1eba540f7afe138e994e2426",
+      "dataset": "llm-aggrefact",
+      "source_id": "c2ce9c2ebfbc477a0240cecc677636967759bb1f22e0bc4224a3da802e143f59"
+    },
+    {
+      "id": "aggrefact_053c35cb25f3f611b085997b",
+      "dataset": "llm-aggrefact",
+      "source_id": "131992557b5a039f541766b1d2f925c71399e11979753a8d3edf58b329a6452c"
+    },
+    {
+      "id": "aggrefact_fef5ce08ae26e45fc5499497",
+      "dataset": "llm-aggrefact",
+      "source_id": "622f0f9d50f518160d0c0ec27f2b290e20047aac50de9bca5444bb87a5bac0ae"
+    },
+    {
+      "id": "aggrefact_b51273c867849c4e990bcef1",
+      "dataset": "llm-aggrefact",
+      "source_id": "a44eeba304f9fa9f4a6a427d8c242bf96daa626f5101b0b7d8027934ec8fa6d8"
+    },
+    {
+      "id": "aggrefact_da5dba9d9a4eea63ee71f926",
+      "dataset": "llm-aggrefact",
+      "source_id": "8be2827ef787b3046be040ee3e9b0d0d06145f632ff532759128d518ee92f081"
+    },
+    {
+      "id": "aggrefact_53a7eb6726c75ce10ef2fff1",
+      "dataset": "llm-aggrefact",
+      "source_id": "32e0872d2374ad83958bae7b04799a4115d6f9eeef97f6fd728c64bc8bd9c023"
+    },
+    {
+      "id": "aggrefact_b7fc220bc694b3bc991fb007",
+      "dataset": "llm-aggrefact",
+      "source_id": "703d7ce7a636e38c6182d6db3deeca28921bb5cc08bf2e71341368f0a7674bfd"
+    },
+    {
+      "id": "aggrefact_0e9c229c1d157140fb2f18f0",
+      "dataset": "llm-aggrefact",
+      "source_id": "2c1b05557e35c4b589ec55bcd6aafc759535c5a51e0c12b41c96f8f0bbfa2889"
+    },
+    {
+      "id": "aggrefact_6d2f23a671f7d5a7d3708613",
+      "dataset": "llm-aggrefact",
+      "source_id": "90691d3b2e1edceda3cd2cf75c2a7ef790a52766f7d55b88c24bfa3b4d371241"
+    },
+    {
+      "id": "aggrefact_e57ebcc3c8c452d15588589a",
+      "dataset": "llm-aggrefact",
+      "source_id": "15a3076694f58e7804be80bacdfe95ffb001ab2165a40931afc926a2e0ea02fb"
+    },
+    {
+      "id": "aggrefact_b7bfc88ce59e553ff905c769",
+      "dataset": "llm-aggrefact",
+      "source_id": "ff8e7c7b92569612b390967652d1374117e36481eb2caa6ab8958d7b731c4706"
+    },
+    {
+      "id": "aggrefact_bebcfefd008db6278e496d03",
+      "dataset": "llm-aggrefact",
+      "source_id": "ac041b30b3484d48d094e7ecc0d0cddc98acfd043d8157520771ce537e84dc64"
+    },
+    {
+      "id": "aggrefact_60762ea4fac640b822838292",
+      "dataset": "llm-aggrefact",
+      "source_id": "5d4c2aa6fad49a9653ca02f07b282a4d2ec5b7d3bc26129b3700961a4b9046f3"
+    },
+    {
+      "id": "aggrefact_e6fe79ed0f1296202448a1fa",
+      "dataset": "llm-aggrefact",
+      "source_id": "eb9ffcff056acb750881cbd25096713ae7d670f23a3135c392056297bd578c8f"
+    },
+    {
+      "id": "aggrefact_a032687437742bdb152a09d4",
+      "dataset": "llm-aggrefact",
+      "source_id": "b63d331f2d4d3f6ab022cbb56502a2464ab727ce99207539308bc204cccd4195"
+    },
+    {
+      "id": "aggrefact_643726b7c18ab944f73dfeb0",
+      "dataset": "llm-aggrefact",
+      "source_id": "51afa26fd17cf5c4fe17c726a978bac3a312d6ae145d1932d86b90983b00cda1"
+    },
+    {
+      "id": "aggrefact_4142d0e9b3d0e1be758d88ef",
+      "dataset": "llm-aggrefact",
+      "source_id": "bba81f5c431d3ee11940c6330ef1fc92767465a5434095148887c5d6512798a6"
+    },
+    {
+      "id": "aggrefact_7f7dd298746017630d94fb7e",
+      "dataset": "llm-aggrefact",
+      "source_id": "35819f947e91748d479740a7a38ecc4b86b42742e5afc79d05b12ea52b7ceb69"
+    },
+    {
+      "id": "aggrefact_b01f142c62cd2a397d58a4bb",
+      "dataset": "llm-aggrefact",
+      "source_id": "b6690494a9e57d35f853d38a0a3e265c8a51ebab273e9e29c1756f5a252c1380"
+    },
+    {
+      "id": "aggrefact_707d32f8d662904416b11681",
+      "dataset": "llm-aggrefact",
+      "source_id": "eb9ffcff056acb750881cbd25096713ae7d670f23a3135c392056297bd578c8f"
+    },
+    {
+      "id": "aggrefact_bf35b4b6c299db4d1774b0f8",
+      "dataset": "llm-aggrefact",
+      "source_id": "a3599a0c8595c680db60b11bcb5804e0123f56831992debecbf317bbb8c4b826"
+    },
+    {
+      "id": "aggrefact_4db455f43630402724c7c51e",
+      "dataset": "llm-aggrefact",
+      "source_id": "438f3d4959d935dfb9e2fd18c0d87af114283c9bf92922473e4375d10fd475db"
+    },
+    {
+      "id": "aggrefact_46b976c505708aad0f7963ed",
+      "dataset": "llm-aggrefact",
+      "source_id": "78b6debb33fd0fba4dc203799ab8630798eeed2b55b83314054df3a2f17561c3"
+    },
+    {
+      "id": "aggrefact_fc7e8b80c779f6dcfce636c4",
+      "dataset": "llm-aggrefact",
+      "source_id": "a154aba7f4888cb9915169e51c473c9638670b500f064b63aebbcf6d9cee3ada"
+    },
+    {
+      "id": "aggrefact_cbcc7035797ead2b90a3949d",
+      "dataset": "llm-aggrefact",
+      "source_id": "84ee8296e113a1ff31888909b533e353ca8cb4d3f60dcdcba8efb27990c0d275"
+    },
+    {
+      "id": "aggrefact_37bcfc0651b435da480994b2",
+      "dataset": "llm-aggrefact",
+      "source_id": "893055ea356f0c03a8a1904524905f84ae3389a5ad8b405de3dfef2d5afea89a"
+    },
+    {
+      "id": "aggrefact_21f224f1cf3532b6de9b50b0",
+      "dataset": "llm-aggrefact",
+      "source_id": "8fe3a6ca61d65cf0f96a3af8e072a6ff230139f8f99c744e72facfed0e990979"
+    },
+    {
+      "id": "aggrefact_0b0346a275af8b28906e8863",
+      "dataset": "llm-aggrefact",
+      "source_id": "b3a620c4eb8a6e2fd95c0522ef6786ddc424e1bc35cd1ee5975cc8372c5b9ad6"
+    },
+    {
+      "id": "aggrefact_2f7b775ab58c63f39046a391",
+      "dataset": "llm-aggrefact",
+      "source_id": "1b9ec761c69add07da645103df07a84cf059145a4044c77a6f7428409a85018d"
+    },
+    {
+      "id": "aggrefact_0a2326a3a053bd1de165ecca",
+      "dataset": "llm-aggrefact",
+      "source_id": "c7bbba175c27ab729b93a623bb2395fca6925f6a53dad66222611c3aab471114"
+    },
+    {
+      "id": "aggrefact_4a52902dd13e5d2a0747c5bb",
+      "dataset": "llm-aggrefact",
+      "source_id": "ecf9bb3b3a210188363f4cc78a8e56d9987624afb59b94c6e20170716c8e6a53"
+    },
+    {
+      "id": "aggrefact_ba8e3658110b0184733ae6e8",
+      "dataset": "llm-aggrefact",
+      "source_id": "bb9bb496cc89dfba8b9218fe4473efa55a19bf370b0011387b79fe8f2b2b76f9"
+    },
+    {
+      "id": "aggrefact_1c19d345e3bc2e2b0b6651de",
+      "dataset": "llm-aggrefact",
+      "source_id": "523c3abbbec5dd818fdccad02c7543400a5df46ec084f2f5ed6744debe936ea8"
+    },
+    {
+      "id": "aggrefact_bb6585ecf52df6dea7dc2e46",
+      "dataset": "llm-aggrefact",
+      "source_id": "e4c123426281a67b52eb44e349aee38d0458922adf8c28f75f6eea1c547b523d"
+    },
+    {
+      "id": "aggrefact_c48bdd7e23af110380aa04fb",
+      "dataset": "llm-aggrefact",
+      "source_id": "9b7707504605e028dd2dfde474da1fbd88c041af8ad332368110fd8af4d836ad"
+    },
+    {
+      "id": "aggrefact_2e6494083a43c94bad74debe",
+      "dataset": "llm-aggrefact",
+      "source_id": "6baa0b5a94468d2d93d3fb241459af424654078fefec9abf7f445d62c9fb3af2"
+    },
+    {
+      "id": "aggrefact_b22199edb1f62c64b65b0081",
+      "dataset": "llm-aggrefact",
+      "source_id": "133ed5c48d4ea19716fe18c46603a256dd780b7a4d3d431516545699a77be2d7"
+    },
+    {
+      "id": "aggrefact_aa80e2cac33c8da841b8b197",
+      "dataset": "llm-aggrefact",
+      "source_id": "2401d9044dfbba7b3be638b5cb0a86c7fe4153eb4bfc738a53025aa191d64b80"
+    },
+    {
+      "id": "aggrefact_66c6c51a05a0c026411de6f1",
+      "dataset": "llm-aggrefact",
+      "source_id": "2ac67a15c637f0a1a3c07da1f44c85e542acd7a3152c3262fc4c2dd135e9d0a9"
+    },
+    {
+      "id": "aggrefact_e10d4f88da62235c53186b3d",
+      "dataset": "llm-aggrefact",
+      "source_id": "6c81b38383faec72832f0af45cf195e00b5739ef607d10ad82836486881f7eec"
+    },
+    {
+      "id": "aggrefact_877dbd1c701ec67ea37465b4",
+      "dataset": "llm-aggrefact",
+      "source_id": "a2791cf784311783bb323e8d5b0c341ac5651f40f60d730650b7f9c3914cd265"
+    },
+    {
+      "id": "aggrefact_ce3389b81366c3be2a0cf3c4",
+      "dataset": "llm-aggrefact",
+      "source_id": "76070393b9abcba80bbb00af26e1afeae990654a8e6c4e06042e26e999944d3e"
+    },
+    {
+      "id": "aggrefact_49c072a82518dee67a4f66d6",
+      "dataset": "llm-aggrefact",
+      "source_id": "59124a36e86f223998b712fc69bdebdc9e0c615185e4b0657e9027eaa43f53ff"
+    },
+    {
+      "id": "aggrefact_c6f39a70140f7c587afa7ceb",
+      "dataset": "llm-aggrefact",
+      "source_id": "159dfee0082216e883e31c35047d84e9af42d73c57f8013138129b48aa60b73c"
+    },
+    {
+      "id": "aggrefact_aab9123c7ea54c6a59f23196",
+      "dataset": "llm-aggrefact",
+      "source_id": "8056461b40200583a97c38e12c33430041a54bd6eb37306f1e687b4a76a18c75"
+    },
+    {
+      "id": "aggrefact_4415608dd3219862a14e74c0",
+      "dataset": "llm-aggrefact",
+      "source_id": "5978c862dc7f9a7da79a56235bbae23537e010be5fd797e5edc9a730f72864bd"
+    },
+    {
+      "id": "aggrefact_dd242b94b2020d2a568cb75e",
+      "dataset": "llm-aggrefact",
+      "source_id": "651f4a48de6311c30983b956bc411f488391904c98bab3f38fe817158d74e790"
+    },
+    {
+      "id": "aggrefact_5ebe63b5610715ec5c3a4e20",
+      "dataset": "llm-aggrefact",
+      "source_id": "02d62f0e7413a499001f96c6f5543efc5ffe84be91a17e4dad17edc3be4f96c5"
+    },
+    {
+      "id": "aggrefact_6c648b5db8535ec319e4b269",
+      "dataset": "llm-aggrefact",
+      "source_id": "ecf9bb3b3a210188363f4cc78a8e56d9987624afb59b94c6e20170716c8e6a53"
+    },
+    {
+      "id": "aggrefact_1e44542f9a22619447599b8b",
+      "dataset": "llm-aggrefact",
+      "source_id": "1531bbe47565cf6f57d1ea967cbdad1f356b3106528883a0eb59e26cf5ea9dcb"
+    },
+    {
+      "id": "aggrefact_be618de46c0e35dbd10fac5e",
+      "dataset": "llm-aggrefact",
+      "source_id": "d5a21be74ee6152c2d0094573b464a37102e395cc9cdf27ced630859ad9f4c4e"
+    },
+    {
+      "id": "aggrefact_152c4f9e93b44bfda53d6a4a",
+      "dataset": "llm-aggrefact",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00"
+    },
+    {
+      "id": "aggrefact_466ddc330bb3476eecb3cf0d",
+      "dataset": "llm-aggrefact",
+      "source_id": "a4974a140f3feaf912cabc42b82fcebd83d1af6ff8b9bddda45764f872c3bde8"
+    },
+    {
+      "id": "aggrefact_e60234f716eb2a7cf73127f4",
+      "dataset": "llm-aggrefact",
+      "source_id": "c86df6e1ba43e280a51129cea5b18e396025d2e3e40a0946c59ace0ca7bcd255"
+    },
+    {
+      "id": "aggrefact_109246fe4b7bace14c99776b",
+      "dataset": "llm-aggrefact",
+      "source_id": "b312cde9e7e92d56ae78b1f7dd812cc8bf54d3ba20ee3884cd99d2d16c9a6772"
+    },
+    {
+      "id": "aggrefact_c6e8785c346bffdf1a471113",
+      "dataset": "llm-aggrefact",
+      "source_id": "a084a8d14fe13241cd7be563a494c371da96d0fa64d5642572d48841404d955e"
+    },
+    {
+      "id": "aggrefact_76738a6a9a06b88ccabfb700",
+      "dataset": "llm-aggrefact",
+      "source_id": "70b49a0d7895d0d1dd8997cdb90d0b5a72e9b9a4259b4c41323c6f4970f7e131"
+    },
+    {
+      "id": "aggrefact_bbcfa3e8cf52695defc6ab48",
+      "dataset": "llm-aggrefact",
+      "source_id": "c1a4ff19a93e7dddbbd6f5d28f6b835a247496490058f431b026e4274f049403"
+    },
+    {
+      "id": "aggrefact_3f3d38e7db8ff316f44ba115",
+      "dataset": "llm-aggrefact",
+      "source_id": "aa54d549da7953ba9878a3f04c75b5bbc4ea0d3d2e8fd62d855ad78ce1e8f80d"
+    },
+    {
+      "id": "aggrefact_7f3dc24d9074f20408ad6dee",
+      "dataset": "llm-aggrefact",
+      "source_id": "682893e67c21fe60ffcb5a979d3c4722567740f9cae2d5ce8bde82eb767f4758"
+    },
+    {
+      "id": "aggrefact_14f8bcd3ded917a4acbc0e5f",
+      "dataset": "llm-aggrefact",
+      "source_id": "c7e848cab8db086a6941b97956d2f5120240c1c523faa11c5db3d28db19f821e"
+    },
+    {
+      "id": "aggrefact_7460b358b98469ce88823a10",
+      "dataset": "llm-aggrefact",
+      "source_id": "8f826c80e4bd7c0c4ba2ff2d51b1385cc121d50d318bdb7379d724e1435c0f66"
+    },
+    {
+      "id": "aggrefact_3b7a4af152a51b26ef4c7829",
+      "dataset": "llm-aggrefact",
+      "source_id": "eb9ffcff056acb750881cbd25096713ae7d670f23a3135c392056297bd578c8f"
+    },
+    {
+      "id": "aggrefact_2e585dcfb83b416c6d49fd41",
+      "dataset": "llm-aggrefact",
+      "source_id": "d99e51e708d8553802e9a0f39b64df4f07183ac2980b6e10e19a1b76b1970fd1"
+    },
+    {
+      "id": "aggrefact_07a4aadb54e526656f3a994c",
+      "dataset": "llm-aggrefact",
+      "source_id": "83cc0bdecf19c654289b168093f901b1012c74add1dd6ddf2d498cc108f4ef21"
+    },
+    {
+      "id": "aggrefact_2fb8bb69a1103111a38a5e80",
+      "dataset": "llm-aggrefact",
+      "source_id": "4e2d81391097f3875332505ec2642d04b6962ebda028204040b779b281a28dfb"
+    },
+    {
+      "id": "aggrefact_acddd5b0b89e1273e52a7957",
+      "dataset": "llm-aggrefact",
+      "source_id": "4796482e3274bf974c1216f7ca453dd509dbc12ffebe529a8cb43e6d473bbffd"
+    },
+    {
+      "id": "aggrefact_4ece089ca1eb5f769a0a6a0d",
+      "dataset": "llm-aggrefact",
+      "source_id": "7d68ef4804bd92b43a7b28bd717b47530e4892af7832e47e263b8c3f64d020ce"
+    },
+    {
+      "id": "aggrefact_997e945096d84f97c743a932",
+      "dataset": "llm-aggrefact",
+      "source_id": "c304d9dbdb2d29c071c53e433d96e6ae7a277a5a84ff669c495c37b34d7bec5d"
+    },
+    {
+      "id": "aggrefact_d8dc6ae12407e9adaba71e4b",
+      "dataset": "llm-aggrefact",
+      "source_id": "99cd5139d2467e0923312253a246f135deeea50fc5bce2b2c8125a15e66944b0"
+    },
+    {
+      "id": "aggrefact_8e284ae704f147ac66e8a980",
+      "dataset": "llm-aggrefact",
+      "source_id": "8517b74784d6ef1fb2d5f3458e7930bfe6e2719ad50063d67beaa57742dfdac7"
+    },
+    {
+      "id": "aggrefact_aa6368d4d69afb30a0093cde",
+      "dataset": "llm-aggrefact",
+      "source_id": "84aed4edb1f82f2141b89de1f40e76656e22ec2039b0e1d3211336a65cc30183"
+    },
+    {
+      "id": "aggrefact_67ab93b545e907771eb4a6fe",
+      "dataset": "llm-aggrefact",
+      "source_id": "a31a90d43a26e82c7c0bab4b2dd122406164a0355e18da2164f213b14577f90e"
+    },
+    {
+      "id": "aggrefact_3f1bc4f940ca4e168a4f7cfe",
+      "dataset": "llm-aggrefact",
+      "source_id": "e1ff8e61be9259784d76ae80919fad93b43d56b8a8ec0b19e7bb01ca29387dc3"
+    },
+    {
+      "id": "aggrefact_fa577edc6ee1abdc852613aa",
+      "dataset": "llm-aggrefact",
+      "source_id": "4d065c7963cbdac95a11e0acff9af50a8d8ba121ff5937def7e553ded1d6795d"
+    },
+    {
+      "id": "aggrefact_28a2892e80b2a964dafde5e7",
+      "dataset": "llm-aggrefact",
+      "source_id": "cdcd02425c778e8ac8688bc6f698a6db21dd92acae4cd80c16e22c0ed268b189"
+    },
+    {
+      "id": "aggrefact_9be7eb5bc49e5cd5f85e7e2b",
+      "dataset": "llm-aggrefact",
+      "source_id": "9ee6dd76363add07033c6e6003433992fed19ceced747c3db00e9bf862853283"
+    },
+    {
+      "id": "aggrefact_65aef78bf4eeae1eebce4051",
+      "dataset": "llm-aggrefact",
+      "source_id": "3439f6b07f6878cdf23fcb0a6d0a27b5a3fb3c20a38b51b39550b202a7ed42da"
+    },
+    {
+      "id": "aggrefact_bd82e36b383ebef45c4eea7b",
+      "dataset": "llm-aggrefact",
+      "source_id": "967517fd49a644409fb320d81072a0d10cde0d130e063edcb43787951bed5a1c"
+    },
+    {
+      "id": "aggrefact_4ad0599eb3472ae72d6ed96c",
+      "dataset": "llm-aggrefact",
+      "source_id": "7794143ac0d886935777e803b6c3c206205b416375133c56bb354df4c1bd6ab4"
+    },
+    {
+      "id": "aggrefact_3f128da8f3d99a989eb87068",
+      "dataset": "llm-aggrefact",
+      "source_id": "eae90c88e261dfa4b545d0c01bf4a2efeace0d95675631f46860fc7c578e891e"
+    },
+    {
+      "id": "aggrefact_ec34b1544c1aa8763dd9b7b7",
+      "dataset": "llm-aggrefact",
+      "source_id": "f61640f3c2958e5e6f4d3550b2b914b241a8a52711f5a72a434f1ad06ea56553"
+    },
+    {
+      "id": "aggrefact_6310f6f85aec549b2339976a",
+      "dataset": "llm-aggrefact",
+      "source_id": "7acdf12fac3a6a6d0efb39ab1194d93471047a94772aec6be7a870d7c8c08e86"
+    },
+    {
+      "id": "aggrefact_17b03f485699886a65b19e6c",
+      "dataset": "llm-aggrefact",
+      "source_id": "0d86337f80d06facdd55c2ca0a4df283b2b1e9202fbf90bf9f3dfbba798b580b"
+    },
+    {
+      "id": "aggrefact_03716693842c6851939797a1",
+      "dataset": "llm-aggrefact",
+      "source_id": "3232539d2a058ed1aa9997134050bb083f34ff0732eadc8d1cb78cc3e89bc037"
+    },
+    {
+      "id": "aggrefact_3d36253d37f976dd1bd8936c",
+      "dataset": "llm-aggrefact",
+      "source_id": "7feb1023dc411a2c9ecac5e15fcdb9d45c46657d364b1758182d11679922db2a"
+    },
+    {
+      "id": "aggrefact_6a0e099cbf7121ceeae64a3a",
+      "dataset": "llm-aggrefact",
+      "source_id": "7feb1023dc411a2c9ecac5e15fcdb9d45c46657d364b1758182d11679922db2a"
+    },
+    {
+      "id": "aggrefact_c3efc165fb15f6a153b884cc",
+      "dataset": "llm-aggrefact",
+      "source_id": "cdcd02425c778e8ac8688bc6f698a6db21dd92acae4cd80c16e22c0ed268b189"
+    },
+    {
+      "id": "aggrefact_6dec21667e21449faacedc4f",
+      "dataset": "llm-aggrefact",
+      "source_id": "5788bd32c644cc3dc45f4cb65d3154b88823922c636ce20d684daa5a3f5e7918"
+    },
+    {
+      "id": "aggrefact_a289c4c8c66e8b2aa060b32c",
+      "dataset": "llm-aggrefact",
+      "source_id": "d4d48e4b5761ed68ac23a416acc472cdeefcf1813a365874f6aa49bd4aaa453e"
+    },
+    {
+      "id": "aggrefact_a884f19f6e77c48d51c15355",
+      "dataset": "llm-aggrefact",
+      "source_id": "289528dee353dd5b0c96777c702cf510ada43a61658ccbd2cbd31827aba7a9e3"
+    },
+    {
+      "id": "aggrefact_d2d63b03de7df0c89f0833b4",
+      "dataset": "llm-aggrefact",
+      "source_id": "af7d4ec91a65d7ce896c6c13a0c96977c13efcf5daf7d579574bb15b1a0858ff"
+    },
+    {
+      "id": "aggrefact_d55a55eb4f550c87c93d9d37",
+      "dataset": "llm-aggrefact",
+      "source_id": "2b4540b268858ec5fc06a4d7f1c9ec3c4bbd55ae78660625ab7fbc6d49ff68ad"
+    },
+    {
+      "id": "aggrefact_85cf1f8a4354a7cf3edbbbc0",
+      "dataset": "llm-aggrefact",
+      "source_id": "04f9e4a4f9df13843702784b6e38a34083b8c445bdcb63dc25cae4304ba9b5ff"
+    },
+    {
+      "id": "aggrefact_f84e2ed3b94880c92e6a0805",
+      "dataset": "llm-aggrefact",
+      "source_id": "c30c43d924c9a04b5b5fe3c728b6ff9fb71c9ac09129da19782ff4e40e4ac100"
+    },
+    {
+      "id": "aggrefact_21b6885867d82aa5110ffcca",
+      "dataset": "llm-aggrefact",
+      "source_id": "e779ffe4de2ab06ebfa14c1a9e61d546cb220f194882f874e4f9394cdf85f132"
+    },
+    {
+      "id": "aggrefact_37adb9e24395d4e689edfb94",
+      "dataset": "llm-aggrefact",
+      "source_id": "df3bc80dffa96ac64761a07a6e9b2ca9b0bff036bddbd1d46014bfd451fd04f5"
+    },
+    {
+      "id": "aggrefact_5fc92317a33ed1cf9f9833cc",
+      "dataset": "llm-aggrefact",
+      "source_id": "0667ae5115c3b002075c2f7c9c8b8afdc86815ff1116f5b739edbe58bb67f6f1"
+    },
+    {
+      "id": "aggrefact_036ac8d73bb8ca423a378f92",
+      "dataset": "llm-aggrefact",
+      "source_id": "80be0829471f4d82303598c85a1bcad1dae2da30ad99f6a16cc194795ad6346a"
+    },
+    {
+      "id": "aggrefact_6f3dea6918d410873e9e73b2",
+      "dataset": "llm-aggrefact",
+      "source_id": "03e58339a958878e4e0165094513caa5791d7481ad21e0f90b69e137d31ac784"
+    },
+    {
+      "id": "aggrefact_d253ca6f9829075014122fd8",
+      "dataset": "llm-aggrefact",
+      "source_id": "93440e6a8b52267c7630e5886a252bd543c6dcc802cc670f9327cde69b89297f"
+    },
+    {
+      "id": "aggrefact_a0d4233d080b8bae285cd9fa",
+      "dataset": "llm-aggrefact",
+      "source_id": "93440e6a8b52267c7630e5886a252bd543c6dcc802cc670f9327cde69b89297f"
+    },
+    {
+      "id": "aggrefact_9c1504d0a5144a316997dd86",
+      "dataset": "llm-aggrefact",
+      "source_id": "8f12239204483916033fb4eb899675320f5dd1589532c23c2f13c0f87a4b93b9"
+    },
+    {
+      "id": "aggrefact_fc2e6103ef743f82a85ce8e0",
+      "dataset": "llm-aggrefact",
+      "source_id": "405e13a1ba3780f4e3c36eb960bbac9d1d1a845463014af090c6a3a823a0e07a"
+    },
+    {
+      "id": "aggrefact_1a96a98ccf59f5db88dde1bc",
+      "dataset": "llm-aggrefact",
+      "source_id": "bfc8397269b521d6c1350e55a389ff56010fe91d2199da994f9705ff8866a90d"
+    },
+    {
+      "id": "aggrefact_cc7a8c54e656917eab03bac9",
+      "dataset": "llm-aggrefact",
+      "source_id": "6e35959f99fc2978f3666aa3b9fbad8af955b7e898ef9482c61ffd74b7c5d63b"
+    },
+    {
+      "id": "aggrefact_05239cb862cbb88372336734",
+      "dataset": "llm-aggrefact",
+      "source_id": "1a24bc478451f5129a9b6450e6a66e0ed776dee184269f3e7709413061a76896"
+    },
+    {
+      "id": "aggrefact_1a3a63561d44bd5d82db6ec8",
+      "dataset": "llm-aggrefact",
+      "source_id": "2037720f70f1eac8928d51a7413c47e70fc792d1039023d9a4855b4d0cec0d94"
+    },
+    {
+      "id": "aggrefact_d0cd946d143a59fd149dd579",
+      "dataset": "llm-aggrefact",
+      "source_id": "1a773ff79f198dd7e69bf73e7b656a4f6667df1d3040bb45fc184a8b4c0ba0a9"
+    },
+    {
+      "id": "aggrefact_6dc24e0488c9dfa05ae4aaa2",
+      "dataset": "llm-aggrefact",
+      "source_id": "1b96dd9772b7b011bea67b34f8c987c0673973389341a30841e6d195b9a73a4d"
+    },
+    {
+      "id": "aggrefact_3e4888b27dd524135960cc97",
+      "dataset": "llm-aggrefact",
+      "source_id": "0e6f14857444a10e24d8c954aa436c00786063a72b27966808698baeaaca52f0"
+    },
+    {
+      "id": "aggrefact_07d5a3377768f7157d9e44ac",
+      "dataset": "llm-aggrefact",
+      "source_id": "b6690494a9e57d35f853d38a0a3e265c8a51ebab273e9e29c1756f5a252c1380"
+    },
+    {
+      "id": "aggrefact_2959847fed13a6e71b908e67",
+      "dataset": "llm-aggrefact",
+      "source_id": "f83691857703112c3d26975eafd4b2b0201f09c22037de7321100df44f88b8c0"
+    },
+    {
+      "id": "aggrefact_01f62a7cbd16c686d71837c1",
+      "dataset": "llm-aggrefact",
+      "source_id": "673952c586c6d3008df9d06120430d9c09df19d401f925d13ea7d0dd255467c8"
+    },
+    {
+      "id": "aggrefact_a602982f9f56858c08e87ba7",
+      "dataset": "llm-aggrefact",
+      "source_id": "a03f4842a5098dda895fed155d78a026ec6c8766117568c971d5f531ae20ff3a"
+    },
+    {
+      "id": "aggrefact_77d0f50698ae2c19d75fc378",
+      "dataset": "llm-aggrefact",
+      "source_id": "59b79982648620641acd74effb5d1f3f7d79cd46b8f051c807a8eebecfb9f108"
+    },
+    {
+      "id": "aggrefact_5da4b28e31f48c14267b038d",
+      "dataset": "llm-aggrefact",
+      "source_id": "c85ac849cd945b7940df6080d8a796400301fc0892bed5a15121af3173efcfad"
+    },
+    {
+      "id": "aggrefact_0bad4554042b95800a9748e5",
+      "dataset": "llm-aggrefact",
+      "source_id": "2ea40cc07e00ef13f2a82a8437d9b67fbe0d0a23e1a8cebd007b5bee3da45224"
+    },
+    {
+      "id": "aggrefact_3c36046c322b39f6f6014a3b",
+      "dataset": "llm-aggrefact",
+      "source_id": "21af95b28795f9a6f74d76224c517a0932261059973dbe22748f396f2e90006f"
+    },
+    {
+      "id": "aggrefact_b808f294999a6198e9d67739",
+      "dataset": "llm-aggrefact",
+      "source_id": "37295a89fe26fd0b54d810609123452d175eda3737189cd38aa120d3eb62af58"
+    },
+    {
+      "id": "aggrefact_6d2c0877e1a379a5cd81c6e7",
+      "dataset": "llm-aggrefact",
+      "source_id": "1b5b75b5f7d943b3ccaaa61a46de3a745af7d96cf08821510db629ceb26a9064"
+    },
+    {
+      "id": "aggrefact_b67e18b3b3d5d6aedefd8d81",
+      "dataset": "llm-aggrefact",
+      "source_id": "d2c9893d5494c5bf0987cb3dfcec06bdc9686bbd80639d45c770db0af1cc2cf7"
+    },
+    {
+      "id": "aggrefact_3bc17aa4ee9f00beae867e52",
+      "dataset": "llm-aggrefact",
+      "source_id": "54f2ecdfd2197da9563fe10bae47c32bc3d5255093e39a0edc8b26c4bed298b9"
+    },
+    {
+      "id": "aggrefact_6109c72b7646e0902863cd8d",
+      "dataset": "llm-aggrefact",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00"
+    },
+    {
+      "id": "aggrefact_ecc5bc4424ae1dac9b678909",
+      "dataset": "llm-aggrefact",
+      "source_id": "d91a69db781ce94573af3ac67a54749ab83bafc519840993843f7b83c338e3ff"
+    },
+    {
+      "id": "aggrefact_8c8c0b579228fafbda4c65e2",
+      "dataset": "llm-aggrefact",
+      "source_id": "b6775c7ea52ae905058d8c54f677000ac0f5dcbcf1479ac45a14cdd42010ca7a"
+    },
+    {
+      "id": "aggrefact_485f3963288231d32a9ee524",
+      "dataset": "llm-aggrefact",
+      "source_id": "880761fd7369ce54bdd11d52e754f357b575612c5b765b8d15331b48165a0020"
+    },
+    {
+      "id": "aggrefact_4cfc94576b042a1ce8d2a6ec",
+      "dataset": "llm-aggrefact",
+      "source_id": "c3b0f97a5df074b8b141edb17c37e4d4fc4b4864fb82a3c0174f6ab249a008dc"
+    },
+    {
+      "id": "aggrefact_6e9e193c98fbf85335fbcdb4",
+      "dataset": "llm-aggrefact",
+      "source_id": "27c294b92f8fa588d141767fdc9ce9207744d6bfffb64de92a6716d03c79bdbb"
+    },
+    {
+      "id": "aggrefact_f9b0de5671dc11b93b114e7a",
+      "dataset": "llm-aggrefact",
+      "source_id": "240dbe143f8aeee267c6eda1b567bbddaf1c84e3d78a96979a43da2f0660aefd"
+    },
+    {
+      "id": "aggrefact_79c387da3a7525169ad6bc65",
+      "dataset": "llm-aggrefact",
+      "source_id": "6b0e0b11177b2cc7d1867d3104b75fc787e7346b2c58cb93d94f1ee33072082b"
+    },
+    {
+      "id": "aggrefact_481ca039eefdedc2e40e399f",
+      "dataset": "llm-aggrefact",
+      "source_id": "ba8bea38133016fac001f69f6310e85602965537e76c9345c06004f7986ac9b8"
+    },
+    {
+      "id": "aggrefact_d6938c6182fd30efffbf3595",
+      "dataset": "llm-aggrefact",
+      "source_id": "fcfe427524d31ec323fee8d3c15b065c64dc8894b5625018ab84e84bc75950b6"
+    },
+    {
+      "id": "aggrefact_9c1ddff9b48854d374ffa084",
+      "dataset": "llm-aggrefact",
+      "source_id": "ff35bf30cef8f8c268a4ff8306570128012294d1baafc062de8e8b7d09126fa6"
+    },
+    {
+      "id": "aggrefact_d17c49ee8dc9a5d117a0ec32",
+      "dataset": "llm-aggrefact",
+      "source_id": "80c88f9aadaca6f7a8dc25d0aede80526b773987eef0ec4e630447c7263e93ef"
+    },
+    {
+      "id": "aggrefact_0e922f48ff9cf8396675385f",
+      "dataset": "llm-aggrefact",
+      "source_id": "80bce13d904258e008a36c4449d6a57babf1e4afefaf8e63332d732893e52e71"
+    },
+    {
+      "id": "aggrefact_05bc43717a5dad06b7ce26f5",
+      "dataset": "llm-aggrefact",
+      "source_id": "1ecbcb5ee2d1dc105778257abb313674face5b4fd3d4cef5b17cac2440d761ec"
+    },
+    {
+      "id": "aggrefact_844022e05e906c86f774c895",
+      "dataset": "llm-aggrefact",
+      "source_id": "4f91e8481ef9f8a0e9944d1e1e9b5c34871593bfdf3c8f3707493e315e61f5e8"
+    },
+    {
+      "id": "aggrefact_e0d63d8eb48fc19147b19417",
+      "dataset": "llm-aggrefact",
+      "source_id": "7123fd5b142d70cf5590c84709822669499031a0eaa0240516dc4a8220f8870a"
+    },
+    {
+      "id": "aggrefact_bb6d91cd9144556bb702c988",
+      "dataset": "llm-aggrefact",
+      "source_id": "96b7046d0159e77680f8825769728b1de9e8f1b68d7015d3bb89eaf6e319ddbc"
+    },
+    {
+      "id": "aggrefact_22a6748221c20b27ef1e5c62",
+      "dataset": "llm-aggrefact",
+      "source_id": "c85ac849cd945b7940df6080d8a796400301fc0892bed5a15121af3173efcfad"
+    },
+    {
+      "id": "aggrefact_36266b96affff307f0fc3210",
+      "dataset": "llm-aggrefact",
+      "source_id": "71fd1090e868639c7ca8fe522b17d69e0655dd45fa349195b6b08f75d5272b6e"
+    },
+    {
+      "id": "aggrefact_7f73c6f8c54596adb45f9e34",
+      "dataset": "llm-aggrefact",
+      "source_id": "696e04effd148b716a68210694925162794ab8dab7a1a37741ab0a0682151658"
+    },
+    {
+      "id": "aggrefact_e8eeb673e7692ae0f610036a",
+      "dataset": "llm-aggrefact",
+      "source_id": "ef5cb9dd4832b4c85dacb72c15070da2685b9e815409a41c7f2ef4dcbfc27e46"
+    },
+    {
+      "id": "aggrefact_94cf25552df031ed520fd85f",
+      "dataset": "llm-aggrefact",
+      "source_id": "28c70495ce2adeec4142adec7481d1a5e2482312757fc97840978bdc4f07c1e4"
+    },
+    {
+      "id": "aggrefact_a1b3ec74144c91ddacc4f133",
+      "dataset": "llm-aggrefact",
+      "source_id": "09887921758e5ef00f96f31bac044c041dda21a9ea44c929f274874bbf33e190"
+    },
+    {
+      "id": "aggrefact_b6f96dafcc607ce645c5cc00",
+      "dataset": "llm-aggrefact",
+      "source_id": "3a7ba1920bf97dc1c19455c14cf10602c039fd38530e968e802270e587dfea45"
+    },
+    {
+      "id": "aggrefact_a18836e3fe92cdcffea2d28d",
+      "dataset": "llm-aggrefact",
+      "source_id": "3122ca32ade31dc04146914df9729b47278a31fc1e3e577daaf708bbb33f641e"
+    },
+    {
+      "id": "aggrefact_2805fc9bc9f2cd01009e300d",
+      "dataset": "llm-aggrefact",
+      "source_id": "2019641727f88e00133a163cf287e0356287d65209cd1c273f766a3c48aed888"
+    },
+    {
+      "id": "aggrefact_e7347790f16dcbc6c5a2a684",
+      "dataset": "llm-aggrefact",
+      "source_id": "c42d31356cbece5c7023b6392f56c0e7b9e67eb056c40d24d702afffb5307f5d"
+    },
+    {
+      "id": "aggrefact_f2132deb92a826421b4f247c",
+      "dataset": "llm-aggrefact",
+      "source_id": "d0f3181edcc9f3afa3e509a5aebb411de874622fdc8c566e7bd25ece6e58d078"
+    },
+    {
+      "id": "aggrefact_2f33c0595f8a466317d22deb",
+      "dataset": "llm-aggrefact",
+      "source_id": "d0f3181edcc9f3afa3e509a5aebb411de874622fdc8c566e7bd25ece6e58d078"
+    },
+    {
+      "id": "aggrefact_360b3736e8406ba993b61e93",
+      "dataset": "llm-aggrefact",
+      "source_id": "370fb5a11eb7a925780f8d427d24db3f9490d758e3a0b688295b16c238a37c87"
+    },
+    {
+      "id": "aggrefact_40e2f64a581eea3ee5eb302d",
+      "dataset": "llm-aggrefact",
+      "source_id": "a8e878b67da251164786bd829e17ac6d03e7c9285445f7bd323849661d330e53"
+    },
+    {
+      "id": "aggrefact_314ac23022cc245c5784ce14",
+      "dataset": "llm-aggrefact",
+      "source_id": "cff5aaae16d59dc0767f252ef67cc1e5a7d33acdec99ee50bd71b16f0587cdd8"
+    },
+    {
+      "id": "aggrefact_067e9cb985ac1627131ba5bf",
+      "dataset": "llm-aggrefact",
+      "source_id": "cf84e8414b4170669dd10d817b641c82220e16f14540e3e2075be198992a5acf"
+    },
+    {
+      "id": "aggrefact_dd2eb93c0119939e28a08ca8",
+      "dataset": "llm-aggrefact",
+      "source_id": "e5aa5dae0b3abee51b9c594431d83a876f6ba66094aa6d51cac58106f2407f9f"
+    },
+    {
+      "id": "aggrefact_20f5ab29e4a726975be30ca2",
+      "dataset": "llm-aggrefact",
+      "source_id": "30c37f4a6caa8aed6f7bb48b77ce75599af3305612142c26f5a95f0bba1f5135"
+    },
+    {
+      "id": "aggrefact_fef47412755d8ffdc36915ee",
+      "dataset": "llm-aggrefact",
+      "source_id": "af7b31b190cc39690aca6b74e92bc413896ffdefc18a590b92e7fde078b4573c"
+    },
+    {
+      "id": "aggrefact_b4fede54d2c5f29680e15430",
+      "dataset": "llm-aggrefact",
+      "source_id": "2744482909847c5af95563560d78f73f2ccd376d1690abe83bcd687f9b5b804e"
+    },
+    {
+      "id": "aggrefact_29a6cf3b5e7c938bad4f54c2",
+      "dataset": "llm-aggrefact",
+      "source_id": "7f97b67fde12aa1894f5bf1b854cfcb450cd43dff88932890e96bfaadb7b3121"
+    },
+    {
+      "id": "aggrefact_d2924cc09b422ebfdd57a92e",
+      "dataset": "llm-aggrefact",
+      "source_id": "52fc27b18d7fb63d63c84e5f30de07e2b5300d94d3cd6a311d2a8bd361b67a44"
+    },
+    {
+      "id": "aggrefact_3dad673d3d01be5f830dae1b",
+      "dataset": "llm-aggrefact",
+      "source_id": "ca6a854e0ad10e5ce4b86a9f6038b0de14e76270b033af5e8b12106a75da3437"
+    },
+    {
+      "id": "aggrefact_d3c07f07e6813698621fd474",
+      "dataset": "llm-aggrefact",
+      "source_id": "9bb0dac0c18c0714071c74b843be479c991e88bec12727a2ab4a10e6a7041f00"
+    },
+    {
+      "id": "aggrefact_2f1ff49c62de9dcbd12ebad4",
+      "dataset": "llm-aggrefact",
+      "source_id": "b97b2508360166a8ab7c5808cc90c61d3de4c587d3237417c90f96847941fa69"
+    },
+    {
+      "id": "aggrefact_0e2ba735e4d621ce5e5d6e5b",
+      "dataset": "llm-aggrefact",
+      "source_id": "8b56f2cf5d1bba4044cb35df10ff90edd4473de886fcb3ee9bdb7f167b37e536"
+    },
+    {
+      "id": "aggrefact_ffddd751c3f4348cee1536a3",
+      "dataset": "llm-aggrefact",
+      "source_id": "840ef0992a13087c14cd40b9e143d327d06c865d7d8f42ca56a5073c6cc1f37d"
+    },
+    {
+      "id": "aggrefact_acd263a3c2f4a5b8faff13d1",
+      "dataset": "llm-aggrefact",
+      "source_id": "ac67c3b62085a05a4d59bf1da3e5f0838a1c978ba081f9eb142972461dc61c5b"
+    },
+    {
+      "id": "aggrefact_f3bb6ced83b6522d023e0296",
+      "dataset": "llm-aggrefact",
+      "source_id": "6addbc92c06c1eed293aabeae72f3be4177b8960a7182d90d7971739c6ca766e"
+    },
+    {
+      "id": "aggrefact_42fc462bd6207e23f529cf2d",
+      "dataset": "llm-aggrefact",
+      "source_id": "66edcefcdbb9d850c34712d2c668772cc4c42a40c762fb9cb8dbaeb4d9d4d745"
+    },
+    {
+      "id": "aggrefact_32032907874bd284e6b676c9",
+      "dataset": "llm-aggrefact",
+      "source_id": "4f8050f87a6971ddc0923355fa37c87cf80f0f4d8c4b4f560d724ad0281ec02d"
+    },
+    {
+      "id": "aggrefact_e146a59acc49da13a0747926",
+      "dataset": "llm-aggrefact",
+      "source_id": "ecf9bb3b3a210188363f4cc78a8e56d9987624afb59b94c6e20170716c8e6a53"
+    },
+    {
+      "id": "aggrefact_ffd09f18ef835b96ff360fe5",
+      "dataset": "llm-aggrefact",
+      "source_id": "b1c31f2abe396f88d0ff387b34521b775caf36eeae2f1b87806a9ca19a1d5093"
+    },
+    {
+      "id": "aggrefact_0b157eb2775afc63ea1ae07e",
+      "dataset": "llm-aggrefact",
+      "source_id": "92a6d9ed7136ebee1d1ecbd11d45143aa12c16fc44e84380f17e784ebc7d370b"
+    },
+    {
+      "id": "aggrefact_9b35c1de10ea1d7a1de572bf",
+      "dataset": "llm-aggrefact",
+      "source_id": "4a7eeff93ec642142f6cb7058ede09310751d413e275ff4033dba8612c5d8505"
+    },
+    {
+      "id": "aggrefact_6d29517ca7d1c9f95c0d5f39",
+      "dataset": "llm-aggrefact",
+      "source_id": "f6a8e80708a23ad09700cd5ef96bc393866400e7f9d1e6de801a4a0cca722615"
+    },
+    {
+      "id": "aggrefact_628acc9a91fba496568cddf0",
+      "dataset": "llm-aggrefact",
+      "source_id": "eb9ffcff056acb750881cbd25096713ae7d670f23a3135c392056297bd578c8f"
+    },
+    {
+      "id": "aggrefact_2325043386d7e0e7df89ff73",
+      "dataset": "llm-aggrefact",
+      "source_id": "d0f3181edcc9f3afa3e509a5aebb411de874622fdc8c566e7bd25ece6e58d078"
+    },
+    {
+      "id": "aggrefact_ebd173871eaef5c59799fac1",
+      "dataset": "llm-aggrefact",
+      "source_id": "ecf9bb3b3a210188363f4cc78a8e56d9987624afb59b94c6e20170716c8e6a53"
+    },
+    {
+      "id": "aggrefact_5a51186f193ba4de815eef04",
+      "dataset": "llm-aggrefact",
+      "source_id": "39af6554436afa8a287db59eab7fe6cff4612c55c99c87c021a40bc6e3fb64c6"
+    },
+    {
+      "id": "aggrefact_d165e019da61cddfd2d4b813",
+      "dataset": "llm-aggrefact",
+      "source_id": "ac041b30b3484d48d094e7ecc0d0cddc98acfd043d8157520771ce537e84dc64"
+    },
+    {
+      "id": "aggrefact_984f7aecfe4ec2c8241a0522",
+      "dataset": "llm-aggrefact",
+      "source_id": "4095a05967ec65ff57abde033f38f2facf889f1d50c92469528320838801d967"
+    },
+    {
+      "id": "aggrefact_2c23a3fc859dcc3be05fe00b",
+      "dataset": "llm-aggrefact",
+      "source_id": "97b812ffb422a960ca74cf441697bf76d2f0fa738a183cb21e0c19acbb6ffda6"
+    },
+    {
+      "id": "aggrefact_d1fdb5570fde34f79bbf7944",
+      "dataset": "llm-aggrefact",
+      "source_id": "5b2d406d45db31ef7ed2faedc2c44d2ffa05338725d767b988649299da85e757"
+    },
+    {
+      "id": "aggrefact_a02dbf87c0b64596707cc565",
+      "dataset": "llm-aggrefact",
+      "source_id": "d83b4648820c1134347a9300aadc32106a6052e6d2aab8743e777d940de557f9"
+    },
+    {
+      "id": "aggrefact_f27b3ea1a2421acd510b00d9",
+      "dataset": "llm-aggrefact",
+      "source_id": "9986d3bb05741cda1758b3bf0461da9e2d96f66ffdb25e7f047a7b6432fbb68a"
+    },
+    {
+      "id": "aggrefact_58ede3c0f88c5918cc052792",
+      "dataset": "llm-aggrefact",
+      "source_id": "8fe3a6ca61d65cf0f96a3af8e072a6ff230139f8f99c744e72facfed0e990979"
+    },
+    {
+      "id": "aggrefact_b899e1c02c9e81671409391b",
+      "dataset": "llm-aggrefact",
+      "source_id": "2e19c1d0fe98526fc6a52a314e52b272d0133a2fabca774f4cf19136102207f2"
+    },
+    {
+      "id": "aggrefact_3bea084c65495ebfacaa42e2",
+      "dataset": "llm-aggrefact",
+      "source_id": "f8f468354f36eb1ccb4f511181dcbcdd69786e3e7793b1186d4d4dade3cfe9f1"
+    },
+    {
+      "id": "aggrefact_bc154d37b542fb45ae7d7cbc",
+      "dataset": "llm-aggrefact",
+      "source_id": "558d278e5bfa70e5ba797553a44d0be7f75e72dd67ae21aba9159b5bd6900045"
+    },
+    {
+      "id": "aggrefact_08f599d3e9df9507262aef72",
+      "dataset": "llm-aggrefact",
+      "source_id": "a45782aa541af997a71f6de205a2632ad2b1a35daf734d94cf0082e156f7ba5d"
+    },
+    {
+      "id": "aggrefact_c25cc9b018806391d7a31663",
+      "dataset": "llm-aggrefact",
+      "source_id": "6b895f453671476e47339e9b1c2ac73dc4ca6ee33f1b09c65c3b9e3534305394"
+    },
+    {
+      "id": "aggrefact_5e46a8d3f462339cf830d464",
+      "dataset": "llm-aggrefact",
+      "source_id": "a35617660c00cb51c7a7c3b323631eecc5c4347d0c90656dbdc43af126b9be68"
+    },
+    {
+      "id": "aggrefact_742bdbefc414f06aaf9df2b4",
+      "dataset": "llm-aggrefact",
+      "source_id": "3bf5e6d74020ec24f4ebc82c058bb046d252170f2ce42b22c92c93cca8f5cfda"
+    },
+    {
+      "id": "aggrefact_87680bf02509022cfa830d9b",
+      "dataset": "llm-aggrefact",
+      "source_id": "68f767a2bd3207b0e78503bdc5566eff207716a71b21ff78ce6cf86013b72366"
+    },
+    {
+      "id": "aggrefact_16082aa90d6d7ca4b2087de4",
+      "dataset": "llm-aggrefact",
+      "source_id": "6936f332a61e680fa703712e4af08c091531b2ef445867c8e386237a5386f6a1"
+    },
+    {
+      "id": "aggrefact_cf156a067f7f4632ac49e564",
+      "dataset": "llm-aggrefact",
+      "source_id": "69d9fd42a0c225531bd79554cea0b55fe0076abc80bad42860367ae4842a2c23"
+    },
+    {
+      "id": "aggrefact_7a9cce9dfbaadc3ca2408fc0",
+      "dataset": "llm-aggrefact",
+      "source_id": "551d2e5c09a4f7fea08d8dac9d2a1478e63376d6165c09859fe1a43963d30be1"
+    },
+    {
+      "id": "aggrefact_a479a3a092ba086c14e7bdbc",
+      "dataset": "llm-aggrefact",
+      "source_id": "8782180e8ae8e5d58b609f9e9bfdd9948a77db1a12906f3e8437934229790828"
+    },
+    {
+      "id": "aggrefact_a2aae23673c668290739058c",
+      "dataset": "llm-aggrefact",
+      "source_id": "8fe3a6ca61d65cf0f96a3af8e072a6ff230139f8f99c744e72facfed0e990979"
+    },
+    {
+      "id": "aggrefact_0258fc627d7f9726426f47f6",
+      "dataset": "llm-aggrefact",
+      "source_id": "d13df822a448f1962ba20adb05ae551c2c14e2533f2a0e268f94210d50ef5783"
+    },
+    {
+      "id": "aggrefact_06deeb6e2646b1f2e8a0844b",
+      "dataset": "llm-aggrefact",
+      "source_id": "58a2e281de38ed71ff67e8f38b8b4e7982ac160c9240440f8bee9cba8adaa654"
+    },
+    {
+      "id": "aggrefact_ba15acbb2e93a8e4931e9e57",
+      "dataset": "llm-aggrefact",
+      "source_id": "a3599a0c8595c680db60b11bcb5804e0123f56831992debecbf317bbb8c4b826"
+    },
+    {
+      "id": "aggrefact_6ba583feae3d39eeb915dec5",
+      "dataset": "llm-aggrefact",
+      "source_id": "bb9bb496cc89dfba8b9218fe4473efa55a19bf370b0011387b79fe8f2b2b76f9"
+    },
+    {
+      "id": "aggrefact_f12dd0db2ff5fe6fd130d31c",
+      "dataset": "llm-aggrefact",
+      "source_id": "dcc24f796b1a11c2f570a3f19a59b5ba750916cc2d14292bcc533f5eb7790b44"
+    }
+  ],
+  "protocol_sha256": "4d073bd90bcfd48e3b6d23139fc95aafcddd6b16908aa0fdf7bd75db00cb9237",
+  "public_hash": "8713e16c9951aa730cb9547fde853b9fb65a1d54e02f34405bdb9c1750499cd5",
+  "models": {
+    "extractor": {
+      "role": "extractor",
+      "tag": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "phi3",
+        "general.basename": "Phi-3.5",
+        "general.file_type": 15,
+        "general.finetune": "instruct",
+        "general.languages": [
+          "multilingual"
+        ],
+        "general.license": "mit",
+        "general.license.link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+        "general.parameter_count": 3821079648,
+        "general.quantization_version": 2,
+        "general.size_label": "mini",
+        "general.tags": [
+          "nlp",
+          "code",
+          "text-generation"
+        ],
+        "general.type": "model",
+        "phi3.attention.head_count": 32,
+        "phi3.attention.head_count_kv": 32,
+        "phi3.attention.layer_norm_rms_epsilon": 1e-05,
+        "phi3.attention.sliding_window": 262144,
+        "phi3.block_count": 32,
+        "phi3.context_length": 131072,
+        "phi3.embedding_length": 3072,
+        "phi3.feed_forward_length": 8192,
+        "phi3.rope.dimension_count": 96,
+        "phi3.rope.freq_base": 10000,
+        "phi3.rope.scaling.attn_factor": 1.1902381,
+        "phi3.rope.scaling.original_context_length": 4096,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.bos_token_id": 1,
+        "tokenizer.ggml.eos_token_id": 32000,
+        "tokenizer.ggml.model": "llama",
+        "tokenizer.ggml.padding_token_id": 32000,
+        "tokenizer.ggml.pre": "default",
+        "tokenizer.ggml.scores": [],
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": [],
+        "tokenizer.ggml.unknown_token_id": 0
+      },
+      "license": "MIT License\n\nCopyright (c) Microsoft Corporation.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "parameters": "stop                           \"<|system|>\"\nstop                           \"<|user|>\"\nstop                           \"<|end|>\"\nstop                           \"<|assistant|>\"",
+      "template": "{{ if .System }}<|system|>\n{{ .System }}<|end|>\n{{ end }}{{ if .Prompt }}<|user|>\n{{ .Prompt }}<|end|>\n{{ end }}<|assistant|>\n{{ .Response }}<|end|>\n",
+      "size_bytes": 2393234077
+    },
+    "E8": {
+      "role": "critic",
+      "tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "qwen3",
+        "general.basename": "Qwen3",
+        "general.file_type": 15,
+        "general.finetune": "Instruct",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/main/LICENSE",
+        "general.parameter_count": 4022468096,
+        "general.quantization_version": 2,
+        "general.size_label": "4B",
+        "general.tags": [
+          "text-generation"
+        ],
+        "general.type": "model",
+        "general.version": "2507",
+        "qwen3.attention.head_count": 32,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.layer_norm_rms_epsilon": 1e-06,
+        "qwen3.attention.value_length": 128,
+        "qwen3.block_count": 36,
+        "qwen3.context_length": 262144,
+        "qwen3.embedding_length": 2560,
+        "qwen3.feed_forward_length": 9728,
+        "qwen3.rope.freq_base": 5000000,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.bos_token_id": 151643,
+        "tokenizer.ggml.eos_token_id": 151645,
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.padding_token_id": 151643,
+        "tokenizer.ggml.pre": "qwen2",
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": []
+      },
+      "license": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n   Copyright 2024 Alibaba Cloud\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n       http://www.apache.org/licenses/LICENSE-2.0\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.",
+      "parameters": "repeat_penalty                 1\nstop                           \"<|im_start|>\"\nstop                           \"<|im_end|>\"\ntemperature                    0.7\ntop_k                          20\ntop_p                          0.8",
+      "template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and message.content is string and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if message.content is string %}\n        {%- set content = message.content %}\n    {%- else %}\n        {%- set content = '' %}\n    {%- endif %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is string %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in content %}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n                {%- set content = content.split('</think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "size_bytes": 2497293803
+    },
+    "E9": {
+      "role": "critic",
+      "tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "qwen3",
+        "general.basename": "Qwen3",
+        "general.file_type": 15,
+        "general.finetune": "Instruct",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/main/LICENSE",
+        "general.parameter_count": 4022468096,
+        "general.quantization_version": 2,
+        "general.size_label": "4B",
+        "general.tags": [
+          "text-generation"
+        ],
+        "general.type": "model",
+        "general.version": "2507",
+        "qwen3.attention.head_count": 32,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.layer_norm_rms_epsilon": 1e-06,
+        "qwen3.attention.value_length": 128,
+        "qwen3.block_count": 36,
+        "qwen3.context_length": 262144,
+        "qwen3.embedding_length": 2560,
+        "qwen3.feed_forward_length": 9728,
+        "qwen3.rope.freq_base": 5000000,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.bos_token_id": 151643,
+        "tokenizer.ggml.eos_token_id": 151645,
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.padding_token_id": 151643,
+        "tokenizer.ggml.pre": "qwen2",
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": []
+      },
+      "license": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n   Copyright 2024 Alibaba Cloud\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n       http://www.apache.org/licenses/LICENSE-2.0\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.",
+      "parameters": "repeat_penalty                 1\nstop                           \"<|im_start|>\"\nstop                           \"<|im_end|>\"\ntemperature                    0.7\ntop_k                          20\ntop_p                          0.8",
+      "template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and message.content is string and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if message.content is string %}\n        {%- set content = message.content %}\n    {%- else %}\n        {%- set content = '' %}\n    {%- endif %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is string %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in content %}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n                {%- set content = content.split('</think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "size_bytes": 2497293803
+    },
+    "reference": {
+      "role": "evaluator",
+      "tag": "gemma3:4b-it-q4_K_M",
+      "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "details": {
+        "parent_model": "dhiltgen/gemma3:4b-it-q4_K_M-llamacpp",
+        "format": "gguf",
+        "family": "gemma3",
+        "families": [
+          "gemma3",
+          "clip"
+        ],
+        "parameter_size": "3.9B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 2560,
+        "runner": "llamacpp"
+      },
+      "model_info": {
+        "gemma3.attention.head_count": 8,
+        "gemma3.attention.head_count_kv": 4,
+        "gemma3.attention.key_length": 256,
+        "gemma3.attention.layer_norm_rms_epsilon": 1e-06,
+        "gemma3.attention.sliding_window": 1024,
+        "gemma3.attention.value_length": 256,
+        "gemma3.block_count": 34,
+        "gemma3.context_length": 131072,
+        "gemma3.embedding_length": 2560,
+        "gemma3.feed_forward_length": 10240,
+        "gemma3.rope.freq_base": 1000000,
+        "gemma3.rope.scaling.factor": 8,
+        "gemma3.rope.scaling.type": "linear",
+        "general.architecture": "gemma3",
+        "general.file_type": 15,
+        "general.parameter_count": 3880101888,
+        "general.quantization_version": 2,
+        "tokenizer.ggml.add_bos_token": true,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.add_padding_token": false,
+        "tokenizer.ggml.add_unknown_token": false,
+        "tokenizer.ggml.bos_token_id": 2,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.eos_token_ids": [
+          1,
+          106
+        ],
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "llama",
+        "tokenizer.ggml.padding_token_id": 0,
+        "tokenizer.ggml.pre": "default",
+        "tokenizer.ggml.scores": [],
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": [],
+        "tokenizer.ggml.unknown_token_id": 3
+      },
+      "license": "Gemma Terms of Use \n\nLast modified: February 21, 2024\n\nBy using, reproducing, modifying, distributing, performing or displaying any portion or element of Gemma, Model Derivatives including via any Hosted Service, (each as defined below) (collectively, the \"Gemma Services\") or otherwise accepting the terms of this Agreement, you agree to be bound by this Agreement.\n\nSection 1: DEFINITIONS\n1.1 Definitions\n(a) \"Agreement\" or \"Gemma Terms of Use\" means these terms and conditions that govern the use, reproduction, Distribution or modification of the Gemma Services and any terms and conditions incorporated by reference.\n\n(b) \"Distribution\" or \"Distribute\" means any transmission, publication, or other sharing of Gemma or Model Derivatives to a third party, including by providing or making Gemma or its functionality available as a hosted service via API, web access, or any other electronic or remote means (\"Hosted Service\").\n\n(c) \"Gemma\" means the set of machine learning language models, trained model weights and parameters identified at ai.google.dev/gemma, regardless of the source that you obtained it from.\n\n(d) \"Google\" means Google LLC.\n\n(e) \"Model Derivatives\" means all (i) modifications to Gemma, (ii) works based on Gemma, or (iii) any other machine learning model which is created by transfer of patterns of the weights, parameters, operations, or Output of Gemma, to that model in order to cause that model to perform similarly to Gemma, including distillation methods that use intermediate data representations or methods based on the generation of synthetic data Outputs by Gemma for training that model. For clarity, Outputs are not deemed Model Derivatives.\n\n(f) \"Output\" means the information content output of Gemma or a Model Derivative that results from operating or otherwise using Gemma or the Model Derivative, including via a Hosted Service.\n\n1.2\nAs used in this Agreement, \"including\" means \"including without limitation\".\n\nSection 2: ELIGIBILITY AND USAGE\n2.1 Eligibility\nYou represent and warrant that you have the legal capacity to enter into this Agreement (including being of sufficient age of consent). If you are accessing or using any of the Gemma Services for or on behalf of a legal entity, (a) you are entering into this Agreement on behalf of yourself and that legal entity, (b) you represent and warrant that you have the authority to act on behalf of and bind that entity to this Agreement and (c) references to \"you\" or \"your\" in the remainder of this Agreement refers to both you (as an individual) and that entity.\n\n2.2 Use\nYou may use, reproduce, modify, Distribute, perform or display any of the Gemma Services only in accordance with the terms of this Agreement, and must not violate (or encourage or permit anyone else to violate) any term of this Agreement.\n\nSection 3: DISTRIBUTION AND RESTRICTIONS\n3.1 Distribution and Redistribution\nYou may reproduce or Distribute copies of Gemma or Model Derivatives if you meet all of the following conditions:\n\nYou must include the use restrictions referenced in Section 3.2 as an enforceable provision in any agreement (e.g., license agreement, terms of use, etc.) governing the use and/or distribution of Gemma or Model Derivatives and you must provide notice to subsequent users you Distribute to that Gemma or Model Derivatives are subject to the use restrictions in Section 3.2.\nYou must provide all third party recipients of Gemma or Model Derivatives a copy of this Agreement.\nYou must cause any modified files to carry prominent notices stating that you modified the files.\nAll Distributions (other than through a Hosted Service) must be accompanied by a \"Notice\" text file that contains the following notice: \"Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms\".\nYou may add your own intellectual property statement to your modifications and, except as set forth in this Section, may provide additional or different terms and conditions for use, reproduction, or Distribution of your modifications, or for any such Model Derivatives as a whole, provided your use, reproduction, modification, Distribution, performance, and display of Gemma otherwise complies with the terms and conditions of this Agreement. Any additional or different terms and conditions you impose must not conflict with the terms of this Agreement.\n\n3.2 Use Restrictions\nYou must not use any of the Gemma Services:\n\nfor the restricted uses set forth in the Gemma Prohibited Use Policy at ai.google.dev/gemma/prohibited_use_policy (\"Prohibited Use Policy\"), which is hereby incorporated by reference into this Agreement; or\nin violation of applicable laws and regulations.\nTo the maximum extent permitted by law, Google reserves the right to restrict (remotely or otherwise) usage of any of the Gemma Services that Google reasonably believes are in violation of this Agreement.\n\n3.3 Generated Output\nGoogle claims no rights in Outputs you generate using Gemma. You and your users are solely responsible for Outputs and their subsequent uses.\n\nSection 4: ADDITIONAL PROVISIONS\n4.1 Updates\nGoogle may update Gemma from time to time, and you must make reasonable efforts to use the latest version of Gemma.\n\n4.2 Trademarks\nNothing in this Agreement grants you any rights to use Google's trademarks, trade names, logos or to otherwise suggest endorsement or misrepresent the relationship between you and Google. Google reserves any rights not expressly granted herein.\n\n4.3 DISCLAIMER OF WARRANTY\nUNLESS REQUIRED BY APPLICABLE LAW, THE GEMMA SERVICES, AND OUTPUTS, ARE PROVIDED ON AN \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USING, REPRODUCING, MODIFYING, PERFORMING, DISPLAYING OR OR DISTRIBUTING ANY OF THE GEMMA SERVICES OR OUTPUTS AND ASSUME ANY AND ALL RISKS ASSOCIATED WITH YOUR USE OR DISTRIBUTION OF ANY OF THE GEMMA SERVICES OR OUTPUTS AND YOUR EXERCISE OF RIGHTS AND PERMISSIONS UNDER THIS AGREEMENT.\n\n4.4 LIMITATION OF LIABILITY\nTO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT AND UNDER NO LEGAL THEORY, WHETHER IN TORT (INCLUDING NEGLIGENCE), PRODUCT LIABILITY, CONTRACT, OR OTHERWISE, UNLESS REQUIRED BY APPLICABLE LAW, SHALL GOOGLE OR ITS AFFILIATES BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOST PROFITS OF ANY KIND ARISING FROM THIS AGREEMENT OR RELATED TO, ANY OF THE GEMMA SERVICES OR OUTPUTS EVEN IF GOOGLE OR ITS AFFILIATES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\n\n4.5 Term, Termination, and Survival\nThe term of this Agreement will commence upon your acceptance of this Agreement (including acceptance by your use, modification, or Distribution, reproduction, performance or display of any portion or element of the Gemma Services) and will continue in full force and effect until terminated in accordance with the terms of this Agreement. Google may terminate this Agreement if you are in breach of any term of this Agreement. Upon termination of this Agreement, you must delete and cease use and Distribution of all copies of Gemma and Model Derivatives in your possession or control. Sections 1, 2.1, 3.3, 4.2 to 4.9 shall survive the termination of this Agreement.\n\n4.6 Governing Law and Jurisdiction\nThis Agreement will be governed by the laws of the State of California without regard to choice of law principles. The UN Convention on Contracts for the International Sale of Goods does not apply to this Agreement. The state and federal courts of Santa Clara County, California shall have exclusive jurisdiction of any dispute arising out of this Agreement.\n\n4.7 Severability\nIf any provision of this Agreement is held to be invalid, illegal or unenforceable, the remaining provisions shall be unaffected thereby and remain valid as if such provision had not been set forth herein.\n\n4.8 Entire Agreement\nThis Agreement states all the terms agreed between the parties and supersedes all other agreements between the parties as of the date of acceptance relating to its subject matter.\n\n4.9 No Waiver\nGoogle will not be treated as having waived any rights by not exercising (or delaying the exercise of) any rights under this Agreement.\n",
+      "parameters": "top_p                          0.95\nstop                           \"<end_of_turn>\"\ntemperature                    1\ntop_k                          64",
+      "template": "{{- range $i, $_ := .Messages }}\n{{- $last := eq (len (slice $.Messages $i)) 1 }}\n{{- if or (eq .Role \"user\") (eq .Role \"system\") }}<start_of_turn>user\n{{ .Content }}<end_of_turn>\n{{ if $last }}<start_of_turn>model\n{{ end }}\n{{- else if eq .Role \"assistant\" }}<start_of_turn>model\n{{ .Content }}{{ if not $last }}<end_of_turn>\n{{ end }}\n{{- end }}\n{{- end }}",
+      "size_bytes": 3350272403
+    },
+    "MiniCheck": {
+      "repo": "lytang/MiniCheck-Flan-T5-Large",
+      "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+      "local_path": ".cache\\checkpoints\\phase17-minicheck-t5\\96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+      "license": "MIT",
+      "parameters_approx": 770000000,
+      "role": "binary specialized grounding, not four-state verifier",
+      "dtype": "bfloat16",
+      "context": 2048,
+      "files_sha256": {
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/config.json": "d8e91aa8739d845d2572fa8db9cb6523d06208c14fedb8f7623f49283a305653",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/pytorch_model.bin": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/README.md": "2e5128482878408f4f2e3f21388ca313f9fc61ba3242539d0aabf6a85eede683",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/special_tokens_map.json": "47389dd56434a0d7d32f736ba34e895b331461980af760e955b62d5c39912626",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/tokenizer.json": "ece24e1e7d9b5a26f4e68a9519b6ea1451474811b52a9da419c9145f1f458fc0",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/tokenizer_config.json": "284a01dc7b81f159449b96cd0d8814f6da64bbdb59833fe3b8398ea36a860550"
+      }
+    }
+  },
+  "configuration": {
+    "seed": 17,
+    "temperature": 0,
+    "top_p": 1,
+    "verifier_context": 8192,
+    "verifier_output": 1024,
+    "extractor_context": 6656,
+    "extractor_output": 1536,
+    "reference_context": 12288,
+    "reference_output": 1024,
+    "minicheck_context": 2048,
+    "minicheck_dtype": "bfloat16",
+    "minicheck_threshold": 0.5,
+    "extraction": "unchanged audited_atomic_claims; failed/empty extraction -> versioned exact source-sentence fallback, mixed atomicity disclosed",
+    "correction": "unchanged selective_correction supported-only renderer; UNCERTAIN/INVALID withheld, explicit coverage/loss; not relabeled as factual errors",
+    "context_overflow": "INVALID technical prediction, preserve complete evidence and raw reason, include in all coverage/unsuccessful full accuracy; no cropping or new evidence selection"
+  },
+  "code": {
+    "criticrag/runner.py": "b4ca67e9d28d9a7c9fab20a57e577f27db1f1fd2bc92bd445899a925adc2cf28",
+    "criticrag/runtime.py": "19aefc3fc22c3c611f896d6aec9e745b13df258d714621698ec1c35d463a021f",
+    "criticrag/data.py": "5706702450e8b354c47872001e49f24efc2a8bc5e2cfa50964a4353b44c54773",
+    "generation/audited_extraction.py": "604df12679b56db71aa5ceb978f6c165ccc0f4ab966ac6d7471b4db8d58d50ac",
+    "generation/claim_extractor.py": "19f58839a669c909487d1e66d023d709ef893161a14488aa73e34fd0ff41c085",
+    "generation/generator.py": "2cafb073c84429ac5841b8dd45e757ce7d5bf8b78aee52a0bb97b07dca619b15",
+    "generation/token_budget.py": "5334b5105c08c131cbc30610aeeb074667da140c27f20e5d4d399d319c616076",
+    "critic/audited_verification.py": "a27fc1d85fb03c2d457e37da207aa35f17a138779534ed6209f4c13abaaa878d",
+    "critic/correction.py": "a87e3fd5292969c1c4bbcda5b4806e6c0084797999ba6e32955e2a75161b36da",
+    "critic/verification.py": "a177c2413bb3db43596cb20c4a2262ca4cf7cb40bde7d681fec540c772edb762",
+    "phase16/verification.py": "c6c9f6de47b15d56fce58924804516aa0c0d6ee6224f68dd8bb4fce815d9358d",
+    "pipeline/schemas.py": "bac4d639baffbde73af6ca20305be6d8957fd602992f9842c03d827528b6748e",
+    "pipeline/spans.py": "a5a0dc559959285b22f472001bcdbcf3e40a78253f93aeabb0168441519802e4",
+    "gpu/lifecycle.py": "9cfb958b29497313b82eee7f41412b8f559c0592f530e08e3473a584b7bd0915",
+    "gpu/policy.py": "01cb03436b355a3020e71d14dd685c3e4a7b2eb7dcedc77fe9a894ccbfb11a01"
+  },
+  "hardware_uuid": "GPU-2f52a94c-6c60-edb1-5816-452b89d3d5a0",
+  "hardware": {
+    "timestamp": "2026-12-07T10:48:21.487980+00:00",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+    "os": "Windows-10-10.0.26300-SP0",
+    "gpus": [
+      {
+        "index": "0",
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "uuid": "GPU-2f52a94c-6c60-edb1-5816-452b89d3d5a0",
+        "memory_total_mib": "6144",
+        "memory_used_mib": "74",
+        "utilization_percent": "0",
+        "driver": "610.60",
+        "compute_capability": "8.6"
+      }
+    ],
+    "torch": "2.7.1+cu128",
+    "torch_cuda_build": "12.8",
+    "cuda_available": true,
+    "cuda_count": 1,
+    "ram": {
+      "total": 16849256448,
+      "available": 6436397056,
+      "percent": 61.8,
+      "used": 10412859392,
+      "free": 6436397056
+    },
+    "disk": {
+      "total": 483211079680,
+      "used": 455435616256,
+      "free": 27775463424
+    }
+  },
+  "label_isolation": "Inference loads only strict public schema; original human spans and official labels loaded only in aggregation"
+}

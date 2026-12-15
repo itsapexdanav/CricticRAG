@@ -36,7 +36,8 @@ def load_records(root: str | Path = "data/raw/fiqa/fiqa", split: str = "test") -
     grouped={}
     for line in qrel.read_text(encoding="utf-8").splitlines()[1:]:
         qid, docid, score = line.split("\t")[:3]
-        if qid not in queries or docid not in corpus: continue
+        if qid not in queries or docid not in corpus:
+            raise ValueError(f"Unmatched FiQA qrel ID: query={qid}, document={docid}")
         grouped.setdefault(qid,[]).append((docid,int(score)))
     return [{"id":f"fiqa_{split}_{qid}","query_id":qid,"document_id":"",
         "question":queries[qid],"ground_truth_answer":"","ground_truth_chunks":[d for d,s in rel if s>0],

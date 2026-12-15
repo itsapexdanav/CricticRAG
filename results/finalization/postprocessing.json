@@ -1,0 +1,49 @@
+{
+  "steps": {
+    "aggregate": {
+      "status": "completed",
+      "code_fingerprint": "cbbae8ec905ed60af3197e77435691229e8edb8f1e6fea218b3861cea87a1922",
+      "log": "results\\finalization\\aggregate-console.log",
+      "exit_code": 0
+    },
+    "report": {
+      "status": "completed",
+      "code_fingerprint": "9748074cb20f5295ae40e8dec1b64249f248650f2de9a1c49675cc7a15963ecb",
+      "log": "results\\finalization\\report-console.log",
+      "exit_code": 0,
+      "final_layout_or_documentation_refresh": true
+    },
+    "export": {
+      "status": "completed",
+      "code_fingerprint": "3ebe29a010a8b7470fbc9a5fcf684d87aabd2255434a380a288baeefcc96a764",
+      "log": "results\\finalization\\export-console.log",
+      "exit_code": 0,
+      "final_layout_or_documentation_refresh": true,
+      "archive_scope_expanded": true
+    },
+    "essential-tests": {
+      "status": "completed",
+      "code_fingerprint": "ce9772bb2a7296ff30f913973c763666353cfbf40068ec45aec21a1ab8233acf",
+      "log": "results\\finalization\\essential-tests-console.log",
+      "exit_code": 0
+    },
+    "full-tests": {
+      "status": "completed",
+      "code_fingerprint": "d6101b04d749f34a119bda2e34336baab73c83288f11e0437f74169d1dbb4745",
+      "log": "results\\finalization\\full-tests-console.log",
+      "exit_code": 0
+    },
+    "dashboard": {
+      "status": "completed",
+      "code_fingerprint": "a9702182a34216f36166a3cf205b34e639682f8301abb14e5da1345adfabb518",
+      "log": "results\\finalization\\dashboard-console.log",
+      "exit_code": 0
+    },
+    "validation": {
+      "status": "completed",
+      "code_fingerprint": "b435195e67404e5f37f9cf4a41965e78d097e4879208677093ad78f8ab896775",
+      "log": "results\\finalization\\validation-console.log",
+      "exit_code": 0
+    }
+  }
+}

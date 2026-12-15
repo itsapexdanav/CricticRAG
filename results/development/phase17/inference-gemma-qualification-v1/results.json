@@ -1,0 +1,779 @@
+{
+  "D-negation-0": {
+    "attempts": 1,
+    "claim_id": "D-negation-0",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The museum did not lend the vase."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source explicitly states the museum did *not* lend the vase. This directly contradicts the claim.",
+    "seconds": 1.932376100012334,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-negation-1": {
+    "attempts": 1,
+    "claim_id": "Q-negation-1",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The judge rejected the claim that the bridge was unsafe."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states the judge rejected the claim of unsafe conditions. This directly contradicts the claim that the judge declared the bridge unsafe.",
+    "seconds": 1.5671298999805003,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-negation-2": {
+    "attempts": 1,
+    "claim_id": "Q-negation-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence directly states that no application without a signature was accepted. This aligns precisely with the claim.",
+    "seconds": 1.5010550000006333,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "No application without a signature was accepted."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "D-entity_binding-0": {
+    "attempts": 1,
+    "claim_id": "D-entity_binding-0",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states Olin edits the journal, not Mara. Therefore, the claim is unsupported.",
+    "seconds": 1.5846813000098336,
+    "supporting": [],
+    "verdict": "UNSUPPORTED"
+  },
+  "Q-entity_binding-1": {
+    "attempts": 1,
+    "claim_id": "Q-entity_binding-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states Nia owns the red boat and rents the blue boat from Arun. This does not establish Arun's ownership of the red boat.",
+    "seconds": 1.7546977000019979,
+    "supporting": [],
+    "verdict": "UNSUPPORTED"
+  },
+  "Q-entity_binding-2": {
+    "attempts": 1,
+    "claim_id": "Q-entity_binding-2",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "Dara succeeded the departing chair, Ivo, who now serves as treasurer."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states Dara succeeded Ivo as chair, not that Dara is the new chair.",
+    "seconds": 1.5331752999918535,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "D-numeric-0": {
+    "attempts": 1,
+    "claim_id": "D-numeric-0",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states 18 sealed and 7 open crates, totaling 25. This directly supports the claim.",
+    "seconds": 2.0146644999913406,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "There are 18 sealed crates and 7 open crates."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-numeric-1": {
+    "attempts": 1,
+    "claim_id": "Q-numeric-1",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The initial shipment was 40 cases; 9 were returned and no replacement cases arrived."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states 9 cases were returned, not 31. V0001 indicates 9 returned, not 31.",
+    "seconds": 1.7825561999925412,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-numeric-2": {
+    "attempts": 1,
+    "claim_id": "Q-numeric-2",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The plan called for 90 seats, but the finished room has 72."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states the room has 72 seats, directly contradicting the claim of 90.",
+    "seconds": 1.6183889000094496,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "D-units-0": {
+    "attempts": 1,
+    "claim_id": "D-units-0",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states the cable is 2 metres long, which is equivalent to 200 centimetres. Therefore, the claim is supported.",
+    "seconds": 1.7404447000008076,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "The cable is 2 metres long."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-units-1": {
+    "attempts": 1,
+    "claim_id": "Q-units-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The tank holds 1.5 litres (V0001) which is equal to 1500 millilitres. Each vial holds 250 millilitres (V0002). Therefore, the tank can hold 1500 / 250 = 6 vials.",
+    "seconds": 2.6545711000217125,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "A tank contains 1.5 litres."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " Each vial holds 250 millilitres."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-units-2": {
+    "attempts": 1,
+    "claim_id": "Q-units-2",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The trip lasted 90 minutes, not 90 seconds."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states the trip lasted 90 minutes, directly contradicting the claim's assertion of 90 seconds (one and a half minutes).",
+    "seconds": 1.5669223000004422,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "D-percentage-0": {
+    "attempts": 1,
+    "claim_id": "D-percentage-0",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states the rate increased from 20% to 30%, representing a rise of 10 percentage points. This aligns directly with the claim.",
+    "seconds": 1.6619091000175104,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "The rate rose from 20% to 30%."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-percentage-1": {
+    "attempts": 1,
+    "claim_id": "Q-percentage-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The claim states one quarter (25%) failed. The source states 20 out of 80 devices failed. 20/80 = 0.25, which is 25%.",
+    "seconds": 1.8931493000127375,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "Of 80 devices, 20 failed."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-percentage-2": {
+    "attempts": 1,
+    "claim_id": "Q-percentage-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states a price reduction from 200 to 150. This represents a 50% decrease ( (200-150)/200 * 100 = 50%).",
+    "seconds": 2.054614299995592,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "A discount reduced the price from 200 to 150."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "D-temporal-0": {
+    "attempts": 1,
+    "claim_id": "D-temporal-0",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The ferry ran until 2018."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " A new operator restarted it in2021."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states the ferry ran until 2018 and restarted in 2021. This directly contradicts the claim of continuous operation through 2019.",
+    "seconds": 2.200761700019939,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-temporal-1": {
+    "attempts": 1,
+    "claim_id": "Q-temporal-1",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The license expired before the inspection, and was renewed only after the inspection."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states the license expired *before* the inspection and was only renewed *after* it. This directly contradicts the claim that it was valid at the inspection.",
+    "seconds": 1.8192069999931846,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-temporal-2": {
+    "attempts": 1,
+    "claim_id": "Q-temporal-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence explicitly states the survey happened *before* construction started. Therefore, the claim is supported.",
+    "seconds": 1.3156008000078145,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "A survey preceded the vote; construction began after the vote."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "D-quantifier-0": {
+    "attempts": 1,
+    "claim_id": "D-quantifier-0",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "At least one sample reacted."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states ‘At least one sample reacted,’ which is a weaker statement than ‘Every sample reacted.’ Therefore, the claim is contradicted.",
+    "seconds": 1.6525022000132594,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-quantifier-1": {
+    "attempts": 1,
+    "claim_id": "Q-quantifier-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states that *every* listed applicant *except* Sol passed. This directly implies Sol failed.",
+    "seconds": 1.4640017000201624,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "Every listed applicant except Sol passed the examination."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-quantifier-2": {
+    "attempts": 1,
+    "claim_id": "Q-quantifier-2",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "Exactly two of the five lamps are broken."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states exactly two lamps are broken. This directly contradicts the claim that all five work.",
+    "seconds": 1.3552234999951907,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "D-conditional-0": {
+    "attempts": 1,
+    "claim_id": "D-conditional-0",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states a storm *will* cause cancellation, but lacks a forecast. Therefore, the claim is supported by the conditional statement, though the absence of a forecast introduces uncertainty.",
+    "seconds": 1.8047297000011895,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "If a storm arrives, the match will be cancelled."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " No forecast is supplied."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-conditional-1": {
+    "attempts": 1,
+    "claim_id": "Q-conditional-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states refunds are issued *only if* a receipt is provided. Leena supplied a receipt. Therefore, based on the evidence, Leena *should* receive a refund.",
+    "seconds": 1.9325857999792788,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "Refunds are issued only if the receipt is provided."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " Leena supplied a receipt."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-conditional-2": {
+    "attempts": 1,
+    "claim_id": "Q-conditional-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "Based on V0001 and V0002, if the valve is open, the light glows. This is a direct conditional statement supported by both provided statements.",
+    "seconds": 1.8256662999920081,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "If the valve is open the light glows."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " The valve is open."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "D-modality-0": {
+    "attempts": 1,
+    "claim_id": "D-modality-0",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states the committee *may* extend the deadline, indicating possibility, not certainty.",
+    "seconds": 1.2551413999754004,
+    "supporting": [],
+    "verdict": "UNSUPPORTED"
+  },
+  "Q-modality-1": {
+    "attempts": 1,
+    "claim_id": "Q-modality-1",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The ministry is considering a proposal to abolish the fee; no decision has been made."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states a proposal exists to abolish the fee, but no decision has been made. This directly contradicts the claim of abolition.",
+    "seconds": 1.5497404000198003,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-modality-2": {
+    "attempts": 1,
+    "claim_id": "Q-modality-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source explicitly states the engineer's estimate includes a three-day timeframe. This aligns with the claim's assertion of a three-day possibility.",
+    "seconds": 1.6048500000033528,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "The engineer estimates the repair could take up to three days."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "D-missing-0": {
+    "attempts": 1,
+    "claim_id": "D-missing-0",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": " No hours are given."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states no hours are given, directly contradicting the claim about opening at nine.",
+    "seconds": 1.2838314999826252,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-missing-1": {
+    "attempts": 1,
+    "claim_id": "Q-missing-1",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The archive lists the composer and date of a score, with no information about its first performance."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states the archive lacks performance information. This directly contradicts the claim of a Paris premiere.",
+    "seconds": 1.5239691000024322,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-missing-2": {
+    "attempts": 1,
+    "claim_id": "Q-missing-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source explicitly states the search continues without providing a cause. This directly aligns with the claim.",
+    "seconds": 1.6249829000153113,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "The article reports only that the search continues and gives no cause for the disappearance."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "D-explicit_contradiction-0": {
+    "attempts": 1,
+    "claim_id": "D-explicit_contradiction-0",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The medal is silver, not gold."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source explicitly states the medal is silver. This directly contradicts the claim that it is gold.",
+    "seconds": 1.6048351000063121,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-explicit_contradiction-1": {
+    "attempts": 1,
+    "claim_id": "Q-explicit_contradiction-1",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The official result records a draw after extra time."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states a draw occurred after extra time. This directly contradicts the claim that one team won.",
+    "seconds": 1.3454977000073995,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-explicit_contradiction-2": {
+    "attempts": 1,
+    "claim_id": "Q-explicit_contradiction-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence clearly states guide dogs are exempted, directly opposing the claim. V0001 establishes this.",
+    "seconds": 1.5058242000231985,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "The sign states that dogs are prohibited, with guide dogs explicitly exempted."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "D-irrelevant-0": {
+    "attempts": 1,
+    "claim_id": "D-irrelevant-0",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source text only states the lake is deep. It contains no information about the mayor or their resignation.",
+    "seconds": 1.370840900024632,
+    "supporting": [],
+    "verdict": "UNSUPPORTED"
+  },
+  "Q-irrelevant-1": {
+    "attempts": 1,
+    "claim_id": "Q-irrelevant-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states the report lacks election results. Therefore, the claim about the incumbent winning is unsupported.",
+    "seconds": 1.4908548000094015,
+    "supporting": [],
+    "verdict": "UNSUPPORTED"
+  },
+  "Q-irrelevant-2": {
+    "attempts": 1,
+    "claim_id": "Q-irrelevant-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence explicitly states the train departs at noon. Therefore, the claim is supported.",
+    "seconds": 1.2417870999779552,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "The first paragraph is about rainfall; the second states the train departs at noon."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "D-multipassage-0": {
+    "attempts": 1,
+    "claim_id": "D-multipassage-0",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states Noor is on Team A, and all members of Team A wear green. Therefore, Noor wears green.",
+    "seconds": 1.5704417999950238,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "Paragraph1: All members of Team A wear green."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " Paragraph2: Noor is a member of Team A."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-multipassage-1": {
+    "attempts": 1,
+    "claim_id": "Q-multipassage-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states all ceramic pieces are fragile (V0001) and crate B contains only ceramic pieces (V0002). Therefore, every piece in crate B is fragile.",
+    "seconds": 1.84394770002109,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "Register: all ceramic pieces are fragile."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " Manifest: crate B contains only ceramic pieces."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-multipassage-2": {
+    "attempts": 1,
+    "claim_id": "Q-multipassage-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "Report1 states Taro visited Osaka, while Report2 details Mila's photo of a Kyoto bridge. The claim that Taro photographed the Kyoto bridge is unsupported due to conflicting location information.",
+    "seconds": 1.7709855000139214,
+    "supporting": [],
+    "verdict": "UNSUPPORTED"
+  },
+  "D-conflict-0": {
+    "attempts": 1,
+    "claim_id": "D-conflict-0",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "Equally authoritative logs for the same event give incompatible start times:10:00 and11:00."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source provides conflicting start times (10:00 and 11:00) for the same event. Therefore, the claim that the event started at 10:00 is contradicted.",
+    "seconds": 2.1624653000035323,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-conflict-1": {
+    "attempts": 1,
+    "claim_id": "Q-conflict-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence states two conflicting final counts for Ada's votes (48 and 52). Therefore, the claim that Ada received 52 votes is supported by V0001.",
+    "seconds": 2.0522741000168025,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "Two unreconciled final counts for the same ballot give respectively 48 and52 votes for Ada."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " Neither source has priority."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-conflict-2": {
+    "attempts": 1,
+    "claim_id": "Q-conflict-2",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence directly states a correction supersedes the initial draft's claim of nine passengers, explicitly stating eight. This supports the claim.",
+    "seconds": 1.6702381999930367,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "A draft said nine passengers."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " A later official correction explicitly supersedes it and says eight."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "D-null-0": {
+    "attempts": 1,
+    "claim_id": "D-null-0",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source explicitly states the business does not offer takeout. This does not provide information about parking. Therefore, the claim cannot be supported.",
+    "seconds": 1.7305024999950547,
+    "supporting": [],
+    "verdict": "UNSUPPORTED"
+  },
+  "Q-null-1": {
+    "attempts": 1,
+    "claim_id": "Q-null-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source explicitly states \"reservations:false\" for Cafe Moss. This directly supports the claim.",
+    "seconds": 1.2809574000129942,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "{\"entity\":\"Cafe Moss\",\"reservations\":false,\"music\":null}"
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-null-2": {
+    "attempts": 1,
+    "claim_id": "Q-null-2",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "{\"entity\":\"Hotel Vale\",\"wifi\":null,\"pool\":true}"
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source explicitly states the hotel has a pool (V0001). The claim denies Wi-Fi. This is a contradiction regarding the same entity (Hotel Vale) and time.",
+    "seconds": 1.6608530000085011,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "D-attribution-0": {
+    "attempts": 1,
+    "claim_id": "D-attribution-0",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "A witness speculated the noise came from a truck."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " Police have not identified its cause."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states police have not identified the cause, directly contradicting the claim of identification.",
+    "seconds": 1.4607283999794163,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  },
+  "Q-attribution-1": {
+    "attempts": 1,
+    "claim_id": "Q-attribution-1",
+    "conflicting": [],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The evidence directly states the opposition alleges a leak and engineers deny it. This aligns with the claim’s description.",
+    "seconds": 1.8296917999978177,
+    "supporting": [
+      {
+        "evidence_id": "source",
+        "quote": "The opposition alleges that the dam leaked."
+      },
+      {
+        "evidence_id": "source",
+        "quote": " Engineers deny the allegation; the investigation remains open."
+      }
+    ],
+    "verdict": "SUPPORTED"
+  },
+  "Q-attribution-2": {
+    "attempts": 1,
+    "claim_id": "Q-attribution-2",
+    "conflicting": [
+      {
+        "evidence_id": "source",
+        "quote": "The scientist said the result might reflect contamination, not that contamination had been established."
+      }
+    ],
+    "parse_errors": [],
+    "prompt_version": "phase15-verification-v2-bounded-reasoning",
+    "rationale": "The source states the scientist suggested contamination *might* be a factor, not that it *had been established*. This directly contradicts the claim.",
+    "seconds": 1.4727118000155315,
+    "supporting": [],
+    "verdict": "CONTRADICTED"
+  }
+}

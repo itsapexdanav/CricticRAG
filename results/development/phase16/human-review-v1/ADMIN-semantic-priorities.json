@@ -1,0 +1,254 @@
+[
+  {
+    "item_id": "H-125ec31f28d6cd69",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-2bf74b1a8caf32e8",
+    "negation_keyword": true,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-416fdb1bf0683a58",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-d3337add577ac77f",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-6b3cdb6f481b4726",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-0c03e2c9cb6cb554",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-13e322bcf36cd3c3",
+    "negation_keyword": true,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-d6384d3d8c772637",
+    "negation_keyword": true,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-728ce7fc9b6083d0",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-cbd9524aef31ea23",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-3c149ef6b9a80d56",
+    "negation_keyword": true,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-18a414dc758cc993",
+    "negation_keyword": false,
+    "temporal_keyword": true,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-cd61e83871093e52",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-086624d50e841b1a",
+    "negation_keyword": true,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-444b66390b333f5c",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-0c797ea243f2d3f9",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-247216077c912733",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-207f685cee6585f0",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-a649d44fabb44ecf",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-04f51444f0e6b98c",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-6d4f6eda27d909c7",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-667d706a1ebfe90f",
+    "negation_keyword": true,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-93fcf80e892aadd2",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-311787cb1d48f3cd",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-bbc2bf818f0f2286",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-d28908675c64beae",
+    "negation_keyword": true,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-5264ee8949cf589d",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-ab71f061cb95d3dd",
+    "negation_keyword": true,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-1571ad34d9be452a",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-9f80e81961715068",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-96e65ddfcbf6a104",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-8bc1be43123e0004",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-3aa67d87d2823964",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-00d36744a763170f",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-e18253d76b163dcd",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-eaa24908884b5981",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-1585b61780ccd191",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-bd340860dfcd64d4",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-4e69308fc449a0ae",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-64824f7f15ed8500",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-6d1f4e8ba23a2880",
+    "negation_keyword": false,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  },
+  {
+    "item_id": "H-581a41625867ac51",
+    "negation_keyword": true,
+    "temporal_keyword": false,
+    "priority_is_keyword_proxy": true
+  }
+]

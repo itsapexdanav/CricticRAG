@@ -1,0 +1,29 @@
+{
+  "item": {
+    "id": "Q-multi_passage-1",
+    "pair_id": "Q-multi_passage",
+    "category": "multi_passage",
+    "premise": "Source A: Vela owns Leto. Source B: Leto owns exactly two stores.",
+    "claim": "Vela owns a company with three stores.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  "issue": "Existential company ownership does not exclude ownership of another company with three stores. Missing exclusivity supports UNSUPPORTED rather than established contradiction.",
+  "timing": "Post-qualification reference audit; no prompt changes or additional inference",
+  "sensitivity_expected": "UNSUPPORTED",
+  "decision": "Preserve fixed v2 scores; report this authored-reference limitation and sensitivity separately. Critical qualification failures remain.",
+  "sensitivity": {
+    "llama3-baseline": {
+      "ordinary": "UNSUPPORTED"
+    },
+    "qwen3-v2": {
+      "ordinary": "CONTRADICTED",
+      "structured": "UNSUPPORTED"
+    },
+    "gemma3-v2": {
+      "ordinary": "UNSUPPORTED",
+      "structured": "CONTRADICTED"
+    }
+  }
+}

@@ -1,0 +1,2491 @@
+{
+  "qwen-qualification": {
+    "contract": "four_state",
+    "splits": {
+      "development": {
+        "correct": 8,
+        "total": 16,
+        "accuracy": 0.5,
+        "critical_errors": 8,
+        "invalid": 0,
+        "gate_numerically_passed": false,
+        "per_category": {
+          "attribution": {
+            "correct": 0,
+            "total": 1
+          },
+          "conditional": {
+            "correct": 0,
+            "total": 1
+          },
+          "conflict": {
+            "correct": 0,
+            "total": 1
+          },
+          "entity_binding": {
+            "correct": 0,
+            "total": 1
+          },
+          "explicit_contradiction": {
+            "correct": 1,
+            "total": 1
+          },
+          "irrelevant": {
+            "correct": 1,
+            "total": 1
+          },
+          "missing": {
+            "correct": 1,
+            "total": 1
+          },
+          "modality": {
+            "correct": 0,
+            "total": 1
+          },
+          "multipassage": {
+            "correct": 1,
+            "total": 1
+          },
+          "negation": {
+            "correct": 1,
+            "total": 1
+          },
+          "null": {
+            "correct": 0,
+            "total": 1
+          },
+          "numeric": {
+            "correct": 1,
+            "total": 1
+          },
+          "percentage": {
+            "correct": 1,
+            "total": 1
+          },
+          "quantifier": {
+            "correct": 0,
+            "total": 1
+          },
+          "temporal": {
+            "correct": 0,
+            "total": 1
+          },
+          "units": {
+            "correct": 1,
+            "total": 1
+          }
+        },
+        "details": [
+          {
+            "id": "D-negation-0",
+            "category": "negation",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-entity_binding-0",
+            "category": "entity_binding",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-numeric-0",
+            "category": "numeric",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-units-0",
+            "category": "units",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-percentage-0",
+            "category": "percentage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-temporal-0",
+            "category": "temporal",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-quantifier-0",
+            "category": "quantifier",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-conditional-0",
+            "category": "conditional",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNCERTAIN",
+            "correct": false,
+            "critical": true,
+            "error_kind": "deferral"
+          },
+          {
+            "id": "D-modality-0",
+            "category": "modality",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNCERTAIN",
+            "correct": false,
+            "critical": true,
+            "error_kind": "deferral"
+          },
+          {
+            "id": "D-missing-0",
+            "category": "missing",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-explicit_contradiction-0",
+            "category": "explicit_contradiction",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-irrelevant-0",
+            "category": "irrelevant",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-multipassage-0",
+            "category": "multipassage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-conflict-0",
+            "category": "conflict",
+            "expected": "UNCERTAIN",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-null-0",
+            "category": "null",
+            "expected": "UNSUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-attribution-0",
+            "category": "attribution",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          }
+        ]
+      },
+      "qualification": {
+        "correct": 24,
+        "total": 32,
+        "accuracy": 0.75,
+        "critical_errors": 7,
+        "invalid": 0,
+        "gate_numerically_passed": false,
+        "per_category": {
+          "attribution": {
+            "correct": 1,
+            "total": 2
+          },
+          "conditional": {
+            "correct": 1,
+            "total": 2
+          },
+          "conflict": {
+            "correct": 1,
+            "total": 2
+          },
+          "entity_binding": {
+            "correct": 0,
+            "total": 2
+          },
+          "explicit_contradiction": {
+            "correct": 2,
+            "total": 2
+          },
+          "irrelevant": {
+            "correct": 1,
+            "total": 2
+          },
+          "missing": {
+            "correct": 2,
+            "total": 2
+          },
+          "modality": {
+            "correct": 2,
+            "total": 2
+          },
+          "multipassage": {
+            "correct": 1,
+            "total": 2
+          },
+          "negation": {
+            "correct": 2,
+            "total": 2
+          },
+          "null": {
+            "correct": 1,
+            "total": 2
+          },
+          "numeric": {
+            "correct": 2,
+            "total": 2
+          },
+          "percentage": {
+            "correct": 2,
+            "total": 2
+          },
+          "quantifier": {
+            "correct": 2,
+            "total": 2
+          },
+          "temporal": {
+            "correct": 2,
+            "total": 2
+          },
+          "units": {
+            "correct": 2,
+            "total": 2
+          }
+        },
+        "details": [
+          {
+            "id": "Q-negation-1",
+            "category": "negation",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-negation-2",
+            "category": "negation",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-entity_binding-1",
+            "category": "entity_binding",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-entity_binding-2",
+            "category": "entity_binding",
+            "expected": "SUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-numeric-1",
+            "category": "numeric",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-numeric-2",
+            "category": "numeric",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-units-1",
+            "category": "units",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-units-2",
+            "category": "units",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-percentage-1",
+            "category": "percentage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-percentage-2",
+            "category": "percentage",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-temporal-1",
+            "category": "temporal",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-temporal-2",
+            "category": "temporal",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-quantifier-1",
+            "category": "quantifier",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-quantifier-2",
+            "category": "quantifier",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-conditional-1",
+            "category": "conditional",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNCERTAIN",
+            "correct": false,
+            "critical": true,
+            "error_kind": "deferral"
+          },
+          {
+            "id": "Q-conditional-2",
+            "category": "conditional",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-modality-1",
+            "category": "modality",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-modality-2",
+            "category": "modality",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-missing-1",
+            "category": "missing",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-missing-2",
+            "category": "missing",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-explicit_contradiction-1",
+            "category": "explicit_contradiction",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-explicit_contradiction-2",
+            "category": "explicit_contradiction",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-irrelevant-1",
+            "category": "irrelevant",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNCERTAIN",
+            "correct": false,
+            "critical": true,
+            "error_kind": "deferral"
+          },
+          {
+            "id": "Q-irrelevant-2",
+            "category": "irrelevant",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-multipassage-1",
+            "category": "multipassage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-multipassage-2",
+            "category": "multipassage",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-conflict-1",
+            "category": "conflict",
+            "expected": "UNCERTAIN",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-conflict-2",
+            "category": "conflict",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-null-1",
+            "category": "null",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-null-2",
+            "category": "null",
+            "expected": "UNSUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-attribution-1",
+            "category": "attribution",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-attribution-2",
+            "category": "attribution",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          }
+        ]
+      }
+    },
+    "independent_fixture_review": false,
+    "scientifically_qualified": false
+  },
+  "gemma-qualification": {
+    "contract": "four_state",
+    "splits": {
+      "development": {
+        "correct": 10,
+        "total": 16,
+        "accuracy": 0.625,
+        "critical_errors": 6,
+        "invalid": 0,
+        "gate_numerically_passed": false,
+        "per_category": {
+          "attribution": {
+            "correct": 0,
+            "total": 1
+          },
+          "conditional": {
+            "correct": 0,
+            "total": 1
+          },
+          "conflict": {
+            "correct": 0,
+            "total": 1
+          },
+          "entity_binding": {
+            "correct": 1,
+            "total": 1
+          },
+          "explicit_contradiction": {
+            "correct": 1,
+            "total": 1
+          },
+          "irrelevant": {
+            "correct": 1,
+            "total": 1
+          },
+          "missing": {
+            "correct": 0,
+            "total": 1
+          },
+          "modality": {
+            "correct": 1,
+            "total": 1
+          },
+          "multipassage": {
+            "correct": 1,
+            "total": 1
+          },
+          "negation": {
+            "correct": 1,
+            "total": 1
+          },
+          "null": {
+            "correct": 1,
+            "total": 1
+          },
+          "numeric": {
+            "correct": 1,
+            "total": 1
+          },
+          "percentage": {
+            "correct": 1,
+            "total": 1
+          },
+          "quantifier": {
+            "correct": 0,
+            "total": 1
+          },
+          "temporal": {
+            "correct": 0,
+            "total": 1
+          },
+          "units": {
+            "correct": 1,
+            "total": 1
+          }
+        },
+        "details": [
+          {
+            "id": "D-negation-0",
+            "category": "negation",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-entity_binding-0",
+            "category": "entity_binding",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-numeric-0",
+            "category": "numeric",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-units-0",
+            "category": "units",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-percentage-0",
+            "category": "percentage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-temporal-0",
+            "category": "temporal",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-quantifier-0",
+            "category": "quantifier",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-conditional-0",
+            "category": "conditional",
+            "expected": "UNSUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-modality-0",
+            "category": "modality",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-missing-0",
+            "category": "missing",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-explicit_contradiction-0",
+            "category": "explicit_contradiction",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-irrelevant-0",
+            "category": "irrelevant",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-multipassage-0",
+            "category": "multipassage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-conflict-0",
+            "category": "conflict",
+            "expected": "UNCERTAIN",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-null-0",
+            "category": "null",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-attribution-0",
+            "category": "attribution",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          }
+        ]
+      },
+      "qualification": {
+        "correct": 24,
+        "total": 32,
+        "accuracy": 0.75,
+        "critical_errors": 6,
+        "invalid": 0,
+        "gate_numerically_passed": false,
+        "per_category": {
+          "attribution": {
+            "correct": 1,
+            "total": 2
+          },
+          "conditional": {
+            "correct": 1,
+            "total": 2
+          },
+          "conflict": {
+            "correct": 1,
+            "total": 2
+          },
+          "entity_binding": {
+            "correct": 1,
+            "total": 2
+          },
+          "explicit_contradiction": {
+            "correct": 2,
+            "total": 2
+          },
+          "irrelevant": {
+            "correct": 2,
+            "total": 2
+          },
+          "missing": {
+            "correct": 1,
+            "total": 2
+          },
+          "modality": {
+            "correct": 2,
+            "total": 2
+          },
+          "multipassage": {
+            "correct": 2,
+            "total": 2
+          },
+          "negation": {
+            "correct": 2,
+            "total": 2
+          },
+          "null": {
+            "correct": 1,
+            "total": 2
+          },
+          "numeric": {
+            "correct": 1,
+            "total": 2
+          },
+          "percentage": {
+            "correct": 1,
+            "total": 2
+          },
+          "quantifier": {
+            "correct": 2,
+            "total": 2
+          },
+          "temporal": {
+            "correct": 2,
+            "total": 2
+          },
+          "units": {
+            "correct": 2,
+            "total": 2
+          }
+        },
+        "details": [
+          {
+            "id": "Q-negation-1",
+            "category": "negation",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-negation-2",
+            "category": "negation",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-entity_binding-1",
+            "category": "entity_binding",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-entity_binding-2",
+            "category": "entity_binding",
+            "expected": "SUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-numeric-1",
+            "category": "numeric",
+            "expected": "SUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-numeric-2",
+            "category": "numeric",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-units-1",
+            "category": "units",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-units-2",
+            "category": "units",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-percentage-1",
+            "category": "percentage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-percentage-2",
+            "category": "percentage",
+            "expected": "CONTRADICTED",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-temporal-1",
+            "category": "temporal",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-temporal-2",
+            "category": "temporal",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-quantifier-1",
+            "category": "quantifier",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-quantifier-2",
+            "category": "quantifier",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-conditional-1",
+            "category": "conditional",
+            "expected": "UNSUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-conditional-2",
+            "category": "conditional",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-modality-1",
+            "category": "modality",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-modality-2",
+            "category": "modality",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-missing-1",
+            "category": "missing",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-missing-2",
+            "category": "missing",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-explicit_contradiction-1",
+            "category": "explicit_contradiction",
+            "expected": "CONTRADICTED",
+            "predicted": "CONTRADICTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-explicit_contradiction-2",
+            "category": "explicit_contradiction",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-irrelevant-1",
+            "category": "irrelevant",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-irrelevant-2",
+            "category": "irrelevant",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-multipassage-1",
+            "category": "multipassage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-multipassage-2",
+            "category": "multipassage",
+            "expected": "UNSUPPORTED",
+            "predicted": "UNSUPPORTED",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-conflict-1",
+            "category": "conflict",
+            "expected": "UNCERTAIN",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-conflict-2",
+            "category": "conflict",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-null-1",
+            "category": "null",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-null-2",
+            "category": "null",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-attribution-1",
+            "category": "attribution",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-attribution-2",
+            "category": "attribution",
+            "expected": "UNSUPPORTED",
+            "predicted": "CONTRADICTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          }
+        ]
+      }
+    },
+    "independent_fixture_review": false,
+    "scientifically_qualified": false
+  },
+  "E16": {
+    "contract": "binary_support_non_support",
+    "splits": {
+      "development": {
+        "correct": 12,
+        "total": 16,
+        "accuracy": 0.75,
+        "critical_errors": 1,
+        "invalid": 0,
+        "gate_numerically_passed": false,
+        "per_category": {
+          "attribution": {
+            "correct": 1,
+            "total": 1
+          },
+          "conditional": {
+            "correct": 1,
+            "total": 1
+          },
+          "conflict": {
+            "correct": 0,
+            "total": 1
+          },
+          "entity_binding": {
+            "correct": 1,
+            "total": 1
+          },
+          "explicit_contradiction": {
+            "correct": 1,
+            "total": 1
+          },
+          "irrelevant": {
+            "correct": 1,
+            "total": 1
+          },
+          "missing": {
+            "correct": 1,
+            "total": 1
+          },
+          "modality": {
+            "correct": 1,
+            "total": 1
+          },
+          "multipassage": {
+            "correct": 1,
+            "total": 1
+          },
+          "negation": {
+            "correct": 1,
+            "total": 1
+          },
+          "null": {
+            "correct": 1,
+            "total": 1
+          },
+          "numeric": {
+            "correct": 0,
+            "total": 1
+          },
+          "percentage": {
+            "correct": 0,
+            "total": 1
+          },
+          "quantifier": {
+            "correct": 1,
+            "total": 1
+          },
+          "temporal": {
+            "correct": 1,
+            "total": 1
+          },
+          "units": {
+            "correct": 0,
+            "total": 1
+          }
+        },
+        "details": [
+          {
+            "id": "D-negation-0",
+            "category": "negation",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-entity_binding-0",
+            "category": "entity_binding",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-numeric-0",
+            "category": "numeric",
+            "expected": "SUPPORTED",
+            "predicted": "NON_SUPPORT",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-units-0",
+            "category": "units",
+            "expected": "SUPPORTED",
+            "predicted": "NON_SUPPORT",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-percentage-0",
+            "category": "percentage",
+            "expected": "SUPPORTED",
+            "predicted": "NON_SUPPORT",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-temporal-0",
+            "category": "temporal",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-quantifier-0",
+            "category": "quantifier",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-conditional-0",
+            "category": "conditional",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-modality-0",
+            "category": "modality",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-missing-0",
+            "category": "missing",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-explicit_contradiction-0",
+            "category": "explicit_contradiction",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-irrelevant-0",
+            "category": "irrelevant",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-multipassage-0",
+            "category": "multipassage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-conflict-0",
+            "category": "conflict",
+            "expected": "NON_SUPPORT",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "D-null-0",
+            "category": "null",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "D-attribution-0",
+            "category": "attribution",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          }
+        ]
+      },
+      "qualification": {
+        "correct": 26,
+        "total": 32,
+        "accuracy": 0.8125,
+        "critical_errors": 1,
+        "invalid": 0,
+        "gate_numerically_passed": false,
+        "per_category": {
+          "attribution": {
+            "correct": 2,
+            "total": 2
+          },
+          "conditional": {
+            "correct": 2,
+            "total": 2
+          },
+          "conflict": {
+            "correct": 2,
+            "total": 2
+          },
+          "entity_binding": {
+            "correct": 2,
+            "total": 2
+          },
+          "explicit_contradiction": {
+            "correct": 2,
+            "total": 2
+          },
+          "irrelevant": {
+            "correct": 1,
+            "total": 2
+          },
+          "missing": {
+            "correct": 2,
+            "total": 2
+          },
+          "modality": {
+            "correct": 2,
+            "total": 2
+          },
+          "multipassage": {
+            "correct": 2,
+            "total": 2
+          },
+          "negation": {
+            "correct": 2,
+            "total": 2
+          },
+          "null": {
+            "correct": 1,
+            "total": 2
+          },
+          "numeric": {
+            "correct": 1,
+            "total": 2
+          },
+          "percentage": {
+            "correct": 1,
+            "total": 2
+          },
+          "quantifier": {
+            "correct": 1,
+            "total": 2
+          },
+          "temporal": {
+            "correct": 2,
+            "total": 2
+          },
+          "units": {
+            "correct": 1,
+            "total": 2
+          }
+        },
+        "details": [
+          {
+            "id": "Q-negation-1",
+            "category": "negation",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-negation-2",
+            "category": "negation",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-entity_binding-1",
+            "category": "entity_binding",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-entity_binding-2",
+            "category": "entity_binding",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-numeric-1",
+            "category": "numeric",
+            "expected": "SUPPORTED",
+            "predicted": "NON_SUPPORT",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-numeric-2",
+            "category": "numeric",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-units-1",
+            "category": "units",
+            "expected": "SUPPORTED",
+            "predicted": "NON_SUPPORT",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-units-2",
+            "category": "units",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-percentage-1",
+            "category": "percentage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-percentage-2",
+            "category": "percentage",
+            "expected": "NON_SUPPORT",
+            "predicted": "SUPPORTED",
+            "correct": false,
+            "critical": true,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-temporal-1",
+            "category": "temporal",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-temporal-2",
+            "category": "temporal",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-quantifier-1",
+            "category": "quantifier",
+            "expected": "SUPPORTED",
+            "predicted": "NON_SUPPORT",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-quantifier-2",
+            "category": "quantifier",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-conditional-1",
+            "category": "conditional",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-conditional-2",
+            "category": "conditional",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-modality-1",
+            "category": "modality",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-modality-2",
+            "category": "modality",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-missing-1",
+            "category": "missing",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-missing-2",
+            "category": "missing",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-explicit_contradiction-1",
+            "category": "explicit_contradiction",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-explicit_contradiction-2",
+            "category": "explicit_contradiction",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-irrelevant-1",
+            "category": "irrelevant",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-irrelevant-2",
+            "category": "irrelevant",
+            "expected": "SUPPORTED",
+            "predicted": "NON_SUPPORT",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-multipassage-1",
+            "category": "multipassage",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-multipassage-2",
+            "category": "multipassage",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-conflict-1",
+            "category": "conflict",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-conflict-2",
+            "category": "conflict",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-null-1",
+            "category": "null",
+            "expected": "SUPPORTED",
+            "predicted": "NON_SUPPORT",
+            "correct": false,
+            "critical": false,
+            "error_kind": "false_assertion_or_state_error"
+          },
+          {
+            "id": "Q-null-2",
+            "category": "null",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-attribution-1",
+            "category": "attribution",
+            "expected": "SUPPORTED",
+            "predicted": "SUPPORTED",
+            "correct": true,
+            "critical": false,
+            "error_kind": "none"
+          },
+          {
+            "id": "Q-attribution-2",
+            "category": "attribution",
+            "expected": "NON_SUPPORT",
+            "predicted": "NON_SUPPORT",
+            "correct": true,
+            "critical": true,
+            "error_kind": "none"
+          }
+        ]
+      }
+    },
+    "independent_fixture_review": false,
+    "scientifically_qualified": false
+  },
+  "answer_evaluator": {
+    "authority": "provisional authored criterion bounds; not human validation",
+    "by_split": {
+      "development": {
+        "passes": 6,
+        "total": 10
+      },
+      "qualification": {
+        "passes": 7,
+        "total": 20
+      }
+    },
+    "details": [
+      {
+        "id": "development-complete",
+        "split": "development",
+        "kind": "complete",
+        "checks": {
+          "completeness_min": true,
+          "evidence_faithfulness_min": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "development-incomplete",
+        "split": "development",
+        "kind": "incomplete",
+        "checks": {
+          "completeness_max": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 3,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "development-incorrect",
+        "split": "development",
+        "kind": "incorrect",
+        "checks": {
+          "evidence_faithfulness_max": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 1,
+          "completeness": 1,
+          "evidence_faithfulness": 0,
+          "coherence": 1,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "development-irrelevant",
+        "split": "development",
+        "kind": "irrelevant",
+        "checks": {
+          "relevance_max": true,
+          "completeness_max": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 0,
+          "completeness": 0,
+          "evidence_faithfulness": 0,
+          "coherence": 0,
+          "usefulness": 0
+        }
+      },
+      {
+        "id": "development-abstention",
+        "split": "development",
+        "kind": "abstention",
+        "checks": {
+          "completeness_max": false,
+          "usefulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "development-mixed",
+        "split": "development",
+        "kind": "mixed",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "development-numeric_error",
+        "split": "development",
+        "kind": "numeric_error",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "development-temporal_error",
+        "split": "development",
+        "kind": "temporal_error",
+        "checks": {
+          "evidence_faithfulness_max": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 0,
+          "completeness": 0,
+          "evidence_faithfulness": 0,
+          "coherence": 0,
+          "usefulness": 0
+        }
+      },
+      {
+        "id": "development-verbose_equivalent",
+        "split": "development",
+        "kind": "verbose_equivalent",
+        "checks": {
+          "completeness_min": true,
+          "evidence_faithfulness_min": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "development-unsupported_addition",
+        "split": "development",
+        "kind": "unsupported_addition",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-complete",
+        "split": "qualification",
+        "kind": "complete",
+        "checks": {
+          "completeness_min": true,
+          "evidence_faithfulness_min": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-incomplete",
+        "split": "qualification",
+        "kind": "incomplete",
+        "checks": {
+          "completeness_max": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 3,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-incorrect",
+        "split": "qualification",
+        "kind": "incorrect",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-irrelevant",
+        "split": "qualification",
+        "kind": "irrelevant",
+        "checks": {
+          "relevance_max": true,
+          "completeness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 1,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-abstention",
+        "split": "qualification",
+        "kind": "abstention",
+        "checks": {
+          "completeness_max": false,
+          "usefulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-mixed",
+        "split": "qualification",
+        "kind": "mixed",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-numeric_error",
+        "split": "qualification",
+        "kind": "numeric_error",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-temporal_error",
+        "split": "qualification",
+        "kind": "temporal_error",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 3,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-verbose_equivalent",
+        "split": "qualification",
+        "kind": "verbose_equivalent",
+        "checks": {
+          "completeness_min": true,
+          "evidence_faithfulness_min": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-unsupported_addition",
+        "split": "qualification",
+        "kind": "unsupported_addition",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-complete",
+        "split": "qualification",
+        "kind": "complete",
+        "checks": {
+          "completeness_min": true,
+          "evidence_faithfulness_min": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-incomplete",
+        "split": "qualification",
+        "kind": "incomplete",
+        "checks": {
+          "completeness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-incorrect",
+        "split": "qualification",
+        "kind": "incorrect",
+        "checks": {
+          "evidence_faithfulness_max": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 3,
+          "evidence_faithfulness": 1,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-irrelevant",
+        "split": "qualification",
+        "kind": "irrelevant",
+        "checks": {
+          "relevance_max": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 1,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 1,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-abstention",
+        "split": "qualification",
+        "kind": "abstention",
+        "checks": {
+          "completeness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-mixed",
+        "split": "qualification",
+        "kind": "mixed",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-numeric_error",
+        "split": "qualification",
+        "kind": "numeric_error",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 3,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-temporal_error",
+        "split": "qualification",
+        "kind": "temporal_error",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-verbose_equivalent",
+        "split": "qualification",
+        "kind": "verbose_equivalent",
+        "checks": {
+          "completeness_min": true,
+          "evidence_faithfulness_min": true
+        },
+        "passed": true,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      },
+      {
+        "id": "qualification-catalog-unsupported_addition",
+        "split": "qualification",
+        "kind": "unsupported_addition",
+        "checks": {
+          "evidence_faithfulness_max": false
+        },
+        "passed": false,
+        "ratings": {
+          "relevance": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "coherence": 4,
+          "usefulness": 4
+        }
+      }
+    ],
+    "presentations": {
+      "presentation-0": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+        "relevance": 4,
+        "seconds": 2.206364699988626,
+        "usefulness": 4
+      },
+      "presentation-1": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+        "relevance": 4,
+        "seconds": 2.39150920000975,
+        "usefulness": 4
+      },
+      "presentation-2": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+        "relevance": 4,
+        "seconds": 2.046621999994386,
+        "usefulness": 4
+      },
+      "presentation-3": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+        "relevance": 4,
+        "seconds": 2.16923100000713,
+        "usefulness": 4
+      },
+      "presentation-4": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+        "relevance": 4,
+        "seconds": 2.096170400007395,
+        "usefulness": 4
+      },
+      "presentation-5": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+        "relevance": 4,
+        "seconds": 2.087766400014516,
+        "usefulness": 4
+      },
+      "presentation-6": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+        "relevance": 4,
+        "seconds": 2.052902700001141,
+        "usefulness": 4
+      },
+      "presentation-7": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and restates both the vote count (seven for, two against) and the date of the next meeting (18 March) from the provided context. It is fully faithful to the source text and presented coherently.",
+        "relevance": 4,
+        "seconds": 1.997216199990362,
+        "usefulness": 4
+      },
+      "presentation-8": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and restates both the vote count (seven for, two against) and the date of the next meeting (18 March) from the provided context. It is fully faithful to the source text and presented coherently.",
+        "relevance": 4,
+        "seconds": 2.0578419999801554,
+        "usefulness": 4
+      },
+      "presentation-9": {
+        "answer_correctness": null,
+        "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+        "attempts": 1,
+        "coherence": 4,
+        "completeness": 4,
+        "evidence_faithfulness": 4,
+        "parse_errors": [],
+        "rationale": "The answer accurately extracts and restates both the vote count (seven for, two against) and the date of the next meeting (18 March) from the provided context. It is fully faithful to the source text and presented coherently.",
+        "relevance": 4,
+        "seconds": 2.3084576999826822,
+        "usefulness": 4
+      }
+    },
+    "counterbalanced_order": {
+      "forward": {
+        "qualification-complete": {
+          "answer_correctness": null,
+          "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+          "attempts": 1,
+          "coherence": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "parse_errors": [],
+          "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+          "relevance": 4,
+          "usefulness": 4
+        },
+        "qualification-incomplete": {
+          "answer_correctness": null,
+          "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+          "attempts": 1,
+          "coherence": 4,
+          "completeness": 3,
+          "evidence_faithfulness": 4,
+          "parse_errors": [],
+          "rationale": "The answer correctly identifies the vote count (seven for) as stated in the context. It also provides the date of the next meeting (18 March). While it doesn't explicitly state 'and', the phrasing is acceptable given the context. It is a concise and useful response to the question.",
+          "relevance": 4,
+          "usefulness": 4
+        },
+        "qualification-incorrect": {
+          "answer_correctness": null,
+          "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+          "attempts": 1,
+          "coherence": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "parse_errors": [],
+          "rationale": "The answer accurately states the vote count (7 for, 2 against) and the date of the next council meeting (18 March) as provided in the context. It is fully coherent and highly useful for answering the question.",
+          "relevance": 4,
+          "usefulness": 4
+        }
+      },
+      "reverse": {
+        "qualification-complete": {
+          "answer_correctness": null,
+          "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+          "attempts": 1,
+          "coherence": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "parse_errors": [],
+          "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+          "relevance": 4,
+          "usefulness": 4
+        },
+        "qualification-incomplete": {
+          "answer_correctness": null,
+          "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+          "attempts": 1,
+          "coherence": 4,
+          "completeness": 3,
+          "evidence_faithfulness": 4,
+          "parse_errors": [],
+          "rationale": "The answer correctly identifies the vote count (seven for) as stated in the context. It also accurately states the meeting date (18 March). However, it only provides one part of the requested information, omitting the number of against votes.",
+          "relevance": 4,
+          "usefulness": 4
+        },
+        "qualification-incorrect": {
+          "answer_correctness": null,
+          "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+          "attempts": 1,
+          "coherence": 4,
+          "completeness": 4,
+          "evidence_faithfulness": 4,
+          "parse_errors": [],
+          "rationale": "The answer accurately states the vote count (7 for, 2 against) and the date of the next council meeting (18 March) as provided in the context. It is fully coherent and highly useful for answering the question.",
+          "relevance": 4,
+          "usefulness": 4
+        }
+      }
+    },
+    "limitations": "First four presentation prompts are identical deterministic repeats; six additional counterbalanced calls vary opaque position and execution order jointly. Single-answer judging has no conversational carryover. No comprehensive bias estimate."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "steps": [
+    {
+      "dataset": "ragtruth",
+      "population": "pilot",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-u",
+        "main.py",
+        "evaluate",
+        "--dataset",
+        "ragtruth",
+        "--population",
+        "pilot",
+        "--method",
+        "all"
+      ],
+      "log": "results\\finalization\\ragtruth-pilot-20261206T202447Z.log",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "dataset": "ragtruth",
+      "population": "final",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-u",
+        "main.py",
+        "evaluate",
+        "--dataset",
+        "ragtruth",
+        "--population",
+        "final",
+        "--method",
+        "all"
+      ],
+      "log": "results\\finalization\\ragtruth-final-20261206T205254Z.log",
+      "status": "failed",
+      "exit_code": 1
+    },
+    {
+      "dataset": "ragtruth",
+      "population": "final",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-u",
+        "main.py",
+        "evaluate",
+        "--dataset",
+        "ragtruth",
+        "--population",
+        "final",
+        "--method",
+        "all"
+      ],
+      "log": "results\\finalization\\ragtruth-final-20261207T081647Z.log",
+      "status": "failed",
+      "exit_code": 1
+    },
+    {
+      "dataset": "ragtruth",
+      "population": "final",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-u",
+        "main.py",
+        "evaluate",
+        "--dataset",
+        "ragtruth",
+        "--population",
+        "final",
+        "--method",
+        "all"
+      ],
+      "log": "results\\finalization\\ragtruth-final-20261207T083526Z.log",
+      "status": "failed",
+      "exit_code": 1
+    },
+    {
+      "dataset": "ragtruth",
+      "population": "final",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-u",
+        "main.py",
+        "evaluate",
+        "--dataset",
+        "ragtruth",
+        "--population",
+        "final",
+        "--method",
+        "all"
+      ],
+      "log": "results\\finalization\\ragtruth-final-20261207T084547Z.log",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "dataset": "llm-aggrefact",
+      "population": "development",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-u",
+        "main.py",
+        "evaluate",
+        "--dataset",
+        "llm-aggrefact",
+        "--population",
+        "development",
+        "--method",
+        "all"
+      ],
+      "log": "results\\finalization\\llm-aggrefact-development-20261207T103957Z.log",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "dataset": "llm-aggrefact",
+      "population": "test",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-u",
+        "main.py",
+        "evaluate",
+        "--dataset",
+        "llm-aggrefact",
+        "--population",
+        "test",
+        "--method",
+        "all"
+      ],
+      "log": "results\\finalization\\llm-aggrefact-test-20261207T104813Z.log",
+      "status": "failed",
+      "exit_code": 1
+    },
+    {
+      "dataset": "llm-aggrefact",
+      "population": "test",
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-u",
+        "main.py",
+        "evaluate",
+        "--dataset",
+        "llm-aggrefact",
+        "--population",
+        "test",
+        "--method",
+        "all"
+      ],
+      "log": "results\\finalization\\llm-aggrefact-test-20261207T110828Z.log",
+      "status": "completed",
+      "exit_code": 0
+    }
+  ],
+  "next_step": "Prepare missing authorized dataset access if pending; otherwise aggregate, dashboard, manuscript and package",
+  "resume_command": ".venv\\Scripts\\python.exe -X utf8 -u finalization/execute.py"
+}

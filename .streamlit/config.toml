@@ -1,0 +1,17 @@
+[server]
+address = "127.0.0.1"
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+# Adapted from Streamlit's bundled minimal theme; system fonts allow offline use.
+[theme]
+base = "light"
+primaryColor = "#217d72"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f8"
+textColor = "#183045"
+font = "sans-serif"
+baseRadius = "6px"
+chartCategoricalColors = ["#4275a5", "#268b78", "#c99037", "#b95b62"]

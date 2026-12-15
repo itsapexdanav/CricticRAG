@@ -1,0 +1,30 @@
+{
+  "phase": "phase16-development",
+  "dataset": "ragtruth",
+  "allowed_record_ids": [
+    "ragtruth_8655",
+    "ragtruth_14078",
+    "ragtruth_2968",
+    "ragtruth_11702",
+    "ragtruth_15043",
+    "ragtruth_1382",
+    "ragtruth_687",
+    "ragtruth_13839",
+    "ragtruth_6306",
+    "ragtruth_2748",
+    "ragtruth_14538",
+    "ragtruth_9224",
+    "ragtruth_2807",
+    "ragtruth_13323",
+    "ragtruth_8849",
+    "ragtruth_3880",
+    "ragtruth_13415",
+    "ragtruth_10897",
+    "ragtruth_889",
+    "ragtruth_16390"
+  ],
+  "manifest": "results\\development\\phase16\\dataset-v1\\manifest.json",
+  "pilot": false,
+  "final": false,
+  "lab": false
+}

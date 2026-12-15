@@ -1,0 +1,308 @@
+[
+  {
+    "id": "ragtruth_687",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15707",
+      "task_type": "Summary",
+      "source": "CNN/DM"
+    }
+  },
+  {
+    "id": "ragtruth_889",
+    "annotations": [
+      {
+        "start": 197,
+        "end": 288,
+        "text": "this gang went back to basics, breaking into a vault and stealing from safety deposit boxes",
+        "meta": "HIGH INTRO OF NEW INFO\nIt is not specificaly mentioned in the original source that the thieves during the Easter weekend 'went back to basics, breaking into a vault and stealing from safety deposit boxes.'",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15741",
+      "task_type": "Summary",
+      "source": "CNN/DM"
+    }
+  },
+  {
+    "id": "ragtruth_1382",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15824",
+      "task_type": "Summary",
+      "source": "CNN/DM"
+    }
+  },
+  {
+    "id": "ragtruth_2748",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "11924",
+      "task_type": "Summary",
+      "source": "CNN/DM"
+    }
+  },
+  {
+    "id": "ragtruth_2807",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "11933",
+      "task_type": "Summary",
+      "source": "CNN/DM"
+    }
+  },
+  {
+    "id": "ragtruth_2968",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "11960",
+      "task_type": "Summary",
+      "source": "CNN/DM"
+    }
+  },
+  {
+    "id": "ragtruth_3880",
+    "annotations": [
+      {
+        "start": 161,
+        "end": 167,
+        "text": "(27°C)",
+        "meta": "LOW INTRO OF NEW INFO\nOriginal: Lower 80s in celcius is indeed 27 °C, however, this is not explicitly stated in the source content.\nGenerative: lower 80s (27°C)",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": true,
+        "due_to_null": false
+      },
+      {
+        "start": 565,
+        "end": 575,
+        "text": "(10-15°C).",
+        "meta": "LOW INTRO OF NEW INFO\nOriginal: 50s in celcius is indeed between 10-15°C, however, this is not explicitly stated in the source content.\nGenerative: 50s (10-15°C).",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": true,
+        "due_to_null": false
+      }
+    ],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "13817",
+      "task_type": "Summary",
+      "source": "Recent News"
+    }
+  },
+  {
+    "id": "ragtruth_6306",
+    "annotations": [
+      {
+        "start": 274,
+        "end": 287,
+        "text": "a parking lot",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nOriginal: \"lot\": null\nGenerated: not offering...a parking lot",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      }
+    ],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "13718",
+      "task_type": "Data2txt",
+      "source": "Yelp"
+    }
+  },
+  {
+    "id": "ragtruth_8655",
+    "annotations": [
+      {
+        "start": 973,
+        "end": 990,
+        "text": "good food options",
+        "meta": "HIGH INTRO OF NEW INFO\nNot mentioned in the structured data.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 996,
+        "end": 1015,
+        "text": "Wi-Fi availability,",
+        "meta": "HIGH INTRO OF NEW INFO\nNull for WiFi",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      }
+    ],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "14529",
+      "task_type": "Data2txt",
+      "source": "Yelp"
+    }
+  },
+  {
+    "id": "ragtruth_8849",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "14564",
+      "task_type": "Data2txt",
+      "source": "Yelp"
+    }
+  },
+  {
+    "id": "ragtruth_9224",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "14629",
+      "task_type": "Data2txt",
+      "source": "Yelp"
+    }
+  },
+  {
+    "id": "ragtruth_10897",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "14922",
+      "task_type": "Data2txt",
+      "source": "Yelp"
+    }
+  },
+  {
+    "id": "ragtruth_11702",
+    "annotations": [
+      {
+        "start": 260,
+        "end": 275,
+        "text": "outdoor seating",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"OutdoorSeating\": true\nGenerated: do not provide...outdoor seating",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 349,
+        "end": 370,
+        "text": "does not have a music",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nOriginal: \"Music\": null,\nGenerated: does not have a music",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      },
+      {
+        "start": 374,
+        "end": 390,
+        "text": "ambiance section",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"divey\": true,\nGenerated: does not have...ambiance section",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15064",
+      "task_type": "Data2txt",
+      "source": "Yelp"
+    }
+  },
+  {
+    "id": "ragtruth_13323",
+    "annotations": [
+      {
+        "start": 576,
+        "end": 835,
+        "text": "4. Boosts collagen production: The passages suggest that collagen supplements can help to boost collagen production in the body, which can lead to improved skin health and appearance. However, it is unclear whether this effect is specific to the face or body.",
+        "meta": "LOW INTRO OF NEW INFO\nOriginal: *not mentioned*\nGenerative: \"4. Boosts collagen production: The passages suggest that collagen supplements can help to boost collagen production in the body, which can lead to improved skin health and appearance. However, it is unclear whether this effect is specific to the face or body.\"",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": true,
+        "due_to_null": false
+      }
+    ],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15140",
+      "task_type": "QA",
+      "source": "MARCO"
+    }
+  },
+  {
+    "id": "ragtruth_13415",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15155",
+      "task_type": "QA",
+      "source": "MARCO"
+    }
+  },
+  {
+    "id": "ragtruth_13839",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15226",
+      "task_type": "QA",
+      "source": "MARCO"
+    }
+  },
+  {
+    "id": "ragtruth_14078",
+    "annotations": [
+      {
+        "start": 296,
+        "end": 325,
+        "text": "mixing mayonnaise with water,",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"Just put some mayo in your hair...\"\nGenerative: \"...mixing mayonnaise with water...\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15266",
+      "task_type": "QA",
+      "source": "MARCO"
+    }
+  },
+  {
+    "id": "ragtruth_14538",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15344",
+      "task_type": "QA",
+      "source": "MARCO"
+    }
+  },
+  {
+    "id": "ragtruth_15043",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "15428",
+      "task_type": "QA",
+      "source": "MARCO"
+    }
+  },
+  {
+    "id": "ragtruth_16390",
+    "annotations": [],
+    "quality": "good",
+    "original_source_record": {
+      "source_id": "12223",
+      "task_type": "QA",
+      "source": "MARCO"
+    }
+  }
+]

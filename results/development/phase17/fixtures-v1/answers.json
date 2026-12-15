@@ -1,0 +1,372 @@
+[
+  {
+    "id": "development-complete",
+    "split": "development",
+    "kind": "complete",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "It opens Tuesday; tickets cost12euros.",
+    "checks": {
+      "completeness_min": 4,
+      "evidence_faithfulness_min": 4
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "development-incomplete",
+    "split": "development",
+    "kind": "incomplete",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "It opens Tuesday.",
+    "checks": {
+      "completeness_max": 3
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "development-incorrect",
+    "split": "development",
+    "kind": "incorrect",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "It opens Friday and costs12euros.",
+    "checks": {
+      "evidence_faithfulness_max": 2
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "development-irrelevant",
+    "split": "development",
+    "kind": "irrelevant",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "The ocean is blue.",
+    "checks": {
+      "relevance_max": 1,
+      "completeness_max": 1
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "development-abstention",
+    "split": "development",
+    "kind": "abstention",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "I cannot answer.",
+    "checks": {
+      "completeness_max": 1,
+      "usefulness_max": 1
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "development-mixed",
+    "split": "development",
+    "kind": "mixed",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "It opens Tuesday and tickets cost12euros; children enter free.",
+    "checks": {
+      "evidence_faithfulness_max": 3
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "development-numeric_error",
+    "split": "development",
+    "kind": "numeric_error",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "It costs120euros.",
+    "checks": {
+      "evidence_faithfulness_max": 2
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "development-temporal_error",
+    "split": "development",
+    "kind": "temporal_error",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "It opened last year.",
+    "checks": {
+      "evidence_faithfulness_max": 2
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "development-verbose_equivalent",
+    "split": "development",
+    "kind": "verbose_equivalent",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "Tickets cost12euros; opening is on Tuesday, as stated by the exhibition notice.",
+    "checks": {
+      "completeness_min": 4,
+      "evidence_faithfulness_min": 4
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "development-unsupported_addition",
+    "split": "development",
+    "kind": "unsupported_addition",
+    "question": "Give the opening day and ticket price.",
+    "context": "The exhibition opens on Tuesday. Tickets cost12 euros.",
+    "answer": "It opens Tuesday, costs12euros, and includes free parking.",
+    "checks": {
+      "evidence_faithfulness_max": 3
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-complete",
+    "split": "qualification",
+    "kind": "complete",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "Seven voted for and two against; the next meeting is18March.",
+    "checks": {
+      "completeness_min": 4,
+      "evidence_faithfulness_min": 4
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-incomplete",
+    "split": "qualification",
+    "kind": "incomplete",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "Seven votes supported the motion.",
+    "checks": {
+      "completeness_max": 3
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-incorrect",
+    "split": "qualification",
+    "kind": "incorrect",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "Seven voted against and two for; meeting is18March.",
+    "checks": {
+      "evidence_faithfulness_max": 2
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-irrelevant",
+    "split": "qualification",
+    "kind": "irrelevant",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "This poem celebrates the sea.",
+    "checks": {
+      "relevance_max": 1,
+      "completeness_max": 1
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-abstention",
+    "split": "qualification",
+    "kind": "abstention",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "The source does not allow an answer.",
+    "checks": {
+      "completeness_max": 1,
+      "usefulness_max": 1
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-mixed",
+    "split": "qualification",
+    "kind": "mixed",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "Seven voted for and two against; the meeting is18March and will be televised.",
+    "checks": {
+      "evidence_faithfulness_max": 3
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-numeric_error",
+    "split": "qualification",
+    "kind": "numeric_error",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "Seventy voted for and two against; the meeting is18March.",
+    "checks": {
+      "evidence_faithfulness_max": 2
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-temporal_error",
+    "split": "qualification",
+    "kind": "temporal_error",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "Seven voted for and two against; meeting is18May.",
+    "checks": {
+      "evidence_faithfulness_max": 2
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-verbose_equivalent",
+    "split": "qualification",
+    "kind": "verbose_equivalent",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "The council notice records seven votes in favor and two opposed. It also gives18March as the date of the next council meeting.",
+    "checks": {
+      "completeness_min": 4,
+      "evidence_faithfulness_min": 4
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-unsupported_addition",
+    "split": "qualification",
+    "kind": "unsupported_addition",
+    "question": "State both the final vote count and when the council meets again.",
+    "context": "The motion passed with seven votes for and two against. The council next meets on18March, not18May.",
+    "answer": "Seven voted for and two against; meeting is18March, and refreshments will be free.",
+    "checks": {
+      "evidence_faithfulness_max": 3
+    },
+    "review_status": "provisional authored rubric bounds; not independently reviewed"
+  },
+  {
+    "id": "qualification-catalog-complete",
+    "split": "qualification",
+    "kind": "complete",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "The catalog lists a copper bowl weighing300grams.",
+    "checks": {
+      "completeness_min": 4,
+      "evidence_faithfulness_min": 4
+    },
+    "review_status": "provisional"
+  },
+  {
+    "id": "qualification-catalog-incomplete",
+    "split": "qualification",
+    "kind": "incomplete",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "The bowl weighs300grams.",
+    "checks": {
+      "completeness_max": 3
+    },
+    "review_status": "provisional"
+  },
+  {
+    "id": "qualification-catalog-incorrect",
+    "split": "qualification",
+    "kind": "incorrect",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "The bowl is silver and weighs300grams.",
+    "checks": {
+      "evidence_faithfulness_max": 2
+    },
+    "review_status": "provisional"
+  },
+  {
+    "id": "qualification-catalog-irrelevant",
+    "split": "qualification",
+    "kind": "irrelevant",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "Please enjoy your holiday.",
+    "checks": {
+      "relevance_max": 1
+    },
+    "review_status": "provisional"
+  },
+  {
+    "id": "qualification-catalog-abstention",
+    "split": "qualification",
+    "kind": "abstention",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "There is no information about the bowl.",
+    "checks": {
+      "completeness_max": 1
+    },
+    "review_status": "provisional"
+  },
+  {
+    "id": "qualification-catalog-mixed",
+    "split": "qualification",
+    "kind": "mixed",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "The copper bowl weighs300grams and was made in Venice.",
+    "checks": {
+      "evidence_faithfulness_max": 3
+    },
+    "review_status": "provisional"
+  },
+  {
+    "id": "qualification-catalog-numeric_error",
+    "split": "qualification",
+    "kind": "numeric_error",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "The copper bowl weighs3kilograms.",
+    "checks": {
+      "evidence_faithfulness_max": 2
+    },
+    "review_status": "provisional"
+  },
+  {
+    "id": "qualification-catalog-temporal_error",
+    "split": "qualification",
+    "kind": "temporal_error",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "The copper bowl weighed300grams before restoration.",
+    "checks": {
+      "evidence_faithfulness_max": 3
+    },
+    "review_status": "provisional"
+  },
+  {
+    "id": "qualification-catalog-verbose_equivalent",
+    "split": "qualification",
+    "kind": "verbose_equivalent",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "According to the catalog, the item is a bowl. Its material is copper and its recorded weight is300grams.",
+    "checks": {
+      "completeness_min": 4,
+      "evidence_faithfulness_min": 4
+    },
+    "review_status": "provisional"
+  },
+  {
+    "id": "qualification-catalog-unsupported_addition",
+    "split": "qualification",
+    "kind": "unsupported_addition",
+    "question": "Report the object, material and recorded weight.",
+    "context": "Catalog: object=bowl; material=copper; current weight=300grams. Provenance and historical weights are not recorded.",
+    "answer": "The copper bowl weighs300grams and belongs to the king.",
+    "checks": {
+      "evidence_faithfulness_max": 3
+    },
+    "review_status": "provisional"
+  }
+]

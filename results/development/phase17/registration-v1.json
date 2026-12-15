@@ -1,0 +1,67 @@
+{
+  "version": "phase17-v1",
+  "checkpoint": "e721cf1c7367de2e338e3fbd4bfa87e3187097f9",
+  "population": "same20sourcegroups/186commonpropositions; no new examples or extraction replacement",
+  "qualification": {
+    "accuracy": 0.95,
+    "critical_errors": 0,
+    "invalid": 0,
+    "review": "agent-authored provisional; independent review unavailable",
+    "prompt_tuning_after_qualification": false
+  },
+  "conditions": {
+    "E12": {
+      "hypothesis": "Retaining UNCERTAIN/INVALID and unsupported-without-conflict avoids policy-induced supported loss",
+      "change": "saved E8; REMOVE only CONTRADICTED with exact valid conflicting source quote, all other nonSUPPORTED REVIEW_REQUIRED; same normalized renderer",
+      "acceptance": "FP <16, TP>=11 (no more than1 additional missed error), no shared-anchor harm in source-patch variant",
+      "rejection": "negligible mitigation or unsupported precision claims; exact quote is provenance not proof"
+    },
+    "E12-source": {
+      "hypothesis": "Whole-anchor protection retains source wording and shared supported content",
+      "change": "E12 decisions with exact original full-anchor deletion only when every overlapping claim authorized and fully contained",
+      "acceptance": "same preservation/mitigation criteria plus no partial claim deletion",
+      "rejection": "otherwise retain as rejected diagnostic"
+    },
+    "E13": {
+      "hypothesis": "Lexical evidence-unit ordering can reduce distraction without discarding long-summary context",
+      "change": "same Qwen ordinary contract, claims/seed/context; reorder ALL original sentence evidence units by query token overlap only on seven Summary records; other13 exact E8 reuse",
+      "acceptance": "original-human Summary recall improves above0 without additional clean false positives; scrutinize implicit_true/annotation conflicts",
+      "rejection": "no benefit, semantic failure or context overflow; no prompt repair"
+    },
+    "E14": {
+      "hypothesis": "Unique exact-token alignment narrows broad anchors without changing bad-claim classification",
+      "change": "same saved E8 bad verdicts; use full normalized proposition token sequence only if unique exact contiguous original token match inside anchor; else preserve anchor; no partial editing",
+      "acceptance": "characterF1 > E8 with no recall loss; exact/IoU and cleanFP also reported",
+      "rejection": "no improvement or semantic mismatch; no gold-based span expansion"
+    },
+    "E15": {
+      "status": "deferred",
+      "reason": "Combine only individually supported interventions; source preservation alone is not sufficient"
+    },
+    "E16": {
+      "hypothesis": "MiniCheck Flan-T5-Large specialization reduces DeBERTa and instruction-model support errors",
+      "candidate": "lytang/MiniCheck-Flan-T5-Large",
+      "change": "same186claimpopulation; adapted covering2048token windows/64overlap; official predict: doc EOS claim and binary0/1decoder scores, fixed.5cutoff; standalone baseline only",
+      "acceptance": "fresh binary>=95%, zero critical/invalid, naturaljointFP/TP scrutiny; binary cannot qualifyfour-statecontract",
+      "scope": "one new model only; no sweep; fullCUDA prerequisite"
+    }
+  },
+  "evaluator_audit": "Existing Gemma3 claim contract on fresh48 fixtures; original answer rubric on30freshanswers plus10presentation perturbations; no revised reference promoted",
+  "inference_budget": {
+    "Qwen_fresh_claims": 48,
+    "Gemma_fresh_claims": 48,
+    "Gemma_answer_items": 40,
+    "E13_summary_claims": 58,
+    "T5_fixture_and_natural_pairs": 234,
+    "bounded_parse_retries": "existing3attempt schema contract; no semantic tuning"
+  },
+  "policy_selection": "Retain E8/E9 competing controls unless jointpreservation/mitigation+qualification+reference sensitivity supports replacement; no readiness without humans",
+  "statistics": "2000sourcegroupbootstrapseed17017, micro/macro eligibility, pairedsamegroups; no significance claim",
+  "forbidden": {
+    "pilot": true,
+    "final": true,
+    "lab": true,
+    "new_records": true,
+    "human_label_fabrication": true
+  }
+}

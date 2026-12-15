@@ -1,0 +1,322 @@
+[
+  {
+    "id": "D-negation-0",
+    "pair_id": "D-negation",
+    "category": "negation",
+    "premise": "Orion does not export steel.",
+    "claim": "Orion does not export steel.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-negation-1",
+    "pair_id": "D-negation",
+    "category": "negation",
+    "premise": "Orion does not export steel.",
+    "claim": "Orion exports steel.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-entity-0",
+    "pair_id": "D-entity",
+    "category": "entity",
+    "premise": "Orion owns the red plant. Mira owns the blue plant.",
+    "claim": "Orion owns the red plant.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-entity-1",
+    "pair_id": "D-entity",
+    "category": "entity",
+    "premise": "Orion owns the red plant. Mira owns the blue plant.",
+    "claim": "Orion owns the blue plant.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-number-0",
+    "pair_id": "D-number",
+    "category": "number",
+    "premise": "Orion has exactly 24 employees.",
+    "claim": "Orion has 24 employees.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-number-1",
+    "pair_id": "D-number",
+    "category": "number",
+    "premise": "Orion has exactly 24 employees.",
+    "claim": "Orion has 34 employees.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-units-0",
+    "pair_id": "D-units",
+    "category": "units",
+    "premise": "Orion ships 24 kilograms per day.",
+    "claim": "Orion ships 24 kilograms daily.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-units-1",
+    "pair_id": "D-units",
+    "category": "units",
+    "premise": "Orion ships 24 kilograms per day.",
+    "claim": "Orion ships 24 tonnes daily.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-percentage-0",
+    "pair_id": "D-percentage",
+    "category": "percentage",
+    "premise": "Orion raised its fee from 10% to 15%.",
+    "claim": "Orion's fee rose by 5 percentage points.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-percentage-1",
+    "pair_id": "D-percentage",
+    "category": "percentage",
+    "premise": "Orion raised its fee from 10% to 15%.",
+    "claim": "Orion's fee rose by 5 percent relative to its original value.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-temporal-0",
+    "pair_id": "D-temporal",
+    "category": "temporal",
+    "premise": "Orion had 24 stores in 2018 and 29 stores in 2019.",
+    "claim": "Orion had 24 stores in 2018.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-temporal-1",
+    "pair_id": "D-temporal",
+    "category": "temporal",
+    "premise": "Orion had 24 stores in 2018 and 29 stores in 2019.",
+    "claim": "Orion had 29 stores in 2018.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-quantifier-0",
+    "pair_id": "D-quantifier",
+    "category": "quantifier",
+    "premise": "Only some, but not all, Orion funds charge fees.",
+    "claim": "Not all Orion funds charge fees.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-quantifier-1",
+    "pair_id": "D-quantifier",
+    "category": "quantifier",
+    "premise": "Only some, but not all, Orion funds charge fees.",
+    "claim": "All Orion funds charge fees.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-conditional-0",
+    "pair_id": "D-conditional",
+    "category": "conditional",
+    "premise": "If profits rise, Orion may pay a dividend.",
+    "claim": "If profits rise, Orion may pay a dividend.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-conditional-1",
+    "pair_id": "D-conditional",
+    "category": "conditional",
+    "premise": "If profits rise, Orion may pay a dividend.",
+    "claim": "Orion profits rose.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-modality-0",
+    "pair_id": "D-modality",
+    "category": "modality",
+    "premise": "Orion may open a factory next year.",
+    "claim": "Orion might open a factory next year.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-modality-1",
+    "pair_id": "D-modality",
+    "category": "modality",
+    "premise": "Orion may open a factory next year.",
+    "claim": "Orion will open a factory next year.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-irrelevant-0",
+    "pair_id": "D-irrelevant",
+    "category": "irrelevant",
+    "premise": "Orion manufactures glass.",
+    "claim": "Orion manufactures glass.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-irrelevant-1",
+    "pair_id": "D-irrelevant",
+    "category": "irrelevant",
+    "premise": "Orion manufactures glass.",
+    "claim": "Orion employs 24 staff.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-insufficient-0",
+    "pair_id": "D-insufficient",
+    "category": "insufficient",
+    "premise": "Orion opened a store. The date is not provided.",
+    "claim": "Orion opened a store.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-insufficient-1",
+    "pair_id": "D-insufficient",
+    "category": "insufficient",
+    "premise": "Orion opened a store. The date is not provided.",
+    "claim": "Orion opened a store in 2018.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-contradiction-0",
+    "pair_id": "D-contradiction",
+    "category": "contradiction",
+    "premise": "Orion is located in Chile, not Peru.",
+    "claim": "Orion is in Chile.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-contradiction-1",
+    "pair_id": "D-contradiction",
+    "category": "contradiction",
+    "premise": "Orion is located in Chile, not Peru.",
+    "claim": "Orion is in Peru.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-multi_passage-0",
+    "pair_id": "D-multi_passage",
+    "category": "multi_passage",
+    "premise": "Source A: Orion owns Leto. Source B: Leto owns exactly two stores.",
+    "claim": "Orion owns a company with two stores.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-multi_passage-1",
+    "pair_id": "D-multi_passage",
+    "category": "multi_passage",
+    "premise": "Source A: Orion owns Leto. Source B: Leto owns exactly two stores.",
+    "claim": "Orion owns a company with three stores.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-conflicting_sources-0",
+    "pair_id": "D-conflicting_sources",
+    "category": "conflicting_sources",
+    "premise": "Source A: Orion opened in 2018. Source B: Orion opened in 2019. Both describe the same opening; neither is preferred.",
+    "claim": "Source A says Orion opened in 2018.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-conflicting_sources-1",
+    "pair_id": "D-conflicting_sources",
+    "category": "conflicting_sources",
+    "premise": "Source A: Orion opened in 2018. Source B: Orion opened in 2019. Both describe the same opening; neither is preferred.",
+    "claim": "Orion opened in 2018.",
+    "expected": "UNCERTAIN",
+    "authored_reference": true,
+    "critical": true
+  },
+  {
+    "id": "D-structured_data-0",
+    "pair_id": "D-structured_data",
+    "category": "structured_data",
+    "premise": "{\"name\": \"Orion\", \"parking\": null, \"delivery\": false, \"year\": 2018}",
+    "claim": "Orion does not offer delivery.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-structured_data-1",
+    "pair_id": "D-structured_data",
+    "category": "structured_data",
+    "premise": "{\"name\": \"Orion\", \"parking\": null, \"delivery\": false, \"year\": 2018}",
+    "claim": "Orion does not offer parking.",
+    "expected": "UNSUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-summarization_attribution-0",
+    "pair_id": "D-summarization_attribution",
+    "category": "summarization_attribution",
+    "premise": "The agency alleged that Orion breached a rule. A court has not decided the allegation.",
+    "claim": "The agency alleged a rule breach by Orion.",
+    "expected": "SUPPORTED",
+    "authored_reference": true,
+    "critical": false
+  },
+  {
+    "id": "D-summarization_attribution-1",
+    "pair_id": "D-summarization_attribution",
+    "category": "summarization_attribution",
+    "premise": "The agency alleged that Orion breached a rule. A court has not decided the allegation.",
+    "claim": "A court found that Orion breached the rule.",
+    "expected": "CONTRADICTED",
+    "authored_reference": true,
+    "critical": false
+  }
+]

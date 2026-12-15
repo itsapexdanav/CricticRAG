@@ -39,8 +39,12 @@ def main():
         ranked=hybrid_search(q["question"],index,dense,corpus,args.k,candidate_k,int(retrieval_config.get("rrf_constant",60)),reranker)
         ids=[x["chunk_id"] for x in ranked]; gold=q["ground_truth_chunks"]
         rows.append({"id":q["id"],"question":q["question"],"retrieved_ids":ids,"retrieval_details":[{"chunk_id":x["chunk_id"],"score":x["retrieval_score"],"source_ranks":x["source_ranks"],"rrf_score":x.get("rrf_score")} for x in ranked],"gold_ids":gold,"recall_at_k":evidence_recall(ids,gold,args.k),"hit_at_k":query_hit_rate(ids,gold,args.k)})
-    out=Path(args.output); out.parent.mkdir(parents=True,exist_ok=True)
-    summary={"dataset":"FiQA-2018 BEIR","split":args.split,"retrieval":{"method":"BM25 + dense + RRF"+(" + cross-encoder reranker" if reranker else ""),"dense_model":dense_model,"reranker_model":reranker_name,"candidate_k":candidate_k,"k":args.k,"rrf_constant":int(retrieval_config.get("rrf_constant",60))},"processed":len(rows),"question_level_evidence_hit_rate":sum(r["hit_at_k"] or 0 for r in rows)/len(rows) if rows else None,"evidence_set_recall":sum(r["recall_at_k"] or 0 for r in rows)/len(rows) if rows else None,"per_example":rows,"note":"Retrieval metrics only; FiQA qrels are relevance labels, not human claim annotations or answer references."}
+    out=Path(args.output)
+    if out.exists(): raise FileExistsError('Refusing to overwrite retrieval results; choose a new output path')
+    out.parent.mkdir(parents=True,exist_ok=True)
+    hits=[r['hit_at_k'] for r in rows if r['hit_at_k'] is not None]
+    recalls=[r['recall_at_k'] for r in rows if r['recall_at_k'] is not None]
+    summary={"dataset":"FiQA-2018 BEIR","split":args.split,"retrieval":{"method":"BM25 + dense + RRF"+(" + cross-encoder reranker" if reranker else ""),"dense_model":dense_model,"reranker_model":reranker_name,"candidate_k":candidate_k,"k":args.k,"rrf_constant":int(retrieval_config.get("rrf_constant",60))},"processed":len(rows),"eligible_hit_queries":len(hits),"eligible_recall_queries":len(recalls),"question_level_evidence_hit_rate":sum(hits)/len(hits) if hits else None,"evidence_set_recall":sum(recalls)/len(recalls) if recalls else None,"per_example":rows,"note":"Retrieval metrics only; FiQA qrels are relevance labels, not human claim annotations or answer references."}
     out.write_text(json.dumps(summary,indent=2,ensure_ascii=False),encoding="utf-8")
     print(json.dumps({k:v for k,v in summary.items() if k!="per_example"},indent=2))
 

@@ -1,0 +1,259 @@
+{
+  "run": "results\\smoke\\paired\\smoke-20261206-v2r2",
+  "network_allowed": false,
+  "checks": [
+    {
+      "view": "overview",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "overview",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "query_explorer",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "query_explorer",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "query_explorer",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "evidence_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "evidence_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "evidence_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "claims_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "claims_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "claims_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "citations_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "citations_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "citations_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "models_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "models_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "models_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ablations_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ablations_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "ablations_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "errors_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "errors_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "errors_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "gpu_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "gpu_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "gpu_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "human_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "human_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "human_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "export_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "export_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "export_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "policy_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "policy_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "policy_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "disagreement_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "disagreement_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "disagreement_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "localization_view",
+      "dataset": "All",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "localization_view",
+      "dataset": "fiqa",
+      "passed": true,
+      "exceptions": []
+    },
+    {
+      "view": "localization_view",
+      "dataset": "ragtruth",
+      "passed": true,
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}
