@@ -1,0 +1,1066 @@
+{
+  "status": "completed exploratory finalization",
+  "selected_methodology": "Unchanged E8 primary; E9 competing; pinned MiniCheck T5 external baseline; E1 original response; E4 historical development",
+  "evaluated_samples": {
+    "ragtruth_development_reused": 20,
+    "ragtruth_pilot": 15,
+    "ragtruth_final": 100,
+    "aggrefact_development": 50,
+    "aggrefact_test": 300
+  },
+  "ragtruth_final": [
+    {
+      "population": "final",
+      "task": "All",
+      "records": 100,
+      "claims": 862,
+      "method": "E1",
+      "tp": 0,
+      "fp": 0,
+      "fn": 48,
+      "tn": 808,
+      "supported_retention": 1.0,
+      "supported_retention_numerator": 808,
+      "supported_retention_denominator": 808,
+      "supported_loss": 0.0,
+      "supported_loss_numerator": 0,
+      "supported_loss_denominator": 808,
+      "removal_precision_evaluable": null,
+      "removal_precision_evaluable_numerator": 0,
+      "removal_precision_evaluable_denominator": 0,
+      "removal_recall_evaluable": 0.0,
+      "removal_recall_evaluable_numerator": 0,
+      "removal_recall_evaluable_denominator": 48,
+      "removal_f1_evaluable": 0.0,
+      "removal_f1_evaluable_numerator": 0,
+      "removal_f1_evaluable_denominator": 48,
+      "baseline_unsupported_rate": 0.056074766355140186,
+      "baseline_unsupported_rate_numerator": 48,
+      "baseline_unsupported_rate_denominator": 856,
+      "final_unsupported_rate": 0.056074766355140186,
+      "final_unsupported_rate_numerator": 48,
+      "final_unsupported_rate_denominator": 856,
+      "fixed_denominator_residual_rate": 0.056074766355140186,
+      "fixed_denominator_residual_rate_numerator": 48,
+      "fixed_denominator_residual_rate_denominator": 856,
+      "evaluation_coverage": 0.9930394431554525,
+      "evaluation_coverage_numerator": 856,
+      "evaluation_coverage_denominator": 862,
+      "character_precision": null,
+      "character_precision_numerator": null,
+      "character_precision_denominator": null,
+      "character_recall": null,
+      "character_recall_numerator": null,
+      "character_recall_denominator": null,
+      "character_f1": null,
+      "character_f1_numerator": null,
+      "character_f1_denominator": null,
+      "exact_span_f1": null,
+      "exact_span_f1_numerator": null,
+      "exact_span_f1_denominator": null,
+      "human_response_precision": null,
+      "human_response_precision_numerator": null,
+      "human_response_precision_denominator": null,
+      "human_response_recall": null,
+      "human_response_recall_numerator": null,
+      "human_response_recall_denominator": null,
+      "human_response_f1": null,
+      "human_response_f1_numerator": null,
+      "human_response_f1_denominator": null,
+      "human_IoU_0.5_f1": null,
+      "clean_false_positive_rate": null,
+      "abstention": 0.0
+    },
+    {
+      "population": "final",
+      "task": "All",
+      "records": 100,
+      "claims": 862,
+      "method": "E8",
+      "tp": 34,
+      "fp": 101,
+      "fn": 14,
+      "tn": 707,
+      "supported_retention": 0.875,
+      "supported_retention_numerator": 707,
+      "supported_retention_denominator": 808,
+      "supported_loss": 0.125,
+      "supported_loss_numerator": 101,
+      "supported_loss_denominator": 808,
+      "removal_precision_evaluable": 0.2518518518518518,
+      "removal_precision_evaluable_numerator": 34,
+      "removal_precision_evaluable_denominator": 135,
+      "removal_recall_evaluable": 0.7083333333333334,
+      "removal_recall_evaluable_numerator": 34,
+      "removal_recall_evaluable_denominator": 48,
+      "removal_f1_evaluable": 0.37158469945355194,
+      "removal_f1_evaluable_numerator": 68,
+      "removal_f1_evaluable_denominator": 183,
+      "baseline_unsupported_rate": 0.056074766355140186,
+      "baseline_unsupported_rate_numerator": 48,
+      "baseline_unsupported_rate_denominator": 856,
+      "final_unsupported_rate": 0.019417475728155338,
+      "final_unsupported_rate_numerator": 14,
+      "final_unsupported_rate_denominator": 721,
+      "fixed_denominator_residual_rate": 0.016355140186915886,
+      "fixed_denominator_residual_rate_numerator": 14,
+      "fixed_denominator_residual_rate_denominator": 856,
+      "evaluation_coverage": 0.9930394431554525,
+      "evaluation_coverage_numerator": 856,
+      "evaluation_coverage_denominator": 862,
+      "character_precision": 0.22215951843491347,
+      "character_precision_numerator": 1181,
+      "character_precision_denominator": 5316,
+      "character_recall": 0.3464359049574655,
+      "character_recall_numerator": 1181,
+      "character_recall_denominator": 3409,
+      "character_f1": 0.2707163323782235,
+      "character_f1_numerator": 2362,
+      "character_f1_denominator": 8725,
+      "exact_span_f1": 0.0,
+      "exact_span_f1_numerator": 0,
+      "exact_span_f1_denominator": 117,
+      "human_response_precision": 0.625,
+      "human_response_precision_numerator": 20,
+      "human_response_precision_denominator": 32,
+      "human_response_recall": 0.5263157894736842,
+      "human_response_recall_numerator": 20,
+      "human_response_recall_denominator": 38,
+      "human_response_f1": 0.5714285714285714,
+      "human_response_f1_numerator": 40,
+      "human_response_f1_denominator": 70,
+      "human_IoU_0.5_f1": 0.08547008547008547,
+      "clean_false_positive_rate": 0.1935483870967742,
+      "abstention": 0.02
+    },
+    {
+      "population": "final",
+      "task": "All",
+      "records": 100,
+      "claims": 862,
+      "method": "E9",
+      "tp": 30,
+      "fp": 48,
+      "fn": 18,
+      "tn": 760,
+      "supported_retention": 0.9405940594059405,
+      "supported_retention_numerator": 760,
+      "supported_retention_denominator": 808,
+      "supported_loss": 0.0594059405940594,
+      "supported_loss_numerator": 48,
+      "supported_loss_denominator": 808,
+      "removal_precision_evaluable": 0.38461538461538464,
+      "removal_precision_evaluable_numerator": 30,
+      "removal_precision_evaluable_denominator": 78,
+      "removal_recall_evaluable": 0.625,
+      "removal_recall_evaluable_numerator": 30,
+      "removal_recall_evaluable_denominator": 48,
+      "removal_f1_evaluable": 0.47619047619047616,
+      "removal_f1_evaluable_numerator": 60,
+      "removal_f1_evaluable_denominator": 126,
+      "baseline_unsupported_rate": 0.056074766355140186,
+      "baseline_unsupported_rate_numerator": 48,
+      "baseline_unsupported_rate_denominator": 856,
+      "final_unsupported_rate": 0.02313624678663239,
+      "final_unsupported_rate_numerator": 18,
+      "final_unsupported_rate_denominator": 778,
+      "fixed_denominator_residual_rate": 0.02102803738317757,
+      "fixed_denominator_residual_rate_numerator": 18,
+      "fixed_denominator_residual_rate_denominator": 856,
+      "evaluation_coverage": 0.9930394431554525,
+      "evaluation_coverage_numerator": 856,
+      "evaluation_coverage_denominator": 862,
+      "character_precision": 0.3719037508846426,
+      "character_precision_numerator": 1051,
+      "character_precision_denominator": 2826,
+      "character_recall": 0.30830155470812554,
+      "character_recall_numerator": 1051,
+      "character_recall_denominator": 3409,
+      "character_f1": 0.33712910986367284,
+      "character_f1_numerator": 2102,
+      "character_f1_denominator": 6235,
+      "exact_span_f1": 0.0,
+      "exact_span_f1_numerator": 0,
+      "exact_span_f1_denominator": 98,
+      "human_response_precision": 0.6666666666666666,
+      "human_response_precision_numerator": 16,
+      "human_response_precision_denominator": 24,
+      "human_response_recall": 0.42105263157894735,
+      "human_response_recall_numerator": 16,
+      "human_response_recall_denominator": 38,
+      "human_response_f1": 0.5161290322580645,
+      "human_response_f1_numerator": 32,
+      "human_response_f1_denominator": 62,
+      "human_IoU_0.5_f1": 0.10204081632653061,
+      "clean_false_positive_rate": 0.12903225806451613,
+      "abstention": 0.01
+    },
+    {
+      "population": "final",
+      "task": "All",
+      "records": 100,
+      "claims": 862,
+      "method": "MiniCheck",
+      "tp": 38,
+      "fp": 220,
+      "fn": 10,
+      "tn": 588,
+      "supported_retention": 0.7277227722772277,
+      "supported_retention_numerator": 588,
+      "supported_retention_denominator": 808,
+      "supported_loss": 0.2722772277227723,
+      "supported_loss_numerator": 220,
+      "supported_loss_denominator": 808,
+      "removal_precision_evaluable": 0.14728682170542637,
+      "removal_precision_evaluable_numerator": 38,
+      "removal_precision_evaluable_denominator": 258,
+      "removal_recall_evaluable": 0.7916666666666666,
+      "removal_recall_evaluable_numerator": 38,
+      "removal_recall_evaluable_denominator": 48,
+      "removal_f1_evaluable": 0.24836601307189543,
+      "removal_f1_evaluable_numerator": 76,
+      "removal_f1_evaluable_denominator": 306,
+      "baseline_unsupported_rate": 0.056074766355140186,
+      "baseline_unsupported_rate_numerator": 48,
+      "baseline_unsupported_rate_denominator": 856,
+      "final_unsupported_rate": 0.016722408026755852,
+      "final_unsupported_rate_numerator": 10,
+      "final_unsupported_rate_denominator": 598,
+      "fixed_denominator_residual_rate": 0.011682242990654205,
+      "fixed_denominator_residual_rate_numerator": 10,
+      "fixed_denominator_residual_rate_denominator": 856,
+      "evaluation_coverage": 0.9930394431554525,
+      "evaluation_coverage_numerator": 856,
+      "evaluation_coverage_denominator": 862,
+      "character_precision": 0.0897602456596197,
+      "character_precision_numerator": 2280,
+      "character_precision_denominator": 25401,
+      "character_recall": 0.6688178351422704,
+      "character_recall_numerator": 2280,
+      "character_recall_denominator": 3409,
+      "character_f1": 0.15827837556404026,
+      "character_f1_numerator": 4560,
+      "character_f1_denominator": 28810,
+      "exact_span_f1": 0.0,
+      "exact_span_f1_numerator": 0,
+      "exact_span_f1_denominator": 287,
+      "human_response_precision": 0.5614035087719298,
+      "human_response_precision_numerator": 32,
+      "human_response_precision_denominator": 57,
+      "human_response_recall": 0.8421052631578947,
+      "human_response_recall_numerator": 32,
+      "human_response_recall_denominator": 38,
+      "human_response_f1": 0.6736842105263158,
+      "human_response_f1_numerator": 64,
+      "human_response_f1_denominator": 95,
+      "human_IoU_0.5_f1": 0.05574912891986063,
+      "clean_false_positive_rate": 0.4032258064516129,
+      "abstention": 0.03
+    }
+  ],
+  "aggrefact_test": [
+    {
+      "population": "test",
+      "method": "E8",
+      "records": 300,
+      "tp": 47,
+      "fp": 11,
+      "fn": 48,
+      "tn": 120,
+      "accuracy_full": 0.5566666666666666,
+      "answered_precision": 0.8103448275862069,
+      "answered_recall": 0.49473684210526314,
+      "answered_f1": 0.6143790849673203,
+      "answered_specificity": 0.916030534351145,
+      "classification_coverage": 0.7533333333333333,
+      "abstention_rate": 0.22333333333333333,
+      "invalid_rate": 0.023333333333333334,
+      "balanced_accuracy_full": 0.5566666666666666,
+      "macro_balanced_accuracy": 0.5566666666666666
+    },
+    {
+      "population": "test",
+      "method": "E9",
+      "records": 300,
+      "tp": 28,
+      "fp": 7,
+      "fn": 68,
+      "tn": 126,
+      "accuracy_full": 0.5133333333333333,
+      "answered_precision": 0.8,
+      "answered_recall": 0.2916666666666667,
+      "answered_f1": 0.42748091603053434,
+      "answered_specificity": 0.9473684210526315,
+      "classification_coverage": 0.7633333333333333,
+      "abstention_rate": 0.21333333333333335,
+      "invalid_rate": 0.023333333333333334,
+      "balanced_accuracy_full": 0.5133333333333333,
+      "macro_balanced_accuracy": 0.5133333333333333
+    },
+    {
+      "population": "test",
+      "method": "MiniCheck",
+      "records": 300,
+      "tp": 108,
+      "fp": 22,
+      "fn": 42,
+      "tn": 128,
+      "accuracy_full": 0.7866666666666666,
+      "answered_precision": 0.8307692307692308,
+      "answered_recall": 0.72,
+      "answered_f1": 0.7714285714285715,
+      "answered_specificity": 0.8533333333333334,
+      "classification_coverage": 1.0,
+      "abstention_rate": 0.0,
+      "invalid_rate": 0.0,
+      "balanced_accuracy_full": 0.7866666666666666,
+      "macro_balanced_accuracy": 0.7866666666666667
+    }
+  ],
+  "validation": {
+    "checks": 60,
+    "passed": true,
+    "essential_tests": {
+      "tests": 33,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "full_tests": {
+      "tests": 93,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "dashboard_checks": 48,
+    "dashboard_pages": 6,
+    "recorded_new_llm_calls": 3780,
+    "all_recorded_new_calls_passed_fullGPU_checks": true
+  },
+  "engineering_recovery": {
+    "NVML_interruption_logged": true,
+    "Windows_export_locks_logged": true,
+    "local_backend_timeout_logged": true,
+    "only_checkpoint_IO_retry_changed": true,
+    "checkpoint_IO_boundary_tests_passed": 7,
+    "scientific_contracts_unchanged": true,
+    "unrecorded_failed_attempt_count": "unknown; excluded from recorded-call totals"
+  },
+  "historical_preservation": {
+    "full_recovery_archive": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission_history\\criticrag-complete-recovery-20261207.zip",
+    "full_recovery_files": 46773,
+    "full_recovery_sha256": "2ff10555425ae807be4890610611562676fe7a7ac3631a61287cb31627f16537",
+    "historical_archive": {
+      "path": "submission_history\\criticrag-historical-research.zip",
+      "sha256": "652eef5305e9eb02c5cf24d01f3b867e65be1120b45e1331183098af853fed9c",
+      "files": 968,
+      "bytes": 86988965,
+      "verification": "ZIP CRC and every archived member SHA256 verified"
+    }
+  },
+  "cleanup": {
+    "classifications": {
+      "ARCHIVE": 848,
+      "CONSOLIDATE": 94,
+      "KEEP_ACTIVE": 34
+    },
+    "cache_deletion": {
+      "removed_files": [
+        {
+          "bytes": 39,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\.gitignore"
+        },
+        {
+          "bytes": 191,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\CACHEDIR.TAG"
+        },
+        {
+          "bytes": 310,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\README.md"
+        },
+        {
+          "bytes": 2,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\v\\cache\\lastfailed"
+        },
+        {
+          "bytes": 7473,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache\\v\\cache\\nodeids"
+        },
+        {
+          "bytes": 430,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\__pycache__\\test_verifier_model.cpython-311.pyc"
+        },
+        {
+          "bytes": 5823,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\audited_verification.cpython-311.pyc"
+        },
+        {
+          "bytes": 6920,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\correction.cpython-311.pyc"
+        },
+        {
+          "bytes": 6200,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\development_correction.cpython-311.pyc"
+        },
+        {
+          "bytes": 1279,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\evidence_checker.cpython-311.pyc"
+        },
+        {
+          "bytes": 8016,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\evidence_selection.cpython-311.pyc"
+        },
+        {
+          "bytes": 8201,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\nli.cpython-311.pyc"
+        },
+        {
+          "bytes": 8427,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\verification.cpython-311.pyc"
+        },
+        {
+          "bytes": 8248,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\verifier.cpython-311.pyc"
+        },
+        {
+          "bytes": 233,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 17226,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\development.cpython-311.pyc"
+        },
+        {
+          "bytes": 1349,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\exports.cpython-311.pyc"
+        },
+        {
+          "bytes": 6763,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\loaders.cpython-311.pyc"
+        },
+        {
+          "bytes": 11108,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\phase16.cpython-311.pyc"
+        },
+        {
+          "bytes": 16590,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\phase17.cpython-311.pyc"
+        },
+        {
+          "bytes": 258,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 5158,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\distributed\\__pycache__\\controller.cpython-311.pyc"
+        },
+        {
+          "bytes": 9511,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\distributed\\__pycache__\\queue.cpython-311.pyc"
+        },
+        {
+          "bytes": 252,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\distributed\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 4700,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\aggregate.cpython-311.pyc"
+        },
+        {
+          "bytes": 3622,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\answer_metrics.cpython-311.pyc"
+        },
+        {
+          "bytes": 4829,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\citation_metrics.cpython-311.pyc"
+        },
+        {
+          "bytes": 14820,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\development_metrics.cpython-311.pyc"
+        },
+        {
+          "bytes": 10315,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\human_annotations.cpython-311.pyc"
+        },
+        {
+          "bytes": 913,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\independent.cpython-311.pyc"
+        },
+        {
+          "bytes": 15322,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\paired_metrics.cpython-311.pyc"
+        },
+        {
+          "bytes": 1076,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\retrieval_metrics.cpython-311.pyc"
+        },
+        {
+          "bytes": 11834,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\run_summary.cpython-311.pyc"
+        },
+        {
+          "bytes": 3510,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\semantic_citations.cpython-311.pyc"
+        },
+        {
+          "bytes": 2256,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\statistical_tests.cpython-311.pyc"
+        },
+        {
+          "bytes": 242,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 1428,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\ablations.cpython-311.pyc"
+        },
+        {
+          "bytes": 3847,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\calculate_metrics.cpython-311.pyc"
+        },
+        {
+          "bytes": 6800,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\export_run.cpython-311.pyc"
+        },
+        {
+          "bytes": 9868,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\model_comparison.cpython-311.pyc"
+        },
+        {
+          "bytes": 15638,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_audit.cpython-311.pyc"
+        },
+        {
+          "bytes": 2213,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_fixtures.cpython-311.pyc"
+        },
+        {
+          "bytes": 7263,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_nli_probe.cpython-311.pyc"
+        },
+        {
+          "bytes": 10067,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_qualify.cpython-311.pyc"
+        },
+        {
+          "bytes": 32162,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\phase15_run.cpython-311.pyc"
+        },
+        {
+          "bytes": 7709,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\qualify_encoders.cpython-311.pyc"
+        },
+        {
+          "bytes": 8784,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\run_baseline.cpython-311.pyc"
+        },
+        {
+          "bytes": 1216,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\run_critic.cpython-311.pyc"
+        },
+        {
+          "bytes": 54504,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\run_paired.cpython-311.pyc"
+        },
+        {
+          "bytes": 13059,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\run_rag.cpython-311.pyc"
+        },
+        {
+          "bytes": 9024,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\sampling.cpython-311.pyc"
+        },
+        {
+          "bytes": 9989,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\storage.cpython-311.pyc"
+        },
+        {
+          "bytes": 225,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 48301,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\aggregate.cpython-311.pyc"
+        },
+        {
+          "bytes": 4751,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\cli.cpython-311.pyc"
+        },
+        {
+          "bytes": 15407,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\closeout.cpython-311.pyc"
+        },
+        {
+          "bytes": 6257,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\dashboard_validate.cpython-311.pyc"
+        },
+        {
+          "bytes": 22033,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\data.cpython-311.pyc"
+        },
+        {
+          "bytes": 30458,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\package.cpython-311.pyc"
+        },
+        {
+          "bytes": 64146,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\publication.cpython-311.pyc"
+        },
+        {
+          "bytes": 19320,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\runner.cpython-311.pyc"
+        },
+        {
+          "bytes": 7592,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\runtime.cpython-311.pyc"
+        },
+        {
+          "bytes": 2305,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\status.cpython-311.pyc"
+        },
+        {
+          "bytes": 32293,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\validate.cpython-311.pyc"
+        },
+        {
+          "bytes": 246,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 4058,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\audited_extraction.cpython-311.pyc"
+        },
+        {
+          "bytes": 12614,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\claim_extractor.cpython-311.pyc"
+        },
+        {
+          "bytes": 15920,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\generator.cpython-311.pyc"
+        },
+        {
+          "bytes": 3476,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\source_alignment.cpython-311.pyc"
+        },
+        {
+          "bytes": 4064,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\token_budget.cpython-311.pyc"
+        },
+        {
+          "bytes": 237,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 3808,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\discovery.cpython-311.pyc"
+        },
+        {
+          "bytes": 7827,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\lifecycle.cpython-311.pyc"
+        },
+        {
+          "bytes": 5821,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\policy.cpython-311.pyc"
+        },
+        {
+          "bytes": 4923,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\telemetry.cpython-311.pyc"
+        },
+        {
+          "bytes": 245,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 7450,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\ingestion\\__pycache__\\fiqa.cpython-311.pyc"
+        },
+        {
+          "bytes": 6196,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\ingestion\\__pycache__\\ragtruth.cpython-311.pyc"
+        },
+        {
+          "bytes": 224,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\ingestion\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 3056,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\metrics\\__pycache__\\phase15.cpython-311.pyc"
+        },
+        {
+          "bytes": 266,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\metrics\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 2827,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\data.cpython-311.pyc"
+        },
+        {
+          "bytes": 10238,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\evaluation.cpython-311.pyc"
+        },
+        {
+          "bytes": 7351,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\localization.cpython-311.pyc"
+        },
+        {
+          "bytes": 5743,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\verification.cpython-311.pyc"
+        },
+        {
+          "bytes": 238,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 15699,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\evaluation.cpython-311.pyc"
+        },
+        {
+          "bytes": 11189,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\human.cpython-311.pyc"
+        },
+        {
+          "bytes": 3505,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\io.cpython-311.pyc"
+        },
+        {
+          "bytes": 12972,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\mechanisms.cpython-311.pyc"
+        },
+        {
+          "bytes": 259,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 3452,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\additional_retrieval.cpython-311.pyc"
+        },
+        {
+          "bytes": 4113,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\paired.cpython-311.pyc"
+        },
+        {
+          "bytes": 7894,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\schemas.cpython-311.pyc"
+        },
+        {
+          "bytes": 1504,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\spans.cpython-311.pyc"
+        },
+        {
+          "bytes": 222,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 8102,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\bm25.cpython-311.pyc"
+        },
+        {
+          "bytes": 9192,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\dense_search.cpython-311.pyc"
+        },
+        {
+          "bytes": 2527,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\hybrid.cpython-311.pyc"
+        },
+        {
+          "bytes": 5215,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\reranker.cpython-311.pyc"
+        },
+        {
+          "bytes": 4587,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\rrf.cpython-311.pyc"
+        },
+        {
+          "bytes": 223,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 5958,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\scripts\\__pycache__\\phase16_extraction_guard.cpython-311.pyc"
+        },
+        {
+          "bytes": 39,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\.gitignore"
+        },
+        {
+          "bytes": 191,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\CACHEDIR.TAG"
+        },
+        {
+          "bytes": 310,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\README.md"
+        },
+        {
+          "bytes": 94,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\v\\cache\\lastfailed"
+        },
+        {
+          "bytes": 2756,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache\\v\\cache\\nodeids"
+        },
+        {
+          "bytes": 14841,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\evaluation\\__pycache__\\development_metrics.cpython-311.pyc"
+        },
+        {
+          "bytes": 15343,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\evaluation\\__pycache__\\paired_metrics.cpython-311.pyc"
+        },
+        {
+          "bytes": 263,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\evaluation\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 10010,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\experiments\\__pycache__\\storage.cpython-311.pyc"
+        },
+        {
+          "bytes": 246,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\experiments\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 5848,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__\\audited_verification.cpython-311.pyc"
+        },
+        {
+          "bytes": 6945,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__\\correction.cpython-311.pyc"
+        },
+        {
+          "bytes": 8452,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__\\verification.cpython-311.pyc"
+        },
+        {
+          "bytes": 258,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 48348,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\aggregate.cpython-311.pyc"
+        },
+        {
+          "bytes": 4773,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\cli.cpython-311.pyc"
+        },
+        {
+          "bytes": 22055,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\data.cpython-311.pyc"
+        },
+        {
+          "bytes": 19342,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\runner.cpython-311.pyc"
+        },
+        {
+          "bytes": 7614,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\runtime.cpython-311.pyc"
+        },
+        {
+          "bytes": 268,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 4083,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__\\audited_extraction.cpython-311.pyc"
+        },
+        {
+          "bytes": 12639,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__\\claim_extractor.cpython-311.pyc"
+        },
+        {
+          "bytes": 15945,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__\\generator.cpython-311.pyc"
+        },
+        {
+          "bytes": 262,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 3833,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\discovery.cpython-311.pyc"
+        },
+        {
+          "bytes": 7852,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\lifecycle.cpython-311.pyc"
+        },
+        {
+          "bytes": 5846,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\policy.cpython-311.pyc"
+        },
+        {
+          "bytes": 4948,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\telemetry.cpython-311.pyc"
+        },
+        {
+          "bytes": 270,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 3081,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\metrics\\__pycache__\\phase15.cpython-311.pyc"
+        },
+        {
+          "bytes": 291,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\metrics\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 10263,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\phase16\\__pycache__\\evaluation.cpython-311.pyc"
+        },
+        {
+          "bytes": 5768,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\phase16\\__pycache__\\verification.cpython-311.pyc"
+        },
+        {
+          "bytes": 263,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\phase16\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 7919,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\pipeline\\__pycache__\\schemas.cpython-311.pyc"
+        },
+        {
+          "bytes": 1529,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\pipeline\\__pycache__\\spans.cpython-311.pyc"
+        },
+        {
+          "bytes": 247,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\pipeline\\__pycache__\\__init__.cpython-311.pyc"
+        },
+        {
+          "bytes": 787,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__\\conftest.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 42578,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__\\test_contracts.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 19223,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__\\test_failure_boundaries.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 28734,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__\\test_submission.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 10789,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_additional_retrieval.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 46283,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_contracts.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 7893,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_dashboard.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 20447,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_failure_boundaries.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 8301,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_gpu_retrieval.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 31594,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_phase15.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 32853,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_phase16.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 49287,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_phase17.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 23395,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_runner.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 28722,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_submission.cpython-311-pytest-8.4.2.pyc"
+        },
+        {
+          "bytes": 20994,
+          "path": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__\\test_workflows.cpython-311-pytest-8.4.2.pyc"
+        }
+      ],
+      "directories": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.pytest_cache",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\critic\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\dashboard\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\distributed\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\evaluation\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\experiments\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\finalization\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\generation\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\gpu\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\ingestion\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\metrics\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase16\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\phase17\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\pipeline\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\retrieval\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\scripts\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\.pytest_cache",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\evaluation\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\experiments\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\critic\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\criticrag\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\generation\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\gpu\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\metrics\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\phase16\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\src\\pipeline\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\submission\\CriticRAG\\tests\\__pycache__",
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\tests\\__pycache__"
+      ],
+      "files": 155,
+      "protected": "Virtual environment, Git, model/dataset caches, SQLite and scientific artifacts retained",
+      "policy": "Verified first-party Python/test caches only",
+      "status": "completed",
+      "bytes": 1478461,
+      "review_required": []
+    },
+    "scientific_artifacts_deleted": 0,
+    "original_model_caches_retained": true
+  },
+  "completed": [
+    "All four predefined exploratory populations with E8/E9/MiniCheck",
+    "Historical development reused without inference",
+    "Original-human localization and separate automated correction scoring",
+    "Official-label AggreFact direct verification",
+    "Six-page dashboard and essential/full tests",
+    "Local completed-run no-call resume and clean-export resume",
+    "Simple methodology/metrics manuscript and figures"
+  ],
+  "not_executed": [
+    "Larger300-record RAGTruth reservation (100 fixed before outcomes)",
+    "Rejected development ablation reruns",
+    "New models or prompt sweeps",
+    "Laboratory deployment"
+  ],
+  "scientific_readiness": false,
+  "genuine_new_human_annotations": 0,
+  "clean_host_installation_tested": false,
+  "limitations": [
+    "Failed semantic qualification",
+    "Gemma correction reference reliability concerns",
+    "Pending genuine human preservation/adjudication",
+    "Adapted MiniCheck windowing and uncalibrated scores",
+    "Balanced sampled AggreFact is not full leaderboard",
+    "Potential training/pretraining contamination unknown",
+    "Single device and seed; exploratory results only"
+  ],
+  "paths": {
+    "clean_project": "submission/CriticRAG",
+    "submission_zip": "submission_dist/CriticRAG_Submission.zip",
+    "paper": "docs/FINAL_METHOD_AND_METRICS.pdf",
+    "paper_source": "docs/FINAL_METHOD_AND_METRICS.md",
+    "tables": "results/finalization/paper-tables.json",
+    "validation": "results/finalization/validation.json"
+  }
+}

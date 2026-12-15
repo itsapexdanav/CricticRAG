@@ -1,0 +1,15 @@
+# Final reproducibility record
+
+The frozen primary is E8; E9 and pinned MiniCheck T5 are comparisons. The protocol and model identities are in results/finalization/protocol.json. The predefined populations completed: RAGTruth15pilot/100held-out responses, plus the reused20development responses; LLM-AggreFact50development/300test supplied claims. Larger RAGTruth reservations were not executed. These are exploratory evaluations.
+
+Local validation passed 60checks. Essential clean-export tests: {'tests': 33, 'failures': 0, 'errors': 0, 'skipped': 0}. Full original-project tests: {'tests': 93, 'failures': 0, 'errors': 0, 'skipped': 0}. Dashboard validation passed 48checks across all6pages and available populations/task filters with network access denied. 3780new LLM calls passed full-GPU placement checks. MiniCheck CUDA pair/window counts and sampled device memory are in each population's cost.json.
+
+The validation invoked all4completed-run resumes and a clean-export pilot resume, comparing saved stage/event identities and output hashes. These checks repeated no successful model inference. This verifies checkpoint reuse on this host; fresh installation and stochastic replication were not tested. Python dependency pins and exact CPU tokenizer metadata are bundled; large model weights, the virtual environment and credentials are excluded.
+
+The full recovery ZIP contains 46773verified files and retains the uncommitted original research/runtime. Its SHA256 is 2ff10555425ae807be4890610611562676fe7a7ac3631a61287cb31627f16537. The separate lightweight historical archive has its own SHA256 inventory, checked against every member. Original scientific artifacts were retained; prior artifact hash inventories were checked independently.
+
+Only regenerable first-party Python/test caches were eligible for cleanup: actual removed files=155, bytes=1478461. No model, dataset, SQLite state, sidecar, annotation or historical inference artifact was removed. Cleanup classifications and exact deletion paths are recorded in cleanup-inventory.json/cache-cleanup.json. Full recovery storage is additional storage, not claimed disk savings. Free disk at this receipt: 26265161728bytes.
+
+Run commands from the clean project directory as documented in its README. Dataset preparation, GPU arithmetic, evaluations, aggregation, report generation, tests and completed-run resumes were exercised locally. Streamlit pages were exercised through AppTest; ordinary navigation performs no model inference. Installation instructions are implemented but not verified on a fresh host. No laboratory or distributed deployment was performed.
+
+Scientific limits: semantic qualification failed; new genuine project-reviewer annotations remain zero; automated correction references are diagnostic; original-human benchmark localization remains separate; AggreFact labels assess verification only. Sampling, model adaptation, context invalids and possible contamination prevent a claim of confirmatory or contamination-free evaluation.

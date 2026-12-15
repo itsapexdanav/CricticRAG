@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "source_files": 253,
+  "historical_files": 187,
+  "phase16_files": 138,
+  "genuine_annotations": 0,
+  "pilot_started": false,
+  "final_started": false,
+  "note": "Verified final source ZIP and all source/historical hashes after closeout; completed-console hash finalized after its stream closed."
+}

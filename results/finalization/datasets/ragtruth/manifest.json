@@ -1,0 +1,718 @@
+{
+  "dataset": "ragtruth",
+  "revision": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+  "raw_sha256": {
+    "response.jsonl": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+    "source_info.jsonl": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+    "LICENSE": "b7fd7d6bdfe0cbba63c63a310914beb4a4acb8bf08da73849219f45385f5b244",
+    "README.md": "3686178d505a38cb20a94827917369bcb9d0aa44cf5154d7ddbac740ee06628d"
+  },
+  "protocol_sha256": "4d073bd90bcfd48e3b6d23139fc95aafcddd6b16908aa0fdf7bd75db00cb9237",
+  "records": [
+    {
+      "id": "ragtruth_8088",
+      "population": "pilot",
+      "source_id": "14225",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_9778",
+      "population": "final",
+      "source_id": "14727",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_9081",
+      "population": "final",
+      "source_id": "14605",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_4065",
+      "population": "final",
+      "source_id": "13848",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_9072",
+      "population": "final",
+      "source_id": "14604",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_14357",
+      "population": "final",
+      "source_id": "15313",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_7012",
+      "population": "final",
+      "source_id": "14036",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_5691",
+      "population": "final",
+      "source_id": "13604",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_4844",
+      "population": "final",
+      "source_id": "13979",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_8674",
+      "population": "final",
+      "source_id": "14532",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_7099",
+      "population": "final",
+      "source_id": "14053",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_8383",
+      "population": "final",
+      "source_id": "14282",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_14713",
+      "population": "final",
+      "source_id": "15373",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_13717",
+      "population": "final",
+      "source_id": "15206",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_1440",
+      "population": "pilot",
+      "source_id": "15834",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_906",
+      "population": "final",
+      "source_id": "15744",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_610",
+      "population": "final",
+      "source_id": "15694",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_2358",
+      "population": "final",
+      "source_id": "11858",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_4533",
+      "population": "final",
+      "source_id": "13926",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_9068",
+      "population": "final",
+      "source_id": "14603",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_2065",
+      "population": "final",
+      "source_id": "11808",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_1751",
+      "population": "final",
+      "source_id": "11410",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_1405",
+      "population": "pilot",
+      "source_id": "15828",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_14998",
+      "population": "final",
+      "source_id": "15420",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_12469",
+      "population": "final",
+      "source_id": "14396",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_4009",
+      "population": "final",
+      "source_id": "13839",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_16935",
+      "population": "final",
+      "source_id": "12314",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_6929",
+      "population": "final",
+      "source_id": "14021",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_467",
+      "population": "final",
+      "source_id": "15670",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_1082",
+      "population": "pilot",
+      "source_id": "15774",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_2373",
+      "population": "final",
+      "source_id": "11860",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_12263",
+      "population": "final",
+      "source_id": "14360",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_3611",
+      "population": "final",
+      "source_id": "12068",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_16581",
+      "population": "pilot",
+      "source_id": "12255",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_10352",
+      "population": "final",
+      "source_id": "14828",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_15626",
+      "population": "final",
+      "source_id": "15525",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_4338",
+      "population": "final",
+      "source_id": "13894",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_6774",
+      "population": "final",
+      "source_id": "13995",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_13940",
+      "population": "final",
+      "source_id": "15243",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_15754",
+      "population": "final",
+      "source_id": "15546",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_11181",
+      "population": "final",
+      "source_id": "14972",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_13061",
+      "population": "pilot",
+      "source_id": "15095",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_14323",
+      "population": "final",
+      "source_id": "15308",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_2136",
+      "population": "final",
+      "source_id": "11821",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_15966",
+      "population": "final",
+      "source_id": "15583",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_11190",
+      "population": "final",
+      "source_id": "14974",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_2667",
+      "population": "final",
+      "source_id": "11910",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_6932",
+      "population": "final",
+      "source_id": "14022",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_3246",
+      "population": "final",
+      "source_id": "12008",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_15209",
+      "population": "final",
+      "source_id": "15455",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_2026",
+      "population": "pilot",
+      "source_id": "11801",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_7153",
+      "population": "final",
+      "source_id": "14062",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_13743",
+      "population": "final",
+      "source_id": "15210",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_884",
+      "population": "final",
+      "source_id": "15740",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_271",
+      "population": "final",
+      "source_id": "15638",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_5062",
+      "population": "final",
+      "source_id": "13499",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_3863",
+      "population": "final",
+      "source_id": "13814",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_16061",
+      "population": "final",
+      "source_id": "12167",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_1674",
+      "population": "final",
+      "source_id": "11383",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_5857",
+      "population": "pilot",
+      "source_id": "13638",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_7232",
+      "population": "final",
+      "source_id": "14076",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_10458",
+      "population": "final",
+      "source_id": "14846",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_7125",
+      "population": "pilot",
+      "source_id": "14057",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_16774",
+      "population": "final",
+      "source_id": "12287",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_1378",
+      "population": "pilot",
+      "source_id": "15823",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_1702",
+      "population": "final",
+      "source_id": "11395",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_12460",
+      "population": "final",
+      "source_id": "14394",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_1589",
+      "population": "final",
+      "source_id": "11353",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_2796",
+      "population": "final",
+      "source_id": "11932",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_7065",
+      "population": "final",
+      "source_id": "14045",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_16560",
+      "population": "final",
+      "source_id": "12252",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_13108",
+      "population": "final",
+      "source_id": "15103",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_12069",
+      "population": "final",
+      "source_id": "14327",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_11485",
+      "population": "final",
+      "source_id": "15025",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_11453",
+      "population": "final",
+      "source_id": "15019",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_3951",
+      "population": "final",
+      "source_id": "13829",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_4208",
+      "population": "final",
+      "source_id": "13872",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_12693",
+      "population": "final",
+      "source_id": "14433",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_14804",
+      "population": "final",
+      "source_id": "15388",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_845",
+      "population": "final",
+      "source_id": "15733",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_2652",
+      "population": "final",
+      "source_id": "11908",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_16634",
+      "population": "final",
+      "source_id": "12264",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_11989",
+      "population": "pilot",
+      "source_id": "14314",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_15270",
+      "population": "final",
+      "source_id": "15466",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_9556",
+      "population": "final",
+      "source_id": "14685",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_7040",
+      "population": "pilot",
+      "source_id": "14041",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_15342",
+      "population": "final",
+      "source_id": "15478",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_12765",
+      "population": "final",
+      "source_id": "14445",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_616",
+      "population": "final",
+      "source_id": "15695",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_5853",
+      "population": "final",
+      "source_id": "13637",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_16664",
+      "population": "final",
+      "source_id": "12269",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_13210",
+      "population": "final",
+      "source_id": "15120",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_11295",
+      "population": "final",
+      "source_id": "14991",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_9581",
+      "population": "final",
+      "source_id": "14689",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_12707",
+      "population": "final",
+      "source_id": "14435",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_8243",
+      "population": "final",
+      "source_id": "14254",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_11777",
+      "population": "pilot",
+      "source_id": "15076",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_7258",
+      "population": "final",
+      "source_id": "14080",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_1623",
+      "population": "final",
+      "source_id": "11366",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_5822",
+      "population": "final",
+      "source_id": "13632",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_8788",
+      "population": "final",
+      "source_id": "14552",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_15011",
+      "population": "final",
+      "source_id": "15422",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_10365",
+      "population": "final",
+      "source_id": "14830",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_2604",
+      "population": "final",
+      "source_id": "11900",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_1239",
+      "population": "final",
+      "source_id": "15800",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_7095",
+      "population": "final",
+      "source_id": "14052",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_14753",
+      "population": "final",
+      "source_id": "15379",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_14641",
+      "population": "pilot",
+      "source_id": "15361",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_7036",
+      "population": "final",
+      "source_id": "14040",
+      "task_type": "Data2txt"
+    },
+    {
+      "id": "ragtruth_12318",
+      "population": "pilot",
+      "source_id": "14371",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_13265",
+      "population": "final",
+      "source_id": "15130",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_963",
+      "population": "final",
+      "source_id": "15753",
+      "task_type": "Summary"
+    },
+    {
+      "id": "ragtruth_15931",
+      "population": "final",
+      "source_id": "15577",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_13069",
+      "population": "final",
+      "source_id": "15097",
+      "task_type": "QA"
+    },
+    {
+      "id": "ragtruth_6410",
+      "population": "final",
+      "source_id": "13736",
+      "task_type": "Data2txt"
+    }
+  ],
+  "public_hash": "9745daea5902b8c23bbafb977ba9c293e1c9358c3bedc235fafb6e4095490dd9",
+  "evaluation_hash": "fab8b457272b9b709102391468c8909d8f8cb6f11c71a14963080c1c82dd6e5b",
+  "strata": {
+    "pilot": {
+      "Data2txt": 5,
+      "Summary": 5,
+      "QA": 5
+    },
+    "final": {
+      "Data2txt": 33,
+      "Summary": 33,
+      "QA": 34
+    }
+  },
+  "sampling": "Fixed reserved metadata selection before outcomes; no replacements"
+}

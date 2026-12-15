@@ -1,0 +1,21 @@
+{
+  "prior_population_hash": "9a4cb9153704de35881305269cd42aa19de1e1d74e663e5a223bda6df725f698",
+  "common_v2_hash": "afa670ad127316973c0092598f5f25276d8254a9b24899c5d6a13b6bdf07723c",
+  "fallbacks": [
+    {
+      "id": "ragtruth_14538",
+      "reason": "Extraction semantic guard failed without inventing a repair: ['Single-clause modal qualifier lost', 'Single-clause modal qualifier lost']",
+      "fallback_count": 3,
+      "semantic_atomicity": "not established; original sentence anchors retained"
+    },
+    {
+      "id": "ragtruth_3880",
+      "reason": "Extraction semantic guard failed without inventing a repair: ['Single-clause modal qualifier lost', 'Single-clause modal qualifier lost']",
+      "fallback_count": 5,
+      "semantic_atomicity": "not established; original sentence anchors retained"
+    }
+  ],
+  "original42_unchanged": true,
+  "rule": "Only failed/empty Phi extraction uses exact original source sentences; no model or human labels used; retain all20 records",
+  "interpretation": "Mixed atomic/source-sentence population; stratify fallback records and do not claim validated atomicity"
+}

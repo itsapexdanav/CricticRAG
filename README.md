@@ -1,3 +1,15 @@
+<!-- final-submission -->
+# Final exploratory submission
+
+The final authorized evaluation and consolidation are complete. Open [the simple methodology/metrics PDF](docs/FINAL_METHOD_AND_METRICS.pdf), [reproducibility record](docs/FINAL_REPRODUCIBILITY.md), or the clean project at [submission/CriticRAG](submission/CriticRAG/README.md). The submission ZIP is submission_dist/CriticRAG_Submission.zip; recovery/historical archives remain outside it. Frozen E8 is primary, E9 competing; scientific readiness remains unmet and genuine new human adjudication is pending. Laboratory deployment remains unauthorized.
+
+The phase reports and older authorization statements below are historical; the final submission request authorized the completed exploratory pilot/held-out evaluations.
+<!-- /final-submission -->
+
+<!-- phase17 -->
+Active research: **Phase1.7 completed development; scientific readiness unmet.** [Consolidated report](docs/PHASE1_7_VALIDATION_REPORT.md), [methodology](docs/METHODOLOGY_V4.md), [research plan](docs/PHASE1_7_RESEARCH_PLAN.md). E8provisional/E9competing controls; no pilot/final/laboratory execution. Saved dashboard: `.venv\Scripts\python.exe -m streamlit run dashboard/app.py`, select phase17-comparison-v1. Genuine human review remains pending.
+<!-- /phase17 -->
+
 > Active research: Phase1.6, RAGTruth-only. See docs/RAGTRUTH_EXPERIMENTAL_PROTOCOL.md. Pilot/final experiments are not authorized. Earlier FiQA plans below are historical.
 
 ﻿# CriticRAG 2.0

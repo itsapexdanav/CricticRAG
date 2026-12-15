@@ -1,0 +1,14 @@
+{
+  "fixed_before_runs": true,
+  "categories": 16,
+  "items_per_split": 32,
+  "critical_failures_allowed": 0,
+  "qualification_accuracy_required": 0.95,
+  "invalid_allowed": 0,
+  "qualification_prompt_tuning": false,
+  "limitation": "Disjoint authored entities/numbers, shared template families; no claim of independently collected natural benchmark.",
+  "hashes": {
+    "prompt-development.json": "184768b0de14be80f8025d6e6a7f60525624b02761c9c988304529945f9302db",
+    "qualification.json": "cf6a0b1dacad865deac7fac7c5d1e09931cb1c3aac246294cbdf82d4917f22e9"
+  }
+}

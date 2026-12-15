@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "aggrefact_c1c219d4ea03a2dae2ceabda",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:g6Gl451SK6QAHtkaXZLcqoXKDMcojN1TJvDjrAQ0But3s8ywavHJmjIq1bviSEbW"
+  },
+  {
+    "id": "aggrefact_b62f396a00aae463387f1101",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:pkB9GoM1L5Fn4lXE83pBW516QKq7Y6GjAWXBNo5J7z4qZcKT4CZ8qnVFhORlyQ1X"
+  },
+  {
+    "id": "aggrefact_f215298cbb9ca1efbb787411",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:NZIYodtGVtVVDuxLTIdweuyqwDO8zIU6PFyP7Tb0ufYqjPT1ztnVpB5U7oo1zWeI"
+  },
+  {
+    "id": "aggrefact_5ea712f15a34352107cb4d28",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:efNUndSTWot4HA6tXC9721LznS0ys7gATa4XWezpLgbyQ1qwviw6pCGnOnxiYRjQ"
+  },
+  {
+    "id": "aggrefact_d0367d086c85dcedec216e78",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:E5fhuA2y2R5ilE7N8KqoxrhQbmXZHSg4XIK65hXKiUldOl9swXFNhH6cCYze55DA"
+  },
+  {
+    "id": "aggrefact_adc7fbc3e47f7aec8b24a4f0",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:zH8AGM1bFCDeeGKfhkw3f8fi4PKDgNDbeoOVOgeOXd56ZId65daC4dS6FotKbilT"
+  },
+  {
+    "id": "aggrefact_cdfd17b0fa342fc862928057",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:FiensOARqO0mmBAjZzFGVhMOQk2J9A1qTBs19bZFTjGw47P5qnfJkaVgJTIEhSiF"
+  },
+  {
+    "id": "aggrefact_25fe7b546b5cbe991f8d4ec6",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:BUTVyHFbuF9T96R8q3GvRUZZItPN90Gd61elQxskRZ70OSVKZR7RYHEAiE2JZAT6"
+  },
+  {
+    "id": "aggrefact_6e681b0ffc5b3754c017790d",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:YI8M2MamUnsPrZaTL7nhIFdt5FiTrNnigQ7NKlCSiMWlQ79UNn2qAu54Wa8k94Q9"
+  },
+  {
+    "id": "aggrefact_08da4df856de5f08acb884f5",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:2lzBbFARZ3uauqImgRE9DVXfKNSjD5JOObdK3bMngCUBEz5GNTLmh6yRrdfZYRET"
+  },
+  {
+    "id": "aggrefact_685f164a3d697f5973de36b5",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:aDvGEfuGlbOQKyfDnvIfA4D8NZfSCFF6FTf0eP2SK6uOd6rBVz6dYZdlGZKDmpLW"
+  },
+  {
+    "id": "aggrefact_960b81f0c81eaf3f8ba5485d",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:lPBnrpKPMqDeCAEMufl6nQ9HmA6GePDKX0Jx3iVK1mVRn0dwCwpy3DbbjfaXuGkV"
+  },
+  {
+    "id": "aggrefact_7af1d4ae60c62e99934d5ff6",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:OxPWHIOQMT5rRh7ChbF7sb5Ejq1BnIAJjIj0b1qeHTHjGPEt8koXj0FY4im6Eskl"
+  },
+  {
+    "id": "aggrefact_1ff4a89aa93e7e24fa5330ce",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:VjM22MB73Jtx4s1HLKhsNkOQa3IYklrMA5aPyfVqVZorPTEOT4HPjEKrOQi17a23"
+  },
+  {
+    "id": "aggrefact_6983b2f20587ee6b503517c4",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:0T78Si9AZXZfLL3dldslaw1kXxJHLTlIE2spxkajq0cnMQeyQk2Q8uZgN2k3ZKjR"
+  },
+  {
+    "id": "aggrefact_9392f71ea2146aaf644e19b9",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:fBI2HcP3XCOkVkuTdQKYsjMdoIXTfNAxT83ns2nqdtwi8tRKZPHPiF3GfRj1Px4w"
+  },
+  {
+    "id": "aggrefact_5a9b816ac38e5832198913c5",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:grWufdHrZ1P0Sy5CA1Zd3MWD4CkRskTm6Bd8yZxJWopBBtL7CQEtLsoPPy8n7D24"
+  },
+  {
+    "id": "aggrefact_713c3c262a83d4b7ac4c51be",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:u0AGz0OGQA0ayT2Pm9NlWOmmquNNF89rdL1BolKj9R8KvB080PyirXXAINOUysCG"
+  },
+  {
+    "id": "aggrefact_9418951e4252ea74f88cccc9",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:oCej2BiPHLII6EktHW61nVzEE4EAwZ6ALGu1EKg46nFyhmkV5HL88wXGDMeA52XQ"
+  },
+  {
+    "id": "aggrefact_a55b1d844c4779a5cd088d0b",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:XmZTTHFvu4fL89XyLOJ1d1kVDWwfbOdKzIj5RDHESVHLXWt1C50Nnn9UNVaBns94"
+  },
+  {
+    "id": "aggrefact_350c927a0fb90d2bf91af107",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:ZVVMNDTsTh4nfL1HJmB51wL3Ut3Egok12hQVSq32NlmqB74hvbDq5MAiiWz92BKS"
+  },
+  {
+    "id": "aggrefact_44db9273c20fdc2695c2782f",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:nDkLk5U9dwzDjecL1UPhuNdy0Sr2OlY8Qp0eGhLjRH4Enr7qAg1ErkDcrvxjDGYd"
+  },
+  {
+    "id": "aggrefact_bfe133ee8bad63560d209ace",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:cEMkhV2NCqFhnqsOQlxbwwp1Hd3GhsI9kPmPIhBlZwX9XSI2eKarPvjAMU1q0QR3"
+  },
+  {
+    "id": "aggrefact_87ea5ff9b31fb923e47b4f0d",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:NIutgNRjNiUveD25jHpT3qzy2qnc2nrC4wBDTjTsfjwebR7QBV7OahxPiXH0oyy4"
+  },
+  {
+    "id": "aggrefact_616f28bbabdb45d7d02bf0fe",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:KEVqj3repFpgyeLs299gAB9UKqDedc8AMpgdPzc2vcPTybRJYdEVkaGgfEXKMSIx"
+  },
+  {
+    "id": "aggrefact_78546c0d773e40f061e7af49",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:W2yLjc2IKgnNH3nyrmFhaK6z5ccRucRILU63S6FA3e77fsxU2ItJhXucW8AnuTE2"
+  },
+  {
+    "id": "aggrefact_01a06e15e5c13742d55a8476",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:enkpXjQ81gAC3RnktefIOAyPIctOYTx8ujEGppq4nBRwYADV3GbgjcV2TSHF8kUR"
+  },
+  {
+    "id": "aggrefact_40f6c6b50c30ecd29749c4ba",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:jaBZY7iVJR0kfsF6448ROl2oU96kZnhsvUwiUVryFWIfUVryewDPTGGT3xBWcNXy"
+  },
+  {
+    "id": "aggrefact_8325025c82899c901fa6e12f",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:tNyHrMUK3TUNyXjTLb53xDDHzHQPwCMLF96xvWNCxwVaSNOWvynGGw3x2XAPilN5"
+  },
+  {
+    "id": "aggrefact_024ceea83a35f82a51c34b13",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:vciWVdpYaU2IAyEMFUWVZBjVMisRYTIwmLwYYnQ6SUhgaXG4OdTHBXS4pZs7TvPz"
+  },
+  {
+    "id": "aggrefact_44d5e6d71e7fc99f4fe4617a",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:X23HuQN3cITLTCsPxdJ2KhInzt4sP00AY8hSvHNAErM7Ucecp5f0ulrfCywcio5w"
+  },
+  {
+    "id": "aggrefact_3a9b24c7ac35b56233d47b4e",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:zUWAKBnqz5yi9BQb5FWnrwwmiaNRQ5yYO7ybGjp5GaYjHUU4Ufn4PsgyCze602Sq"
+  },
+  {
+    "id": "aggrefact_0feeea9e8763404f95205f9f",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:dF0LDYGT09uS5S1PX7EVu1cix4jXeyTmpIhBz1c253slTPXuQLfZdFYTormJ0zPr"
+  },
+  {
+    "id": "aggrefact_36d76b5a5ed2126c73d464af",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:CmpSeT7lkWPwifI9uMmyqcTvd8UQGfiliqf4vQIQn39oL4fsgS7Z1dVXLJDkUPx8"
+  },
+  {
+    "id": "aggrefact_3c8805871f83da6b89db91bd",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:BRawChOPiLOclWyBPKtVomLKgRZWnrOkgtu7fSmkHaAqaAKKuYTAbgY8jeJJk7YQ"
+  },
+  {
+    "id": "aggrefact_7e9fb0ab8dc562654ab1d690",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:L1STMDdNqxamiJwfD5Rd0PIECUGFeyCo8CMVhZI9ChPUpd6TggseXunoy5cxAuMt"
+  },
+  {
+    "id": "aggrefact_ca6bab299b766dd06c7e9859",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:W60ZT9MTqcj5I8LSBJ4Dv4MCw9DDZ3NfQTzznd6YU3wudGtY0s8jM47GXqtyJ2hD"
+  },
+  {
+    "id": "aggrefact_d0468e926a49cb0fb5e099a9",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:JFJ0WCMdPCGls9KscvBdHGhDIDR9mYMcsWSGfMWrEZHzfJr1ubpPwGp9qZLUdqnc"
+  },
+  {
+    "id": "aggrefact_14183740a324b4698412bb35",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:229BfNjmHXaRVW4t4rAQ3olEfYRuDdlItAYHhsHh4gi01Ryv6XAd2BsOrUaQSKdG"
+  },
+  {
+    "id": "aggrefact_8663b8163bd076b5947126cf",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:801MIM8mGCSBD64gtFD9RUeS7xFNgQIqJXOUdZwcv0VFN66IRvRmizZ3aYdUmBTC"
+  },
+  {
+    "id": "aggrefact_bcdf8a952416f9cebd1ede66",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:ZAXzAJdeV4KKPuEB23B4DNHJMXFXH4eP2HiWTeFVSDEHtMk1DzkWs1HiUdfdFmGz"
+  },
+  {
+    "id": "aggrefact_d7d09c36a9ce4970d23b415a",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:75P6hqRSQWEJOFjOOzbVNYxXqROrMfBYcM8G2x9p1gX6lCbMnH31MUXofni62G1l"
+  },
+  {
+    "id": "aggrefact_7f9b378719a437d3f43fdaeb",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:CueJrhLwt2wDZz52AdkQJz1M8nVpgi611u1Cufwmo0CL0ZFUnPtbGD8IhBBCMSUV"
+  },
+  {
+    "id": "aggrefact_50d80bb8fd075e7af4d0d795",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:sm3xrrNyxigidxw568LTPzyz6555dFEFEZb7kqkk7nXJJMNTz5Jb4ZnMNKZna6oA"
+  },
+  {
+    "id": "aggrefact_78de3319025509d64220f002",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:jn4Tc6PEKyKx4bYo1srKJA6AYJZ9XsS87RgFW62Uf8evulJenAVyoOwwzedovrbN"
+  },
+  {
+    "id": "aggrefact_2cf2dcbb754787be94db0088",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:Tmb22MsYxv2wosSgTKyTN8weuC7kfeSMJ0fnuu3OJPczn7kf5itl0nIawyf7l7qW"
+  },
+  {
+    "id": "aggrefact_7c369b980f66619c01bf06cc",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:VA5MpXbRxBKJaDQirzeQGUbQ1WDwh97rHfw1xqWA6SesJBlUmBDEYR7H45yfMLov"
+  },
+  {
+    "id": "aggrefact_95095f60cdadf1f2c8d91125",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:LXmlKYGv4LjbghLWj4Vuej61MzluAqCO9qVsZVfYdXCeB7ytR2E6Dc730A9JdV1y"
+  },
+  {
+    "id": "aggrefact_2bb2cde0412862caab776ade",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:Hr1b85VkfuRb0qpjMspXud5MLmMOFhcb6uMASCIs9EzwwhvczTW7nmRTNiT5fVL6"
+  },
+  {
+    "id": "aggrefact_7f662e63f8c2ddafc9cc9547",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:sRqm6H9PtqNT24mYGvU256nxzB4cvhtG3GP2qw5GACHORaOoz3gJLNb7A6FLee31"
+  },
+  {
+    "id": "aggrefact_36266b96affff307f0fc3210",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:mxe0lJqPuWGjm9caIRJCszEfQNeLTXlVUMOjzMuRMlzkgLnbg1kTAoWQTnxuabP3"
+  },
+  {
+    "id": "aggrefact_03716693842c6851939797a1",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:EqmrNyqAYWMQJPSoU4yAi0LR85pih6pcpyQS8LE4P6rsshRfjJfPXWLMxdPSx35N"
+  },
+  {
+    "id": "aggrefact_01f62a7cbd16c686d71837c1",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:cNwHGrDhCbZr5Hnr2NK4EgVrg360j3RjApdJfpTiX9ma7wYUBKnxOJLdCbAhJF59"
+  },
+  {
+    "id": "aggrefact_ebf70b6de896545e6f1d4631",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:yBX3OJmojuTcGhjeP6bswy7JbMoEh6lBDJaGbzNDoHjhO4vMzX817b8zIAQZaMlp"
+  },
+  {
+    "id": "aggrefact_22a6748221c20b27ef1e5c62",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:khxyWxC6W6efjR2FtifAyCf88GZ3l8cDIx5Ib2bG3IYTdrMRMCUyiHorZKsIqBSc"
+  },
+  {
+    "id": "aggrefact_6e9e193c98fbf85335fbcdb4",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:G7thkRSsZpNKpy8BnNcwBBj6Z3mkTfxluk2BMFzn1koFq3z0rgby3oQYC3rtFCRZ"
+  },
+  {
+    "id": "aggrefact_67ab93b545e907771eb4a6fe",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:qE1OZkXDOl9KIkm3m4q5yVbrDHLssnHY62baPPaxablE4OFXPmD4h99FpBCGK73t"
+  },
+  {
+    "id": "aggrefact_ebd173871eaef5c59799fac1",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:XYodYekkCFyG15hPQdH4NZ96SMR5xrkmTX3l8V6gCxBi9lpg0hyF5jowketwWVOF"
+  },
+  {
+    "id": "aggrefact_dd242b94b2020d2a568cb75e",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:dfVRRpUhmZ7p9KmOxR8evWaA72iemHldsTLwNnHqkhZMrp0cUweOHlDCd5g1g6KS"
+  },
+  {
+    "id": "aggrefact_ce3389b81366c3be2a0cf3c4",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:WFV8KiJWl3SYdRhq791PW4LYARiehKpyR8z53sffzo7NvmxT06jLCZZp7ZDOsik6"
+  },
+  {
+    "id": "aggrefact_b67e18b3b3d5d6aedefd8d81",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:Y8K6Rp1VlpKRbrJurDRo3HQKR9UUaqZs3X8U2EIA9pWU1AXucc0TT1JRPykTmRX4"
+  },
+  {
+    "id": "aggrefact_fc2e6103ef743f82a85ce8e0",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:7LkufThSBG5FRxAFqOYzjmBKSeQoEHxGYJalIvkodqZI36zNUlVDDifVuneMb6GN"
+  },
+  {
+    "id": "aggrefact_ffd09f18ef835b96ff360fe5",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:ditX53GMPY3k88Z9blcfaRrawuyiXC6e7tNlSgixqLyEve7rkHSGWIwicVr2Rnq1"
+  },
+  {
+    "id": "aggrefact_c6e8785c346bffdf1a471113",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:M6YpKEkdaPmcP0EwgVBumBXnfSFvZ4lwocDXj5hLDEtfBZIZbhklAJ9oQ9XtQIUD"
+  },
+  {
+    "id": "aggrefact_fed1574ce0f546e0d3f99429",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:hHdYR4CuGxVmGLR4oLn5RAaA3yXBiZ0RDmRftVHFtDSOjK4QWuMKReysXKtpl7dO"
+  },
+  {
+    "id": "aggrefact_e7347790f16dcbc6c5a2a684",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:snWiMjwo3QjuXbpTGKZIxcnOJ131niIzNRIV2COvCS59mMNjNqQhN6vDy4i74BbT"
+  },
+  {
+    "id": "aggrefact_c48bdd7e23af110380aa04fb",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:jr4cd60b2L8UGuQb4fBVUm4wCP6QMcfbuzczUEym2Wi1vhE4qmxE3TNCY6pT70qY"
+  },
+  {
+    "id": "aggrefact_3b7a4af152a51b26ef4c7829",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:XPaHVwd0keYTI6JVokDG0UuuB0ng7OgRkA6GMKvhbBa1gI8e0ET8vPprlDEwpYXX"
+  },
+  {
+    "id": "aggrefact_f392c5cec54be2fdae083834",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:7Eokek7gTACTBgucUTer9bDCg7g9jBz63jRg2IXuB0DyzSgUexL5HEgdracdG57M"
+  },
+  {
+    "id": "aggrefact_49c072a82518dee67a4f66d6",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:P4uFDmeYypCnXR4f2eWM68wR3wHCvjlX975fAlD7bWWLeI1wWHiAs16mpDg9jYwx"
+  },
+  {
+    "id": "aggrefact_4ece089ca1eb5f769a0a6a0d",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:TMbTOOKu9HxqPhWsRmhBqwNtEDJ4BJ6szIgzzG2IYg703XN5AppSPVnkM9QSEqVc"
+  },
+  {
+    "id": "aggrefact_b3c987fb2b6e7e229651434c",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:L8vEPkWsF26r5WwbNduTsKORUDqSyAMBmGlOX16sVqC7qwsSLrXKgt3BWGoAyv43"
+  },
+  {
+    "id": "aggrefact_fef47412755d8ffdc36915ee",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:6ZJ9QyVCW00lti4LLylyLOjOKZe93nWKj8HeaWcH6yVtgmdGM0OQfY4Sal5inBHB"
+  },
+  {
+    "id": "aggrefact_3c36046c322b39f6f6014a3b",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:OqlbnA2RDMgoIsN0L0gxFNGkPwdfV7KtPei8yN0RPbwG9ubAQAeGp1fovnmR99CX"
+  },
+  {
+    "id": "aggrefact_152c4f9e93b44bfda53d6a4a",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:3Z7KnkxsR8600kpNJzUeM96EDpj06J24zHL4LEFSLNYxpyt7dph0GJihvcAPFiGa"
+  },
+  {
+    "id": "aggrefact_cba56b1cc3eb2d1feb9bd157",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:w50VA18b1VG91S2mJzjcQI2MqBt4KtLavmS531GXvYFVFuD4Gx6iYz5mZIIAYpJt"
+  },
+  {
+    "id": "aggrefact_7f73c6f8c54596adb45f9e34",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:1PithDJNBOMgZqnWiKuFzufIXHJDXhEDJmWqNV8DJjt45Bf9e5M2pR4J8PgJ6cKI"
+  },
+  {
+    "id": "aggrefact_4894f1951b54ba51e926a66e",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:afealTEHvWBbf03BcyAQOxvPk0fZZRxaVosKbGiXxLkoeXWNiAH2FUnrq4jQVNoE"
+  },
+  {
+    "id": "aggrefact_00323357822d8698fb2e2ac9",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:gpWA7ldzv4OQQZaf2Ju1czhPVuY8SCgrREcDUmeY9hl9CKk8OvoThtNmKQwgklA5"
+  },
+  {
+    "id": "aggrefact_ba81fc060d9b1ea56e306a4b",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:nhhv77aTI7YIzAauSngWZ5rh5CDOvesCUcKLXwa4ygEojMflCdBpP4thFLowT5pp"
+  },
+  {
+    "id": "aggrefact_6d2f23a671f7d5a7d3708613",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:TgtuFLka8rQQi2hOWCybXmqjdIiuJM2AtzTki1odGwKEGzB4tKXHVieDEkTTeIJ4"
+  },
+  {
+    "id": "aggrefact_05bc43717a5dad06b7ce26f5",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:LusMeqLi7htG6BkQQWmFsZwv28oI0mbwvmXIIAyC9LAl4WfkKNHIyrH62QFcvI4K"
+  },
+  {
+    "id": "aggrefact_da5dba9d9a4eea63ee71f926",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:yTk7WzehlFhimp0Zt1QqxlRPzsSKZUp6KQauYN9KwLeYjAprUWMJlmk30u6X67Ql"
+  },
+  {
+    "id": "aggrefact_1e72fb33152f7ecced3597a5",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:1ezC7lMVDsmmvPPHA7W57pMXlzzLxRzyS3EfVFHqxtDNQW6bqfnJXU4TLLnCzPBg"
+  },
+  {
+    "id": "aggrefact_777f3cbf614c8f05fa3496e0",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:XvOaGFszsk899u86OjlEHXSQqsMgIVLkQn9SrnMyPdQWFHzOCBlvnaxjR8ASqCc6"
+  },
+  {
+    "id": "aggrefact_66c6c51a05a0c026411de6f1",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:H2a1FoB21lCHMbwoq7kp3kzFzOcHCaV3DG1yKmTXFh2zvCCxMPXKB6uYe3UgyyPj"
+  },
+  {
+    "id": "aggrefact_5aac3dc8998493d4a1cfdc5b",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:yGM5XmVlWMl6wRWQdqzySPns7mWFn4kiPhldvDza946arJcSUJWa0OAV5VkopQMz"
+  },
+  {
+    "id": "aggrefact_a7b4831ae0189519fea14754",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:gUn0EkEniixPJSRQioerBDmXiTwHuVhgVNnnJWNowJ5GKnaPLeacuTzYbjRZ9Zpx"
+  },
+  {
+    "id": "aggrefact_65aef78bf4eeae1eebce4051",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:dzthHkaCYMBRQcWRJn87Dx8Bj8su4s1yOg72cHCbOVlpAQGiIO2sYqasPtbX5lXX"
+  },
+  {
+    "id": "aggrefact_832fd2abd2373536d3cd367b",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:bpHC8pLn47vX9FjNwSu1wNR7QTZMhTck4FwF3nON3SjtIeKEIX1AxPCBwsUZftRj"
+  },
+  {
+    "id": "aggrefact_37bcfc0651b435da480994b2",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:PwJ9my5omliwsAktc5PDQXP5PwSjEN6yXsQeZQKhOStKiAdW2Znw5PdAq3a0DGGg"
+  },
+  {
+    "id": "aggrefact_2959847fed13a6e71b908e67",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:YcuPFBnEU2lfafofRMZrEMAqNCMG7ER2FW7QnLAlRpuos9RtrXDvHy5uqUQz3byU"
+  },
+  {
+    "id": "aggrefact_d55a55eb4f550c87c93d9d37",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:4gA9EXziRfiyFTpwvF3v5U5ghWkRwjRF3ZyLomH8Q9yev7DpmgKcVzQC9qpl4HT3"
+  },
+  {
+    "id": "aggrefact_29a6cf3b5e7c938bad4f54c2",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:rXFFsCyODOlPf5dBrwI68TazpjLDzSQ70BpBwrG9aScPhnRNRg248hlMN0AV6D9d"
+  },
+  {
+    "id": "aggrefact_e10d4f88da62235c53186b3d",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:ZIYYyYoIjOHWpUxzAKbI4waBG2t7JxqFSpmhGZZ9AaPYIBTO7MWsByXIu6XojaDY"
+  },
+  {
+    "id": "aggrefact_3dad673d3d01be5f830dae1b",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:9fGSbkLxo0rAab9fuvQjkmMmVxG3BebyXAmdW71y49HAXIt4bX22l8QC1Esxln0J"
+  },
+  {
+    "id": "aggrefact_3f128da8f3d99a989eb87068",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:JwHF1t9tpBxlJ8SfAUJky7Pb7M059VTNqiEvtYDG6Mrjo5MUiGA7zSA6ojG4GTJ8"
+  },
+  {
+    "id": "aggrefact_0e9c229c1d157140fb2f18f0",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:5DKopqaNFwQgiAjNF73XY6vWMDZHumov21q7ySTqq55m1zlcmsBYPcnOwfr5OICz"
+  },
+  {
+    "id": "aggrefact_997e945096d84f97c743a932",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:oqQA0XXfxAWznJ8Fls7yyCEkafNvO14wUZzFsJIOvwmUcTMKnjTdVh3iMxIEjsts"
+  },
+  {
+    "id": "aggrefact_190e8254a9380ca03f07c911",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:afeWU3phoxO631JZf5nykEQyT4KaCdpOZFZAIFV5VFa2cata3mc5wpcO7glaDjK6"
+  },
+  {
+    "id": "aggrefact_a9a0c3cdf60654b51169ed48",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:Kdroe9Oct8kOJ1rl318UjcaySXK7hMQp6v84FoSmiS3EBMxdOFdQ9DUDkcsMVJ2c"
+  },
+  {
+    "id": "aggrefact_b7bfc88ce59e553ff905c769",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:Gk53rShHqxO5TrbgjC9Z7eGgQoQcQyb3mHEe8FQbhto9r3mcd4EKAZyUUANbJ2KY"
+  },
+  {
+    "id": "aggrefact_a289c4c8c66e8b2aa060b32c",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:uFFlR84CMkVMcvTWq51Nfkzwho8MxjSlRo1Pr7pAWAZLH1KpgMhlj3hDuwW8jOuU"
+  },
+  {
+    "id": "aggrefact_fa577edc6ee1abdc852613aa",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:odLcJYAh3FC2MJyNHAaFwhY8zVJcsAS2UyNCYdnL5IunO49jpi0CjEtsnwMTAM4r"
+  },
+  {
+    "id": "aggrefact_4b9c5174dbc45cb9e4b35a2c",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:g9MJzjPAVWOy70Q9gQCi6bLSr90r6JRMerjaW3R92YCkKIx0RVBaFWlbd0gwTexv"
+  },
+  {
+    "id": "aggrefact_c25cc9b018806391d7a31663",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:Faot7qLOseI8GWwB1aSHL49FsbzvuDnkryoMtxZgDp9ZR4PQZm2SqaGzT0zgicu5"
+  },
+  {
+    "id": "aggrefact_036ac8d73bb8ca423a378f92",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:jTFCNvr9aZkAkY3SWSozOT3escQLzc3s1h2LYi4miA9jzXbCg3sRBoyWOCEnq261"
+  },
+  {
+    "id": "aggrefact_4a52902dd13e5d2a0747c5bb",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:o5Fh23Fn5tahWG3QVJnAsZrmlv6gjTqDsUGdLdlO3qxBpWDwjpYzOPliglZ96EiP"
+  },
+  {
+    "id": "aggrefact_40e2f64a581eea3ee5eb302d",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:oFIVczAUjCApyENKoSxecFlfy7biIe9Gd0ueGEhMPIFDTHGkRwQQI2McuB5SgpIt"
+  },
+  {
+    "id": "aggrefact_2f7b775ab58c63f39046a391",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:1liU30CiaveGSvhc5JFdY7KOaY03oXuBWq4OgG9ZEJEKGZAzqbs162gbzra9uhpB"
+  },
+  {
+    "id": "aggrefact_791b14e3af78984eb9fbe27b",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:7qjr9JMOFNCujYOpT7DM0Liw1DYbTJerkxfC3NlSTsmRYYBCtDNzE0dHU2zw6TbQ"
+  },
+  {
+    "id": "aggrefact_b4fede54d2c5f29680e15430",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:bDqkYGdNYUHi3vSmrpH8cx8mHLwMWUUsLM9auDw0nvhU8KPwBhtBn8a8gyX5yE8M"
+  },
+  {
+    "id": "aggrefact_2fb8bb69a1103111a38a5e80",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:ENUxW5uXrnlc2QjEB6Ug0lIrcNYGiPAQalxxKjzC0x4piQZW9z8InvTBXu3Zo7RS"
+  },
+  {
+    "id": "aggrefact_a18836e3fe92cdcffea2d28d",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:2IvdayJS6kHeZc2gdsXlyMzBDxFq2c4NFpuEDcB52l1EcgkA2VJd8vstPSwGyX0C"
+  },
+  {
+    "id": "aggrefact_bb66483215e1174222610aea",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:1AsDYRdoTuIcXiD18eDUZLneByXfwHb43QLGvjnQHJJeuFwUAdN0Qh8xZKtp0uAQ"
+  },
+  {
+    "id": "aggrefact_eae3ee67bece02589bd1c39d",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:7OAp2qjuaRphlSuh2T3ybGqJLc9d37eJDH5Ppw0jVv5qYAm32mQmD9zSibXQDmJD"
+  },
+  {
+    "id": "aggrefact_4b8e44cf5960fd1a66598be9",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:yv0CEMSidYy6SdlcZNXGWsiPaypuhIbA5yvOQ50CJUOgiUCrctEeJAG6fBysQvcT"
+  },
+  {
+    "id": "aggrefact_304279dba8d703a463b60eb9",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:9EsahcJhMu4RnETp1qDKdXXmoB8xmeSRkVOJ1XjiUYFCv88FO6C1W1XU8fmK2kKr"
+  },
+  {
+    "id": "aggrefact_2f1ff49c62de9dcbd12ebad4",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:80Iv4kIQtL1Sp99Y76E4j7uL6c3KY6PNFA3qJG2ijDENi3dEUz9ncMpGH0yUrq26"
+  },
+  {
+    "id": "aggrefact_2b3d96d93d8474a0d4b100b3",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:0Ie3RWBFbqgccV3fXsLqdoEEBPsjxMH43hzlVKCA9aVYwR0gmDxvKLOLuLtPFdV6"
+  },
+  {
+    "id": "aggrefact_f3bb6ced83b6522d023e0296",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:FxfRojM6sMv0TBn1mvHUSZjNPEj3PNZRrX4fQ2quYjr7Jaq3BFZUqyQNgdlm1eSU"
+  },
+  {
+    "id": "aggrefact_6f3dea6918d410873e9e73b2",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:8XfnP0hOwhmtPiuUegHwxMQamm7lKZQFsnUiT9hVAY009NK6bLLL2qyerQE4SeM8"
+  },
+  {
+    "id": "aggrefact_7460b358b98469ce88823a10",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:NjcEZs53JkAuOlxvlIbmBrcOSJkHRFvSgsSihJp4WKqBzKGn4Mzn6NsdL2M6prz2"
+  },
+  {
+    "id": "aggrefact_742bdbefc414f06aaf9df2b4",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:kcm5m3IZIemxaCoIUyjKLXHdndowjtttHjzhLtu2p3y4mRie2GhkEjfPe5JMcImD"
+  },
+  {
+    "id": "aggrefact_bebcfefd008db6278e496d03",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:CzN4JrsbZBsEpitOegQ8bjYjs3o8jEd88pe56IFJC749qhzhZrrlmo7GLVOkXnk3"
+  },
+  {
+    "id": "aggrefact_76738a6a9a06b88ccabfb700",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:WvS1wsyhDQ4eHng55cgZowqDHbqvc5GRxREK3I5oNNE2xFBGoWTldAxt9IOm4FVd"
+  },
+  {
+    "id": "aggrefact_20a756f8ae3ecdb1baa43184",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:702mGIq0dTUgpKaPLu3su0FL7Ia435cdzuN5bhESqcftQKmuU9o26keXGT1hrw8d"
+  },
+  {
+    "id": "aggrefact_628acc9a91fba496568cddf0",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:NaFTJDp2WRIMYvtQrEZtQmzBwCZk9IYjo2NvOHsLVnPlwpQvEt63LaAuvwmF5qkl"
+  },
+  {
+    "id": "aggrefact_4db455f43630402724c7c51e",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:SHajvw3e6H21dR8pov9Ym9DsMz5s4GPSUd6BQGO25LITZthBXm6gXs2SJpHJu6K8"
+  },
+  {
+    "id": "aggrefact_4774ba06e554115e926e317e",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:lXEMYmHGnHajBS2auwARbqTVwDEthZIstwr56h76cxoSUOIRB0CJ8Khz9Uotpw9o"
+  },
+  {
+    "id": "aggrefact_4b8a80f0bfa8ea2730d4037b",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:Z8qiks9BnyhwmNA9iMJAA6hSbuBM5E9YcEGExq3PFbl2l5H43jn3yUAH2rLgjwsr"
+  },
+  {
+    "id": "aggrefact_d2d63b03de7df0c89f0833b4",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:fjwmgYA018nqIdGSPBXPbt4HbpNGy501MDtfkKgc4bRKkok3Kh40Erk9hS7Tj8WP"
+  },
+  {
+    "id": "aggrefact_0a2326a3a053bd1de165ecca",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:oaqXeQxBOY5AopK7t4JeWyiOEbE4KYtnav4rBJtmzlY6raXmsGfCTYlycQINFSxX"
+  },
+  {
+    "id": "aggrefact_067e9cb985ac1627131ba5bf",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:UWhRJxMpAs9I3TzYgRluqf0BxiNr7K4TrlHxNQOcO5x0zV1tVSWtKXisHi5A6Lh3"
+  },
+  {
+    "id": "aggrefact_4cfc94576b042a1ce8d2a6ec",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:3eD4rUSPYLqyFlozaYE6yS8qUWTIgMawP6TFNnz31jJPoxpD6OP5iaCxzRrjWies"
+  },
+  {
+    "id": "aggrefact_310846723476e64334fbe343",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:QQ9ApfdN56a5Qj7lkF00UiqMXZ6Fr9a3S22UFD3Yh2eEtUT8mF9OWYT0QJM4yzFg"
+  },
+  {
+    "id": "aggrefact_3bc17aa4ee9f00beae867e52",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:dTZRMbbSf8xw2VfoPLWBzPQf0V5LQScW1UQ9Zv4JGegE5RklihNVJEaBDVYsFk9G"
+  },
+  {
+    "id": "aggrefact_07d5a3377768f7157d9e44ac",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:ufWjdaIumNpw5Ehgleww1CObsc9BL6x7zhk1zV8UWsnzTARAbLc0Z7xLRpnN0HzD"
+  },
+  {
+    "id": "aggrefact_3bea084c65495ebfacaa42e2",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:MpOYL6h9IGZXxHyjYu0u1XUEEuDsEliPimuC1R6tkqyRA0yXidYutUaF87sBMlug"
+  },
+  {
+    "id": "aggrefact_aa6368d4d69afb30a0093cde",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:nSCfWlJcwMzTQuEQzABM76ts85i6VoVsQz8MtrubJaj8YyT5TN2zqXgfZhByMXhT"
+  },
+  {
+    "id": "aggrefact_b1869d759a6e35f03acb4525",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:jcBbHOqMfZEfGUO6ZqlGHWUC1s1E0rQT1b8JV7ZQDMuNmZPCByTtkFyaZQjFnk4p"
+  },
+  {
+    "id": "aggrefact_3d36253d37f976dd1bd8936c",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:LhEkulXFMIiQeUz8wzjCZlInQh908lCkkFDYw8Uiu3iai0qW0AIftpfIFTDtI8el"
+  },
+  {
+    "id": "aggrefact_46b976c505708aad0f7963ed",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:0rMRBf3qb9iSZ3kLuftlmLBdBWwFtroVQcqdiCoZrS3bZDF1O1QlVYBBcAXE2OxY"
+  },
+  {
+    "id": "aggrefact_dbf344a024f86a38e39728c6",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:Vl9mvSUORkCQljNcPSRFdfstCxUBuq0mvQnp4yeGir6twMFloCP5NW4tF6rv7fXm"
+  },
+  {
+    "id": "aggrefact_6109c72b7646e0902863cd8d",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:cYQ93Vo0puAn4cySSXRHwaBaZgUVt0ppPDKDCdSN22t4o3KXaJXruUICtUpgOjIm"
+  },
+  {
+    "id": "aggrefact_f12dd0db2ff5fe6fd130d31c",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:SKdIBIwltDfpzypfOPOj3Oub4ySPKe9ysuMqvTlkkNRTCPqakc79u0GDcv5IUdrO"
+  },
+  {
+    "id": "aggrefact_643726b7c18ab944f73dfeb0",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:g0rZRWTefJm654sNZ3GORgeDOPzN7ukfxy9MO6dPBLcgtYl2aqmCDVrzBU1NL9y9"
+  },
+  {
+    "id": "aggrefact_e146a59acc49da13a0747926",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:dOeCxiCEDhIh0pWirp70SJPDpXRv0ivOEDYiug6z1jYFiN7kZHJjZN9pd4nFqbwq"
+  },
+  {
+    "id": "aggrefact_254a506c1a28a3aa10027a28",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:IYAh5n1IRdXCK88R0eq8SLyVW8VsPRqxOGYPHRUoOnnxg06SxqetDDFy9Mn2baFx"
+  },
+  {
+    "id": "aggrefact_877dbd1c701ec67ea37465b4",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:yOU2nPatbBzq55EvphmsEqu8uizBSSrYvCDbWrCipaF5zexcuYDSm2YiyAmvzeET"
+  },
+  {
+    "id": "aggrefact_360b3736e8406ba993b61e93",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:hA1jqdIJG0B9X5rYdn32gGUi2z3SKnpL9eyMdSgCdYgyO4qMLJcZ5fIsVAnCxZiF"
+  },
+  {
+    "id": "aggrefact_f84e2ed3b94880c92e6a0805",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:Q9GOzMqpeuBPhz7w54Fe4yII8DqetISGAvSDeXLQtilJV62qGGtgrg5sQX52A7k6"
+  },
+  {
+    "id": "aggrefact_3f1bc4f940ca4e168a4f7cfe",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:VeB83R1zX65pIuHDdW8HF9vSiUvKaM52KeIgaXkfFhqfvnSsYyJoZcKgnHG7OAD1"
+  },
+  {
+    "id": "aggrefact_7f3dc24d9074f20408ad6dee",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:WlEvRO3cHEgSPO9JucI9nhw1oHrxbhRCIbzjuEusLCs2v6XLem2198NfysDjHNLe"
+  },
+  {
+    "id": "aggrefact_d165e019da61cddfd2d4b813",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:9ZJXHiNe6yNHPSES4mCDNKNQWU9hTO35nYOf4DG463HyAoofLgptMrjiatgCC0IA"
+  },
+  {
+    "id": "aggrefact_acd263a3c2f4a5b8faff13d1",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:dhBlwpwxtfRwOZDnm3yJlHsppO5Bqy8lcbWDSqx7cj2bbVSk9cHBdLcXaRKtoRyZ"
+  },
+  {
+    "id": "aggrefact_fc7e8b80c779f6dcfce636c4",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:N8RumfpoM6XBAZk57Mropa0tbxl19yUwIybBHAGvXlN501rpMsEu5YUT6C4FbdlC"
+  },
+  {
+    "id": "aggrefact_ba8e3658110b0184733ae6e8",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:rVbpN840oMrHBKEBxuB0CXLcCW3FthwulsDUZkFjoO4F5hYrf8jcJNbbIatBINnM"
+  },
+  {
+    "id": "aggrefact_b51273c867849c4e990bcef1",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:upZlzUiGkkrtjCsVGGcP9cvELU133F8CNzB7OIMgmQjRcbU7F2ju4uTcCWLOQWfg"
+  },
+  {
+    "id": "aggrefact_acddd5b0b89e1273e52a7957",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:Dz8tbJwbeDpmtRIDe8Ejs3bKpqkKWUAQIFp8XTcmUZpQOwqKPRLezafFEI7Jk5q7"
+  },
+  {
+    "id": "aggrefact_6d2c0877e1a379a5cd81c6e7",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:lQbX0hC6LoJSFr66mEB9qHQhETT2x5qhDb0Cx5ZL8VaJaBDyP8ClK0h7SHMNkG4N"
+  },
+  {
+    "id": "aggrefact_1a96a98ccf59f5db88dde1bc",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:p5m2hoKqvvkdmovhmORag4Wmw5en6xd3nMS2k7OdgIyMizjT1QEnnIRDCbLaBbh6"
+  },
+  {
+    "id": "aggrefact_8524e35d59996f60298f5884",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:nelSKfEcg8cB5FtaiPBbTjMdQyHqCNykdAZimaZvQheOBkmMiYUKebJ6fnPZXVh5"
+  },
+  {
+    "id": "aggrefact_0bad4554042b95800a9748e5",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:JMiDCGUufmwYPBel846IWe392mMYQWhXGVmGVzWqED4kQ5SHCM4K3t1VpOdkrdae"
+  },
+  {
+    "id": "aggrefact_7108d118ccf7fcb250bde9d7",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:Rfn2g2FBAVwL5n4ZmiY46wObPE2b9dKbB0KM8PM9NF9rDyglsIApWPc1VDLgIXUy"
+  },
+  {
+    "id": "aggrefact_99ec3c97a3352fd14f6ee889",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:eHMmVTNxgRd180dPZcB0HiCkqFF0mqkrwC2OdTJNSN00QCbtTXmZKM2LngJq2KWY"
+  },
+  {
+    "id": "aggrefact_739e8c6b623f664d76f28013",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:y4wujiDCwnLQIfMkZjS0fxM2BVfb1EBR0uMgTEhUVeWwnw0FkpL2vLZFSBMNKE4C"
+  },
+  {
+    "id": "aggrefact_e1a1b9f1307a6cf04e25f778",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:uYnlnTmH8UakKATqhCRZmYGVfzhMkSYXCmTsPpVdvZGSo5lZ3JlSA3SagmHA5ZIt"
+  },
+  {
+    "id": "aggrefact_ffddd751c3f4348cee1536a3",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:SvWYJBDs3EAceZgK7hL2SdfAt7fd5DxNVEkmzZ0rsFJhJoV0L9sadSYP8l3w3GXL"
+  },
+  {
+    "id": "aggrefact_e0d63d8eb48fc19147b19417",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:DRxjcSneLFH1LdK7QFajnisAwuqsEJLMLiYgNNgAS3oEacpTH4ON0sTf5zFTjkfJ"
+  },
+  {
+    "id": "aggrefact_b7fc220bc694b3bc991fb007",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:bO9UPQlJDMWGOc6i0PWqKKrgESAv6UeCfOm94lZm3bIkNh54oArAYe0sTcPzXame"
+  },
+  {
+    "id": "aggrefact_1a9f561ed605027d4e734199",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:FUSjYrzl685gykfBizR771Md42zfacf3ffunzANnmRpYcJyCgTyo8OnsOSTPbpZb"
+  },
+  {
+    "id": "aggrefact_314ac23022cc245c5784ce14",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:5q8SLy27xVqEOPlhno9iWKiL5sEHevNSlFnyuu9BqnxVKWY6S97JJ8eJN4weFNUi"
+  },
+  {
+    "id": "aggrefact_a602982f9f56858c08e87ba7",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:1d3uIjMcz0h3XK61MlcFiGc072imJ7dvjXZvmtHs16LWlxs4KRHIvyXYyVFS8ade"
+  },
+  {
+    "id": "aggrefact_d3c07f07e6813698621fd474",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:oQB894p5rg0ynDvdVPLhfoCtbDalPl3h4jyEfGKB8T4LU97fWKbnHFP79O87rZ8E"
+  },
+  {
+    "id": "aggrefact_1220032b6cb153202e20c1f1",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:KaRDviNCJBzHUkCTEdvJVJfH8NGKJvhwYjVgAavJ1pGXJUsuE4GqDHIIeAD7vpnU"
+  },
+  {
+    "id": "aggrefact_14f8bcd3ded917a4acbc0e5f",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:ra1678KMqF2nOalejI6BDW8q5Vw6Uo5A9amxeUbvboGA660r2Wo6zBEbNmwBctKB"
+  },
+  {
+    "id": "aggrefact_6e34dba5758b2912318c9b90",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:u9zmHYgwv79TZycKSuLpFCdtfV2DP31ouwgnY0twYhevk1oA9SWI84suHIi7lunj"
+  },
+  {
+    "id": "aggrefact_ce89208858870250b194b6cf",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:SFNkw9CpjPatgoNgUpfhTbOtAoVGv8TOTOC8z8HFvNyzM5BKiR9IvEcp5bAFTQ6N"
+  },
+  {
+    "id": "aggrefact_77dccb82d9c995ad40892146",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:eQEfJQFkdf1AIZERoWdkD9880FGAykFTuqV4EsqghMrFNIrRY2BNs60eqZ8DgIsr"
+  },
+  {
+    "id": "aggrefact_2559c31c80ebda3a909de3f9",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:nE769fnCKc6rEjV5xINNQIwMtgEoD9SEkjr9g9lGq4OUTWPmHOdMOWzhTEYgPoUK"
+  },
+  {
+    "id": "aggrefact_d1fdb5570fde34f79bbf7944",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:AEWNcZsqwGdEbd3rpcmkbChB4axNzZ0touMPyFwm0rbdobFS46i9ScU6pdbkDFkq"
+  },
+  {
+    "id": "aggrefact_4ad0599eb3472ae72d6ed96c",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:vpzL9B4RnwiZbryam284ORL4WrXuJzNe6cfPkd3QIosPkgtZPiEOgrQU2JtX8DK7"
+  },
+  {
+    "id": "aggrefact_d0cd946d143a59fd149dd579",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:XkE7F3L0jJJQV9P0TbUqsDMlfAZY2OsBoHnjgxgukE8Yd94ymX4zUquTVjRPhCUe"
+  },
+  {
+    "id": "aggrefact_a2aae23673c668290739058c",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:M8gCqYDfAup6BiO2JYGrNmWhsMFrKXf5N4X4jjX8cF8xu0Z9QYoC5AMwPDGX4Fzu"
+  },
+  {
+    "id": "aggrefact_b22199edb1f62c64b65b0081",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:6bFcearN4QHFHmwbFaO2v0Qe2xJeBhN4jruYMaQYkf6d5VbHQAbvd6a8V3KnUZKP"
+  },
+  {
+    "id": "aggrefact_681eeff837724e3191e3a96e",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:d9CYbKWHGDa7SfTUV9t0zIWOALt2djcf4kAJuu4DmbT1Riwz4sW2ESvfLO9ERcVL"
+  },
+  {
+    "id": "aggrefact_98817915275e1064b1e8791b",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:Kjyct9Okm8K360YEFBWSSnz0yxV7EZC5aoNV0Yaovv9PZB1wKSmJ8t7mZhUzO9PP"
+  },
+  {
+    "id": "aggrefact_8b38fe0ad74d851697c60a26",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:aG0UkXnkFIlkqoA7hNSKhbmHr7VB43j1lkVYSx1ZKW0I4oJwFzHLc4Or6hwPMptJ"
+  },
+  {
+    "id": "aggrefact_6d29517ca7d1c9f95c0d5f39",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:Cf1k6TCK3Zu5H9xqfHn85QC2IwnyREZ324cHP1sLXuRC17G5l9A06mIHvKzncqca"
+  },
+  {
+    "id": "aggrefact_53a7eb6726c75ce10ef2fff1",
+    "official_support_label": 0,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:M9DkhSt5SHsYg35naXNOoRqwxV2jxq9buTjEDn7LhLmjwC3hrMiCgfn4Q3NoapjJ"
+  },
+  {
+    "id": "aggrefact_1c30d5a31e5e57ecf7dc99f0",
+    "official_support_label": 0,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:X4MNvG3SDFY8nmD6Y0NLV8MTsMTtAWlpWxZGjhmR3uBU3K6ZfTmKOTFEyXWxQxwo"
+  },
+  {
+    "id": "aggrefact_dd2eb93c0119939e28a08ca8",
+    "official_support_label": 0,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:GM5q6IR5xeqNGCT1rL2ENuTZwWvQzyWSMHDutKdmPdTo3sp2C97AZ7WRDZmS7GrE"
+  },
+  {
+    "id": "aggrefact_fabc7765dbc9afd646bf2290",
+    "official_support_label": 0,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:dQBamKFfnxCyByEUG78ODwolA9WAERoiAauTNJpcA7FZIVdHZ9HMY1I7IpK81g0K"
+  },
+  {
+    "id": "aggrefact_752ad45953ec2fab80eb2c53",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:eeA67Xnc6EfF2khJtPxD2M8rRTfGheGnZ3CGgT76f5BEZS8xnOMlAojyZexIY10p"
+  },
+  {
+    "id": "aggrefact_aab9123c7ea54c6a59f23196",
+    "official_support_label": 0,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:3TuqnhFehtIVZn3TILYg2izd5cQcQAh7nZOVL2Kyw69CgzPZVqmYDNoTuDjfwhxr"
+  },
+  {
+    "id": "aggrefact_c6f39a70140f7c587afa7ceb",
+    "official_support_label": 0,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:1ySSVfUntC6O2sGRr2aHd6pmvF3BCtKKz2ngNYYtJSrqkPxRe7xX3PiPLKovSFLd"
+  },
+  {
+    "id": "aggrefact_e6fe79ed0f1296202448a1fa",
+    "official_support_label": 0,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:vNYE9YbeUB2YpQLdOxaoo4jAfzb8VBno8BsHfAP5xMowgFdr1E0QlEoHVQeWB9ZL"
+  },
+  {
+    "id": "aggrefact_0b0346a275af8b28906e8863",
+    "official_support_label": 0,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:YRz13IifQcv3biO3ENUADDe7PCYaq55jd3PBFiwkaglZNB7h6beupp0ZFgxqrepT"
+  },
+  {
+    "id": "aggrefact_4142d0e9b3d0e1be758d88ef",
+    "official_support_label": 0,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:3wPbZ4Fz19bEu4bADsmZBOFTicfvpOpqmGRiEdZeFUVMnocxnKujsYoU47Q1k5kS"
+  },
+  {
+    "id": "aggrefact_fef5ce08ae26e45fc5499497",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:oec36oWZ9EZwA7a7U6wPwPTtq6bLORVwqpkuazQQvelqcX9hm4a3Y8F6WVojD6Bu"
+  },
+  {
+    "id": "aggrefact_bf35b4b6c299db4d1774b0f8",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:qG5IrkAbcGwDk0ft6sVNm0SsmwUW9mH8RcE9BtZDl5kqjWVGPCCum6B4gV7NMEG8"
+  },
+  {
+    "id": "aggrefact_d2924cc09b422ebfdd57a92e",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:RFt92y4ZA0bGxEUE4SwLDvJdYtfkRg5MuQOPOLcfE2AW437hmUyzrFKhmIcYVaJ0"
+  },
+  {
+    "id": "aggrefact_1a3a63561d44bd5d82db6ec8",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:XO1Zmbid6cvDuZYY5gIVkaSrCLTeTqesOlmIFlIHKMLZzQ3jKXoyYwMh1i1Hmd9W"
+  },
+  {
+    "id": "aggrefact_32032907874bd284e6b676c9",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:ovLSZohFTuZekh0MPFINtludTS4fUWyr3GBBEzA8tISiL1Jobct1I2CDBY5ucMHU"
+  },
+  {
+    "id": "aggrefact_3e7ed6f1ec5e906b2f5bcea2",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:1YrfFQuNRpT9x7uRIhiSPDzCU1gyP79LSUdNE1dufE88eEVti4tAe96EWfqmGmXp"
+  },
+  {
+    "id": "aggrefact_4415608dd3219862a14e74c0",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:dVx2iJO4yzUH4QCeB3tTtvrE3fs5GnyL99DZjizCiyf5fHTG2kHFuTPzphFbZhpQ"
+  },
+  {
+    "id": "aggrefact_183399f0daff4c5d32988907",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:9JpRLNSGZyppbYfje3pagOsCqxf975WpzSmhfvMhQN6lr0YmrUAtRFQf0Ntc4yKE"
+  },
+  {
+    "id": "aggrefact_73753787928f9cb3b2a21623",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:wDR1PUgmXnMxnmBODjOn7368QPOeuPqvwgKvMakZy7tsYdr9ASQURFXPuUGIpzJR"
+  },
+  {
+    "id": "aggrefact_0a27dc4aae44bf5b02047efa",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:U9GyLwGKWaRvogHQmmL0lenA8P7nTzWHA8CnCXpBni4ygMhL3IrsXZJNCJahjLZP"
+  },
+  {
+    "id": "aggrefact_d17c49ee8dc9a5d117a0ec32",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:RXfJtxWRQBGM3GtHsR8dzoEG46jTMfHRDgEF1FlflDRg2PPPC6FALH5o9DSZ9r7l"
+  },
+  {
+    "id": "aggrefact_2e585dcfb83b416c6d49fd41",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:bZclykM2cZE8ULwlAWEiQ7EwaXTvAc0YrFLBpyTwJYA5ddQ1cyA2YLQdkC57S6cV"
+  },
+  {
+    "id": "aggrefact_e8eeb673e7692ae0f610036a",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:Br8mhApy7jxfhSaGkr9ySFq4DgXbpv66nePuLyIJNTQZQNLuzw5S4Qdb1fX5gIRy"
+  },
+  {
+    "id": "aggrefact_de17ac1924d14a97cd1b40c3",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:oAq5eTefQOKejFpop7vwMiGQmiQAriD5w9tKbjaUqQ1J9nuuRPaJth99hIeMtQOp"
+  },
+  {
+    "id": "aggrefact_2805fc9bc9f2cd01009e300d",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:ptspU8R2WFgRhjUFfrS4EieIjxNQ9tC6XpquNu5Jx3pTlutYnai0WerVnAuX62XQ"
+  },
+  {
+    "id": "aggrefact_7d8d934459119447ff549d60",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:Sti05aiXgS6QazeIsRrl3k0wfcu10AkSE7JHDhXwkt0aVLLiG0K2oXmB7xXrvdKn"
+  },
+  {
+    "id": "aggrefact_109246fe4b7bace14c99776b",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:XWnStTrjYSX0Wh2c3FtsuyVsl5Gbqnh0JLwNCNAAUutW94J6qSURKamxzIUmzrop"
+  },
+  {
+    "id": "aggrefact_14c0a68244481eaa28e1d58a",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:3SD2KMzGlpkISFaKdZNW135SsiIMsGxkTklr0IJDzmJM0nsNjHx3D7I3i5Tg7MfJ"
+  },
+  {
+    "id": "aggrefact_a2d6cefcf3f654e58a9fd08a",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:cSQQIPLvEzIuFwJQc9KqQrw8sVcMELc6q5ayo7zyM0nfgmDYHx419YKY5IPYoHlr"
+  },
+  {
+    "id": "aggrefact_2f33c0595f8a466317d22deb",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:yxZX2bZsZxULAMb2LOMepejtnFUhg9p39jxNrssHc6nc61ZmESnANtfUWcRClWZb"
+  },
+  {
+    "id": "aggrefact_feb0de3683e16edfcc4876a1",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:kOx4l5P3661T91tiS8ksHGMGbTYUskNb7bEK2F9t2UVyAVW4d3Dpie6292lkClX1"
+  },
+  {
+    "id": "aggrefact_c3efc165fb15f6a153b884cc",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:1JKRojs6XIgXd7H2MiuysD73Lrgr33Hrz9p5PBDFVK2uZ0l2jQkdVhMljAHYCZaq"
+  },
+  {
+    "id": "aggrefact_6c648b5db8535ec319e4b269",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:qg74iPKQmA8UdMqNY2CmDBXCiowP0i7F5YgjQ8zvzNaixTvxh01axccrMWjgExA9"
+  },
+  {
+    "id": "aggrefact_e57ebcc3c8c452d15588589a",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:84XL7AhwYC2n7unLLlv6m3TXNpV0RM2rG3QzSmON8ztVmDR2sAoglUAf18bi9gvV"
+  },
+  {
+    "id": "aggrefact_05239cb862cbb88372336734",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:gIUG2I3HbWmDsDHz8jMbK9YU4cNb0ZwHPDQLB6ARaqDcYLZGviEh4n3UOyUI2p5N"
+  },
+  {
+    "id": "aggrefact_5d908e316daaa09e1918c44a",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:flhmgkDzYT3t1QaDFLrrTP2WUHX1MxWTQxXKNlNN7rniSn79pJkMsB4mphxzRR8I"
+  },
+  {
+    "id": "aggrefact_2e2fce82365c628fc0902402",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:GAI0tlp6vEaM1NWhip7vMc9Yd5XiRqLpkRFpcmGE9iMGlloQ2OXDwy8SkZIbwga3"
+  },
+  {
+    "id": "aggrefact_6dc24e0488c9dfa05ae4aaa2",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:SnJJhdeiUGN2jVNITfTIZ0opQhGxVEJkPdZ464TBQpBmbtfg4ksHYoCLBAEKhTjr"
+  },
+  {
+    "id": "aggrefact_b899e1c02c9e81671409391b",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:6uSPh5AyLxCv2CvfWPLWdjm9FcmqBZXwJCoquvaOqyX6Kel1xbJpSpJISC7Qht5T"
+  },
+  {
+    "id": "aggrefact_f0e3ce9e3661685535487b2d",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:II23AhNbg4kzLvr2BPYabipulaHJDXT8CPOoSvg18nzpCl5Zp8glU1Y0BlGmw85t"
+  },
+  {
+    "id": "aggrefact_42fc462bd6207e23f529cf2d",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:SmWZ6UytZaRoTkMgwlk4ONC6w3lUbgJPAHXt1v3JYKwprfO2kyVPIOu4SI5VRRRh"
+  },
+  {
+    "id": "aggrefact_a032687437742bdb152a09d4",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:WzwYGPv5npjxRNHCnYfb53EOUK54Tngy1LsFSxa80B8BldE3YUMVN1I426LhhdUl"
+  },
+  {
+    "id": "aggrefact_707d32f8d662904416b11681",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:P9cM64t14VOnMhTJvnEqBxTtO3pvkoksMt79aL1F7N3rLHq7oVhcKn6fVShb8XNX"
+  },
+  {
+    "id": "aggrefact_60e055a10653003964fc38b3",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:mBv8jOJzyPIT06N9z6NCRk0SWmguQy9HfFOTWhR444Ac05YgvETdADUv99LfoqDw"
+  },
+  {
+    "id": "aggrefact_2c23a3fc859dcc3be05fe00b",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:qWkpCuSuAky9M1MCyyn0zbNpFGoauOxoQ5qXjz3oOTrZSCOOSqMXJGhDbfiDTHfH"
+  },
+  {
+    "id": "aggrefact_b72d08a377de43740975713a",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:jqpB9sumUjucYreYf9uOJaNUPDDiDDYOPJIOhJu3GakHri5rB0b98AIUREqjCmkH"
+  },
+  {
+    "id": "aggrefact_94cf25552df031ed520fd85f",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:nm0SYXdpuqf6wZAUgH9rfFcc89T1R2H2tqVJjSA4S7hBHLbmM5o42j8jzgDf70qB"
+  },
+  {
+    "id": "aggrefact_466ddc330bb3476eecb3cf0d",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:htEGM2JKxd97tOqXmiJGIwfNxvpc669bVN3iqfy4tabZRW3ZkGchFqwteHjYPkG5"
+  },
+  {
+    "id": "aggrefact_5436b54a43771be341569e86",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:Q4lx2WfMQ3gi9lULDCSNtCjUjGW4p0f1dSIPEuvrM21nVXeLgWgKuhVAV11udm97"
+  },
+  {
+    "id": "aggrefact_58ede3c0f88c5918cc052792",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:nuP7sIOrx0NYi3P15obCQWXr5dDW3L28MDlSd4mswQjpYt88Xsy6cGv1q7Qd6qbB"
+  },
+  {
+    "id": "aggrefact_aa80e2cac33c8da841b8b197",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:55Jmb5j1GLBLA0IKhsMARaSMG3HnFQBjEjur74qIEhiv3ffosTNQHn5FkdfW9vHC"
+  },
+  {
+    "id": "aggrefact_d2565fa4496ce752186ec439",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:8RCfFDEjKDIGhWRrIU58PuonWEo48tEKADxUn11NfFQcfnjqyR4uV2ZbjmpgmTIA"
+  },
+  {
+    "id": "aggrefact_05a6bd4e2bff85f753983e1d",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:sjndsdFj6aw3BmVrBuGv0Pv4nccRweeUni0SALT7Tv8dXuWqsLfmrhbkRoYVN9aj"
+  },
+  {
+    "id": "aggrefact_85cf1f8a4354a7cf3edbbbc0",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:lDVCSp7TGBYy7BXVJ29kQBc7fcbzrOC2frFIu74brPIuelTMU3vzzsBY8D08HdRK"
+  },
+  {
+    "id": "aggrefact_745987eafe2ea7005d87d8e1",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:wkz7NCB3B7f1iWAUY5ThZLdRwhpIMlUOQZvkoWXN88Y6iItO1koS988BYNg7sLR0"
+  },
+  {
+    "id": "aggrefact_1040461a563fa68cde1c162b",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:iImXCSerkgsmJE3X8qhqlcl6sP3yHKlDQdv8TQVzwWXznBFnCfqXpotlJHRXSvP8"
+  },
+  {
+    "id": "aggrefact_50d069af4e807750827eb252",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:wVaxmKW0HF4tI69WRcC7BD3DfTaCxA3j6WYslruWa01YI8lRUCrlAHGtm0BkJMeS"
+  },
+  {
+    "id": "aggrefact_a1b3ec74144c91ddacc4f133",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:syBFCEVOsbrfZbucD36fuzO0Us6emXD5KLoyLghDiXLntsxFC0jqi5e95EvQ957W"
+  },
+  {
+    "id": "aggrefact_21b6885867d82aa5110ffcca",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:6JQuBJT4rsNgcm1DbMSx9g5r5PrJtuneMEL40ShoTSLmQlwI3VNBbeIOzFRlvRfY"
+  },
+  {
+    "id": "aggrefact_2325043386d7e0e7df89ff73",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:j8NDvBrvB5jqwKRHghbI2uLoAX6n9LrIYsi7DbV0zxZdh5eyMb95CFiMh4lFMv0q"
+  },
+  {
+    "id": "aggrefact_e60234f716eb2a7cf73127f4",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:Ow7uxBRFfBRF1yqQtf8nD7NZxHoVhTnn6pgZIKmvj5ZZM9zrcMzDthp5w8gBouZS"
+  },
+  {
+    "id": "aggrefact_bc154d37b542fb45ae7d7cbc",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:QYCp4mqI0pJyraaA76FzzhyQO0TmPwSVDBWjgkpkmtPXp0QQyscvZVXuaSiTNrlw"
+  },
+  {
+    "id": "aggrefact_85002aa5775d292b392b2dbb",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:0vLrJlfA99PomXSfQpSjatXlPEEeOamKxXEWShhorW9Sm5uACdUoFiWNfu5skdpI"
+  },
+  {
+    "id": "aggrefact_37adb9e24395d4e689edfb94",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:JOMkpc18yGIVGrXUfcttHql05Z9h31SKLqfHwGgaqDak8JUXNRWhNM4BQW1gvGRZ"
+  },
+  {
+    "id": "aggrefact_20f5ab29e4a726975be30ca2",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:Lo33NIZiFcAAauyaLcsqPrrkobyiAsKDI90NUy2OJI05851swCIqlG0pQyRB2jI5"
+  },
+  {
+    "id": "aggrefact_5ebe63b5610715ec5c3a4e20",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:OnFC9PMPaKkSjjxcHmqd9xuvbIo0GB0zb60my1uGCrmAoT4Y3ESVH0harSdXReTn"
+  },
+  {
+    "id": "aggrefact_cc7a8c54e656917eab03bac9",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:RKftdY0w1z7ixoTaQdWdXopS8pgueauDiQGJInfFl65t2yDhs8mCPg87Iz9Xvxei"
+  },
+  {
+    "id": "aggrefact_9c1504d0a5144a316997dd86",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:VqhqZVEetiRBzzROwAINXmFuTdrDMyyrm8LBvUWQgQfnLmn58AMBRvUtMbJff9tj"
+  },
+  {
+    "id": "aggrefact_87680bf02509022cfa830d9b",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:OULOKt2xNQIT8AbH8tsLfAQt5ZmwMqPQknhksBYLvdg8QVKfYvKl5fdJOxuZc5VI"
+  },
+  {
+    "id": "aggrefact_d253ca6f9829075014122fd8",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:qlqYN8h8zeOtEynQCcYNrs8pbKgbZthIVLKWXt1yUn5cbUn8s0zGqRXe77rGOoG9"
+  },
+  {
+    "id": "aggrefact_f9b0de5671dc11b93b114e7a",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:xWfqUtLGIO72HH56pSRGu98MxbIaX7AtRo1hgaaEWapGMxfnjTH5zfN2HG1zsyQ5"
+  },
+  {
+    "id": "aggrefact_28a2892e80b2a964dafde5e7",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:20TXhiCbshYugnZMp9gizK9OaJFwaJclicIoksHTQ4bC5QVaFgx5CmFnfRR8Crdn"
+  },
+  {
+    "id": "aggrefact_3a7353059707ba4e9a9d24e8",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:nTGxT8HDwO2H8i7GxfGAC5oQYgYGGCa7kIIYPFmjvfsEYmSSsG6NaBGxcue23w8o"
+  },
+  {
+    "id": "aggrefact_1eebba539b750c33e11ed45c",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:g8OTs6VUGo5BaszBnIsmLMXLep0k3Z3MASmKDyGe8t5SWG3wSsHyKcvEl6e710zU"
+  },
+  {
+    "id": "aggrefact_f27b3ea1a2421acd510b00d9",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:Km12XFC8YMRMPI0iYNSC18ob1mK4sB3TTcrYsCyMr7akZVMPCybMu83HcnATCnxo"
+  },
+  {
+    "id": "aggrefact_1c19d345e3bc2e2b0b6651de",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:IxfR8mvWzqkSDxPK6JLctgfaK948h79hvVtIwBoS5Icxu4T1Kzub2uEB1NibhT5o"
+  },
+  {
+    "id": "aggrefact_984f7aecfe4ec2c8241a0522",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:2mCO2p8sgSyIuRvurNSnboEs0MePwa4IOVoYwbpvPyO9rK8a0BbKrHk5Day5fT6A"
+  },
+  {
+    "id": "aggrefact_d21c1826169dd7dbe22a1671",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:d6RN903cuIIppPflQfUyx46HoI6ugkMkEsTPNcjeHaafGT0LwGwKt8t9RpgMlcmv"
+  },
+  {
+    "id": "aggrefact_58cf269a573f834cc950d428",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:FzKtuXe4PtTAry0mrABRl5vmSZk5fqaSalmkCmvPW8d1oFmEVlPl6EJqo4YkwpUd"
+  },
+  {
+    "id": "aggrefact_4d2d3e43c59695dc436648eb",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:XW2EOQeqvXMz7N9mpuKRos4tWOnoc3g2nhVscwjjpenMoikpczGD9QrUiQolvOgP"
+  },
+  {
+    "id": "aggrefact_f8c8ff1248826a117867aa0a",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:qR8VD4dy6Ut28nsXVzOOp4IHBw8YxGCsy2lMyYUCByG50uQJLnoJwdjQEPwuu793"
+  },
+  {
+    "id": "aggrefact_9be7eb5bc49e5cd5f85e7e2b",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:JBnaKTuCgMZaBI4B8zc6FSoNNJ2KnuCFZIen6mFT8ijif7NyxHwtGgcNG7DwymIB"
+  },
+  {
+    "id": "aggrefact_6ba583feae3d39eeb915dec5",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:AapA6wBUXz60JAJLTs3OEAH6DTBj7OuDp4KWPTJSvUFghCPSlqz9KKxvYy2uSRgG"
+  },
+  {
+    "id": "aggrefact_5fc92317a33ed1cf9f9833cc",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:9PGhwm3XGISk7rh4BL0UyptszHSrfbC38WyBYG8ENvuIjmzaSPbbItFKyJp3JbpV"
+  },
+  {
+    "id": "aggrefact_b6f96dafcc607ce645c5cc00",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:WbXGKGvNmV5Z9EpKZhxcOc2XgjsY62cDl6690d2S8lYugiPPuNi6eL82JE614JRi"
+  },
+  {
+    "id": "aggrefact_85a00c20c13dacec9c3984ac",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:E6zHbtZ4KA6wUZGFQ4TDyvnEAttTQVvFpYOSRIF0TgFB2SlLl1OpBY9OqGjEO7lS"
+  },
+  {
+    "id": "aggrefact_74c529d7ee0d6da5c08f93ff",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:WPnAYYsW5HXulSB1qNvb20k2DEkZ91Kr4h769FMRGhDAUheA7naLwOpeyaXmHzQb"
+  },
+  {
+    "id": "aggrefact_d8dc6ae12407e9adaba71e4b",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:6eTwLTY7WhWDn50IojwnKRptBzNG9FZ8Fbnw664lWym0dJDc9TVyFGW7rtvrABes"
+  },
+  {
+    "id": "aggrefact_77d0f50698ae2c19d75fc378",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:0gUWdk2ZsPLLJh00075tqzgUxot4nxxBpKlIaFQnCfIc3KBKFYMkEkpDgaBBVpse"
+  },
+  {
+    "id": "aggrefact_a479a3a092ba086c14e7bdbc",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:tXOubVZOwlw0eYtDVvEHlyRtVzBHUJ3ZjngAd2QPjiW9UnuvTIM18SRqXGpgh3r6"
+  },
+  {
+    "id": "aggrefact_0905bf70c7ecf3105623a35c",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:c4TYAhBJ3ZCuONAwM84NJW9n7705kyGBQeaNKP1vBb2mAa1coOB04zjP6MglCqc2"
+  },
+  {
+    "id": "aggrefact_3f3d38e7db8ff316f44ba115",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:o2T1DZNR2Och4wqLVwuhohNYdVCvGDgLDoBeoggR6W1TRJO3ln2uVLktd5ngRAkM"
+  },
+  {
+    "id": "aggrefact_9c1ddff9b48854d374ffa084",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:BSir09xFIEqaURrwMBQBzHcNP1IEKfaUJPRDG6uJhlzexmPcMGfvQ42nLbhM1ZnI"
+  },
+  {
+    "id": "aggrefact_17b03f485699886a65b19e6c",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:vdohPUToUagxJDlVzlQwIjAZuRPSqVzRnFM9KlFaB9DOZaKbO09Xi7H0PnIo4uTj"
+  },
+  {
+    "id": "aggrefact_06deeb6e2646b1f2e8a0844b",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:G0zS51SoaYQP7OD6wD3J4fsTd1wNyFonxZOyQQ3lEu1y35X4TmncpuXhvcUF8kNX"
+  },
+  {
+    "id": "aggrefact_0b157eb2775afc63ea1ae07e",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:4vBqmcaxepKkB5skj1IxeIfrlXmDICa5nIdhShhE0v2uvur4qw0jaDU6zCUvpCzs"
+  },
+  {
+    "id": "aggrefact_47af09a9ebf4259329ee3f98",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:MgssWdCsFg1Ux3TP4RcNGHfiVgqcKNsojnRyiNL9xq4fasfMWpJL2cGqdg1oxKVK"
+  },
+  {
+    "id": "aggrefact_16082aa90d6d7ca4b2087de4",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:R6tn26S7cJHkUWyBzr9H9CJgr6vPr82oswg4DnUROrg36IAWV0kyjr2kM7WTTUNh"
+  },
+  {
+    "id": "aggrefact_1e44542f9a22619447599b8b",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:hqCnD0JEzCwCz4M34zUi3HRf79v8gv8Q33NZP0HjReqicJGdFkQoam48SVqdsSNz"
+  },
+  {
+    "id": "aggrefact_f2132deb92a826421b4f247c",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:qiz8m4sAEq4zuxWtkxujF8v2HNzn1olHWEIT1Q9oMESpAnjzO0xk9UMzFPdzf7JQ"
+  },
+  {
+    "id": "aggrefact_481ca039eefdedc2e40e399f",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:HXMPibNePdkghms33ObrpoXahKFmzGl3X3m81QbjBkk6hKZm3eo1K4oOve36y3QQ"
+  },
+  {
+    "id": "aggrefact_3e03c4276a29cd42a28f6b32",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:D5TXWPbK0rWOMSRyqZQE9ZbGrLvdWyhqFEntwlGH7C7j8Sf2AKEfmD1JAPq7TlnD"
+  },
+  {
+    "id": "aggrefact_07a4aadb54e526656f3a994c",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:sVivIYxNRXERhxxL691Oz4EXeNmMkL4XpqZiVXVzrX2FrpyeurwFjkxYgeZ37Vgu"
+  },
+  {
+    "id": "aggrefact_555b10846aeeb0098f31a39d",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:MT81AGyhnpTJgnWhGeE0dUgF1DUXKD1K8dCXahm7grwhlj47OHWnXw9tvkzCIxm0"
+  },
+  {
+    "id": "aggrefact_1eba540f7afe138e994e2426",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:kJlVQhCI6LbcmW8dHHOVhStLbVsOlEVRhgaoJucXU0szoksBZqNcREX1sd7mETto"
+  },
+  {
+    "id": "aggrefact_0e922f48ff9cf8396675385f",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:HYsDW45huNR5DyHDmy5MKikVQhmayNgYsdVOy3sbdYyUIWy9vu2DlTGerlVeoFEv"
+  },
+  {
+    "id": "aggrefact_7f7dd298746017630d94fb7e",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:6FjBRp4mJca7KXp1RBlGqrZwx67AJw0xMhC2w3ZcZP4lWd8qFTOo8WmRsnc3YNqi"
+  },
+  {
+    "id": "aggrefact_5a3e68a9aae65cd312b96894",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:qXTMhwtuRKgYe5kg7AOHrCqRH1zV5JL8Dqg9e009oxcVUYhbwIsixgGWyNqJNi4z"
+  },
+  {
+    "id": "aggrefact_fe4f2016ba1af0f127df87a9",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:fd3yUbqxAmaRJTHgTzPNkWhN3OVhPFct1uGTnUjttgFP8EgcxSVsWZ9fGUzr9Qa4"
+  },
+  {
+    "id": "aggrefact_8c8c0b579228fafbda4c65e2",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:EaetRlpr54U92AR2WlMKV13XwKQstxFuCJbwwUoqlJatwqklQP4d7TE5pVFY7i9X"
+  },
+  {
+    "id": "aggrefact_a4c41abdfc3220b1922238ee",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:Du6jc1d83DopK2GV9LcXwQgilrsUtrzyphCJjRVwmRzlMtzxAWaaiKxJuazKgD4x"
+  },
+  {
+    "id": "aggrefact_08f599d3e9df9507262aef72",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:iVDFdhybLM1OhHcrYkSERwD9JAydXkHacaveiCHlHMEOQQ2qXS6ERlAx7K6plpca"
+  },
+  {
+    "id": "aggrefact_9d62ab05d4340a2d9c0d705d",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:Ec39ttbisq0TN8i1bCm2YwEEMdYmkf6EHfFbSlxIokuxrzA33C9nz6W41TOr5yfn"
+  },
+  {
+    "id": "aggrefact_6310f6f85aec549b2339976a",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:bQkoZk0ELvtXpAoWWyIJO68kRjODml0k74IburiLkcxxO3H61j7f2fmqodWyulHn"
+  },
+  {
+    "id": "aggrefact_03323697f45973a3baeec731",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:jfiykOX2Qlm0Up8ISMqusEhwl4anW30mF87CUBP6Hpnq8Og3945SjazY9paTZPN6"
+  },
+  {
+    "id": "aggrefact_8e284ae704f147ac66e8a980",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:EViHnmlHhUEsW3IJyE0E1sItkEAM0w1qrnfUSJmzTralLEtDzegpZ3XHCJibZUbu"
+  },
+  {
+    "id": "aggrefact_8c54913f3df561733c52f3eb",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:BZqMPtFCWdsZRjyofCn0HGFBbjH2Zpn0hwvxpHgPn8MNExInBR31AliWtNqsbqgU"
+  },
+  {
+    "id": "aggrefact_485f3963288231d32a9ee524",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:grBHeAUVx7Ft9QTbW7NL6yKLecLrPzKrRAVHNXVSUuvamjcwZa5qjTmwvqb0jFWv"
+  },
+  {
+    "id": "aggrefact_844022e05e906c86f774c895",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:a8iFjC41mb313tjEIc6f4vrCcyobTTsd6MYoT8ZEBDDYyhwYYpbL59LeluIsXOEf"
+  },
+  {
+    "id": "aggrefact_b9d4bf7175201c99c4fdba57",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:dCzzalOUEEHrTNf4lRysWj5IlGHNUMxawoVgSEpFBLaANnW7hLCKqxWQBWExeR52"
+  },
+  {
+    "id": "aggrefact_18277d4cc9ce561fd96b8c47",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:3LAiGd7JsgQSUsZQR89oCffRbPDluWPiRSy9l9MJxBQ9XiqkHaQrNgUUlXqe2O4s"
+  },
+  {
+    "id": "aggrefact_ec34b1544c1aa8763dd9b7b7",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:I2J9b16iwlqHoWEulM6sVsVtdqSuXAnOwhsAhZBDsX5i4gLuucS8ZUk1X10ipvLa"
+  },
+  {
+    "id": "aggrefact_a1c82ef7d17f5cbf9e6c2be9",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:WiVHO2dnx8aVmH5gU35JbkM7QgOJUjpyFzCaPuFpFm3zlwO5vlCciwxLPoznZHpL"
+  },
+  {
+    "id": "aggrefact_309f4bee2ea08d61632b73ee",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:iJeney38siMG3aDbDzvhfoqsACYO24Wf2ta1rXOT6vGQfMrqIvJkaT1L2nYXskbt"
+  },
+  {
+    "id": "aggrefact_bd82e36b383ebef45c4eea7b",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:BVL7R6rNTascQ3vQ6BYlw92SWHrpzvkedOTEX1U2tazHpFkI6vffNrQ8gZAX9tQh"
+  },
+  {
+    "id": "aggrefact_140a154fdedc1f631fde2d15",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:ezdg7xPT2JyFZuY0Fmjyl6rq6LljFwEDaLCbxiQ87rqBdxZY5YtBZH12xe3aj2Xo"
+  },
+  {
+    "id": "aggrefact_d6938c6182fd30efffbf3595",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:T9d123Iq7z6HSCieAwOI52i4tbkXEZ7g5YL1MRyKquSY6lcAWd0xGnHWviQhHRxR"
+  },
+  {
+    "id": "aggrefact_60762ea4fac640b822838292",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:ZVwOoBQGDzLS3cYhme5vFn0u6eUkM0VPr7BQZ6WcsNeQrnA6SaeRfHBxFpN84ZV9"
+  },
+  {
+    "id": "aggrefact_6dec21667e21449faacedc4f",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:QvqWhaT6Y6bxKshewNQQ4VPjFIL7LRXN8FHShkTR5otk8WaDcmd6Bna8qC18ikMv"
+  },
+  {
+    "id": "aggrefact_5da4b28e31f48c14267b038d",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:6W6yKKush3VR2KsBhuAqW3a8n4xutPtDrq85RaxIC2yGuuapSUDwotEeb83xPUr8"
+  },
+  {
+    "id": "aggrefact_cbcc7035797ead2b90a3949d",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:HN2VfPqVdO8Wd2G399v2mx6BFvlc2HLtJBoPYryYU3dmHnqDtx40mz2wuPU0MORR"
+  },
+  {
+    "id": "aggrefact_ba15acbb2e93a8e4931e9e57",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:3lvUNnlbU4L25vmG5FMrrTYIvoKURLkzDYAFYJRfdSPIGMccgjkIHshNdJStUVGJ"
+  },
+  {
+    "id": "aggrefact_a02dbf87c0b64596707cc565",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:mMAxKv4HYxro3cswrHU4RFSid58AMR1Y42qgsSUoBBgJrefgwaBt9gRm1ZZ4tWDt"
+  },
+  {
+    "id": "aggrefact_a884f19f6e77c48d51c15355",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:IRcMoHo6YaBvyin6f7BppEAf9TJCJgngpCCzWCL0hnRfmuxHnKvdnJ4dkvU6eP45"
+  },
+  {
+    "id": "aggrefact_2e6494083a43c94bad74debe",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:x3SRIEmjh58PFuvIeY4cBcEeV7KY0cwQxW4eWhIUhOqfsj0FvJiLZJY83t5CB7uO"
+  },
+  {
+    "id": "aggrefact_b808f294999a6198e9d67739",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:3kQOB5pt7qh4BDXPM1MSt3NkENrr4VbXQHA4YARcG3wj6dUh6Q5noHWmpR0pZF3Y"
+  },
+  {
+    "id": "aggrefact_0258fc627d7f9726426f47f6",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:PfrKspdCszjsJ7Vy18gvP9L0ohuhrFPzdhSJL3KbF8lMUbUvjhYGnFaLhQubo6xc"
+  },
+  {
+    "id": "aggrefact_b4501d002c4348bb57aa2ce4",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:Nld0uPDQmAWG0dd14F1ap7FGNDt3jGhqgDqqwGjjl4OPEX5bKsPUu8oQH329I6jR"
+  },
+  {
+    "id": "aggrefact_be618de46c0e35dbd10fac5e",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:aDi4aSse8XljW4Fm7xa9DYc1fPgYLUQYWo21E9JrbaHmcUBKRDoNPvtlqSO8NGmi"
+  },
+  {
+    "id": "aggrefact_a0d4233d080b8bae285cd9fa",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:vIZW1QoequsK9yGv4blHkEHCveGjFGo0jyLGgcOWdDpFKA971nxP6EHoasn98qVR"
+  },
+  {
+    "id": "aggrefact_831d3108232b251ccc2d403d",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:CNYATjN34xeixz0nPvd2uOcQmLIuGhscuwI6dbykVjy4rohJb2K07qpyYOxBcTNX"
+  },
+  {
+    "id": "aggrefact_9b35c1de10ea1d7a1de572bf",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:w9tAsHJ1FTGrIqM2kqQAM5jxs0eok2H7R9UxHUIa7QAwomAPnVAnSmyY57hBKh8L"
+  },
+  {
+    "id": "aggrefact_b01f142c62cd2a397d58a4bb",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:L0BxE9vIIhKfT3p1mNJTr2JknkHVKv4FXi7xkCubuc77JdUD5dF4qzk5mCDZ6Wse"
+  },
+  {
+    "id": "aggrefact_bb6585ecf52df6dea7dc2e46",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:1QypYk22tFCCX6MCXbrqoCO4VNc8HQM8JVf0bhZDngckwdmuWRxpOzRyD1ti13GK"
+  },
+  {
+    "id": "aggrefact_ecc5bc4424ae1dac9b678909",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:GSr78TOONrUbYNGU98sjKnxdIXmdNa4bgRRD844PeDXV3irBmrdNtoYqSkfOOatw"
+  },
+  {
+    "id": "aggrefact_9f30123df24461e036185d71",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:l42sSf6zZRjzifm2vAeCKIl6gpr9G8nt4geBB3O5CZfWwOGP9NxgOTUvZDULG5YM"
+  },
+  {
+    "id": "aggrefact_5e46a8d3f462339cf830d464",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:EzudQ2Ssa5VuBu2EM7x6BHTyDY6VgvAYGHxT4zFaCBxcGx9iQExkERYrZIOfMTrp"
+  },
+  {
+    "id": "aggrefact_cf156a067f7f4632ac49e564",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:DqeLab1jnlXl51TV6g3fEIphiWL9btS0zEmBhy5kyNt3ES9ycaBpEkC4dq6sY8mF"
+  },
+  {
+    "id": "aggrefact_7a8ed886892a7004b1f7e54d",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:vBAKj0taBaIAjIpEdIKckbQlJFPN5zs3rCtd0zhFVf4sRPDPSS2s0nzVk6Szia2u"
+  },
+  {
+    "id": "aggrefact_3e4888b27dd524135960cc97",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:2SThpgmL7GFM8ZvLH7dUM0PO1NUFUbZlIlIpTQQKXUpdxfs0aqX05BqyE45VAlbp"
+  },
+  {
+    "id": "aggrefact_79c387da3a7525169ad6bc65",
+    "official_support_label": 1,
+    "constituent": "ExpertQA",
+    "contamination_identifier": "LLM-AggreFact:YjGd8uCl9IVYO5jSM6jPDhsyct3JbP3IgUFGWyrKNYPFYK5po3D7gBOxoWirReTc"
+  },
+  {
+    "id": "aggrefact_6a0e099cbf7121ceeae64a3a",
+    "official_support_label": 1,
+    "constituent": "Lfqa",
+    "contamination_identifier": "LLM-AggreFact:lMDJXOeYjwpZOtj9tlNIAmUFu8O9Q9DXSB8TVqsrF4EUM3CKieri4HaKfB4N2IJN"
+  },
+  {
+    "id": "aggrefact_3e098b2394ce53c723b3c2ed",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MeetB",
+    "contamination_identifier": "LLM-AggreFact:z3US9KM5HcMru44u8js8jRDk006VP5rmcYpulKw0hXBGapnV1KvEjIibvpzcKDtU"
+  },
+  {
+    "id": "aggrefact_7a9cce9dfbaadc3ca2408fc0",
+    "official_support_label": 1,
+    "constituent": "FactCheck-GPT",
+    "contamination_identifier": "LLM-AggreFact:ak4bfdUSWAbOCd6pbnt0c8iBSUhhfOsxpLP91zJe6TEsQB3sfqN6MdyQR67O25Xu"
+  },
+  {
+    "id": "aggrefact_bbcfa3e8cf52695defc6ab48",
+    "official_support_label": 1,
+    "constituent": "Reveal",
+    "contamination_identifier": "LLM-AggreFact:13cG6bDrq5ATFcrZWXfFZgUNlcJKXcaDww6Q38JKb0FCa7PPQSxg2yjSJ54LkPHI"
+  },
+  {
+    "id": "aggrefact_053c35cb25f3f611b085997b",
+    "official_support_label": 1,
+    "constituent": "AggreFact-XSum",
+    "contamination_identifier": "LLM-AggreFact:AuJkupke32zAK4H7OmBhQl89zNWhVaYF9iOMMUWsNuGetbLBQeYjgyzTvH9JH9YM"
+  },
+  {
+    "id": "aggrefact_0e2ba735e4d621ce5e5d6e5b",
+    "official_support_label": 1,
+    "constituent": "AggreFact-CNN",
+    "contamination_identifier": "LLM-AggreFact:YAnXVmrycW5isPxhB3Q530SxNVcUYwNnEWOBchd6rctf9ZNZdCskL55oqi6kw6tp"
+  },
+  {
+    "id": "aggrefact_bb6d91cd9144556bb702c988",
+    "official_support_label": 1,
+    "constituent": "Wice",
+    "contamination_identifier": "LLM-AggreFact:hwmV4sepKNV9r9ZRunqwBsPeGm8VYmkQHkk9oc5XjxytAAU0DUb6xdcchOE5641C"
+  },
+  {
+    "id": "aggrefact_5a51186f193ba4de815eef04",
+    "official_support_label": 1,
+    "constituent": "ClaimVerify",
+    "contamination_identifier": "LLM-AggreFact:gAkitAHzSJwFM6GuO39Jl1YHO50m0hErKnEmh5VNF9CK7xFFibRdgIQPy1SWV2ND"
+  },
+  {
+    "id": "aggrefact_21f224f1cf3532b6de9b50b0",
+    "official_support_label": 1,
+    "constituent": "TofuEval-MediaS",
+    "contamination_identifier": "LLM-AggreFact:jEKkukPdnrc7CQORiuMfJ4mfVM3BEjWt1XFgtm7sA1ADxi4iO1PwJIRuP9THeQsp"
+  }
+]

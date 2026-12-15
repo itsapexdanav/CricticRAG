@@ -1,0 +1,1283 @@
+{
+  "version": "submission-exploratory-v1",
+  "authorization": "Latest final submission request supersedes no-pilot/no-final restriction; laboratory remains forbidden. Scientific gates remain unmet.",
+  "methodology": {
+    "primary": "E8 unchanged ordinary Qwen3",
+    "secondary": "E9 unchanged structured Qwen3",
+    "baseline": "MiniCheck-Flan-T5-Large pinned Phase1.7 artifact",
+    "ragtruth_baseline": "E1 original response",
+    "E4": "historical development only",
+    "selection_rationale": "E8 strongest All20 automated-reference removalF1 with simpler contract; E9 competing preservation/localization. No Phase1.7 intervention met joint criteria.",
+    "optional_improvement": "Declined: no verified bounded fix demonstrates joint benefit; no new prompt/model sweep."
+  },
+  "models": {
+    "extractor": {
+      "role": "extractor",
+      "tag": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "phi3",
+        "general.basename": "Phi-3.5",
+        "general.file_type": 15,
+        "general.finetune": "instruct",
+        "general.languages": [
+          "multilingual"
+        ],
+        "general.license": "mit",
+        "general.license.link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+        "general.parameter_count": 3821079648,
+        "general.quantization_version": 2,
+        "general.size_label": "mini",
+        "general.tags": [
+          "nlp",
+          "code",
+          "text-generation"
+        ],
+        "general.type": "model",
+        "phi3.attention.head_count": 32,
+        "phi3.attention.head_count_kv": 32,
+        "phi3.attention.layer_norm_rms_epsilon": 1e-05,
+        "phi3.attention.sliding_window": 262144,
+        "phi3.block_count": 32,
+        "phi3.context_length": 131072,
+        "phi3.embedding_length": 3072,
+        "phi3.feed_forward_length": 8192,
+        "phi3.rope.dimension_count": 96,
+        "phi3.rope.freq_base": 10000,
+        "phi3.rope.scaling.attn_factor": 1.1902381,
+        "phi3.rope.scaling.original_context_length": 4096,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.bos_token_id": 1,
+        "tokenizer.ggml.eos_token_id": 32000,
+        "tokenizer.ggml.model": "llama",
+        "tokenizer.ggml.padding_token_id": 32000,
+        "tokenizer.ggml.pre": "default",
+        "tokenizer.ggml.scores": [],
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": [],
+        "tokenizer.ggml.unknown_token_id": 0
+      },
+      "license": "MIT License\n\nCopyright (c) Microsoft Corporation.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "parameters": "stop                           \"<|system|>\"\nstop                           \"<|user|>\"\nstop                           \"<|end|>\"\nstop                           \"<|assistant|>\"",
+      "template": "{{ if .System }}<|system|>\n{{ .System }}<|end|>\n{{ end }}{{ if .Prompt }}<|user|>\n{{ .Prompt }}<|end|>\n{{ end }}<|assistant|>\n{{ .Response }}<|end|>\n",
+      "size_bytes": 2393234077
+    },
+    "E8": {
+      "role": "critic",
+      "tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "qwen3",
+        "general.basename": "Qwen3",
+        "general.file_type": 15,
+        "general.finetune": "Instruct",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/main/LICENSE",
+        "general.parameter_count": 4022468096,
+        "general.quantization_version": 2,
+        "general.size_label": "4B",
+        "general.tags": [
+          "text-generation"
+        ],
+        "general.type": "model",
+        "general.version": "2507",
+        "qwen3.attention.head_count": 32,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.layer_norm_rms_epsilon": 1e-06,
+        "qwen3.attention.value_length": 128,
+        "qwen3.block_count": 36,
+        "qwen3.context_length": 262144,
+        "qwen3.embedding_length": 2560,
+        "qwen3.feed_forward_length": 9728,
+        "qwen3.rope.freq_base": 5000000,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.bos_token_id": 151643,
+        "tokenizer.ggml.eos_token_id": 151645,
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.padding_token_id": 151643,
+        "tokenizer.ggml.pre": "qwen2",
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": []
+      },
+      "license": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n   Copyright 2024 Alibaba Cloud\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n       http://www.apache.org/licenses/LICENSE-2.0\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.",
+      "parameters": "repeat_penalty                 1\nstop                           \"<|im_start|>\"\nstop                           \"<|im_end|>\"\ntemperature                    0.7\ntop_k                          20\ntop_p                          0.8",
+      "template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and message.content is string and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if message.content is string %}\n        {%- set content = message.content %}\n    {%- else %}\n        {%- set content = '' %}\n    {%- endif %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is string %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in content %}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n                {%- set content = content.split('</think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "size_bytes": 2497293803
+    },
+    "E9": {
+      "role": "critic",
+      "tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "qwen3",
+        "general.basename": "Qwen3",
+        "general.file_type": 15,
+        "general.finetune": "Instruct",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/main/LICENSE",
+        "general.parameter_count": 4022468096,
+        "general.quantization_version": 2,
+        "general.size_label": "4B",
+        "general.tags": [
+          "text-generation"
+        ],
+        "general.type": "model",
+        "general.version": "2507",
+        "qwen3.attention.head_count": 32,
+        "qwen3.attention.head_count_kv": 8,
+        "qwen3.attention.key_length": 128,
+        "qwen3.attention.layer_norm_rms_epsilon": 1e-06,
+        "qwen3.attention.value_length": 128,
+        "qwen3.block_count": 36,
+        "qwen3.context_length": 262144,
+        "qwen3.embedding_length": 2560,
+        "qwen3.feed_forward_length": 9728,
+        "qwen3.rope.freq_base": 5000000,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.bos_token_id": 151643,
+        "tokenizer.ggml.eos_token_id": 151645,
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.padding_token_id": 151643,
+        "tokenizer.ggml.pre": "qwen2",
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": []
+      },
+      "license": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n   Copyright 2024 Alibaba Cloud\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n       http://www.apache.org/licenses/LICENSE-2.0\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.",
+      "parameters": "repeat_penalty                 1\nstop                           \"<|im_start|>\"\nstop                           \"<|im_end|>\"\ntemperature                    0.7\ntop_k                          20\ntop_p                          0.8",
+      "template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and message.content is string and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if message.content is string %}\n        {%- set content = message.content %}\n    {%- else %}\n        {%- set content = '' %}\n    {%- endif %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is string %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in content %}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n                {%- set content = content.split('</think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "size_bytes": 2497293803
+    },
+    "reference": {
+      "role": "evaluator",
+      "tag": "gemma3:4b-it-q4_K_M",
+      "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "details": {
+        "parent_model": "dhiltgen/gemma3:4b-it-q4_K_M-llamacpp",
+        "format": "gguf",
+        "family": "gemma3",
+        "families": [
+          "gemma3",
+          "clip"
+        ],
+        "parameter_size": "3.9B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 2560,
+        "runner": "llamacpp"
+      },
+      "model_info": {
+        "gemma3.attention.head_count": 8,
+        "gemma3.attention.head_count_kv": 4,
+        "gemma3.attention.key_length": 256,
+        "gemma3.attention.layer_norm_rms_epsilon": 1e-06,
+        "gemma3.attention.sliding_window": 1024,
+        "gemma3.attention.value_length": 256,
+        "gemma3.block_count": 34,
+        "gemma3.context_length": 131072,
+        "gemma3.embedding_length": 2560,
+        "gemma3.feed_forward_length": 10240,
+        "gemma3.rope.freq_base": 1000000,
+        "gemma3.rope.scaling.factor": 8,
+        "gemma3.rope.scaling.type": "linear",
+        "general.architecture": "gemma3",
+        "general.file_type": 15,
+        "general.parameter_count": 3880101888,
+        "general.quantization_version": 2,
+        "tokenizer.ggml.add_bos_token": true,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.add_padding_token": false,
+        "tokenizer.ggml.add_unknown_token": false,
+        "tokenizer.ggml.bos_token_id": 2,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.eos_token_ids": [
+          1,
+          106
+        ],
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "llama",
+        "tokenizer.ggml.padding_token_id": 0,
+        "tokenizer.ggml.pre": "default",
+        "tokenizer.ggml.scores": [],
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": [],
+        "tokenizer.ggml.unknown_token_id": 3
+      },
+      "license": "Gemma Terms of Use \n\nLast modified: February 21, 2024\n\nBy using, reproducing, modifying, distributing, performing or displaying any portion or element of Gemma, Model Derivatives including via any Hosted Service, (each as defined below) (collectively, the \"Gemma Services\") or otherwise accepting the terms of this Agreement, you agree to be bound by this Agreement.\n\nSection 1: DEFINITIONS\n1.1 Definitions\n(a) \"Agreement\" or \"Gemma Terms of Use\" means these terms and conditions that govern the use, reproduction, Distribution or modification of the Gemma Services and any terms and conditions incorporated by reference.\n\n(b) \"Distribution\" or \"Distribute\" means any transmission, publication, or other sharing of Gemma or Model Derivatives to a third party, including by providing or making Gemma or its functionality available as a hosted service via API, web access, or any other electronic or remote means (\"Hosted Service\").\n\n(c) \"Gemma\" means the set of machine learning language models, trained model weights and parameters identified at ai.google.dev/gemma, regardless of the source that you obtained it from.\n\n(d) \"Google\" means Google LLC.\n\n(e) \"Model Derivatives\" means all (i) modifications to Gemma, (ii) works based on Gemma, or (iii) any other machine learning model which is created by transfer of patterns of the weights, parameters, operations, or Output of Gemma, to that model in order to cause that model to perform similarly to Gemma, including distillation methods that use intermediate data representations or methods based on the generation of synthetic data Outputs by Gemma for training that model. For clarity, Outputs are not deemed Model Derivatives.\n\n(f) \"Output\" means the information content output of Gemma or a Model Derivative that results from operating or otherwise using Gemma or the Model Derivative, including via a Hosted Service.\n\n1.2\nAs used in this Agreement, \"including\" means \"including without limitation\".\n\nSection 2: ELIGIBILITY AND USAGE\n2.1 Eligibility\nYou represent and warrant that you have the legal capacity to enter into this Agreement (including being of sufficient age of consent). If you are accessing or using any of the Gemma Services for or on behalf of a legal entity, (a) you are entering into this Agreement on behalf of yourself and that legal entity, (b) you represent and warrant that you have the authority to act on behalf of and bind that entity to this Agreement and (c) references to \"you\" or \"your\" in the remainder of this Agreement refers to both you (as an individual) and that entity.\n\n2.2 Use\nYou may use, reproduce, modify, Distribute, perform or display any of the Gemma Services only in accordance with the terms of this Agreement, and must not violate (or encourage or permit anyone else to violate) any term of this Agreement.\n\nSection 3: DISTRIBUTION AND RESTRICTIONS\n3.1 Distribution and Redistribution\nYou may reproduce or Distribute copies of Gemma or Model Derivatives if you meet all of the following conditions:\n\nYou must include the use restrictions referenced in Section 3.2 as an enforceable provision in any agreement (e.g., license agreement, terms of use, etc.) governing the use and/or distribution of Gemma or Model Derivatives and you must provide notice to subsequent users you Distribute to that Gemma or Model Derivatives are subject to the use restrictions in Section 3.2.\nYou must provide all third party recipients of Gemma or Model Derivatives a copy of this Agreement.\nYou must cause any modified files to carry prominent notices stating that you modified the files.\nAll Distributions (other than through a Hosted Service) must be accompanied by a \"Notice\" text file that contains the following notice: \"Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms\".\nYou may add your own intellectual property statement to your modifications and, except as set forth in this Section, may provide additional or different terms and conditions for use, reproduction, or Distribution of your modifications, or for any such Model Derivatives as a whole, provided your use, reproduction, modification, Distribution, performance, and display of Gemma otherwise complies with the terms and conditions of this Agreement. Any additional or different terms and conditions you impose must not conflict with the terms of this Agreement.\n\n3.2 Use Restrictions\nYou must not use any of the Gemma Services:\n\nfor the restricted uses set forth in the Gemma Prohibited Use Policy at ai.google.dev/gemma/prohibited_use_policy (\"Prohibited Use Policy\"), which is hereby incorporated by reference into this Agreement; or\nin violation of applicable laws and regulations.\nTo the maximum extent permitted by law, Google reserves the right to restrict (remotely or otherwise) usage of any of the Gemma Services that Google reasonably believes are in violation of this Agreement.\n\n3.3 Generated Output\nGoogle claims no rights in Outputs you generate using Gemma. You and your users are solely responsible for Outputs and their subsequent uses.\n\nSection 4: ADDITIONAL PROVISIONS\n4.1 Updates\nGoogle may update Gemma from time to time, and you must make reasonable efforts to use the latest version of Gemma.\n\n4.2 Trademarks\nNothing in this Agreement grants you any rights to use Google's trademarks, trade names, logos or to otherwise suggest endorsement or misrepresent the relationship between you and Google. Google reserves any rights not expressly granted herein.\n\n4.3 DISCLAIMER OF WARRANTY\nUNLESS REQUIRED BY APPLICABLE LAW, THE GEMMA SERVICES, AND OUTPUTS, ARE PROVIDED ON AN \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USING, REPRODUCING, MODIFYING, PERFORMING, DISPLAYING OR OR DISTRIBUTING ANY OF THE GEMMA SERVICES OR OUTPUTS AND ASSUME ANY AND ALL RISKS ASSOCIATED WITH YOUR USE OR DISTRIBUTION OF ANY OF THE GEMMA SERVICES OR OUTPUTS AND YOUR EXERCISE OF RIGHTS AND PERMISSIONS UNDER THIS AGREEMENT.\n\n4.4 LIMITATION OF LIABILITY\nTO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT AND UNDER NO LEGAL THEORY, WHETHER IN TORT (INCLUDING NEGLIGENCE), PRODUCT LIABILITY, CONTRACT, OR OTHERWISE, UNLESS REQUIRED BY APPLICABLE LAW, SHALL GOOGLE OR ITS AFFILIATES BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOST PROFITS OF ANY KIND ARISING FROM THIS AGREEMENT OR RELATED TO, ANY OF THE GEMMA SERVICES OR OUTPUTS EVEN IF GOOGLE OR ITS AFFILIATES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\n\n4.5 Term, Termination, and Survival\nThe term of this Agreement will commence upon your acceptance of this Agreement (including acceptance by your use, modification, or Distribution, reproduction, performance or display of any portion or element of the Gemma Services) and will continue in full force and effect until terminated in accordance with the terms of this Agreement. Google may terminate this Agreement if you are in breach of any term of this Agreement. Upon termination of this Agreement, you must delete and cease use and Distribution of all copies of Gemma and Model Derivatives in your possession or control. Sections 1, 2.1, 3.3, 4.2 to 4.9 shall survive the termination of this Agreement.\n\n4.6 Governing Law and Jurisdiction\nThis Agreement will be governed by the laws of the State of California without regard to choice of law principles. The UN Convention on Contracts for the International Sale of Goods does not apply to this Agreement. The state and federal courts of Santa Clara County, California shall have exclusive jurisdiction of any dispute arising out of this Agreement.\n\n4.7 Severability\nIf any provision of this Agreement is held to be invalid, illegal or unenforceable, the remaining provisions shall be unaffected thereby and remain valid as if such provision had not been set forth herein.\n\n4.8 Entire Agreement\nThis Agreement states all the terms agreed between the parties and supersedes all other agreements between the parties as of the date of acceptance relating to its subject matter.\n\n4.9 No Waiver\nGoogle will not be treated as having waived any rights by not exercising (or delaying the exercise of) any rights under this Agreement.\n",
+      "parameters": "top_p                          0.95\nstop                           \"<end_of_turn>\"\ntemperature                    1\ntop_k                          64",
+      "template": "{{- range $i, $_ := .Messages }}\n{{- $last := eq (len (slice $.Messages $i)) 1 }}\n{{- if or (eq .Role \"user\") (eq .Role \"system\") }}<start_of_turn>user\n{{ .Content }}<end_of_turn>\n{{ if $last }}<start_of_turn>model\n{{ end }}\n{{- else if eq .Role \"assistant\" }}<start_of_turn>model\n{{ .Content }}{{ if not $last }}<end_of_turn>\n{{ end }}\n{{- end }}\n{{- end }}",
+      "size_bytes": 3350272403
+    },
+    "MiniCheck": {
+      "repo": "lytang/MiniCheck-Flan-T5-Large",
+      "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+      "local_path": ".cache\\checkpoints\\phase17-minicheck-t5\\96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+      "license": "MIT",
+      "parameters_approx": 770000000,
+      "role": "binary specialized grounding, not four-state verifier",
+      "dtype": "bfloat16",
+      "context": 2048,
+      "files_sha256": {
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/config.json": "d8e91aa8739d845d2572fa8db9cb6523d06208c14fedb8f7623f49283a305653",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/pytorch_model.bin": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/README.md": "2e5128482878408f4f2e3f21388ca313f9fc61ba3242539d0aabf6a85eede683",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/special_tokens_map.json": "47389dd56434a0d7d32f736ba34e895b331461980af760e955b62d5c39912626",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/tokenizer.json": "ece24e1e7d9b5a26f4e68a9519b6ea1451474811b52a9da419c9145f1f458fc0",
+        ".cache/checkpoints/phase17-minicheck-t5/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/tokenizer_config.json": "284a01dc7b81f159449b96cd0d8814f6da64bbdb59833fe3b8398ea36a860550"
+      }
+    }
+  },
+  "configuration": {
+    "seed": 17,
+    "temperature": 0,
+    "top_p": 1,
+    "verifier_context": 8192,
+    "verifier_output": 1024,
+    "extractor_context": 6656,
+    "extractor_output": 1536,
+    "reference_context": 12288,
+    "reference_output": 1024,
+    "minicheck_context": 2048,
+    "minicheck_dtype": "bfloat16",
+    "minicheck_threshold": 0.5,
+    "extraction": "unchanged audited_atomic_claims; failed/empty extraction -> versioned exact source-sentence fallback, mixed atomicity disclosed",
+    "correction": "unchanged selective_correction supported-only renderer; UNCERTAIN/INVALID withheld, explicit coverage/loss; not relabeled as factual errors",
+    "context_overflow": "INVALID technical prediction, preserve complete evidence and raw reason, include in all coverage/unsuccessful full accuracy; no cropping or new evidence selection"
+  },
+  "sampling": {
+    "ragtruth_pilot": [
+      {
+        "id": "1378",
+        "source_id": "15823",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8088",
+        "source_id": "14225",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2026",
+        "source_id": "11801",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13061",
+        "source_id": "15095",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "7040",
+        "source_id": "14041",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "11989",
+        "source_id": "14314",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "7125",
+        "source_id": "14057",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1405",
+        "source_id": "15828",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1440",
+        "source_id": "15834",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14641",
+        "source_id": "15361",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "12318",
+        "source_id": "14371",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "16581",
+        "source_id": "12255",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "11777",
+        "source_id": "15076",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "5857",
+        "source_id": "13638",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1082",
+        "source_id": "15774",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Summary"
+      }
+    ],
+    "ragtruth_final": [
+      {
+        "id": "2652",
+        "source_id": "11908",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13940",
+        "source_id": "15243",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "16664",
+        "source_id": "12269",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14713",
+        "source_id": "15373",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "13265",
+        "source_id": "15130",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "16634",
+        "source_id": "12264",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "2604",
+        "source_id": "11900",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "4844",
+        "source_id": "13979",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "2065",
+        "source_id": "11808",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14998",
+        "source_id": "15420",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "7095",
+        "source_id": "14052",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9081",
+        "source_id": "14605",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9581",
+        "source_id": "14689",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "5822",
+        "source_id": "13632",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7258",
+        "source_id": "14080",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4533",
+        "source_id": "13926",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "884",
+        "source_id": "15740",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13717",
+        "source_id": "15206",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "467",
+        "source_id": "15670",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12460",
+        "source_id": "14394",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "610",
+        "source_id": "15694",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6932",
+        "source_id": "14022",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "10365",
+        "source_id": "14830",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4009",
+        "source_id": "13839",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12263",
+        "source_id": "14360",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "7065",
+        "source_id": "14045",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "12765",
+        "source_id": "14445",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "2136",
+        "source_id": "11821",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6410",
+        "source_id": "13736",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "14357",
+        "source_id": "15313",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "13743",
+        "source_id": "15210",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "9556",
+        "source_id": "14685",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7232",
+        "source_id": "14076",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "3611",
+        "source_id": "12068",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "6929",
+        "source_id": "14021",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "12469",
+        "source_id": "14396",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "9072",
+        "source_id": "14604",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7153",
+        "source_id": "14062",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "13210",
+        "source_id": "15120",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "16774",
+        "source_id": "12287",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "15626",
+        "source_id": "15525",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "15011",
+        "source_id": "15422",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "963",
+        "source_id": "15753",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "7012",
+        "source_id": "14036",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2667",
+        "source_id": "11910",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8788",
+        "source_id": "14552",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "616",
+        "source_id": "15695",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "4338",
+        "source_id": "13894",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8383",
+        "source_id": "14282",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2796",
+        "source_id": "11932",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13069",
+        "source_id": "15097",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "13108",
+        "source_id": "15103",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "8243",
+        "source_id": "14254",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1589",
+        "source_id": "11353",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "5853",
+        "source_id": "13637",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "3863",
+        "source_id": "13814",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "5062",
+        "source_id": "13499",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12693",
+        "source_id": "14433",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "12707",
+        "source_id": "14435",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "16061",
+        "source_id": "12167",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "271",
+        "source_id": "15638",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "16560",
+        "source_id": "12252",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "3246",
+        "source_id": "12008",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "10458",
+        "source_id": "14846",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "11295",
+        "source_id": "14991",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "10352",
+        "source_id": "14828",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "7099",
+        "source_id": "14053",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "14804",
+        "source_id": "15388",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "14323",
+        "source_id": "15308",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "9778",
+        "source_id": "14727",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15931",
+        "source_id": "15577",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "4208",
+        "source_id": "13872",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "5691",
+        "source_id": "13604",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1702",
+        "source_id": "11395",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "906",
+        "source_id": "15744",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1623",
+        "source_id": "11366",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "11181",
+        "source_id": "14972",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "16935",
+        "source_id": "12314",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "6774",
+        "source_id": "13995",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "9068",
+        "source_id": "14603",
+        "model": "mistral-7B-instruct",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "1751",
+        "source_id": "11410",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "15754",
+        "source_id": "15546",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "1239",
+        "source_id": "15800",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "1674",
+        "source_id": "11383",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14753",
+        "source_id": "15379",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "11485",
+        "source_id": "15025",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "4065",
+        "source_id": "13848",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "11453",
+        "source_id": "15019",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2358",
+        "source_id": "11858",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "8674",
+        "source_id": "14532",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2373",
+        "source_id": "11860",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "12069",
+        "source_id": "14327",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "845",
+        "source_id": "15733",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "15270",
+        "source_id": "15466",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "15966",
+        "source_id": "15583",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "11190",
+        "source_id": "14974",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15209",
+        "source_id": "15455",
+        "model": "llama-2-70b-chat",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "15342",
+        "source_id": "15478",
+        "model": "gpt-4-0613",
+        "split": "test",
+        "task_type": "QA"
+      },
+      {
+        "id": "3951",
+        "source_id": "13829",
+        "model": "llama-2-7b-chat",
+        "split": "test",
+        "task_type": "Summary"
+      },
+      {
+        "id": "7036",
+        "source_id": "14040",
+        "model": "llama-2-13b-chat",
+        "split": "test",
+        "task_type": "Data2txt"
+      }
+    ],
+    "ragtruth_development_reused": [
+      {
+        "id": "8655",
+        "source_id": "14529",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "14078",
+        "source_id": "15266",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "2968",
+        "source_id": "11960",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "11702",
+        "source_id": "15064",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "15043",
+        "source_id": "15428",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "1382",
+        "source_id": "15824",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "687",
+        "source_id": "15707",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13839",
+        "source_id": "15226",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "6306",
+        "source_id": "13718",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2748",
+        "source_id": "11924",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "14538",
+        "source_id": "15344",
+        "model": "gpt-4-0613",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "9224",
+        "source_id": "14629",
+        "model": "mistral-7B-instruct",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "2807",
+        "source_id": "11933",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13323",
+        "source_id": "15140",
+        "model": "llama-2-7b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "8849",
+        "source_id": "14564",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "3880",
+        "source_id": "13817",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "13415",
+        "source_id": "15155",
+        "model": "llama-2-70b-chat",
+        "split": "train",
+        "task_type": "QA"
+      },
+      {
+        "id": "10897",
+        "source_id": "14922",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Data2txt"
+      },
+      {
+        "id": "889",
+        "source_id": "15741",
+        "model": "gpt-3.5-turbo-0613",
+        "split": "train",
+        "task_type": "Summary"
+      },
+      {
+        "id": "16390",
+        "source_id": "12223",
+        "model": "llama-2-13b-chat",
+        "split": "train",
+        "task_type": "QA"
+      }
+    ],
+    "ragtruth_full_reserved_target": "300=100/task remains reserved; evaluated subset100=34QA/33Data2txt/33Summary, not natural prevalence",
+    "aggrefact_development": 50,
+    "aggrefact_test": 300,
+    "aggrefact_seed": 2026120703,
+    "aggrefact_sampling": "25/25dev and150/150test labels, near-even eligible dataset strata; exact document-group separation; exclude RAGTruth constituent and duplicate doc+claim; freeze manifest before prediction; sampled benchmark, not official leaderboard"
+  },
+  "binary_contract": {
+    "SUPPORTED": "supported",
+    "UNSUPPORTED": "non-supported",
+    "CONTRADICTED": "non-supported",
+    "UNCERTAIN": "abstention",
+    "INVALID": "invalid",
+    "positive_class": "non-supported",
+    "forced_mapping": null,
+    "full_accuracy": "abstentions/invalid unsuccessful; answered-case metrics and class-specific unclassified counts reported separately"
+  },
+  "evaluation": {
+    "ragtruth_original_human": "response/character/exact/IoU/cleanFP by task; no old offsets transferred to corrected text",
+    "ragtruth_correction": "new Gemma3 independent diagnostic labels, separately identified as unvalidated; no genuine human labels fabricated",
+    "aggrefact_reference": "official labels only; no extraction/generation/retrieval/replacement labels",
+    "bootstrap": "2000 replicates seed20261207; source/doc groups; paired matched coverage; no significance claim"
+  },
+  "runtime_plan": {
+    "deadline_context": "User says tomorrow evening; default planning cutoff2026-12-08T18:00:00+05:30, no guarantee of institutional deadline interpretation",
+    "ragtruth_new_records": 115,
+    "expected_claims_per_record": 9.3,
+    "expected_ragtruth_claims": 1070,
+    "expected_ragtruth_verification_calls": 3210,
+    "expected_aggrefact_verification_calls": 700,
+    "mean_saved_E8_seconds": 2.8487528096256685,
+    "mean_saved_E9_seconds": 4.25793435,
+    "mean_saved_reference_seconds": 2.934856290860215,
+    "estimated_gpu_hours_with_extraction_overhead": 4.0,
+    "planning_allowance_gpu_hours": 6,
+    "reserved_packaging_hours": 2,
+    "reason_for100ratherthan300RAGTruth": "Bound new claim-level multi-model inference, retain time for two benchmark adapters, packaging, essential tests, figures and manuscript; sample size fixed now, never changed on performance."
+  },
+  "scientific_readiness": false,
+  "genuine_human_annotations": 0,
+  "laboratory_authorized": false,
+  "source_code_freeze": "captured by run manifests before inference; changed code requires new version"
+}

@@ -9,6 +9,32 @@ from pipeline.schemas import Draft,Evidence
 from pipeline.spans import source_spans
 
 
+def test_checkpoint_survives_extended_transient_destination_lock(tmp_path,monkeypatch):
+    import experiments.storage as storage
+    target=tmp_path/'progress.json';target.write_text('{"previous":true}',encoding='utf-8')
+    replace=storage.os.replace;calls=[]
+    def temporarily_locked(source,destination):
+        calls.append(1)
+        if len(calls)<=8:raise PermissionError('Authored transient lock fixture')
+        return replace(source,destination)
+    monkeypatch.setattr(storage.os,'replace',temporarily_locked)
+    monkeypatch.setattr(storage.time,'sleep',lambda seconds:None)
+    storage.atomic_json(target,{'completed':True})
+    assert json.loads(target.read_text())=={'completed':True}
+    assert len(calls)==9 and not list(tmp_path.glob('*.tmp'))
+
+
+def test_persistent_checkpoint_lock_preserves_previous_valid_export(tmp_path,monkeypatch):
+    import experiments.storage as storage
+    target=tmp_path/'progress.json';previous=b'{"previous":true}'
+    target.write_bytes(previous)
+    def denied(*args):raise PermissionError('Authored persistent lock fixture')
+    monkeypatch.setattr(storage.os,'replace',denied)
+    monkeypatch.setattr(storage.time,'sleep',lambda seconds:None)
+    with pytest.raises(PermissionError):storage.atomic_json(target,{'completed':True})
+    assert target.read_bytes()==previous and not list(tmp_path.glob('*.tmp'))
+
+
 def test_missing_evidence_is_uncertain_without_model_inference():
     class Never:
         def complete(self,*args,**kwargs):

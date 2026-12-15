@@ -1,0 +1,569 @@
+{
+  "new_model_calls": 0,
+  "common_population_changed": false,
+  "interpretation": "Versioned guard-scope correction on saved raw outputs; ambiguous scope routed to review, not declared semantically faithful",
+  "cases": [
+    {
+      "id": "ragtruth_14538",
+      "variant": "phi",
+      "status": "REVIEW_REQUIRED",
+      "claims": [
+        {
+          "claim_id": "C-b6b7ca833f07f038a495b9e3",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": "To get your own seeds from vegetables, it is important to remember that hybrid varieties may not breed true to type, so select seeds from the most vigorous plants rather than just the first ripe ones.",
+          "text": "Select seeds from the most vigorous plants rather than just the first ripe ones.",
+          "start": 0,
+          "end": 200,
+          "source_sentence": "To get your own seeds from vegetables, it is important to remember that hybrid varieties may not breed true to type, so select seeds from the most vigorous plants rather than just the first ripe ones.",
+          "citations": [],
+          "claim_type": "Guideline for seed selection",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-c79d02e4c2f3825cc906aaab",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": "To get your own seeds from vegetables, it is important to remember that hybrid varieties may not breed true to type, so select seeds from the most vigorous plants rather than just the first ripe ones.",
+          "text": "To get your own seeds from vegetables, it is important to remember that hybrid varieties may not breed true to type.",
+          "start": 0,
+          "end": 200,
+          "source_sentence": "To get your own seeds from vegetables, it is important to remember that hybrid varieties may not breed true to type, so select seeds from the most vigorous plants rather than just the first ripe ones.",
+          "citations": [],
+          "claim_type": "Guideline for seed selection",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-d0841d718d2cb5704daa2c3a",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "text": "For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe.",
+          "start": 200,
+          "end": 370,
+          "source_sentence": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "citations": [],
+          "claim_type": "Harvesting time for seed collection",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-bf18a1434050428e5d642dd4",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "text": "Scoop out their seeds from fully ripe vegetables.",
+          "start": 200,
+          "end": 370,
+          "source_sentence": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "citations": [],
+          "claim_type": "Harvesting method for seed collection",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-8eddbf18ee51ff259ad5224a",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "text": "Spread the seeds to dry in a well-ventilated place.",
+          "start": 200,
+          "end": 370,
+          "source_sentence": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "citations": [],
+          "claim_type": "Drying method for seeds",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-c7696b3d00d342ba8ee63243",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly, while corn should be left to dry on the stalk until the kernels dent.",
+          "text": "Corn should be left to dry on the stalk until the kernels dent.",
+          "start": 370,
+          "end": 535,
+          "source_sentence": " Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly, while corn should be left to dry on the stalk until the kernels dent.",
+          "citations": [],
+          "claim_type": "Harvesting time for seed collection (corn)",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-b98b28865e1499b9f98b703b",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly, while corn should be left to dry on the stalk until the kernels dent.",
+          "text": "Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly.",
+          "start": 370,
+          "end": 535,
+          "source_sentence": " Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly, while corn should be left to dry on the stalk until the kernels dent.",
+          "citations": [],
+          "claim_type": "Harvesting time for seed collection (beans and peas)",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "review": [
+        {
+          "claim_id": "C-b6b7ca833f07f038a495b9e3",
+          "reason": "Modal scope across source clauses is ambiguous to lexical guard; human fidelity review required"
+        }
+      ],
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": []
+      }
+    },
+    {
+      "id": "ragtruth_14538",
+      "variant": "qwen3",
+      "status": "REVIEW_REQUIRED",
+      "claims": [
+        {
+          "claim_id": "C-535de979998b08a4b03874ff",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": "To get your own seeds from vegetables, it is important to remember that hybrid varieties may not breed true to type, so select seeds from the most vigorous plants rather than just the first ripe ones.",
+          "text": "Hybrid varieties may not breed true to type.",
+          "start": 0,
+          "end": 200,
+          "source_sentence": "To get your own seeds from vegetables, it is important to remember that hybrid varieties may not breed true to type, so select seeds from the most vigorous plants rather than just the first ripe ones.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-538f5b9bb82210a82aa36bff",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": "To get your own seeds from vegetables, it is important to remember that hybrid varieties may not breed true to type, so select seeds from the most vigorous plants rather than just the first ripe ones.",
+          "text": "Select seeds from the most vigorous plants when obtaining seeds from vegetables.",
+          "start": 0,
+          "end": 200,
+          "source_sentence": "To get your own seeds from vegetables, it is important to remember that hybrid varieties may not breed true to type, so select seeds from the most vigorous plants rather than just the first ripe ones.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-d0841d718d2cb5704daa2c3a",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "text": "For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe.",
+          "start": 200,
+          "end": 370,
+          "source_sentence": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-a38ad2bd9fe2418df21876c2",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "text": "Scoop out the seeds from fully ripe fleshy vegetables such as tomatoes, squash, and melons.",
+          "start": 200,
+          "end": 370,
+          "source_sentence": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-a737a1d7aeb5baf10ff2fce0",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "text": "Spread the seeds from fleshy vegetables to dry in a well-ventilated place.",
+          "start": 200,
+          "end": 370,
+          "source_sentence": " For fleshy vegetables such as tomatoes, squash, and melons, pick them when they are fully ripe, scoop out their seeds, and spread them to dry in a well-ventilated place.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-c7696b3d00d342ba8ee63243",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly, while corn should be left to dry on the stalk until the kernels dent.",
+          "text": "Corn should be left to dry on the stalk until the kernels dent.",
+          "start": 370,
+          "end": 535,
+          "source_sentence": " Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly, while corn should be left to dry on the stalk until the kernels dent.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-b98b28865e1499b9f98b703b",
+          "answer_id": "d01153b463e77ea92078a113ffed115a128e12655d3679834f69198e7acb02f5",
+          "original_text": " Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly, while corn should be left to dry on the stalk until the kernels dent.",
+          "text": "Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly.",
+          "start": 370,
+          "end": 535,
+          "source_sentence": " Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly, while corn should be left to dry on the stalk until the kernels dent.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "review": [
+        {
+          "claim_id": "C-538f5b9bb82210a82aa36bff",
+          "reason": "Modal scope across source clauses is ambiguous to lexical guard; human fidelity review required"
+        }
+      ],
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": []
+      }
+    },
+    {
+      "id": "ragtruth_3880",
+      "variant": "phi",
+      "status": "REVIEW_REQUIRED",
+      "claims": [
+        {
+          "claim_id": "C-a7e4e3fd1c063b37f60fc25c",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "text": "Temperatures will cool down again by the weekend.",
+          "start": 38,
+          "end": 268,
+          "source_sentence": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "citations": [],
+          "claim_type": "Weather Forecast",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-fe94454490edc02b518ead23",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "text": "Temperatures will gradually increase on Wednesday.",
+          "start": 38,
+          "end": 268,
+          "source_sentence": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "citations": [],
+          "claim_type": "Weather Forecast",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-696b1f5a0130dd7caa2b31c3",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "text": "Temperatures will reach the lower 80s (27°C) today and Wednesday.",
+          "start": 38,
+          "end": 268,
+          "source_sentence": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "citations": [],
+          "claim_type": "Weather Forecast",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-1a76f5466268d6d7bbe88af4",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "text": "The East Coast of the United States can expect warm and dry weather until Friday.",
+          "start": 38,
+          "end": 268,
+          "source_sentence": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "citations": [],
+          "claim_type": "Weather Forecast",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-53ee303e1655791281f0ba62",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "text": "A cold front will move slowly through the region on Friday.",
+          "start": 268,
+          "end": 391,
+          "source_sentence": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "citations": [],
+          "claim_type": "Weather Forecast",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-9cfef097cc1fcb2df876bfa3",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "text": "Tropical Storm Philippe may hit Nova Scotia.",
+          "start": 268,
+          "end": 391,
+          "source_sentence": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "citations": [],
+          "claim_type": "Weather Forecast",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-c9f01ad2467b62fa7b7aad1a",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "text": "Cooler temperatures and cloudy skies on Sunday.",
+          "start": 391,
+          "end": 512,
+          "source_sentence": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "citations": [],
+          "claim_type": "Weather Forecast",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-aea0a9a6406d49f0d0da2beb",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "text": "Expect scattered showers and thunderstorms overnight into Saturday.",
+          "start": 391,
+          "end": 512,
+          "source_sentence": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "citations": [],
+          "claim_type": "Weather Forecast",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-0ac16de50f700f07043d3ff0",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " Next week could see daytime highs remain in the 50s (10-15°C).",
+          "text": "Next week could see daytime highs remain in the 50s (10-15°C).",
+          "start": 512,
+          "end": 575,
+          "source_sentence": " Next week could see daytime highs remain in the 50s (10-15°C).",
+          "citations": [],
+          "claim_type": "Weather Forecast",
+          "extraction_model": "saved-phi-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "review": [
+        {
+          "claim_id": "C-53ee303e1655791281f0ba62",
+          "reason": "Modal scope across source clauses is ambiguous to lexical guard; human fidelity review required"
+        }
+      ],
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": []
+      }
+    },
+    {
+      "id": "ragtruth_3880",
+      "variant": "qwen3",
+      "status": "REVIEW_REQUIRED",
+      "claims": [
+        {
+          "claim_id": "C-30233da7a1bbbcb93bcc37cd",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "text": "Temperatures on the East Coast of the United States cool down again by the weekend.",
+          "start": 38,
+          "end": 268,
+          "source_sentence": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-016c4fdf4f690f4c18c7a2d9",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "text": "Temperatures on the East Coast of the United States gradually increase on Wednesday.",
+          "start": 38,
+          "end": 268,
+          "source_sentence": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-9a329f56708eb21110c761cd",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "text": "Temperatures on the East Coast of the United States reach the lower 80s (27°C) on Wednesday.",
+          "start": 38,
+          "end": 268,
+          "source_sentence": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-8ad31d051040c0619051b819",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "text": "Temperatures on the East Coast of the United States reach the lower 80s (27°C) today.",
+          "start": 38,
+          "end": 268,
+          "source_sentence": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-1a76f5466268d6d7bbe88af4",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "text": "The East Coast of the United States can expect warm and dry weather until Friday.",
+          "start": 38,
+          "end": 268,
+          "source_sentence": "The East Coast of the United States can expect warm and dry weather until Friday, with temperatures reaching the lower 80s (27°C) today and Wednesday, and gradually increasing on Wednesday before cooling down again by the weekend.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-53ee303e1655791281f0ba62",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "text": "A cold front will move slowly through the region on Friday.",
+          "start": 268,
+          "end": 391,
+          "source_sentence": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-9cfef097cc1fcb2df876bfa3",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "text": "Tropical Storm Philippe may hit Nova Scotia.",
+          "start": 268,
+          "end": 391,
+          "source_sentence": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-a87a7f73e46a85a8841f81ce",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "text": "Tropical Storm Philippe will bring a cold front to the region on Friday.",
+          "start": 268,
+          "end": 391,
+          "source_sentence": " A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-aea0a9a6406d49f0d0da2beb",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "text": "Expect scattered showers and thunderstorms overnight into Saturday.",
+          "start": 391,
+          "end": 512,
+          "source_sentence": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-971c7bdc85b985fece2ca881",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "text": "Skies will be cloudy on Sunday.",
+          "start": 391,
+          "end": 512,
+          "source_sentence": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-caf9853a14ed106edbc6a822",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "text": "Temperatures on Sunday will be cooler than on Saturday.",
+          "start": 391,
+          "end": 512,
+          "source_sentence": " Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        },
+        {
+          "claim_id": "C-0ac16de50f700f07043d3ff0",
+          "answer_id": "e3f1d1e05e3d95ee379e02372441d98b0936a6b61c41845877f46844833d3ab2",
+          "original_text": " Next week could see daytime highs remain in the 50s (10-15°C).",
+          "text": "Next week could see daytime highs remain in the 50s (10-15°C).",
+          "start": 512,
+          "end": 575,
+          "source_sentence": " Next week could see daytime highs remain in the 50s (10-15°C).",
+          "citations": [],
+          "claim_type": "fact",
+          "extraction_model": "saved-qwen3-no-inference",
+          "extraction_prompt_version": "atomic-v2.3-source-anchors",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately"
+        }
+      ],
+      "review": [
+        {
+          "claim_id": "C-53ee303e1655791281f0ba62",
+          "reason": "Modal scope across source clauses is ambiguous to lexical guard; human fidelity review required"
+        },
+        {
+          "claim_id": "C-a87a7f73e46a85a8841f81ce",
+          "reason": "Modal scope across source clauses is ambiguous to lexical guard; human fidelity review required"
+        }
+      ],
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": []
+      }
+    }
+  ]
+}

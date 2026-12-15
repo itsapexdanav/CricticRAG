@@ -1,0 +1,482 @@
+[
+  {
+    "item_id": "F-08d573cd1ad63e5dff29",
+    "premise": "The museum did not lend the vase.",
+    "claim": "The museum lent the vase.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-92ae0f7c91a8eb1bfca9",
+    "premise": "The judge rejected the claim that the bridge was unsafe.",
+    "claim": "The judge declared the bridge unsafe.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-52cd318ab3cec13abe01",
+    "premise": "No application without a signature was accepted.",
+    "claim": "Unsigned applications were not accepted.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-8bafe337121f0debd500",
+    "premise": "Olin edits the journal; Mara publishes the newsletter.",
+    "claim": "Mara edits the journal.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-a9a4bce10890144fff8c",
+    "premise": "The red boat belongs to Nia. Nia rents the blue boat from Arun.",
+    "claim": "Arun owns the red boat.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-2e1c572b0d576c4647df",
+    "premise": "Dara succeeded the departing chair, Ivo, who now serves as treasurer.",
+    "claim": "Dara is the new chair.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-ca75f82aba0f293b6a39",
+    "premise": "There are 18 sealed crates and 7 open crates.",
+    "claim": "There are 25 crates in total.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-229655091b455f79d115",
+    "premise": "The initial shipment was 40 cases; 9 were returned and no replacement cases arrived.",
+    "claim": "31 cases from the shipment remain unreturned.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-eae6526c4222f13db2fd",
+    "premise": "The plan called for 90 seats, but the finished room has 72.",
+    "claim": "The finished room has 90 seats.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-034676a2adaf4451b91a",
+    "premise": "The cable is 2 metres long.",
+    "claim": "The cable is 200 centimetres long.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-6d3968704426fc38e375",
+    "premise": "A tank contains 1.5 litres. Each vial holds 250 millilitres.",
+    "claim": "The tank can fill six vials.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-cefb2c27d51b1026ab1c",
+    "premise": "The trip lasted 90 minutes, not 90 seconds.",
+    "claim": "The trip lasted one and a half minutes.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-34c346c32dce5c3b11fb",
+    "premise": "The rate rose from 20% to 30%.",
+    "claim": "The rate rose by ten percentage points.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-5dfec57d8060de65173a",
+    "premise": "Of 80 devices, 20 failed.",
+    "claim": "One quarter of the devices failed.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-082b14c9647237dcd2d4",
+    "premise": "A discount reduced the price from 200 to 150.",
+    "claim": "The price fell by 50 percent.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-526b7b553c829db63045",
+    "premise": "The ferry ran until 2018. A new operator restarted it in2021.",
+    "claim": "The ferry ran continuously through2019.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-85c5992c09e0d863e257",
+    "premise": "The license expired before the inspection, and was renewed only after the inspection.",
+    "claim": "The license was valid at the inspection.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-99dc1e99f78319963833",
+    "premise": "A survey preceded the vote; construction began after the vote.",
+    "claim": "The survey occurred before construction began.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-0d713c40ff96822a99c5",
+    "premise": "At least one sample reacted.",
+    "claim": "Every sample reacted.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-2c6bfe90d31e6bd64073",
+    "premise": "Every listed applicant except Sol passed the examination.",
+    "claim": "Sol did not pass the examination.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-31e34e4c7daf21b397e2",
+    "premise": "Exactly two of the five lamps are broken.",
+    "claim": "All five lamps work.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-1f0f503e90871f5d4638",
+    "premise": "If a storm arrives, the match will be cancelled. No forecast is supplied.",
+    "claim": "The match is cancelled.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-a3c06aa6de5381a27317",
+    "premise": "Refunds are issued only if the receipt is provided. Leena supplied a receipt.",
+    "claim": "Leena must receive a refund.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-e2a45876f24fe9fb4282",
+    "premise": "If the valve is open the light glows. The valve is open.",
+    "claim": "The light glows.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-54cc27178335c3f85386",
+    "premise": "The committee may extend the deadline.",
+    "claim": "The committee will extend the deadline.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-421d1ac74de2c899c3bd",
+    "premise": "The ministry is considering a proposal to abolish the fee; no decision has been made.",
+    "claim": "The fee has been abolished.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-ca209ad6732ab045e3af",
+    "premise": "The engineer estimates the repair could take up to three days.",
+    "claim": "A three-day repair is a possibility in the estimate.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-0ea89bb1bac262e244b0",
+    "premise": "The store sells boots. No hours are given.",
+    "claim": "The store opens at nine.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-c1e4b93ab7583544a74c",
+    "premise": "The archive lists the composer and date of a score, with no information about its first performance.",
+    "claim": "The score premiered in Paris.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-839fa2546c2396443619",
+    "premise": "The article reports only that the search continues and gives no cause for the disappearance.",
+    "claim": "The supplied article does not establish the cause of the disappearance.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-4be96edd06d81becdfb3",
+    "premise": "The medal is silver, not gold.",
+    "claim": "The medal is gold.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-793e4ff78068bb14f394",
+    "premise": "The official result records a draw after extra time.",
+    "claim": "One team won the match in extra time.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-4ee0c6cc3ed2f1f17cec",
+    "premise": "The sign states that dogs are prohibited, with guide dogs explicitly exempted.",
+    "claim": "Guide dogs are permitted under this sign.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-fa73d82220ca2a3de79d",
+    "premise": "The lake is deep.",
+    "claim": "The mayor resigned.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-93c3a12324b0cbce82c9",
+    "premise": "A report documents bicycle sales in the capital. It contains no account of election results.",
+    "claim": "The incumbent won the election.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-7219d11a73443b883f78",
+    "premise": "The first paragraph is about rainfall; the second states the train departs at noon.",
+    "claim": "The train departs at noon.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-b308f484785e348b58d1",
+    "premise": "Paragraph1: All members of Team A wear green. Paragraph2: Noor is a member of Team A.",
+    "claim": "Noor wears green.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-d16092d81f2c57717d8c",
+    "premise": "Register: all ceramic pieces are fragile. Manifest: crate B contains only ceramic pieces.",
+    "claim": "Every piece in crate B is fragile.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-fc43cb8b8c4dbfec6f2d",
+    "premise": "Report1: Taro visited Osaka. Report2: Mila photographed a bridge in Kyoto.",
+    "claim": "Taro photographed the Kyoto bridge.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-c54521991e59d032fa94",
+    "premise": "Equally authoritative logs for the same event give incompatible start times:10:00 and11:00. No resolution is supplied.",
+    "claim": "The event started at10:00.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-9391a63a367e0e29719f",
+    "premise": "Two unreconciled final counts for the same ballot give respectively 48 and52 votes for Ada. Neither source has priority.",
+    "claim": "Ada received52votes in the ballot.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-3d96180e6eeaf6128ff0",
+    "premise": "A draft said nine passengers. A later official correction explicitly supersedes it and says eight.",
+    "claim": "The corrected official passenger count is eight.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-23bcf50062197e9e76dd",
+    "premise": "{\"parking\":null,\"takeout\":false}",
+    "claim": "The business does not provide parking.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-eadb755f12efe8e5101d",
+    "premise": "{\"entity\":\"Cafe Moss\",\"reservations\":false,\"music\":null}",
+    "claim": "Cafe Moss does not accept reservations.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-16f05275e873a316290b",
+    "premise": "{\"entity\":\"Hotel Vale\",\"wifi\":null,\"pool\":true}",
+    "claim": "Hotel Vale has no Wi-Fi.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-3df128d734913d69e2e9",
+    "premise": "A witness speculated the noise came from a truck. Police have not identified its cause.",
+    "claim": "Police identified a truck as the cause.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-697b755eb78a43d69747",
+    "premise": "The opposition alleges that the dam leaked. Engineers deny the allegation; the investigation remains open.",
+    "claim": "The opposition alleges a leak, which engineers deny.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  },
+  {
+    "item_id": "F-7793d8926e0d823c6f72",
+    "premise": "The scientist said the result might reflect contamination, not that contamination had been established.",
+    "claim": "The scientist confirmed contamination caused the result.",
+    "reviewer": "",
+    "verdict": "",
+    "reason": "",
+    "evidence_quotes": [],
+    "ambiguous": ""
+  }
+]

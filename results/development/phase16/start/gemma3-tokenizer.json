@@ -1,0 +1,8 @@
+{
+  "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "gguf_tokenizer_model": "llama",
+  "converter": "gemma2",
+  "vocabulary_size": 262144,
+  "source": "exact installed GGUF tokenizer metadata",
+  "runtime_check": "Every call checks backend prompt tokens against bound; no truncation permitted"
+}

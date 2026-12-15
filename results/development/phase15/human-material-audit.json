@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "84_claims": true,
+    "20_answers": true,
+    "unique_claim_items": true,
+    "unique_answer_items": true,
+    "claim_evidence_available": true,
+    "answer_evidence_available": true,
+    "source_offsets": true,
+    "no_explicit_model_condition_labels": true,
+    "blank_human_verdicts": true,
+    "separate_coordinator_key": true
+  },
+  "passed": true,
+  "actual_human_labels": 0,
+  "limitations": [
+    "Answer length/content can reveal intervention despite opaque IDs; cannot guarantee perceptual blinding.",
+    "Original response visible for preservation review; annotators must assess support against source evidence, not assume original response truth.",
+    "No held-out source texts or annotations opened by this audit. Future preselected 50+50 IDs remain reserved."
+  ]
+}

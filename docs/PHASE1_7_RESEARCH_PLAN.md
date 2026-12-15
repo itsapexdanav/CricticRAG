@@ -1,0 +1,17 @@
+# Phase 1.7 research plan
+
+The Phase1.6 source and complete artifact inventory are checkpointed before changes. All187 historical files and138 Phase1.6 artifacts are frozen. The independently reconstructed186-proposition confusion counts match the reports. No pilot, final, laboratory or additional development-record inference is authorized.
+
+## Hypotheses and controls registered before inference
+
+RQ1: twelve of sixteen E8 reference-supported losses are UNCERTAIN withholding; test explicit evidence-bound removal against unchanged E8. RQ2: Summary gold comprises16 implicit-true conversion characters and91 characters plausibly supported by a rhetorical source opening; trace annotation interpretation as well as model failure. RQ3: selective correction must lower FP while retaining at least11/12 E8 true-positive removals, rather than winning by doing nothing. RQ4: exact-token source alignment is evaluated with fixed classifications, independent of correction. RQ5: preserve original/revised/new automated references, quantify rank sensitivity and keep human truth pending. RQ6: one justified specialized candidate, MiniCheck Flan-T5-Large, is tested under a frozen provisional fresh suite and measured fullGPU residency.
+
+The machine-readable registration-v1.json defines E12, its source-output variant, E13 summary-only evidence ordering, E14 localization-only exact token alignment and E16 specialized baseline. E15 is deferred until component evidence supports combination. No factual rewriting. Original20records,186claimIDs, full source evidence and task instructions remain fixed; original5/new15/task/clean/bad/fallback groups are separate. Replayed policies consume saved primary decisions only; automated independent references and human spans are evaluation-only.
+
+Fresh semantic fixtures have16development and32qualification scenarios with different reasoning constructions across splits. The gate remains accuracy>=95%, zero critical errors, zero invalid. Labels are agent-authored and provisional until independently reviewed; no unseen-human-test claim. Freeze contracts before evaluation and do not tune after failures. Binary specialized qualification does not meet a four-state semantic contract. Evaluator rubric tests keep factual support, extraction fidelity, localization, factual consistency, compliance, completeness, preservation and usefulness distinct.
+
+The complete audit covers186source-linked propositions. Semantic diagnoses are provisional agent analyses and never imported as human references. Human forms expand to186claims for two independent reviewers, with separate extraction fidelity and coordinator-only priority/reference mappings. Human annotations and independent fixture review are currently unavailable; continue engineering but withhold scientific readiness.
+
+Metrics use actual represented output, unknown-reference propagation, eligible micro/macro, sourcegroup bootstrap and paired differences. With16bad/170supported claims, recall>=80% requires>=13TP, precision>=90% permits at most1FP for13TP (at most1FP even for16TP), retention>=95% permits at most8FP. F1>=85% with13TP requires FP<=1 (26/(26+1+3)=86.67%). These targets are integer-constrained, not promises. The human population may change them.
+
+Local engineering validation includes full tests, source/hash preservation, no-call completed-run resume, saved-only dashboard rendering and final source snapshots. Clean-host install, stochastic replication, real human validation and reserved data evaluation remain unexecuted.

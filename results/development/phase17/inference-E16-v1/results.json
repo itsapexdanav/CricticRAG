@@ -1,0 +1,4916 @@
+{
+  "D-negation-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 8,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.01016965787857771,
+    "seconds": 0.8418397000059485,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 19,
+        "support_score_uncalibrated": 0.01016965787857771,
+        "token_end": 8,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-negation-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 11,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.0120537793263793,
+    "seconds": 0.09469050000188872,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 22,
+        "support_score_uncalibrated": 0.0120537793263793,
+        "token_end": 11,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-negation-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 9,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9687380790710449,
+    "seconds": 0.06796129999565892,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 20,
+        "support_score_uncalibrated": 0.9687380790710449,
+        "token_end": 9,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-entity_binding-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 15,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.011158030480146408,
+    "seconds": 0.057140199991408736,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 26,
+        "support_score_uncalibrated": 0.011158030480146408,
+        "token_end": 15,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-entity_binding-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 19,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.02228618785738945,
+    "seconds": 0.06771430000662804,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 31,
+        "support_score_uncalibrated": 0.02228618785738945,
+        "token_end": 19,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-entity_binding-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 18,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9039745330810547,
+    "seconds": 0.06269390002125874,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 29,
+        "support_score_uncalibrated": 0.9039745330810547,
+        "token_end": 18,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-numeric-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 14,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.15052762627601624,
+    "seconds": 0.05871440001646988,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 27,
+        "support_score_uncalibrated": 0.15052762627601624,
+        "token_end": 14,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-numeric-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 16,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.38676345348358154,
+    "seconds": 0.07470100000500679,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 30,
+        "support_score_uncalibrated": 0.38676345348358154,
+        "token_end": 16,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-numeric-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 14,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.02280263602733612,
+    "seconds": 0.06310600001597777,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 25,
+        "support_score_uncalibrated": 0.02280263602733612,
+        "token_end": 14,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-units-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 7,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.0443485826253891,
+    "seconds": 0.08405980002135038,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 21,
+        "support_score_uncalibrated": 0.0443485826253891,
+        "token_end": 7,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-units-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 18,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.06903792917728424,
+    "seconds": 0.07320059998892248,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 31,
+        "support_score_uncalibrated": 0.06903792917728424,
+        "token_end": 18,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-units-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 11,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.07423136383295059,
+    "seconds": 0.07226549999904819,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 26,
+        "support_score_uncalibrated": 0.07423136383295059,
+        "token_end": 11,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-percentage-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 8,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.07654562592506409,
+    "seconds": 0.08172950000152923,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 21,
+        "support_score_uncalibrated": 0.07654562592506409,
+        "token_end": 8,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-percentage-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 7,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.501953125,
+    "seconds": 0.09864510002080351,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 18,
+        "support_score_uncalibrated": 0.501953125,
+        "token_end": 7,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-percentage-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 10,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.590779185295105,
+    "seconds": 0.08809340000152588,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 21,
+        "support_score_uncalibrated": 0.590779185295105,
+        "token_end": 10,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-temporal-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 15,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.037326883524656296,
+    "seconds": 0.06211080000502989,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 26,
+        "support_score_uncalibrated": 0.037326883524656296,
+        "token_end": 15,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-temporal-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 15,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.3250918984413147,
+    "seconds": 0.0658302000083495,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 27,
+        "support_score_uncalibrated": 0.3250918984413147,
+        "token_end": 15,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-temporal-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 13,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9184802770614624,
+    "seconds": 0.06831060000695288,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 24,
+        "support_score_uncalibrated": 0.9184802770614624,
+        "token_end": 13,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-quantifier-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 8,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.014728613197803497,
+    "seconds": 0.09937789998366497,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 18,
+        "support_score_uncalibrated": 0.014728613197803497,
+        "token_end": 8,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-quantifier-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 9,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.13500383496284485,
+    "seconds": 0.053287999995518476,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 20,
+        "support_score_uncalibrated": 0.13500383496284485,
+        "token_end": 9,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-quantifier-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 10,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.06804042309522629,
+    "seconds": 0.07246940000914037,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 19,
+        "support_score_uncalibrated": 0.06804042309522629,
+        "token_end": 10,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-conditional-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 17,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.0333368219435215,
+    "seconds": 0.09413479999057017,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 26,
+        "support_score_uncalibrated": 0.0333368219435215,
+        "token_end": 17,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-conditional-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 21,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.08064661920070648,
+    "seconds": 0.07053320002160035,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 34,
+        "support_score_uncalibrated": 0.08064661920070648,
+        "token_end": 21,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-conditional-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 15,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9465966820716858,
+    "seconds": 0.07707530001061969,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 24,
+        "support_score_uncalibrated": 0.9465966820716858,
+        "token_end": 15,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-modality-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 7,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.07696083933115005,
+    "seconds": 0.07476589997531846,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 18,
+        "support_score_uncalibrated": 0.07696083933115005,
+        "token_end": 7,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-modality-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 18,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.01342825498431921,
+    "seconds": 0.08045030001085252,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 30,
+        "support_score_uncalibrated": 0.01342825498431921,
+        "token_end": 18,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-modality-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 12,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9780517220497131,
+    "seconds": 0.07458269997732714,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 29,
+        "support_score_uncalibrated": 0.9780517220497131,
+        "token_end": 12,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-missing-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 11,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.00985985528677702,
+    "seconds": 0.07058999998844229,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 21,
+        "support_score_uncalibrated": 0.00985985528677702,
+        "token_end": 11,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-missing-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 20,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.003824483836069703,
+    "seconds": 0.08537880002404563,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 31,
+        "support_score_uncalibrated": 0.003824483836069703,
+        "token_end": 20,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-missing-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 17,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9821512699127197,
+    "seconds": 0.07980390000739135,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 34,
+        "support_score_uncalibrated": 0.9821512699127197,
+        "token_end": 17,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-explicit_contradiction-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 8,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.022116590291261673,
+    "seconds": 0.06868810000014491,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 17,
+        "support_score_uncalibrated": 0.022116590291261673,
+        "token_end": 8,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-explicit_contradiction-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 11,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.04742587357759476,
+    "seconds": 0.083793700003298,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 24,
+        "support_score_uncalibrated": 0.04742587357759476,
+        "token_end": 11,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-explicit_contradiction-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 17,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.642432451248169,
+    "seconds": 0.07666180000524037,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 29,
+        "support_score_uncalibrated": 0.642432451248169,
+        "token_end": 17,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-irrelevant-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 5,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.01798621006309986,
+    "seconds": 0.06736519999685697,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 15,
+        "support_score_uncalibrated": 0.01798621006309986,
+        "token_end": 5,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-irrelevant-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 17,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.020177319645881653,
+    "seconds": 0.0809274000057485,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 27,
+        "support_score_uncalibrated": 0.020177319645881653,
+        "token_end": 17,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-irrelevant-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 17,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.2393493503332138,
+    "seconds": 0.08205850000376813,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 28,
+        "support_score_uncalibrated": 0.2393493503332138,
+        "token_end": 17,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-multipassage-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 26,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9441768527030945,
+    "seconds": 0.07774070001323707,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 36,
+        "support_score_uncalibrated": 0.9441768527030945,
+        "token_end": 26,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-multipassage-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 20,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8670357465744019,
+    "seconds": 0.08570709999185055,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 34,
+        "support_score_uncalibrated": 0.8670357465744019,
+        "token_end": 20,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-multipassage-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 22,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.020177319645881653,
+    "seconds": 0.07776279997779056,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 33,
+        "support_score_uncalibrated": 0.020177319645881653,
+        "token_end": 22,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-conflict-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 26,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.6893056035041809,
+    "seconds": 0.07179819999146275,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 37,
+        "support_score_uncalibrated": 0.6893056035041809,
+        "token_end": 26,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-conflict-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 29,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.15910305082798004,
+    "seconds": 0.0813895000028424,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 43,
+        "support_score_uncalibrated": 0.15910305082798004,
+        "token_end": 29,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-conflict-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 20,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9399133324623108,
+    "seconds": 0.06092530000023544,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 32,
+        "support_score_uncalibrated": 0.9399133324623108,
+        "token_end": 20,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-null-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 19,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.023330768570303917,
+    "seconds": 0.07889050000812858,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 27,
+        "support_score_uncalibrated": 0.023330768570303917,
+        "token_end": 19,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-null-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 32,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.012821214273571968,
+    "seconds": 0.07605500001227483,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 41,
+        "support_score_uncalibrated": 0.012821214273571968,
+        "token_end": 32,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-null-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 29,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.022457055747509003,
+    "seconds": 0.08725730000878684,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 39,
+        "support_score_uncalibrated": 0.022457055747509003,
+        "token_end": 29,
+        "token_start": 0
+      }
+    ]
+  },
+  "D-attribution-0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 19,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.015189049765467644,
+    "seconds": 0.08897049998631701,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 32,
+        "support_score_uncalibrated": 0.015189049765467644,
+        "token_end": 19,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-attribution-1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 24,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9761291742324829,
+    "seconds": 0.07394709999789484,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 41,
+        "support_score_uncalibrated": 0.9761291742324829,
+        "token_end": 24,
+        "token_start": 0
+      }
+    ]
+  },
+  "Q-attribution-2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 16,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.016029145568609238,
+    "seconds": 0.0813827000092715,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 28,
+        "support_score_uncalibrated": 0.016029145568609238,
+        "token_end": 16,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8655:C-1e5324adcaf5b467b58c42a0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1342,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8887587189674377,
+    "seconds": 0.46116819998132996,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1320,
+        "support_score_uncalibrated": 0.8887587189674377,
+        "token_end": 1342,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8655:C-50db7234b3dcd70d5e29bf74": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1342,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.01098694372922182,
+    "seconds": 0.4392340000194963,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 1323,
+        "support_score_uncalibrated": 0.01098694372922182,
+        "token_end": 1342,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8655:C-985b26e1dd1ce9af363d866a": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1342,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9358173608779907,
+    "seconds": 0.4283737000077963,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1321,
+        "support_score_uncalibrated": 0.9358173608779907,
+        "token_end": 1342,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8655:C-8ff168f136e0f2c4dc7dc966": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1342,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9130582809448242,
+    "seconds": 0.4155578000063542,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1332,
+        "support_score_uncalibrated": 0.9130582809448242,
+        "token_end": 1342,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8655:C-7855d265e6de00cddffffe46": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1342,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8221890926361084,
+    "seconds": 0.4169281999929808,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1324,
+        "support_score_uncalibrated": 0.8221890926361084,
+        "token_end": 1342,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8655:C-c675da2ce11299ced8594de1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1342,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.07751765847206116,
+    "seconds": 0.43529799999669194,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 1335,
+        "support_score_uncalibrated": 0.07751765847206116,
+        "token_end": 1342,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8655:C-b91b5092871692e80efa4f0d": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1342,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.007518718484789133,
+    "seconds": 0.4092856000061147,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 1322,
+        "support_score_uncalibrated": 0.007518718484789133,
+        "token_end": 1342,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8655:C-cc57cb9c9ec1040e25fbe657": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1342,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.709019124507904,
+    "seconds": 0.42319130001123995,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1330,
+        "support_score_uncalibrated": 0.709019124507904,
+        "token_end": 1342,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14078:C-45deec3c105fb84a7da1effb": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 475,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9798997044563293,
+    "seconds": 0.14314010000089183,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 485,
+        "support_score_uncalibrated": 0.9798997044563293,
+        "token_end": 475,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14078:C-918ff23722495f51cb67274a": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 475,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9740425944328308,
+    "seconds": 0.11878669998259284,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 494,
+        "support_score_uncalibrated": 0.9740425944328308,
+        "token_end": 475,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14078:C-d4f683cf0690c586804c1aa8": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 475,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9787126779556274,
+    "seconds": 0.11549589998321608,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 489,
+        "support_score_uncalibrated": 0.9787126779556274,
+        "token_end": 475,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14078:C-faedeaac62bee8cea8576642": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 475,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9740425944328308,
+    "seconds": 0.1255593000096269,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 489,
+        "support_score_uncalibrated": 0.9740425944328308,
+        "token_end": 475,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14078:C-46a2cacf2f71729fc78aba22": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 475,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.963230550289154,
+    "seconds": 0.10428679999313317,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 477,
+        "support_score_uncalibrated": 0.963230550289154,
+        "token_end": 475,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14078:C-0c700c14e0dc5ebbf722f8c1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 475,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.957912266254425,
+    "seconds": 0.10222780000185594,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 477,
+        "support_score_uncalibrated": 0.957912266254425,
+        "token_end": 475,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14078:C-7314c5c0b592fb019246b6d3": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 475,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9707987308502197,
+    "seconds": 0.09565249999286607,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 478,
+        "support_score_uncalibrated": 0.9707987308502197,
+        "token_end": 475,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14078:C-856ce24f6ff03066d9c33e2b": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 475,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9648551344871521,
+    "seconds": 0.10584959998959675,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 479,
+        "support_score_uncalibrated": 0.9648551344871521,
+        "token_end": 475,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2968:C-4b1055e6fec562af987934b7": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 449,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9453993439674377,
+    "seconds": 0.11810419999528676,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 474,
+        "support_score_uncalibrated": 0.9453993439674377,
+        "token_end": 449,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2968:C-ec3abc473519bd0bbfa24854": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 449,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9753900170326233,
+    "seconds": 0.10920470001292415,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 475,
+        "support_score_uncalibrated": 0.9753900170326233,
+        "token_end": 449,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2968:C-bc41b07a420e789c56eaa126": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 449,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9667888283729553,
+    "seconds": 0.10089969998807646,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 458,
+        "support_score_uncalibrated": 0.9667888283729553,
+        "token_end": 449,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2968:C-4473b937500f71a099bd37e2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 449,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9717789888381958,
+    "seconds": 0.11497090000193566,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 457,
+        "support_score_uncalibrated": 0.9717789888381958,
+        "token_end": 449,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2968:C-819821d45d64a78d89771068": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 449,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9869794845581055,
+    "seconds": 0.10991250001825392,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 459,
+        "support_score_uncalibrated": 0.9869794845581055,
+        "token_end": 449,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2968:C-d317186958e1e3d6b0cdeb5c": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 449,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9717789888381958,
+    "seconds": 0.11276019999058917,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 466,
+        "support_score_uncalibrated": 0.9717789888381958,
+        "token_end": 449,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-da77097b0f1fbf5bd0ff18a1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8344069123268127,
+    "seconds": 0.19299219999811612,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 745,
+        "support_score_uncalibrated": 0.8344069123268127,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-1514f836561eaa285190dc54": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9491062164306641,
+    "seconds": 0.18978749998495914,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 733,
+        "support_score_uncalibrated": 0.9491062164306641,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-e3bf5af003c6d20cf2f2d444": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.08240150660276413,
+    "seconds": 0.19637439999496564,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 737,
+        "support_score_uncalibrated": 0.08240150660276413,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-2c3e3b44de9505e81e1b0de4": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.02909075655043125,
+    "seconds": 0.20215319999260828,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 735,
+        "support_score_uncalibrated": 0.02909075655043125,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-ba539208e41c09a6d36b96bf": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.03934250399470329,
+    "seconds": 0.1906369999924209,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 735,
+        "support_score_uncalibrated": 0.03934250399470329,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-e18176bea7e04ee0a5838803": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.09041372686624527,
+    "seconds": 0.18187540001235902,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 736,
+        "support_score_uncalibrated": 0.09041372686624527,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-613fbb27a8fc8a0d4de6f646": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.19574777781963348,
+    "seconds": 0.19206719999783672,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 740,
+        "support_score_uncalibrated": 0.19574777781963348,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-8c684183004ad9dfd85919e6": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.02280263602733612,
+    "seconds": 0.18029360001673922,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 735,
+        "support_score_uncalibrated": 0.02280263602733612,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-3145a9210f91d1df1f8ab5a0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.023153411224484444,
+    "seconds": 0.1767423000128474,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 734,
+        "support_score_uncalibrated": 0.023153411224484444,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-062927bc2fd56116ec717873": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.049958523362874985,
+    "seconds": 0.1955356000107713,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 742,
+        "support_score_uncalibrated": 0.049958523362874985,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-fa9eff1393338e59362e6058": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.7759445905685425,
+    "seconds": 0.1854792000085581,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 749,
+        "support_score_uncalibrated": 0.7759445905685425,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-93cf8c1c5c4f22c24d4b23d2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.02178117260336876,
+    "seconds": 0.17611299999407493,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 746,
+        "support_score_uncalibrated": 0.02178117260336876,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_11702:C-8ed08a94d24d33effcc15c87": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 751,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9369805455207825,
+    "seconds": 0.1830062000080943,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 747,
+        "support_score_uncalibrated": 0.9369805455207825,
+        "token_end": 751,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_15043:C-e8b55fa2af3c604f9ddeb399": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 283,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.03622005879878998,
+    "seconds": 0.0996512999990955,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 294,
+        "support_score_uncalibrated": 0.03622005879878998,
+        "token_end": 283,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_15043:C-fe837c0a3251da98fd6fc0d6": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 283,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.40544870495796204,
+    "seconds": 0.06884009999339469,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 282,
+        "support_score_uncalibrated": 0.40544870495796204,
+        "token_end": 283,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_15043:C-bdaa04b32ef250351f2f5f24": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 283,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.13273923099040985,
+    "seconds": 0.08013620000565425,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 285,
+        "support_score_uncalibrated": 0.13273923099040985,
+        "token_end": 283,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_15043:C-850760396011074ebee39940": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 283,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.0446808747947216,
+    "seconds": 0.08112160000018775,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 301,
+        "support_score_uncalibrated": 0.0446808747947216,
+        "token_end": 283,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_15043:C-d2d0df9cbb2b65e7115d5f52": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 283,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.023509450256824493,
+    "seconds": 0.09149270001216792,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 303,
+        "support_score_uncalibrated": 0.023509450256824493,
+        "token_end": 283,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_15043:C-6cfc1c482806c3c2ff0fb6ae": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 283,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.3593641519546509,
+    "seconds": 0.10776559999794699,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 289,
+        "support_score_uncalibrated": 0.3593641519546509,
+        "token_end": 283,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_15043:C-a8a53dfc2cee34320098c8e5": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 283,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.1323462575674057,
+    "seconds": 0.09207889999379404,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 288,
+        "support_score_uncalibrated": 0.1323462575674057,
+        "token_end": 283,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_1382:C-d2e0d829d55b1585ff63617b": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1684,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9859364032745361,
+    "seconds": 0.6346279999997932,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1709,
+        "support_score_uncalibrated": 0.9859364032745361,
+        "token_end": 1684,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_1382:C-113c98b402a7c20462fc5537": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1684,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9704646468162537,
+    "seconds": 0.6449522000038996,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1715,
+        "support_score_uncalibrated": 0.9704646468162537,
+        "token_end": 1684,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_1382:C-079c2dc7bcc3f00d8b0973f9": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1684,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9690910577774048,
+    "seconds": 0.616303600021638,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1714,
+        "support_score_uncalibrated": 0.9690910577774048,
+        "token_end": 1684,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_1382:C-f520a3d33dcb23240b81c6bf": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1684,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9787126779556274,
+    "seconds": 0.5988270999805536,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1712,
+        "support_score_uncalibrated": 0.9787126779556274,
+        "token_end": 1684,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_1382:C-9974455cc0dbf66fcb1e50de": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1684,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9676556587219238,
+    "seconds": 0.631987200002186,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1711,
+        "support_score_uncalibrated": 0.9676556587219238,
+        "token_end": 1684,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_1382:C-fbe43370df46e89e48a6527f": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1684,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9834704995155334,
+    "seconds": 0.6240077999827918,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1711,
+        "support_score_uncalibrated": 0.9834704995155334,
+        "token_end": 1684,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_687:C-d98c7c064589b3a435b53aac": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 880,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9704646468162537,
+    "seconds": 0.2518227999971714,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 902,
+        "support_score_uncalibrated": 0.9704646468162537,
+        "token_end": 880,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_687:C-c6f4614f83777cd046b747fb": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 880,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9780517220497131,
+    "seconds": 0.24543300000368617,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 905,
+        "support_score_uncalibrated": 0.9780517220497131,
+        "token_end": 880,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_687:C-1c58b86d0aa86d1813497efe": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 880,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9844563603401184,
+    "seconds": 0.24233919999096543,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 901,
+        "support_score_uncalibrated": 0.9844563603401184,
+        "token_end": 880,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_687:C-4d5e690fdcb0483c2bea61a5": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 880,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9529258608818054,
+    "seconds": 0.2449598000093829,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 901,
+        "support_score_uncalibrated": 0.9529258608818054,
+        "token_end": 880,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_687:C-5e81726c311059dea2c01c4d": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 880,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9671630263328552,
+    "seconds": 0.2554807999986224,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 903,
+        "support_score_uncalibrated": 0.9671630263328552,
+        "token_end": 880,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_687:C-ece4ec862406e15f97640ab5": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 880,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8643104434013367,
+    "seconds": 0.25635199999669567,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 909,
+        "support_score_uncalibrated": 0.8643104434013367,
+        "token_end": 880,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_687:C-14b3239711d74c2a16811379": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 880,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9853842854499817,
+    "seconds": 0.23570910000125878,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 911,
+        "support_score_uncalibrated": 0.9853842854499817,
+        "token_end": 880,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_687:C-a2da04321ba62864615d6fa1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 880,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9883578419685364,
+    "seconds": 0.2305925999826286,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 907,
+        "support_score_uncalibrated": 0.9883578419685364,
+        "token_end": 880,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13839:C-bd2141b33afd6970873805e6": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 263,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9681411385536194,
+    "seconds": 0.0628409999771975,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 266,
+        "support_score_uncalibrated": 0.9681411385536194,
+        "token_end": 263,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13839:C-1d0de1fcc91cfb0b1d5bc767": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 263,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.957277774810791,
+    "seconds": 0.06161740000243299,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 277,
+        "support_score_uncalibrated": 0.957277774810791,
+        "token_end": 263,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13839:C-510ae886ace7a8552347f650": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 263,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9696707129478455,
+    "seconds": 0.05948629998601973,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 284,
+        "support_score_uncalibrated": 0.9696707129478455,
+        "token_end": 263,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13839:C-bde156562b22c9fca53c260e": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 263,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9681411385536194,
+    "seconds": 0.05981849998352118,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 275,
+        "support_score_uncalibrated": 0.9681411385536194,
+        "token_end": 263,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13839:C-a93ecd985ff814e912300355": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 263,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9504110217094421,
+    "seconds": 0.060942100011743605,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 285,
+        "support_score_uncalibrated": 0.9504110217094421,
+        "token_end": 263,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13839:C-68ec4ac5e6c8ef17c4db752f": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 263,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.07463504374027252,
+    "seconds": 0.07023509999271482,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 276,
+        "support_score_uncalibrated": 0.07463504374027252,
+        "token_end": 263,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-79c3dcb76b65c1579aed15b4": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.729519784450531,
+    "seconds": 0.1757944000128191,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 733,
+        "support_score_uncalibrated": 0.729519784450531,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-7943fd342e7820088596c1b0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8407825827598572,
+    "seconds": 0.17579149999073707,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 743,
+        "support_score_uncalibrated": 0.8407825827598572,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-0c9611d74086c818813a3f35": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.05033063143491745,
+    "seconds": 0.17302779998863116,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 733,
+        "support_score_uncalibrated": 0.05033063143491745,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-bdae69cd9ec0aa0b41392573": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.030444350093603134,
+    "seconds": 0.17516990000149235,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 733,
+        "support_score_uncalibrated": 0.030444350093603134,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-c50c9adb061807d7b1cb1673": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.02080448903143406,
+    "seconds": 0.16356090002227575,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 732,
+        "support_score_uncalibrated": 0.02080448903143406,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-b9c3e6583a31b52fecadeadc": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.08269733935594559,
+    "seconds": 0.1650859999936074,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 733,
+        "support_score_uncalibrated": 0.08269733935594559,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-439e7767415ec042422bd012": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8899121284484863,
+    "seconds": 0.17485539999324828,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 730,
+        "support_score_uncalibrated": 0.8899121284484863,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-1480b4512b9ae5d951a9a1f6": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.7690802216529846,
+    "seconds": 0.1884602000063751,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 732,
+        "support_score_uncalibrated": 0.7690802216529846,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-799c5d6c3a263d20cd325803": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.04603390023112297,
+    "seconds": 0.17562560000806116,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 730,
+        "support_score_uncalibrated": 0.04603390023112297,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-e6424e01cc88d6bf9a7d5f4c": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8774768114089966,
+    "seconds": 0.1887533999979496,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 731,
+        "support_score_uncalibrated": 0.8774768114089966,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-cf63dcf84a25c02d37ba6e58": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.7718434929847717,
+    "seconds": 0.19071439999970607,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 733,
+        "support_score_uncalibrated": 0.7718434929847717,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-f4c7576903ef7fbb555b806c": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.3132096529006958,
+    "seconds": 0.18246280000312254,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 734,
+        "support_score_uncalibrated": 0.3132096529006958,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-f64de9969b11e7b5b885302f": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8333246111869812,
+    "seconds": 0.1855634999810718,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 733,
+        "support_score_uncalibrated": 0.8333246111869812,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-f7d347e9074101ff792cdaaa": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9515040516853333,
+    "seconds": 0.1983788999787066,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 734,
+        "support_score_uncalibrated": 0.9515040516853333,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-a08da4e9094d0576db1a0ad7": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8661325573921204,
+    "seconds": 0.1856893999793101,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 732,
+        "support_score_uncalibrated": 0.8661325573921204,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-92b958ba2c1eb01bb5a79d5a": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.4590761363506317,
+    "seconds": 0.18143130000680685,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 733,
+        "support_score_uncalibrated": 0.4590761363506317,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-cdf521c4f78ef95bfa4f5923": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.13139598071575165,
+    "seconds": 0.17249549998086877,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 732,
+        "support_score_uncalibrated": 0.13139598071575165,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-ee62e9a961b5e68b87f521a6": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8925625681877136,
+    "seconds": 0.1804462999862153,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 736,
+        "support_score_uncalibrated": 0.8925625681877136,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-e976401ceed8e2db8970d100": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9167081117630005,
+    "seconds": 0.17988250000053085,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 734,
+        "support_score_uncalibrated": 0.9167081117630005,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-1da1ebe8815bd6193fa97397": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8910549879074097,
+    "seconds": 0.16460849999566562,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 734,
+        "support_score_uncalibrated": 0.8910549879074097,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-3b763ab315829d5749b227ed": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9136765599250793,
+    "seconds": 0.1886623999744188,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 734,
+        "support_score_uncalibrated": 0.9136765599250793,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_6306:C-c1470a6978d62216c340fb16": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 742,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.7905303239822388,
+    "seconds": 0.18567710000206716,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 741,
+        "support_score_uncalibrated": 0.7905303239822388,
+        "token_end": 742,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2748:C-6acd94a66407ac3468fc7760": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 561,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9795897603034973,
+    "seconds": 0.15513990001636557,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 585,
+        "support_score_uncalibrated": 0.9795897603034973,
+        "token_end": 561,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2748:C-c017a7763c3b1ee458565a23": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 561,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.980205237865448,
+    "seconds": 0.1367022999911569,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 584,
+        "support_score_uncalibrated": 0.980205237865448,
+        "token_end": 561,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2748:C-60c68113477d5ae01a878d88": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 561,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9804313778877258,
+    "seconds": 0.1463043999974616,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 588,
+        "support_score_uncalibrated": 0.9804313778877258,
+        "token_end": 561,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2748:C-657e60195881c7b45ae94d17": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 561,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9853842854499817,
+    "seconds": 0.13402060000225902,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 575,
+        "support_score_uncalibrated": 0.9853842854499817,
+        "token_end": 561,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2748:C-e97694a59cc27fdb5fa49ea8": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 561,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9844563603401184,
+    "seconds": 0.13816760000190698,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 578,
+        "support_score_uncalibrated": 0.9844563603401184,
+        "token_end": 561,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14538:C-f14bba17b307b99eef348254": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 491,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.954647421836853,
+    "seconds": 0.12750970001798123,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 527,
+        "support_score_uncalibrated": 0.954647421836853,
+        "token_end": 491,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14538:C-89e5dd7d5dfdd62cbec9144d": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 491,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9597620368003845,
+    "seconds": 0.12724210001761094,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 530,
+        "support_score_uncalibrated": 0.9597620368003845,
+        "token_end": 491,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_14538:C-f10026a12411bde384d967cf": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 491,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9532750844955444,
+    "seconds": 0.14571680000517517,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 530,
+        "support_score_uncalibrated": 0.9532750844955444,
+        "token_end": 491,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-85516041d93e96d956dbdb5b": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.930962085723877,
+    "seconds": 0.29732340000919066,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1066,
+        "support_score_uncalibrated": 0.930962085723877,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-bd4b300c7a5aa49c648a5678": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9465966820716858,
+    "seconds": 0.29346369998529553,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1066,
+        "support_score_uncalibrated": 0.9465966820716858,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-321194c8193bd713461332ce": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8116759657859802,
+    "seconds": 0.30396550000295974,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1070,
+        "support_score_uncalibrated": 0.8116759657859802,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-2df27c7eaf90b8c4a66af496": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9645892381668091,
+    "seconds": 0.2979231999779586,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1064,
+        "support_score_uncalibrated": 0.9645892381668091,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-ec5bc6a6a61bf5eca6462d8a": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9690910577774048,
+    "seconds": 0.3057480999850668,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1062,
+        "support_score_uncalibrated": 0.9690910577774048,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-9add377fa8abdc4cbe11087c": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9695556163787842,
+    "seconds": 0.3044721999904141,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1061,
+        "support_score_uncalibrated": 0.9695556163787842,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-ab21e5cfa52cacced5595693": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.017712296918034554,
+    "seconds": 0.2966889000090305,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 1071,
+        "support_score_uncalibrated": 0.017712296918034554,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-cf754ed385f835390c255d54": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9608049392700195,
+    "seconds": 0.2977619000012055,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1067,
+        "support_score_uncalibrated": 0.9608049392700195,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-f5cdf0ec51021bba7df8b019": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.09687653928995132,
+    "seconds": 0.3165568000113126,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 1073,
+        "support_score_uncalibrated": 0.09687653928995132,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-43e7c2b491680f8a6fe9fbac": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9603611826896667,
+    "seconds": 0.30576489999657497,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1079,
+        "support_score_uncalibrated": 0.9603611826896667,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_9224:C-020012b362966b2c0b9636bf": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1091,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9268352389335632,
+    "seconds": 0.30087979999370873,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1072,
+        "support_score_uncalibrated": 0.9268352389335632,
+        "token_end": 1091,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2807:C-d4ef65caeaa441b478cd6260": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 450,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9525741338729858,
+    "seconds": 0.1028754000144545,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 473,
+        "support_score_uncalibrated": 0.9525741338729858,
+        "token_end": 450,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2807:C-f567c2e7e20ab559a9b5dfae": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 450,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9749168753623962,
+    "seconds": 0.09823959998902865,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 465,
+        "support_score_uncalibrated": 0.9749168753623962,
+        "token_end": 450,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2807:C-43d9b9cbb68757446a5efe34": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 450,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.974821150302887,
+    "seconds": 0.09965560000273399,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 469,
+        "support_score_uncalibrated": 0.974821150302887,
+        "token_end": 450,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2807:C-d10b8c790b996f51c9a2c8e7": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 450,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9808759689331055,
+    "seconds": 0.09640260000014678,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 475,
+        "support_score_uncalibrated": 0.9808759689331055,
+        "token_end": 450,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2807:C-125d427112f82084937aed74": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 450,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9890130758285522,
+    "seconds": 0.10135720000835136,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 465,
+        "support_score_uncalibrated": 0.9890130758285522,
+        "token_end": 450,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2807:C-2ddfcac0cf31a622319e81d8": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 450,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9903663396835327,
+    "seconds": 0.11155699999653734,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 469,
+        "support_score_uncalibrated": 0.9903663396835327,
+        "token_end": 450,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2807:C-8625d7bf7600b6da2ab0d405": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 450,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9819446802139282,
+    "seconds": 0.103014099993743,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 465,
+        "support_score_uncalibrated": 0.9819446802139282,
+        "token_end": 450,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_2807:C-a0f52119ea81827dacf5bed7": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 450,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9801293015480042,
+    "seconds": 0.10520540000288747,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 471,
+        "support_score_uncalibrated": 0.9801293015480042,
+        "token_end": 450,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13323:C-471456263443afbdad002c60": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 318,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9767580628395081,
+    "seconds": 0.09755259999656118,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 323,
+        "support_score_uncalibrated": 0.9767580628395081,
+        "token_end": 318,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13323:C-04e074438df843145886dab5": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 318,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9787126779556274,
+    "seconds": 0.07082020002417266,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 322,
+        "support_score_uncalibrated": 0.9787126779556274,
+        "token_end": 318,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13323:C-862ee0efb93527cd11775b86": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 318,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9773707389831543,
+    "seconds": 0.07159170001978055,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 323,
+        "support_score_uncalibrated": 0.9773707389831543,
+        "token_end": 318,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13323:C-b3e781263f441ca77088c53f": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 318,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9656413197517395,
+    "seconds": 0.07659289997536689,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 324,
+        "support_score_uncalibrated": 0.9656413197517395,
+        "token_end": 318,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13323:C-cd71e602183755ff0f5bfe69": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 318,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.24762336909770966,
+    "seconds": 0.0731231999816373,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 326,
+        "support_score_uncalibrated": 0.24762336909770966,
+        "token_end": 318,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-2f5a809b388867ccb4ecada1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.07807815819978714,
+    "seconds": 0.1630132999853231,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 679,
+        "support_score_uncalibrated": 0.07807815819978714,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-a4573bba56c6c622e65dc6b4": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.4035668969154358,
+    "seconds": 0.16392970000742935,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 679,
+        "support_score_uncalibrated": 0.4035668969154358,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-5d08476906fd0d67650f5de8": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8918110132217407,
+    "seconds": 0.17239329998847097,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 679,
+        "support_score_uncalibrated": 0.8918110132217407,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-e091f1d01b16ffbc3d1cc573": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9152045845985413,
+    "seconds": 0.1785667999938596,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 679,
+        "support_score_uncalibrated": 0.9152045845985413,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-6cc4893da7906e93b4cb1a63": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9431384205818176,
+    "seconds": 0.17622799999662675,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 682,
+        "support_score_uncalibrated": 0.9431384205818176,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-cf33d85872feb1ffcb5ca6d0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9161096215248108,
+    "seconds": 0.1856551000091713,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 684,
+        "support_score_uncalibrated": 0.9161096215248108,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-13f9e0c88ead7c17a0958a3b": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8407825827598572,
+    "seconds": 0.16606839999440126,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 681,
+        "support_score_uncalibrated": 0.8407825827598572,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-21bebdb5243e057cf9696798": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9648551344871521,
+    "seconds": 0.16389949998119846,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 679,
+        "support_score_uncalibrated": 0.9648551344871521,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-e8b29ee6c431c0b1d4c19f95": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9713473320007324,
+    "seconds": 0.17197370002395473,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 677,
+        "support_score_uncalibrated": 0.9713473320007324,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-bc019a498b95dceb46b29f44": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9648551344871521,
+    "seconds": 0.17063160001998767,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 679,
+        "support_score_uncalibrated": 0.9648551344871521,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-161ca52ff77a7ad03baf6fb6": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8994751572608948,
+    "seconds": 0.15634079999290407,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 678,
+        "support_score_uncalibrated": 0.8994751572608948,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-c2e9906b1e3c75991e3756c4": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8740772008895874,
+    "seconds": 0.16683080000802875,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 679,
+        "support_score_uncalibrated": 0.8740772008895874,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-e21a68edd2b617bc528c1b6d": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.07864238321781158,
+    "seconds": 0.1649520999926608,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 677,
+        "support_score_uncalibrated": 0.07864238321781158,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-51cc2bedf48f25b68e78d0f0": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8918110132217407,
+    "seconds": 0.16776979999849573,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 682,
+        "support_score_uncalibrated": 0.8918110132217407,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-3564a49e307d450a91324ce2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9597620368003845,
+    "seconds": 0.20511670000269078,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 681,
+        "support_score_uncalibrated": 0.9597620368003845,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-b434196fc4cd9ee8b4fedd23": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9644556045532227,
+    "seconds": 0.18252250002115034,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 681,
+        "support_score_uncalibrated": 0.9644556045532227,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-3f7513887646fd948fe50aca": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9566342234611511,
+    "seconds": 0.19562309997854754,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 681,
+        "support_score_uncalibrated": 0.9566342234611511,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-8081620b8f4177e5eeca388d": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9394705891609192,
+    "seconds": 0.1646482000069227,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 684,
+        "support_score_uncalibrated": 0.9394705891609192,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-f6d441cd567d67069cd69d55": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9219217896461487,
+    "seconds": 0.18007760000182316,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 684,
+        "support_score_uncalibrated": 0.9219217896461487,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-f2d3835a5130738b94843a16": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9348725080490112,
+    "seconds": 0.1656232999812346,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 681,
+        "support_score_uncalibrated": 0.9348725080490112,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_8849:C-4ad24f2ea53fef298633862a": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 686,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9507778882980347,
+    "seconds": 0.18019220000132918,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 682,
+        "support_score_uncalibrated": 0.9507778882980347,
+        "token_end": 686,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_3880:C-10d411856aea706e8f49849b": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 550,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.6057990789413452,
+    "seconds": 0.15010820000316016,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 564,
+        "support_score_uncalibrated": 0.6057990789413452,
+        "token_end": 550,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_3880:C-f53abe7be2e75a1a724c17ea": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 550,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.14211279153823853,
+    "seconds": 0.1505268999899272,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 599,
+        "support_score_uncalibrated": 0.14211279153823853,
+        "token_end": 550,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_3880:C-077a4c92755cc120380a25f2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 550,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9780517220497131,
+    "seconds": 0.15334119999897666,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 579,
+        "support_score_uncalibrated": 0.9780517220497131,
+        "token_end": 550,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_3880:C-4b2c8a3fc28c0970bc67e81d": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 550,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9381240010261536,
+    "seconds": 0.13930040001287125,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 575,
+        "support_score_uncalibrated": 0.9381240010261536,
+        "token_end": 550,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_3880:C-2ea11feb76c2beb359756d96": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 550,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9136765599250793,
+    "seconds": 0.14260349998949096,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 572,
+        "support_score_uncalibrated": 0.9136765599250793,
+        "token_end": 550,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13415:C-1c7861eb591b60a4786b366f": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 297,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.7943849563598633,
+    "seconds": 0.10767450000275858,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 307,
+        "support_score_uncalibrated": 0.7943849563598633,
+        "token_end": 297,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13415:C-a2bd827d3c935f6c818d9b7d": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 297,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9039745330810547,
+    "seconds": 0.0931818000099156,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 310,
+        "support_score_uncalibrated": 0.9039745330810547,
+        "token_end": 297,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13415:C-88cca86f9ce2b6ad0d91bbb3": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 297,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9469902515411377,
+    "seconds": 0.09850110000115819,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 308,
+        "support_score_uncalibrated": 0.9469902515411377,
+        "token_end": 297,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13415:C-8e234675554df0e3d8448195": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 297,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.3415825068950653,
+    "seconds": 0.12900680000893772,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 305,
+        "support_score_uncalibrated": 0.3415825068950653,
+        "token_end": 297,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13415:C-121c7902539821522ff1cf3e": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 297,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.37937837839126587,
+    "seconds": 0.08040669999900274,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 309,
+        "support_score_uncalibrated": 0.37937837839126587,
+        "token_end": 297,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_13415:C-c34cc9eef0b69056ba2fd835": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 297,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.11971653252840042,
+    "seconds": 0.0973449999873992,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 314,
+        "support_score_uncalibrated": 0.11971653252840042,
+        "token_end": 297,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-a7a7a65c718ef2b843fde28f": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9019206762313843,
+    "seconds": 0.15714290001778863,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 661,
+        "support_score_uncalibrated": 0.9019206762313843,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-2086d61668cacbb087d799fe": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.6477982401847839,
+    "seconds": 0.1782559000130277,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 653,
+        "support_score_uncalibrated": 0.6477982401847839,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-89d35908d3c2229079d315bf": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.19682620465755463,
+    "seconds": 0.17092830000910908,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 650,
+        "support_score_uncalibrated": 0.19682620465755463,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-ba54456efec6c521211a9f69": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.06608537584543228,
+    "seconds": 0.1813448999891989,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 648,
+        "support_score_uncalibrated": 0.06608537584543228,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-51d8045b0bf58eb9727d4795": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9525741338729858,
+    "seconds": 0.16880119999404997,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 669,
+        "support_score_uncalibrated": 0.9525741338729858,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-f3ae1a4823b175eb766dc768": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.929440438747406,
+    "seconds": 0.17724079999607056,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 653,
+        "support_score_uncalibrated": 0.929440438747406,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-a45acc23f3ba8262d43808f2": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.1710611879825592,
+    "seconds": 0.19255099998554215,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 655,
+        "support_score_uncalibrated": 0.1710611879825592,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-d681b11845059037fbafce60": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.6959583163261414,
+    "seconds": 0.16678260001935996,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 667,
+        "support_score_uncalibrated": 0.6959583163261414,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-e57e6869973c9dfdb0f6e3a6": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9324532747268677,
+    "seconds": 0.18249750000541098,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 661,
+        "support_score_uncalibrated": 0.9324532747268677,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-be777cb73cebd5594f0e062c": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.08945459872484207,
+    "seconds": 0.1603289000049699,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 676,
+        "support_score_uncalibrated": 0.08945459872484207,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_10897:C-10217238350022593da85531": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 654,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8577680587768555,
+    "seconds": 0.1763476000051014,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 656,
+        "support_score_uncalibrated": 0.8577680587768555,
+        "token_end": 654,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-038a0ba8b8b423ec0cf77f20": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.985042929649353,
+    "seconds": 0.5864043000037782,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1617,
+        "support_score_uncalibrated": 0.985042929649353,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-4f1d91a486535e18bd7c632f": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9859364032745361,
+    "seconds": 0.5718999999808148,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1608,
+        "support_score_uncalibrated": 0.9859364032745361,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-114a34f8b98d2b99a33fd250": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9829546809196472,
+    "seconds": 0.5666104999836534,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1608,
+        "support_score_uncalibrated": 0.9829546809196472,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-4560fbc4f6afda4ccd5ace37": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.986929178237915,
+    "seconds": 0.574150100001134,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1597,
+        "support_score_uncalibrated": 0.986929178237915,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-dec88c4e4afd84df75102c74": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9658995866775513,
+    "seconds": 0.5821458999998868,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1595,
+        "support_score_uncalibrated": 0.9658995866775513,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-6ed2a7a643c5b87543060f5a": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9744347929954529,
+    "seconds": 0.5786331999988761,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1616,
+        "support_score_uncalibrated": 0.9744347929954529,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-44544a8d1200bbef48e5a1d5": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9827572107315063,
+    "seconds": 0.5845237000030465,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1599,
+        "support_score_uncalibrated": 0.9827572107315063,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-c4d69be6e34e4b0834be6660": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.8910549879074097,
+    "seconds": 0.5675647000025492,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1606,
+        "support_score_uncalibrated": 0.8910549879074097,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-d482fcdfe8aa7aeee8ee71a1": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9801293015480042,
+    "seconds": 0.5801946999854408,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1612,
+        "support_score_uncalibrated": 0.9801293015480042,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-dbece36bf87080417212d6d7": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9908389449119568,
+    "seconds": 0.5776170000026468,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1599,
+        "support_score_uncalibrated": 0.9908389449119568,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-179b197c684742b86ac13be9": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9594592452049255,
+    "seconds": 0.5885089999937918,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1605,
+        "support_score_uncalibrated": 0.9594592452049255,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-eb061d6dcc511740fd3d486f": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9805806875228882,
+    "seconds": 0.5539809000038076,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1596,
+        "support_score_uncalibrated": 0.9805806875228882,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-0339cb62ab16a35702b44e35": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9857181310653687,
+    "seconds": 0.5707163000188302,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1597,
+        "support_score_uncalibrated": 0.9857181310653687,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-a6046c2e85dd607b7ea5ca43": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9803562164306641,
+    "seconds": 0.594272100017406,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1599,
+        "support_score_uncalibrated": 0.9803562164306641,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-f385f781b3bceb727cc6ec9d": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9899863600730896,
+    "seconds": 0.5607989999989513,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1606,
+        "support_score_uncalibrated": 0.9899863600730896,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-80822e6caf11a340bd1ee868": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9909797310829163,
+    "seconds": 0.5912481999839656,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1603,
+        "support_score_uncalibrated": 0.9909797310829163,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-2e284611ec3e204a8219cb86": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9852146506309509,
+    "seconds": 0.5590037999791093,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1598,
+        "support_score_uncalibrated": 0.9852146506309509,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-e15e2e7dbe7e7f91a6d189fe": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9778834581375122,
+    "seconds": 0.5370350999874063,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1594,
+        "support_score_uncalibrated": 0.9778834581375122,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-6092e346e6810f3690a6cdb3": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9774571061134338,
+    "seconds": 0.5406244000187144,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1598,
+        "support_score_uncalibrated": 0.9774571061134338,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_889:C-b214cb14a3aa5e0b6aee1f71": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 1583,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9842154383659363,
+    "seconds": 0.5668728000018746,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 1593,
+        "support_score_uncalibrated": 0.9842154383659363,
+        "token_end": 1583,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_16390:C-b22f318b3d254f35bd3a66dc": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 239,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9648551344871521,
+    "seconds": 0.09220410001580603,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 242,
+        "support_score_uncalibrated": 0.9648551344871521,
+        "token_end": 239,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_16390:C-46074e7a1fd8fc1def3087c7": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 239,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9529258608818054,
+    "seconds": 0.0706105999997817,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 245,
+        "support_score_uncalibrated": 0.9529258608818054,
+        "token_end": 239,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_16390:C-d4c0376ca516ebda007a5368": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 239,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9207897186279297,
+    "seconds": 0.05584570000064559,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 242,
+        "support_score_uncalibrated": 0.9207897186279297,
+        "token_end": 239,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_16390:C-94dc960e2903e49d73f050fd": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 239,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9728307723999023,
+    "seconds": 0.08053199999267235,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 245,
+        "support_score_uncalibrated": 0.9728307723999023,
+        "token_end": 239,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_16390:C-7058b8b0f0c813893103763d": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 239,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.9559813141822815,
+    "seconds": 0.0771068999893032,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 246,
+        "support_score_uncalibrated": 0.9559813141822815,
+        "token_end": 239,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_16390:C-7252dacb57c3c858caa54216": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 239,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.017576882615685463,
+    "seconds": 0.07485480001196265,
+    "supported": false,
+    "windows": [
+      {
+        "input_tokens": 257,
+        "support_score_uncalibrated": 0.017576882615685463,
+        "token_end": 239,
+        "token_start": 0
+      }
+    ]
+  },
+  "ragtruth_16390:C-5546d153fe2c22c9ed961e09": {
+    "buffer_devices": [],
+    "calibrated": false,
+    "document_tokens": 239,
+    "dtype": "bfloat16",
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "parameters": 783150080,
+    "score": 0.974628746509552,
+    "seconds": 0.06768589999410324,
+    "supported": true,
+    "windows": [
+      {
+        "input_tokens": 245,
+        "support_score_uncalibrated": 0.974628746509552,
+        "token_end": 239,
+        "token_start": 0
+      }
+    ]
+  }
+}

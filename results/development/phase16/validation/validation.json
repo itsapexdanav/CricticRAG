@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "all_phase15_and_smoke_artifacts_unchanged",
+      "passed": true,
+      "details": {
+        "files": 187,
+        "changed": []
+      }
+    },
+    {
+      "name": "source_group_partitions_disjoint",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all20_authorized_records_accounted",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "original42_ids_and_claims_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "original5_E4_E5_answers_and_evidence_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "original_human_span_offsets_exact",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_claim_source_offsets_exact",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_actual_output_metrics_and_source_survivors_match",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "source_deletions_do_not_partially_delete_common_claims",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "no_unintentional_empty_answers",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_new_E5_gate_run",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all65_successful_parent_checkpoints_reused_exactly",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_parent_raw_events_reused_without_mutation",
+      "passed": true,
+      "details": {
+        "parent_events": 559
+      }
+    },
+    {
+      "name": "actual_completed_run_resume_exits",
+      "passed": true,
+      "details": "Completed inference-only run; human evaluation remains separate\n"
+    },
+    {
+      "name": "resume_no_new_calls_or_checkpoint_or_result_or_telemetry_changes",
+      "passed": true,
+      "details": {
+        "before_events": 801,
+        "after_events": 801,
+        "stages": 140
+      }
+    },
+    {
+      "name": "all_recorded_llm_placement_checks_full_gpu",
+      "passed": true,
+      "details": {
+        "calls": 1212
+      }
+    },
+    {
+      "name": "before_after_token_bounds_recorded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "human_review_blank_and_complete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "pilot_final_lab_still_forbidden",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "dashboard_final_saved_views_pass",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_gpu_enabled_test_suite_passed",
+      "passed": true,
+      "details": {
+        "tests": 55,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "environment_versions_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_source_python_parses",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "source_archive_sha256": "a7cf2995aacb3ae68bdfb24e8e1f56fecffab3bd6b703d425204b1fb443bf0a5",
+  "git_head": "41f4ac7ec2b52f356a8e7ae71b3dba9345a9f83d",
+  "git_dirty": true,
+  "gpu_peak_sampled_device_bytes": 6341660672,
+  "gpu_sample_errors": [],
+  "interpretation": "Local engineering reproducibility only; capability and human validation remain unresolved",
+  "closeout_documentation_included": true
+}

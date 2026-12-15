@@ -1,0 +1,153 @@
+{
+  "stage": "Phase1.7 engineering and bounded development complete",
+  "completed": [
+    "Phase1.6 Git checkpoint e721cf1c7367de2e338e3fbd4bfa87e3187097f9",
+    "187+138 historical artifact hashes preserved",
+    "Independent numerical reconstruction",
+    "186-proposition ledger/11human-span traces/27specific provisional diagnoses",
+    "Summary source/annotation investigation",
+    "186claim and101answer human forms;48semantic/30answer fixture-review forms",
+    "Frozen fresh qualification and evaluator audits",
+    "E12/E12-source/E13/E14/E16 controlled diagnostics; E15deferred",
+    "Alltask/subset/clean/fallback comparisons and reference sensitivity",
+    "82GPU-enabled tests,84current+47historical dashboard checks",
+    "30reproducibility checks with actual no-call resumes",
+    "Consolidated report, source and artifact snapshots"
+  ],
+  "pending": [
+    "Genuine independent human annotations/adjudication",
+    "Independent fixture review",
+    "Critical semantic qualification",
+    "Reliable extraction/alignment and demonstrated joint benefit"
+  ],
+  "resume_command": "No automatic inference required. Review docs/PHASE1_7_VALIDATION_REPORT.md; annotation commands are documented there.",
+  "pilot_started": false,
+  "final_started": false,
+  "execution": {
+    "steps": [
+      {
+        "stage": "gemma-qualification",
+        "command": [
+          "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+          "-X",
+          "utf8",
+          "-u",
+          "scripts/phase17_infer.py",
+          "--stage",
+          "gemma-qualification"
+        ],
+        "log": "results\\development\\phase17\\gemma-qualification-20261206T191413Z.txt",
+        "status": "completed",
+        "exit_code": 0
+      },
+      {
+        "stage": "evaluator",
+        "command": [
+          "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+          "-X",
+          "utf8",
+          "-u",
+          "scripts/phase17_infer.py",
+          "--stage",
+          "evaluator"
+        ],
+        "log": "results\\development\\phase17\\evaluator-20261206T191550Z.txt",
+        "status": "completed",
+        "exit_code": 0
+      },
+      {
+        "stage": "E13",
+        "command": [
+          "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+          "-X",
+          "utf8",
+          "-u",
+          "scripts/phase17_infer.py",
+          "--stage",
+          "E13"
+        ],
+        "log": "results\\development\\phase17\\E13-20261206T191734Z.txt",
+        "status": "completed",
+        "exit_code": 0
+      },
+      {
+        "stage": "E16",
+        "command": [
+          "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+          "-X",
+          "utf8",
+          "-u",
+          "scripts/phase17_t5.py"
+        ],
+        "log": "results\\development\\phase17\\E16-20261206T192219Z.txt",
+        "status": "completed",
+        "exit_code": 0
+      }
+    ],
+    "pilot_started": false,
+    "final_started": false,
+    "next_step": "Build comparisons, expanded human material, dashboard, tests and reproducibility report"
+  },
+  "checkpoints": {
+    "inference-E13-v1": {
+      "completed": 58,
+      "last_successful_checkpoint": [
+        "ragtruth_889:C-b214cb14a3aa5e0b6aee1f71",
+        "E13",
+        "f9e3539a1b2cab4b7d823880d7d3d027c8b65136c59f553ea9811ba10cd217fa"
+      ]
+    },
+    "inference-E16-v1": {
+      "completed": 234,
+      "last_successful_checkpoint": [
+        "ragtruth_16390:C-5546d153fe2c22c9ed961e09",
+        "claim",
+        "0f0e29cdba6bf11cab7ce36a51bb5ea02532679a1ed0d6d1be89eaad7486a18d"
+      ]
+    },
+    "inference-evaluator-v1": {
+      "completed": 40,
+      "last_successful_checkpoint": [
+        "presentation-9",
+        "evaluator",
+        "52ac0d916eab0b0f37dcab43ce86d429b681a089eeefbda68d2b90b250de80db"
+      ]
+    },
+    "inference-gemma-qualification-v1": {
+      "completed": 48,
+      "last_successful_checkpoint": [
+        "Q-attribution-2",
+        "gemma-qualification",
+        "1da0b67b289673ad89486c43848fe0d0bc402d82372dba380eb8a81ca2230b67"
+      ]
+    },
+    "inference-order-v1": {
+      "completed": 2,
+      "last_successful_checkpoint": [
+        "reverse",
+        "order",
+        "3f8b7adc048456ba47610153d4fe9de8cc2c0493031768dc5fab8cb82e060ef6"
+      ]
+    },
+    "inference-qwen-qualification-v1": {
+      "completed": 48,
+      "last_successful_checkpoint": [
+        "Q-attribution-2",
+        "qwen-qualification",
+        "43f9f77c85969a550f30163f154f0da35425531034153d66b6fbf731cc8499f1"
+      ]
+    },
+    "replay-v1": {
+      "completed": 20,
+      "last_successful_checkpoint": [
+        "ragtruth_16390",
+        "replay",
+        "e8417f795ef0c13c22495bc1a18bff0f5c3eacf29d6cd04868ec76175c5802c8"
+      ]
+    }
+  },
+  "human_validation": "pending genuine independent annotations; all prepared scientific labels blank",
+  "next_step": "Review final Phase1.7 report; obtain independent fixture review and genuine claim/fidelity/answer adjudication. Resolve capability and joint-benefit blockers before any separately authorized pilot. No automatic inference scheduled.",
+  "scientific_readiness": false,
+  "laboratory_started": false
+}

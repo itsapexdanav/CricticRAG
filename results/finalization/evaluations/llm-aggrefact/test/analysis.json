@@ -1,0 +1,3102 @@
+{
+  "methods": {
+    "E8": {
+      "micro": {
+        "positive_class": "non-supported (official label0)",
+        "records": 300,
+        "reference_positive": 150,
+        "reference_negative": 150,
+        "confusion_answered": {
+          "tp": 47,
+          "fp": 11,
+          "fn": 48,
+          "tn": 120
+        },
+        "unclassified_by_reference": {
+          "positive": 55,
+          "negative": 19
+        },
+        "raw_states": {
+          "SUPPORTED": 168,
+          "UNCERTAIN": 67,
+          "CONTRADICTED": 24,
+          "UNSUPPORTED": 34,
+          "INVALID": 7
+        },
+        "accuracy_full": {
+          "numerator": 167,
+          "denominator": 300,
+          "value": 0.5566666666666666
+        },
+        "balanced_accuracy_full": 0.5566666666666666,
+        "answered_accuracy": {
+          "numerator": 167,
+          "denominator": 226,
+          "value": 0.7389380530973452
+        },
+        "answered_balanced_accuracy": 0.7053836882282041,
+        "answered_precision": {
+          "numerator": 47,
+          "denominator": 58,
+          "value": 0.8103448275862069
+        },
+        "answered_recall": {
+          "numerator": 47,
+          "denominator": 95,
+          "value": 0.49473684210526314
+        },
+        "answered_f1": {
+          "numerator": 94,
+          "denominator": 153,
+          "value": 0.6143790849673203
+        },
+        "answered_specificity": {
+          "numerator": 120,
+          "denominator": 131,
+          "value": 0.916030534351145
+        },
+        "sensitivity_full": {
+          "numerator": 47,
+          "denominator": 150,
+          "value": 0.31333333333333335
+        },
+        "specificity_full": {
+          "numerator": 120,
+          "denominator": 150,
+          "value": 0.8
+        },
+        "classification_coverage": {
+          "numerator": 226,
+          "denominator": 300,
+          "value": 0.7533333333333333
+        },
+        "abstention_rate": {
+          "numerator": 67,
+          "denominator": 300,
+          "value": 0.22333333333333333
+        },
+        "invalid_rate": {
+          "numerator": 7,
+          "denominator": 300,
+          "value": 0.023333333333333334
+        },
+        "not_executed_rate": {
+          "numerator": 0,
+          "denominator": 300,
+          "value": 0.0
+        },
+        "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+      },
+      "macro": {
+        "accuracy_full": {
+          "value": 0.5566666666666666,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "balanced_accuracy_full": {
+          "value": 0.5566666666666666,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_accuracy": {
+          "value": 0.7323886220568142,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_balanced_accuracy": {
+          "value": 0.6880369630369632,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_precision": {
+          "value": 0.7738852813852815,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_recall": {
+          "value": 0.46281385281385284,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_f1": {
+          "value": 0.5420235320235319,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_specificity": {
+          "value": 0.9132600732600734,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "classification_coverage": {
+          "value": 0.7533333333333333,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "abstention_rate": {
+          "value": 0.22333333333333333,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "invalid_rate": {
+          "value": 0.023333333333333334,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        }
+      },
+      "per_constituent": {
+        "AggreFact-CNN": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 10,
+            "tn": 14
+          },
+          "unclassified_by_reference": {
+            "negative": 1,
+            "positive": 1
+          },
+          "raw_states": {
+            "SUPPORTED": 24,
+            "UNCERTAIN": 2,
+            "CONTRADICTED": 4
+          },
+          "accuracy_full": {
+            "numerator": 18,
+            "denominator": 30,
+            "value": 0.6
+          },
+          "balanced_accuracy_full": 0.6,
+          "answered_accuracy": {
+            "numerator": 18,
+            "denominator": 28,
+            "value": 0.6428571428571429
+          },
+          "answered_balanced_accuracy": 0.6428571428571428,
+          "answered_precision": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "answered_recall": {
+            "numerator": 4,
+            "denominator": 14,
+            "value": 0.2857142857142857
+          },
+          "answered_f1": {
+            "numerator": 8,
+            "denominator": 18,
+            "value": 0.4444444444444444
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 14,
+            "value": 1.0
+          },
+          "sensitivity_full": {
+            "numerator": 4,
+            "denominator": 15,
+            "value": 0.26666666666666666
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 28,
+            "denominator": 30,
+            "value": 0.9333333333333333
+          },
+          "abstention_rate": {
+            "numerator": 2,
+            "denominator": 30,
+            "value": 0.06666666666666667
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "AggreFact-XSum": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 4,
+            "fp": 3,
+            "fn": 3,
+            "tn": 11
+          },
+          "unclassified_by_reference": {
+            "positive": 8,
+            "negative": 1
+          },
+          "raw_states": {
+            "SUPPORTED": 14,
+            "CONTRADICTED": 5,
+            "UNSUPPORTED": 2,
+            "UNCERTAIN": 9
+          },
+          "accuracy_full": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "balanced_accuracy_full": 0.5,
+          "answered_accuracy": {
+            "numerator": 15,
+            "denominator": 21,
+            "value": 0.7142857142857143
+          },
+          "answered_balanced_accuracy": 0.6785714285714286,
+          "answered_precision": {
+            "numerator": 4,
+            "denominator": 7,
+            "value": 0.5714285714285714
+          },
+          "answered_recall": {
+            "numerator": 4,
+            "denominator": 7,
+            "value": 0.5714285714285714
+          },
+          "answered_f1": {
+            "numerator": 8,
+            "denominator": 14,
+            "value": 0.5714285714285714
+          },
+          "answered_specificity": {
+            "numerator": 11,
+            "denominator": 14,
+            "value": 0.7857142857142857
+          },
+          "sensitivity_full": {
+            "numerator": 4,
+            "denominator": 15,
+            "value": 0.26666666666666666
+          },
+          "specificity_full": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": 0.7333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 21,
+            "denominator": 30,
+            "value": 0.7
+          },
+          "abstention_rate": {
+            "numerator": 9,
+            "denominator": 30,
+            "value": 0.3
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "ClaimVerify": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 6,
+            "tn": 12
+          },
+          "unclassified_by_reference": {
+            "positive": 6,
+            "negative": 3
+          },
+          "raw_states": {
+            "UNCERTAIN": 6,
+            "SUPPORTED": 18,
+            "INVALID": 3,
+            "CONTRADICTED": 1,
+            "UNSUPPORTED": 2
+          },
+          "accuracy_full": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "balanced_accuracy_full": 0.5,
+          "answered_accuracy": {
+            "numerator": 15,
+            "denominator": 21,
+            "value": 0.7142857142857143
+          },
+          "answered_balanced_accuracy": 0.6666666666666666,
+          "answered_precision": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0
+          },
+          "answered_recall": {
+            "numerator": 3,
+            "denominator": 9,
+            "value": 0.3333333333333333
+          },
+          "answered_f1": {
+            "numerator": 6,
+            "denominator": 12,
+            "value": 0.5
+          },
+          "answered_specificity": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0
+          },
+          "sensitivity_full": {
+            "numerator": 3,
+            "denominator": 15,
+            "value": 0.2
+          },
+          "specificity_full": {
+            "numerator": 12,
+            "denominator": 15,
+            "value": 0.8
+          },
+          "classification_coverage": {
+            "numerator": 21,
+            "denominator": 30,
+            "value": 0.7
+          },
+          "abstention_rate": {
+            "numerator": 6,
+            "denominator": 30,
+            "value": 0.2
+          },
+          "invalid_rate": {
+            "numerator": 3,
+            "denominator": 30,
+            "value": 0.1
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "ExpertQA": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 9,
+            "tn": 8
+          },
+          "unclassified_by_reference": {
+            "negative": 5,
+            "positive": 5
+          },
+          "raw_states": {
+            "UNCERTAIN": 8,
+            "INVALID": 2,
+            "SUPPORTED": 17,
+            "UNSUPPORTED": 3
+          },
+          "accuracy_full": {
+            "numerator": 9,
+            "denominator": 30,
+            "value": 0.3
+          },
+          "balanced_accuracy_full": 0.3,
+          "answered_accuracy": {
+            "numerator": 9,
+            "denominator": 20,
+            "value": 0.45
+          },
+          "answered_balanced_accuracy": 0.45,
+          "answered_precision": {
+            "numerator": 1,
+            "denominator": 3,
+            "value": 0.3333333333333333
+          },
+          "answered_recall": {
+            "numerator": 1,
+            "denominator": 10,
+            "value": 0.1
+          },
+          "answered_f1": {
+            "numerator": 2,
+            "denominator": 13,
+            "value": 0.15384615384615385
+          },
+          "answered_specificity": {
+            "numerator": 8,
+            "denominator": 10,
+            "value": 0.8
+          },
+          "sensitivity_full": {
+            "numerator": 1,
+            "denominator": 15,
+            "value": 0.06666666666666667
+          },
+          "specificity_full": {
+            "numerator": 8,
+            "denominator": 15,
+            "value": 0.5333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 20,
+            "denominator": 30,
+            "value": 0.6666666666666666
+          },
+          "abstention_rate": {
+            "numerator": 8,
+            "denominator": 30,
+            "value": 0.26666666666666666
+          },
+          "invalid_rate": {
+            "numerator": 2,
+            "denominator": 30,
+            "value": 0.06666666666666667
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "FactCheck-GPT": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 14,
+            "fp": 2,
+            "fn": 0,
+            "tn": 10
+          },
+          "unclassified_by_reference": {
+            "positive": 1,
+            "negative": 3
+          },
+          "raw_states": {
+            "SUPPORTED": 10,
+            "UNSUPPORTED": 14,
+            "CONTRADICTED": 2,
+            "UNCERTAIN": 4
+          },
+          "accuracy_full": {
+            "numerator": 24,
+            "denominator": 30,
+            "value": 0.8
+          },
+          "balanced_accuracy_full": 0.8,
+          "answered_accuracy": {
+            "numerator": 24,
+            "denominator": 26,
+            "value": 0.9230769230769231
+          },
+          "answered_balanced_accuracy": 0.9166666666666667,
+          "answered_precision": {
+            "numerator": 14,
+            "denominator": 16,
+            "value": 0.875
+          },
+          "answered_recall": {
+            "numerator": 14,
+            "denominator": 14,
+            "value": 1.0
+          },
+          "answered_f1": {
+            "numerator": 28,
+            "denominator": 30,
+            "value": 0.9333333333333333
+          },
+          "answered_specificity": {
+            "numerator": 10,
+            "denominator": 12,
+            "value": 0.8333333333333334
+          },
+          "sensitivity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "specificity_full": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": 0.6666666666666666
+          },
+          "classification_coverage": {
+            "numerator": 26,
+            "denominator": 30,
+            "value": 0.8666666666666667
+          },
+          "abstention_rate": {
+            "numerator": 4,
+            "denominator": 30,
+            "value": 0.13333333333333333
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "Lfqa": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 4,
+            "tn": 12
+          },
+          "unclassified_by_reference": {
+            "positive": 7,
+            "negative": 2
+          },
+          "raw_states": {
+            "SUPPORTED": 16,
+            "UNSUPPORTED": 3,
+            "UNCERTAIN": 9,
+            "CONTRADICTED": 2
+          },
+          "accuracy_full": {
+            "numerator": 16,
+            "denominator": 30,
+            "value": 0.5333333333333333
+          },
+          "balanced_accuracy_full": 0.5333333333333333,
+          "answered_accuracy": {
+            "numerator": 16,
+            "denominator": 21,
+            "value": 0.7619047619047619
+          },
+          "answered_balanced_accuracy": 0.7115384615384616,
+          "answered_precision": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "answered_recall": {
+            "numerator": 4,
+            "denominator": 8,
+            "value": 0.5
+          },
+          "answered_f1": {
+            "numerator": 8,
+            "denominator": 13,
+            "value": 0.6153846153846154
+          },
+          "answered_specificity": {
+            "numerator": 12,
+            "denominator": 13,
+            "value": 0.9230769230769231
+          },
+          "sensitivity_full": {
+            "numerator": 4,
+            "denominator": 15,
+            "value": 0.26666666666666666
+          },
+          "specificity_full": {
+            "numerator": 12,
+            "denominator": 15,
+            "value": 0.8
+          },
+          "classification_coverage": {
+            "numerator": 21,
+            "denominator": 30,
+            "value": 0.7
+          },
+          "abstention_rate": {
+            "numerator": 9,
+            "denominator": 30,
+            "value": 0.3
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "Reveal": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 10,
+            "fp": 1,
+            "fn": 1,
+            "tn": 14
+          },
+          "unclassified_by_reference": {
+            "positive": 4
+          },
+          "raw_states": {
+            "UNCERTAIN": 4,
+            "SUPPORTED": 15,
+            "UNSUPPORTED": 6,
+            "CONTRADICTED": 5
+          },
+          "accuracy_full": {
+            "numerator": 24,
+            "denominator": 30,
+            "value": 0.8
+          },
+          "balanced_accuracy_full": 0.8,
+          "answered_accuracy": {
+            "numerator": 24,
+            "denominator": 26,
+            "value": 0.9230769230769231
+          },
+          "answered_balanced_accuracy": 0.9212121212121211,
+          "answered_precision": {
+            "numerator": 10,
+            "denominator": 11,
+            "value": 0.9090909090909091
+          },
+          "answered_recall": {
+            "numerator": 10,
+            "denominator": 11,
+            "value": 0.9090909090909091
+          },
+          "answered_f1": {
+            "numerator": 20,
+            "denominator": 22,
+            "value": 0.9090909090909091
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "sensitivity_full": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": 0.6666666666666666
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 26,
+            "denominator": 30,
+            "value": 0.8666666666666667
+          },
+          "abstention_rate": {
+            "numerator": 4,
+            "denominator": 30,
+            "value": 0.13333333333333333
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "TofuEval-MediaS": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 4,
+            "tn": 13
+          },
+          "unclassified_by_reference": {
+            "positive": 10,
+            "negative": 1
+          },
+          "raw_states": {
+            "SUPPORTED": 17,
+            "UNCERTAIN": 11,
+            "CONTRADICTED": 2
+          },
+          "accuracy_full": {
+            "numerator": 14,
+            "denominator": 30,
+            "value": 0.4666666666666667
+          },
+          "balanced_accuracy_full": 0.4666666666666667,
+          "answered_accuracy": {
+            "numerator": 14,
+            "denominator": 19,
+            "value": 0.7368421052631579
+          },
+          "answered_balanced_accuracy": 0.5642857142857143,
+          "answered_precision": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "answered_recall": {
+            "numerator": 1,
+            "denominator": 5,
+            "value": 0.2
+          },
+          "answered_f1": {
+            "numerator": 2,
+            "denominator": 7,
+            "value": 0.2857142857142857
+          },
+          "answered_specificity": {
+            "numerator": 13,
+            "denominator": 14,
+            "value": 0.9285714285714286
+          },
+          "sensitivity_full": {
+            "numerator": 1,
+            "denominator": 15,
+            "value": 0.06666666666666667
+          },
+          "specificity_full": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667
+          },
+          "classification_coverage": {
+            "numerator": 19,
+            "denominator": 30,
+            "value": 0.6333333333333333
+          },
+          "abstention_rate": {
+            "numerator": 11,
+            "denominator": 30,
+            "value": 0.36666666666666664
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "TofuEval-MeetB": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 7,
+            "tn": 13
+          },
+          "unclassified_by_reference": {
+            "positive": 5,
+            "negative": 2
+          },
+          "raw_states": {
+            "SUPPORTED": 20,
+            "UNCERTAIN": 7,
+            "UNSUPPORTED": 3
+          },
+          "accuracy_full": {
+            "numerator": 16,
+            "denominator": 30,
+            "value": 0.5333333333333333
+          },
+          "balanced_accuracy_full": 0.5333333333333333,
+          "answered_accuracy": {
+            "numerator": 16,
+            "denominator": 23,
+            "value": 0.6956521739130435
+          },
+          "answered_balanced_accuracy": 0.65,
+          "answered_precision": {
+            "numerator": 3,
+            "denominator": 3,
+            "value": 1.0
+          },
+          "answered_recall": {
+            "numerator": 3,
+            "denominator": 10,
+            "value": 0.3
+          },
+          "answered_f1": {
+            "numerator": 6,
+            "denominator": 13,
+            "value": 0.46153846153846156
+          },
+          "answered_specificity": {
+            "numerator": 13,
+            "denominator": 13,
+            "value": 1.0
+          },
+          "sensitivity_full": {
+            "numerator": 3,
+            "denominator": 15,
+            "value": 0.2
+          },
+          "specificity_full": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667
+          },
+          "classification_coverage": {
+            "numerator": 23,
+            "denominator": 30,
+            "value": 0.7666666666666667
+          },
+          "abstention_rate": {
+            "numerator": 7,
+            "denominator": 30,
+            "value": 0.23333333333333334
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "Wice": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 4,
+            "tn": 13
+          },
+          "unclassified_by_reference": {
+            "positive": 8,
+            "negative": 1
+          },
+          "raw_states": {
+            "UNCERTAIN": 7,
+            "SUPPORTED": 17,
+            "CONTRADICTED": 3,
+            "INVALID": 2,
+            "UNSUPPORTED": 1
+          },
+          "accuracy_full": {
+            "numerator": 16,
+            "denominator": 30,
+            "value": 0.5333333333333333
+          },
+          "balanced_accuracy_full": 0.5333333333333333,
+          "answered_accuracy": {
+            "numerator": 16,
+            "denominator": 21,
+            "value": 0.7619047619047619
+          },
+          "answered_balanced_accuracy": 0.6785714285714286,
+          "answered_precision": {
+            "numerator": 3,
+            "denominator": 4,
+            "value": 0.75
+          },
+          "answered_recall": {
+            "numerator": 3,
+            "denominator": 7,
+            "value": 0.42857142857142855
+          },
+          "answered_f1": {
+            "numerator": 6,
+            "denominator": 11,
+            "value": 0.5454545454545454
+          },
+          "answered_specificity": {
+            "numerator": 13,
+            "denominator": 14,
+            "value": 0.9285714285714286
+          },
+          "sensitivity_full": {
+            "numerator": 3,
+            "denominator": 15,
+            "value": 0.2
+          },
+          "specificity_full": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667
+          },
+          "classification_coverage": {
+            "numerator": 21,
+            "denominator": 30,
+            "value": 0.7
+          },
+          "abstention_rate": {
+            "numerator": 7,
+            "denominator": 30,
+            "value": 0.23333333333333334
+          },
+          "invalid_rate": {
+            "numerator": 2,
+            "denominator": 30,
+            "value": 0.06666666666666667
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        }
+      },
+      "intervals": {
+        "accuracy_full": {
+          "ci95": [
+            0.4967741935483871,
+            0.6146179401993356
+          ],
+          "valid_replicates": 2000,
+          "repetitions": 2000,
+          "source_groups": 263,
+          "seed": 20261207,
+          "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+        },
+        "balanced_accuracy_full": {
+          "ci95": [
+            0.5054788961038961,
+            0.6081947331947332
+          ],
+          "valid_replicates": 2000,
+          "repetitions": 2000,
+          "source_groups": 263,
+          "seed": 20261207,
+          "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+        },
+        "answered_f1": {
+          "ci95": [
+            0.5196850393700787,
+            0.697986577181208
+          ],
+          "valid_replicates": 2000,
+          "repetitions": 2000,
+          "source_groups": 263,
+          "seed": 20261207,
+          "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+        }
+      }
+    },
+    "E9": {
+      "micro": {
+        "positive_class": "non-supported (official label0)",
+        "records": 300,
+        "reference_positive": 150,
+        "reference_negative": 150,
+        "confusion_answered": {
+          "tp": 28,
+          "fp": 7,
+          "fn": 68,
+          "tn": 126
+        },
+        "unclassified_by_reference": {
+          "negative": 17,
+          "positive": 54
+        },
+        "raw_states": {
+          "UNCERTAIN": 64,
+          "SUPPORTED": 194,
+          "UNSUPPORTED": 25,
+          "INVALID": 7,
+          "CONTRADICTED": 10
+        },
+        "accuracy_full": {
+          "numerator": 154,
+          "denominator": 300,
+          "value": 0.5133333333333333
+        },
+        "balanced_accuracy_full": 0.5133333333333333,
+        "answered_accuracy": {
+          "numerator": 154,
+          "denominator": 229,
+          "value": 0.6724890829694323
+        },
+        "answered_balanced_accuracy": 0.6195175438596491,
+        "answered_precision": {
+          "numerator": 28,
+          "denominator": 35,
+          "value": 0.8
+        },
+        "answered_recall": {
+          "numerator": 28,
+          "denominator": 96,
+          "value": 0.2916666666666667
+        },
+        "answered_f1": {
+          "numerator": 56,
+          "denominator": 131,
+          "value": 0.42748091603053434
+        },
+        "answered_specificity": {
+          "numerator": 126,
+          "denominator": 133,
+          "value": 0.9473684210526315
+        },
+        "sensitivity_full": {
+          "numerator": 28,
+          "denominator": 150,
+          "value": 0.18666666666666668
+        },
+        "specificity_full": {
+          "numerator": 126,
+          "denominator": 150,
+          "value": 0.84
+        },
+        "classification_coverage": {
+          "numerator": 229,
+          "denominator": 300,
+          "value": 0.7633333333333333
+        },
+        "abstention_rate": {
+          "numerator": 64,
+          "denominator": 300,
+          "value": 0.21333333333333335
+        },
+        "invalid_rate": {
+          "numerator": 7,
+          "denominator": 300,
+          "value": 0.023333333333333334
+        },
+        "not_executed_rate": {
+          "numerator": 0,
+          "denominator": 300,
+          "value": 0.0
+        },
+        "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+      },
+      "macro": {
+        "accuracy_full": {
+          "value": 0.5133333333333333,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "balanced_accuracy_full": {
+          "value": 0.5133333333333333,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_accuracy": {
+          "value": 0.6897835932183758,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_balanced_accuracy": {
+          "value": 0.6457484182484182,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_precision": {
+          "value": 0.809047619047619,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_recall": {
+          "value": 0.3461072261072261,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_f1": {
+          "value": 0.43849012099012097,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_specificity": {
+          "value": 0.9453896103896104,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "classification_coverage": {
+          "value": 0.7633333333333334,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "abstention_rate": {
+          "value": 0.21333333333333332,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "invalid_rate": {
+          "value": 0.023333333333333334,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        }
+      },
+      "per_constituent": {
+        "AggreFact-CNN": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 14,
+            "tn": 15
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 29,
+            "UNSUPPORTED": 1
+          },
+          "accuracy_full": {
+            "numerator": 16,
+            "denominator": 30,
+            "value": 0.5333333333333333
+          },
+          "balanced_accuracy_full": 0.5333333333333333,
+          "answered_accuracy": {
+            "numerator": 16,
+            "denominator": 30,
+            "value": 0.5333333333333333
+          },
+          "answered_balanced_accuracy": 0.5333333333333333,
+          "answered_precision": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "answered_recall": {
+            "numerator": 1,
+            "denominator": 15,
+            "value": 0.06666666666666667
+          },
+          "answered_f1": {
+            "numerator": 2,
+            "denominator": 16,
+            "value": 0.125
+          },
+          "answered_specificity": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0
+          },
+          "sensitivity_full": {
+            "numerator": 1,
+            "denominator": 15,
+            "value": 0.06666666666666667
+          },
+          "specificity_full": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "AggreFact-XSum": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 8,
+            "tn": 13
+          },
+          "unclassified_by_reference": {
+            "negative": 1,
+            "positive": 6
+          },
+          "raw_states": {
+            "SUPPORTED": 21,
+            "UNCERTAIN": 7,
+            "CONTRADICTED": 2
+          },
+          "accuracy_full": {
+            "numerator": 14,
+            "denominator": 30,
+            "value": 0.4666666666666667
+          },
+          "balanced_accuracy_full": 0.4666666666666667,
+          "answered_accuracy": {
+            "numerator": 14,
+            "denominator": 23,
+            "value": 0.6086956521739131
+          },
+          "answered_balanced_accuracy": 0.5198412698412699,
+          "answered_precision": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "answered_recall": {
+            "numerator": 1,
+            "denominator": 9,
+            "value": 0.1111111111111111
+          },
+          "answered_f1": {
+            "numerator": 2,
+            "denominator": 11,
+            "value": 0.18181818181818182
+          },
+          "answered_specificity": {
+            "numerator": 13,
+            "denominator": 14,
+            "value": 0.9285714285714286
+          },
+          "sensitivity_full": {
+            "numerator": 1,
+            "denominator": 15,
+            "value": 0.06666666666666667
+          },
+          "specificity_full": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667
+          },
+          "classification_coverage": {
+            "numerator": 23,
+            "denominator": 30,
+            "value": 0.7666666666666667
+          },
+          "abstention_rate": {
+            "numerator": 7,
+            "denominator": 30,
+            "value": 0.23333333333333334
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "ClaimVerify": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 6,
+            "tn": 14
+          },
+          "unclassified_by_reference": {
+            "positive": 8,
+            "negative": 1
+          },
+          "raw_states": {
+            "UNCERTAIN": 6,
+            "SUPPORTED": 20,
+            "INVALID": 3,
+            "CONTRADICTED": 1
+          },
+          "accuracy_full": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "balanced_accuracy_full": 0.5,
+          "answered_accuracy": {
+            "numerator": 15,
+            "denominator": 21,
+            "value": 0.7142857142857143
+          },
+          "answered_balanced_accuracy": 0.5714285714285714,
+          "answered_precision": {
+            "numerator": 1,
+            "denominator": 1,
+            "value": 1.0
+          },
+          "answered_recall": {
+            "numerator": 1,
+            "denominator": 7,
+            "value": 0.14285714285714285
+          },
+          "answered_f1": {
+            "numerator": 2,
+            "denominator": 8,
+            "value": 0.25
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 14,
+            "value": 1.0
+          },
+          "sensitivity_full": {
+            "numerator": 1,
+            "denominator": 15,
+            "value": 0.06666666666666667
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 21,
+            "denominator": 30,
+            "value": 0.7
+          },
+          "abstention_rate": {
+            "numerator": 6,
+            "denominator": 30,
+            "value": 0.2
+          },
+          "invalid_rate": {
+            "numerator": 3,
+            "denominator": 30,
+            "value": 0.1
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "ExpertQA": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 10,
+            "tn": 9
+          },
+          "unclassified_by_reference": {
+            "negative": 4,
+            "positive": 2
+          },
+          "raw_states": {
+            "SUPPORTED": 19,
+            "INVALID": 2,
+            "UNSUPPORTED": 5,
+            "UNCERTAIN": 4
+          },
+          "accuracy_full": {
+            "numerator": 12,
+            "denominator": 30,
+            "value": 0.4
+          },
+          "balanced_accuracy_full": 0.4,
+          "answered_accuracy": {
+            "numerator": 12,
+            "denominator": 24,
+            "value": 0.5
+          },
+          "answered_balanced_accuracy": 0.5244755244755245,
+          "answered_precision": {
+            "numerator": 3,
+            "denominator": 5,
+            "value": 0.6
+          },
+          "answered_recall": {
+            "numerator": 3,
+            "denominator": 13,
+            "value": 0.23076923076923078
+          },
+          "answered_f1": {
+            "numerator": 6,
+            "denominator": 18,
+            "value": 0.3333333333333333
+          },
+          "answered_specificity": {
+            "numerator": 9,
+            "denominator": 11,
+            "value": 0.8181818181818182
+          },
+          "sensitivity_full": {
+            "numerator": 3,
+            "denominator": 15,
+            "value": 0.2
+          },
+          "specificity_full": {
+            "numerator": 9,
+            "denominator": 15,
+            "value": 0.6
+          },
+          "classification_coverage": {
+            "numerator": 24,
+            "denominator": 30,
+            "value": 0.8
+          },
+          "abstention_rate": {
+            "numerator": 4,
+            "denominator": 30,
+            "value": 0.13333333333333333
+          },
+          "invalid_rate": {
+            "numerator": 2,
+            "denominator": 30,
+            "value": 0.06666666666666667
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "FactCheck-GPT": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 1,
+            "tn": 10
+          },
+          "unclassified_by_reference": {
+            "positive": 10,
+            "negative": 5
+          },
+          "raw_states": {
+            "SUPPORTED": 11,
+            "UNCERTAIN": 15,
+            "CONTRADICTED": 1,
+            "UNSUPPORTED": 3
+          },
+          "accuracy_full": {
+            "numerator": 14,
+            "denominator": 30,
+            "value": 0.4666666666666667
+          },
+          "balanced_accuracy_full": 0.4666666666666667,
+          "answered_accuracy": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "answered_balanced_accuracy": 0.9,
+          "answered_precision": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "answered_recall": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "answered_f1": {
+            "numerator": 8,
+            "denominator": 9,
+            "value": 0.8888888888888888
+          },
+          "answered_specificity": {
+            "numerator": 10,
+            "denominator": 10,
+            "value": 1.0
+          },
+          "sensitivity_full": {
+            "numerator": 4,
+            "denominator": 15,
+            "value": 0.26666666666666666
+          },
+          "specificity_full": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": 0.6666666666666666
+          },
+          "classification_coverage": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "abstention_rate": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "Lfqa": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 4,
+            "tn": 11
+          },
+          "unclassified_by_reference": {
+            "positive": 7,
+            "negative": 3
+          },
+          "raw_states": {
+            "SUPPORTED": 15,
+            "UNCERTAIN": 10,
+            "UNSUPPORTED": 3,
+            "CONTRADICTED": 2
+          },
+          "accuracy_full": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "balanced_accuracy_full": 0.5,
+          "answered_accuracy": {
+            "numerator": 15,
+            "denominator": 20,
+            "value": 0.75
+          },
+          "answered_balanced_accuracy": 0.7083333333333333,
+          "answered_precision": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "answered_recall": {
+            "numerator": 4,
+            "denominator": 8,
+            "value": 0.5
+          },
+          "answered_f1": {
+            "numerator": 8,
+            "denominator": 13,
+            "value": 0.6153846153846154
+          },
+          "answered_specificity": {
+            "numerator": 11,
+            "denominator": 12,
+            "value": 0.9166666666666666
+          },
+          "sensitivity_full": {
+            "numerator": 4,
+            "denominator": 15,
+            "value": 0.26666666666666666
+          },
+          "specificity_full": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": 0.7333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 20,
+            "denominator": 30,
+            "value": 0.6666666666666666
+          },
+          "abstention_rate": {
+            "numerator": 10,
+            "denominator": 30,
+            "value": 0.3333333333333333
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "Reveal": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 1,
+            "tn": 14
+          },
+          "unclassified_by_reference": {
+            "positive": 8
+          },
+          "raw_states": {
+            "UNSUPPORTED": 6,
+            "SUPPORTED": 15,
+            "UNCERTAIN": 8,
+            "CONTRADICTED": 1
+          },
+          "accuracy_full": {
+            "numerator": 20,
+            "denominator": 30,
+            "value": 0.6666666666666666
+          },
+          "balanced_accuracy_full": 0.6666666666666667,
+          "answered_accuracy": {
+            "numerator": 20,
+            "denominator": 22,
+            "value": 0.9090909090909091
+          },
+          "answered_balanced_accuracy": 0.8952380952380952,
+          "answered_precision": {
+            "numerator": 6,
+            "denominator": 7,
+            "value": 0.8571428571428571
+          },
+          "answered_recall": {
+            "numerator": 6,
+            "denominator": 7,
+            "value": 0.8571428571428571
+          },
+          "answered_f1": {
+            "numerator": 12,
+            "denominator": 14,
+            "value": 0.8571428571428571
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "sensitivity_full": {
+            "numerator": 6,
+            "denominator": 15,
+            "value": 0.4
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333
+          },
+          "abstention_rate": {
+            "numerator": 8,
+            "denominator": 30,
+            "value": 0.26666666666666666
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "TofuEval-MediaS": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 7,
+            "tn": 14
+          },
+          "unclassified_by_reference": {
+            "negative": 1,
+            "positive": 4
+          },
+          "raw_states": {
+            "UNCERTAIN": 5,
+            "SUPPORTED": 21,
+            "UNSUPPORTED": 4
+          },
+          "accuracy_full": {
+            "numerator": 18,
+            "denominator": 30,
+            "value": 0.6
+          },
+          "balanced_accuracy_full": 0.6,
+          "answered_accuracy": {
+            "numerator": 18,
+            "denominator": 25,
+            "value": 0.72
+          },
+          "answered_balanced_accuracy": 0.6818181818181819,
+          "answered_precision": {
+            "numerator": 4,
+            "denominator": 4,
+            "value": 1.0
+          },
+          "answered_recall": {
+            "numerator": 4,
+            "denominator": 11,
+            "value": 0.36363636363636365
+          },
+          "answered_f1": {
+            "numerator": 8,
+            "denominator": 15,
+            "value": 0.5333333333333333
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 14,
+            "value": 1.0
+          },
+          "sensitivity_full": {
+            "numerator": 4,
+            "denominator": 15,
+            "value": 0.26666666666666666
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 25,
+            "denominator": 30,
+            "value": 0.8333333333333334
+          },
+          "abstention_rate": {
+            "numerator": 5,
+            "denominator": 30,
+            "value": 0.16666666666666666
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "TofuEval-MeetB": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 10,
+            "tn": 13
+          },
+          "unclassified_by_reference": {
+            "negative": 1,
+            "positive": 3
+          },
+          "raw_states": {
+            "SUPPORTED": 23,
+            "UNCERTAIN": 4,
+            "UNSUPPORTED": 2,
+            "CONTRADICTED": 1
+          },
+          "accuracy_full": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "balanced_accuracy_full": 0.5,
+          "answered_accuracy": {
+            "numerator": 15,
+            "denominator": 26,
+            "value": 0.5769230769230769
+          },
+          "answered_balanced_accuracy": 0.5476190476190477,
+          "answered_precision": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          },
+          "answered_recall": {
+            "numerator": 2,
+            "denominator": 12,
+            "value": 0.16666666666666666
+          },
+          "answered_f1": {
+            "numerator": 4,
+            "denominator": 15,
+            "value": 0.26666666666666666
+          },
+          "answered_specificity": {
+            "numerator": 13,
+            "denominator": 14,
+            "value": 0.9285714285714286
+          },
+          "sensitivity_full": {
+            "numerator": 2,
+            "denominator": 15,
+            "value": 0.13333333333333333
+          },
+          "specificity_full": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667
+          },
+          "classification_coverage": {
+            "numerator": 26,
+            "denominator": 30,
+            "value": 0.8666666666666667
+          },
+          "abstention_rate": {
+            "numerator": 4,
+            "denominator": 30,
+            "value": 0.13333333333333333
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "Wice": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 7,
+            "tn": 13
+          },
+          "unclassified_by_reference": {
+            "positive": 6,
+            "negative": 1
+          },
+          "raw_states": {
+            "UNSUPPORTED": 1,
+            "SUPPORTED": 20,
+            "UNCERTAIN": 5,
+            "CONTRADICTED": 2,
+            "INVALID": 2
+          },
+          "accuracy_full": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "balanced_accuracy_full": 0.5,
+          "answered_accuracy": {
+            "numerator": 15,
+            "denominator": 23,
+            "value": 0.6521739130434783
+          },
+          "answered_balanced_accuracy": 0.5753968253968254,
+          "answered_precision": {
+            "numerator": 2,
+            "denominator": 3,
+            "value": 0.6666666666666666
+          },
+          "answered_recall": {
+            "numerator": 2,
+            "denominator": 9,
+            "value": 0.2222222222222222
+          },
+          "answered_f1": {
+            "numerator": 4,
+            "denominator": 12,
+            "value": 0.3333333333333333
+          },
+          "answered_specificity": {
+            "numerator": 13,
+            "denominator": 14,
+            "value": 0.9285714285714286
+          },
+          "sensitivity_full": {
+            "numerator": 2,
+            "denominator": 15,
+            "value": 0.13333333333333333
+          },
+          "specificity_full": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667
+          },
+          "classification_coverage": {
+            "numerator": 23,
+            "denominator": 30,
+            "value": 0.7666666666666667
+          },
+          "abstention_rate": {
+            "numerator": 5,
+            "denominator": 30,
+            "value": 0.16666666666666666
+          },
+          "invalid_rate": {
+            "numerator": 2,
+            "denominator": 30,
+            "value": 0.06666666666666667
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        }
+      },
+      "intervals": {
+        "accuracy_full": {
+          "ci95": [
+            0.4597315436241611,
+            0.5700325732899023
+          ],
+          "valid_replicates": 2000,
+          "repetitions": 2000,
+          "source_groups": 263,
+          "seed": 20261207,
+          "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+        },
+        "balanced_accuracy_full": {
+          "ci95": [
+            0.472820719992818,
+            0.5591991341991343
+          ],
+          "valid_replicates": 2000,
+          "repetitions": 2000,
+          "source_groups": 263,
+          "seed": 20261207,
+          "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+        },
+        "answered_f1": {
+          "ci95": [
+            0.3220338983050847,
+            0.5384615384615384
+          ],
+          "valid_replicates": 2000,
+          "repetitions": 2000,
+          "source_groups": 263,
+          "seed": 20261207,
+          "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+        }
+      }
+    },
+    "MiniCheck": {
+      "micro": {
+        "positive_class": "non-supported (official label0)",
+        "records": 300,
+        "reference_positive": 150,
+        "reference_negative": 150,
+        "confusion_answered": {
+          "tp": 108,
+          "fp": 22,
+          "fn": 42,
+          "tn": 128
+        },
+        "unclassified_by_reference": {},
+        "raw_states": {
+          "SUPPORTED": 170,
+          "UNSUPPORTED": 130
+        },
+        "accuracy_full": {
+          "numerator": 236,
+          "denominator": 300,
+          "value": 0.7866666666666666
+        },
+        "balanced_accuracy_full": 0.7866666666666666,
+        "answered_accuracy": {
+          "numerator": 236,
+          "denominator": 300,
+          "value": 0.7866666666666666
+        },
+        "answered_balanced_accuracy": 0.7866666666666666,
+        "answered_precision": {
+          "numerator": 108,
+          "denominator": 130,
+          "value": 0.8307692307692308
+        },
+        "answered_recall": {
+          "numerator": 108,
+          "denominator": 150,
+          "value": 0.72
+        },
+        "answered_f1": {
+          "numerator": 216,
+          "denominator": 280,
+          "value": 0.7714285714285715
+        },
+        "answered_specificity": {
+          "numerator": 128,
+          "denominator": 150,
+          "value": 0.8533333333333334
+        },
+        "sensitivity_full": {
+          "numerator": 108,
+          "denominator": 150,
+          "value": 0.72
+        },
+        "specificity_full": {
+          "numerator": 128,
+          "denominator": 150,
+          "value": 0.8533333333333334
+        },
+        "classification_coverage": {
+          "numerator": 300,
+          "denominator": 300,
+          "value": 1.0
+        },
+        "abstention_rate": {
+          "numerator": 0,
+          "denominator": 300,
+          "value": 0.0
+        },
+        "invalid_rate": {
+          "numerator": 0,
+          "denominator": 300,
+          "value": 0.0
+        },
+        "not_executed_rate": {
+          "numerator": 0,
+          "denominator": 300,
+          "value": 0.0
+        },
+        "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+      },
+      "macro": {
+        "accuracy_full": {
+          "value": 0.7866666666666667,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "balanced_accuracy_full": {
+          "value": 0.7866666666666667,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_accuracy": {
+          "value": 0.7866666666666667,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_balanced_accuracy": {
+          "value": 0.7866666666666667,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_precision": {
+          "value": 0.857154528478058,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_recall": {
+          "value": 0.72,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_f1": {
+          "value": 0.766603566210013,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "answered_specificity": {
+          "value": 0.8533333333333333,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "classification_coverage": {
+          "value": 1.0,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "abstention_rate": {
+          "value": 0.0,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        },
+        "invalid_rate": {
+          "value": 0.0,
+          "eligible_constituents": 10,
+          "planned_constituents": 10,
+          "estimand": "unweighted mean over defined constituent metrics"
+        }
+      },
+      "per_constituent": {
+        "AggreFact-CNN": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 7,
+            "fp": 1,
+            "fn": 8,
+            "tn": 14
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 22,
+            "UNSUPPORTED": 8
+          },
+          "accuracy_full": {
+            "numerator": 21,
+            "denominator": 30,
+            "value": 0.7
+          },
+          "balanced_accuracy_full": 0.7,
+          "answered_accuracy": {
+            "numerator": 21,
+            "denominator": 30,
+            "value": 0.7
+          },
+          "answered_balanced_accuracy": 0.7,
+          "answered_precision": {
+            "numerator": 7,
+            "denominator": 8,
+            "value": 0.875
+          },
+          "answered_recall": {
+            "numerator": 7,
+            "denominator": 15,
+            "value": 0.4666666666666667
+          },
+          "answered_f1": {
+            "numerator": 14,
+            "denominator": 23,
+            "value": 0.6086956521739131
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "sensitivity_full": {
+            "numerator": 7,
+            "denominator": 15,
+            "value": 0.4666666666666667
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "AggreFact-XSum": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 4,
+            "tn": 15
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 19,
+            "UNSUPPORTED": 11
+          },
+          "accuracy_full": {
+            "numerator": 26,
+            "denominator": 30,
+            "value": 0.8666666666666667
+          },
+          "balanced_accuracy_full": 0.8666666666666667,
+          "answered_accuracy": {
+            "numerator": 26,
+            "denominator": 30,
+            "value": 0.8666666666666667
+          },
+          "answered_balanced_accuracy": 0.8666666666666667,
+          "answered_precision": {
+            "numerator": 11,
+            "denominator": 11,
+            "value": 1.0
+          },
+          "answered_recall": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": 0.7333333333333333
+          },
+          "answered_f1": {
+            "numerator": 22,
+            "denominator": 26,
+            "value": 0.8461538461538461
+          },
+          "answered_specificity": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0
+          },
+          "sensitivity_full": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": 0.7333333333333333
+          },
+          "specificity_full": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "ClaimVerify": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 7,
+            "tn": 14
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 21,
+            "UNSUPPORTED": 9
+          },
+          "accuracy_full": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333
+          },
+          "balanced_accuracy_full": 0.7333333333333334,
+          "answered_accuracy": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333
+          },
+          "answered_balanced_accuracy": 0.7333333333333334,
+          "answered_precision": {
+            "numerator": 8,
+            "denominator": 9,
+            "value": 0.8888888888888888
+          },
+          "answered_recall": {
+            "numerator": 8,
+            "denominator": 15,
+            "value": 0.5333333333333333
+          },
+          "answered_f1": {
+            "numerator": 16,
+            "denominator": 24,
+            "value": 0.6666666666666666
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "sensitivity_full": {
+            "numerator": 8,
+            "denominator": 15,
+            "value": 0.5333333333333333
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "ExpertQA": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 9,
+            "fp": 9,
+            "fn": 6,
+            "tn": 6
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 12,
+            "UNSUPPORTED": 18
+          },
+          "accuracy_full": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "balanced_accuracy_full": 0.5,
+          "answered_accuracy": {
+            "numerator": 15,
+            "denominator": 30,
+            "value": 0.5
+          },
+          "answered_balanced_accuracy": 0.5,
+          "answered_precision": {
+            "numerator": 9,
+            "denominator": 18,
+            "value": 0.5
+          },
+          "answered_recall": {
+            "numerator": 9,
+            "denominator": 15,
+            "value": 0.6
+          },
+          "answered_f1": {
+            "numerator": 18,
+            "denominator": 33,
+            "value": 0.5454545454545454
+          },
+          "answered_specificity": {
+            "numerator": 6,
+            "denominator": 15,
+            "value": 0.4
+          },
+          "sensitivity_full": {
+            "numerator": 9,
+            "denominator": 15,
+            "value": 0.6
+          },
+          "specificity_full": {
+            "numerator": 6,
+            "denominator": 15,
+            "value": 0.4
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "FactCheck-GPT": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 15,
+            "fp": 5,
+            "fn": 0,
+            "tn": 10
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 10,
+            "UNSUPPORTED": 20
+          },
+          "accuracy_full": {
+            "numerator": 25,
+            "denominator": 30,
+            "value": 0.8333333333333334
+          },
+          "balanced_accuracy_full": 0.8333333333333333,
+          "answered_accuracy": {
+            "numerator": 25,
+            "denominator": 30,
+            "value": 0.8333333333333334
+          },
+          "answered_balanced_accuracy": 0.8333333333333333,
+          "answered_precision": {
+            "numerator": 15,
+            "denominator": 20,
+            "value": 0.75
+          },
+          "answered_recall": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0
+          },
+          "answered_f1": {
+            "numerator": 30,
+            "denominator": 35,
+            "value": 0.8571428571428571
+          },
+          "answered_specificity": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": 0.6666666666666666
+          },
+          "sensitivity_full": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0
+          },
+          "specificity_full": {
+            "numerator": 10,
+            "denominator": 15,
+            "value": 0.6666666666666666
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "Lfqa": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 14,
+            "fp": 3,
+            "fn": 1,
+            "tn": 12
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 13,
+            "UNSUPPORTED": 17
+          },
+          "accuracy_full": {
+            "numerator": 26,
+            "denominator": 30,
+            "value": 0.8666666666666667
+          },
+          "balanced_accuracy_full": 0.8666666666666667,
+          "answered_accuracy": {
+            "numerator": 26,
+            "denominator": 30,
+            "value": 0.8666666666666667
+          },
+          "answered_balanced_accuracy": 0.8666666666666667,
+          "answered_precision": {
+            "numerator": 14,
+            "denominator": 17,
+            "value": 0.8235294117647058
+          },
+          "answered_recall": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "answered_f1": {
+            "numerator": 28,
+            "denominator": 32,
+            "value": 0.875
+          },
+          "answered_specificity": {
+            "numerator": 12,
+            "denominator": 15,
+            "value": 0.8
+          },
+          "sensitivity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "specificity_full": {
+            "numerator": 12,
+            "denominator": 15,
+            "value": 0.8
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "Reveal": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 12,
+            "fp": 0,
+            "fn": 3,
+            "tn": 15
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "UNSUPPORTED": 12,
+            "SUPPORTED": 18
+          },
+          "accuracy_full": {
+            "numerator": 27,
+            "denominator": 30,
+            "value": 0.9
+          },
+          "balanced_accuracy_full": 0.9,
+          "answered_accuracy": {
+            "numerator": 27,
+            "denominator": 30,
+            "value": 0.9
+          },
+          "answered_balanced_accuracy": 0.9,
+          "answered_precision": {
+            "numerator": 12,
+            "denominator": 12,
+            "value": 1.0
+          },
+          "answered_recall": {
+            "numerator": 12,
+            "denominator": 15,
+            "value": 0.8
+          },
+          "answered_f1": {
+            "numerator": 24,
+            "denominator": 27,
+            "value": 0.8888888888888888
+          },
+          "answered_specificity": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0
+          },
+          "sensitivity_full": {
+            "numerator": 12,
+            "denominator": 15,
+            "value": 0.8
+          },
+          "specificity_full": {
+            "numerator": 15,
+            "denominator": 15,
+            "value": 1.0
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "TofuEval-MediaS": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 4,
+            "tn": 14
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 18,
+            "UNSUPPORTED": 12
+          },
+          "accuracy_full": {
+            "numerator": 25,
+            "denominator": 30,
+            "value": 0.8333333333333334
+          },
+          "balanced_accuracy_full": 0.8333333333333333,
+          "answered_accuracy": {
+            "numerator": 25,
+            "denominator": 30,
+            "value": 0.8333333333333334
+          },
+          "answered_balanced_accuracy": 0.8333333333333333,
+          "answered_precision": {
+            "numerator": 11,
+            "denominator": 12,
+            "value": 0.9166666666666666
+          },
+          "answered_recall": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": 0.7333333333333333
+          },
+          "answered_f1": {
+            "numerator": 22,
+            "denominator": 27,
+            "value": 0.8148148148148148
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "sensitivity_full": {
+            "numerator": 11,
+            "denominator": 15,
+            "value": 0.7333333333333333
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "TofuEval-MeetB": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 7,
+            "tn": 14
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 21,
+            "UNSUPPORTED": 9
+          },
+          "accuracy_full": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333
+          },
+          "balanced_accuracy_full": 0.7333333333333334,
+          "answered_accuracy": {
+            "numerator": 22,
+            "denominator": 30,
+            "value": 0.7333333333333333
+          },
+          "answered_balanced_accuracy": 0.7333333333333334,
+          "answered_precision": {
+            "numerator": 8,
+            "denominator": 9,
+            "value": 0.8888888888888888
+          },
+          "answered_recall": {
+            "numerator": 8,
+            "denominator": 15,
+            "value": 0.5333333333333333
+          },
+          "answered_f1": {
+            "numerator": 16,
+            "denominator": 24,
+            "value": 0.6666666666666666
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "sensitivity_full": {
+            "numerator": 8,
+            "denominator": 15,
+            "value": 0.5333333333333333
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        },
+        "Wice": {
+          "positive_class": "non-supported (official label0)",
+          "records": 30,
+          "reference_positive": 15,
+          "reference_negative": 15,
+          "confusion_answered": {
+            "tp": 13,
+            "fp": 1,
+            "fn": 2,
+            "tn": 14
+          },
+          "unclassified_by_reference": {},
+          "raw_states": {
+            "SUPPORTED": 16,
+            "UNSUPPORTED": 14
+          },
+          "accuracy_full": {
+            "numerator": 27,
+            "denominator": 30,
+            "value": 0.9
+          },
+          "balanced_accuracy_full": 0.9,
+          "answered_accuracy": {
+            "numerator": 27,
+            "denominator": 30,
+            "value": 0.9
+          },
+          "answered_balanced_accuracy": 0.9,
+          "answered_precision": {
+            "numerator": 13,
+            "denominator": 14,
+            "value": 0.9285714285714286
+          },
+          "answered_recall": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667
+          },
+          "answered_f1": {
+            "numerator": 26,
+            "denominator": 29,
+            "value": 0.896551724137931
+          },
+          "answered_specificity": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "sensitivity_full": {
+            "numerator": 13,
+            "denominator": 15,
+            "value": 0.8666666666666667
+          },
+          "specificity_full": {
+            "numerator": 14,
+            "denominator": 15,
+            "value": 0.9333333333333333
+          },
+          "classification_coverage": {
+            "numerator": 30,
+            "denominator": 30,
+            "value": 1.0
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "invalid_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "not_executed_rate": {
+            "numerator": 0,
+            "denominator": 30,
+            "value": 0.0
+          },
+          "interpretation": "Full accuracy/balanced accuracy count abstention/invalid as unsuccessful. Other classification P/R/F1 are answered-case metrics with explicit coverage; no forced binary mapping."
+        }
+      },
+      "intervals": {
+        "accuracy_full": {
+          "ci95": [
+            0.7396825396825397,
+            0.8322368421052632
+          ],
+          "valid_replicates": 2000,
+          "repetitions": 2000,
+          "source_groups": 263,
+          "seed": 20261207,
+          "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+        },
+        "balanced_accuracy_full": {
+          "ci95": [
+            0.7396284271284271,
+            0.8325092987390003
+          ],
+          "valid_replicates": 2000,
+          "repetitions": 2000,
+          "source_groups": 263,
+          "seed": 20261207,
+          "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+        },
+        "answered_f1": {
+          "ci95": [
+            0.7094017094017094,
+            0.8256227758007118
+          ],
+          "valid_replicates": 2000,
+          "repetitions": 2000,
+          "source_groups": 263,
+          "seed": 20261207,
+          "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+        }
+      }
+    }
+  },
+  "paired_accuracy": {
+    "E9-E8": {
+      "records": 300,
+      "mean_accuracy_difference": -0.043333333333333335,
+      "interval": {
+        "ci95": [
+          -0.10067114093959731,
+          0.013513513513513514
+        ],
+        "valid_replicates": 2000,
+        "repetitions": 2000,
+        "source_groups": 263,
+        "seed": 20261207,
+        "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+      }
+    },
+    "MiniCheck-E8": {
+      "records": 300,
+      "mean_accuracy_difference": 0.23,
+      "interval": {
+        "ci95": [
+          0.16721311475409836,
+          0.2966666666666667
+        ],
+        "valid_replicates": 2000,
+        "repetitions": 2000,
+        "source_groups": 263,
+        "seed": 20261207,
+        "interpretation": "descriptive source/document-group bootstrap; no superiority claim"
+      }
+    }
+  },
+  "reference": "official benchmark support labels only",
+  "scope": "balanced sampled evaluation excluding RAGTruth; not complete official leaderboard"
+}

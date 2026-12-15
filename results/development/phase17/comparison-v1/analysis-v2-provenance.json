@@ -1,0 +1,5 @@
+{
+  "parent_sha256": "40e0951e6e465f34654fc864593caa772db92b8ca6601b3bbd605f3f0a4593e2",
+  "additions": "category/implicit_true recall; deletion coverage separated; human pending; absolute-relative comparisons; review coverage includes source-blocked authorized removals",
+  "discrepancy": "v1 review counts only planned REVIEW_REQUIRED; v2 also counts planned REMOVE blocked by source protection as requiring review. Raw decisions, results and factual references remain unchanged."
+}

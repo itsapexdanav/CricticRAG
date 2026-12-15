@@ -1,0 +1,16 @@
+{
+  "fixed_before_runs": true,
+  "categories": 16,
+  "items_per_split": 32,
+  "critical_failures_allowed": 0,
+  "qualification_accuracy_required": 0.95,
+  "invalid_allowed": 0,
+  "qualification_prompt_tuning": false,
+  "limitation": "Disjoint authored entities/numbers, shared template families; no claim of independently collected natural benchmark.",
+  "hashes": {
+    "prompt-development.json": "d94a1603e6243f3e0f7d3df9c14111cce4754f65a28779740859c9b7582114e1",
+    "qualification.json": "d30892b937e6a080b5720d024fb2140a275ebf243186a8a852fe19edbe2385ac"
+  },
+  "erratum": "Ownership of red plant and Mira ownership of blue do not establish exclusive ownership; blue ownership by first entity is UNSUPPORTED, not CONTRADICTED. Detected during initial prompt-development baseline; qualification outputs not inspected. No prompts changed.",
+  "supersedes": "results\\development\\phase16\\capability-fixtures-v1"
+}

@@ -1,0 +1,83 @@
+{
+  "stages": {
+    "qwen-qualification": {
+      "calls": 48,
+      "full_gpu_calls": 48,
+      "call_seconds": 89.64739039997221,
+      "input_tokens": 14514,
+      "output_tokens": 3467,
+      "load_seconds": 10.376390499999998,
+      "mean_tokens_per_second": 49.568982371847056,
+      "stage_seconds": 103.97921970000607,
+      "sampled_peak_device_bytes": 4472659968,
+      "telemetry_path": "results\\development\\phase17\\inference-qwen-qualification-v1\\gpu_telemetry.json"
+    },
+    "gemma-qualification": {
+      "calls": 48,
+      "full_gpu_calls": 48,
+      "call_seconds": 78.20759879998513,
+      "input_tokens": 15194,
+      "output_tokens": 2769,
+      "load_seconds": 7.103799999999997,
+      "mean_tokens_per_second": 47.20971006201947,
+      "stage_seconds": 92.76931689999765,
+      "sampled_peak_device_bytes": 4480262144,
+      "telemetry_path": "results\\development\\phase17\\inference-gemma-qualification-v1\\gpu_telemetry.json"
+    },
+    "evaluator": {
+      "calls": 40,
+      "full_gpu_calls": 40,
+      "call_seconds": 85.1218835998443,
+      "input_tokens": 7061,
+      "output_tokens": 3608,
+      "load_seconds": 7.824318299999999,
+      "mean_tokens_per_second": 53.12249668997366,
+      "stage_seconds": 99.08982419999666,
+      "sampled_peak_device_bytes": 4480262144,
+      "telemetry_path": "results\\development\\phase17\\inference-evaluator-v1\\gpu_telemetry.json"
+    },
+    "E13": {
+      "calls": 58,
+      "full_gpu_calls": 58,
+      "call_seconds": 266.7301985999511,
+      "input_tokens": 191388,
+      "output_tokens": 7100,
+      "load_seconds": 11.648010500000002,
+      "mean_tokens_per_second": 44.31538120875264,
+      "stage_seconds": 280.56512800001656,
+      "sampled_peak_device_bytes": 4458569728,
+      "telemetry_path": "results\\development\\phase17\\inference-E13-v1\\gpu_telemetry.json"
+    },
+    "order": {
+      "calls": 6,
+      "full_gpu_calls": 6,
+      "call_seconds": 14.846310799999628,
+      "input_tokens": 1076,
+      "output_tokens": 562,
+      "load_seconds": 1.2545707,
+      "mean_tokens_per_second": 53.227237161722904,
+      "stage_seconds": 33.52452549998998,
+      "sampled_peak_device_bytes": 4471152640,
+      "telemetry_path": "results\\development\\phase17\\inference-order-v1\\gpu_telemetry.json"
+    },
+    "E16": {
+      "pairs": 234,
+      "windows": 234,
+      "tensor_forward_seconds": 47.014341799978865,
+      "input_tokens": 147210,
+      "parameters": 783150080,
+      "all_parameters_cuda": true,
+      "stage_seconds": 54.343694700015476,
+      "sampled_peak_device_bytes": 3375886336,
+      "dtype": "bfloat16",
+      "context": 2048,
+      "batch": 1,
+      "probabilities_calibrated": false
+    }
+  },
+  "new_llm_calls": 200,
+  "new_full_gpu_llm_calls": 200,
+  "old_llm_calls_reused": 1212,
+  "peak_sampled_device_bytes": 4480262144,
+  "interpretation": "Device-wide sampled memory includes other allocations and can miss peaks; stage timing includes load/unload, calls do not; no cross-hardware speed claim"
+}

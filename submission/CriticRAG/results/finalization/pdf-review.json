@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "pdf_sha256": "ca70e5dee12c0adcc3f1fa726f1e7b4a9a02c256228017d1babc886140e16c86",
+  "pages": 10,
+  "review": "Inspected rendered methodology, metric tables, intervals, references and figures; corrected text overflow, table separation, extra reference page and overlapping architecture arrow",
+  "numbers_match_saved_tables": true,
+  "layout_refresh_only": true,
+  "scientific_metric_code_changed": false
+}

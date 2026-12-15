@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": {
+    "executed_core_code_still_matches_resume_snapshot": true,
+    "historical_files_unchanged": true,
+    "reproducibility_invariants": true,
+    "final_dashboard": true,
+    "historical_dashboard": true,
+    "tests": true,
+    "eight_consolidated_documents": true,
+    "all_archived_python_parses": true
+  },
+  "tests": 44,
+  "dashboard_checks": 87,
+  "source_files": 172,
+  "source_archive": "results\\development\\phase15\\validation\\final-source-phase15.zip",
+  "source_archive_sha256": "831f4c1d5f40477f55cc07da7fed5fbdd819982a808ff049f916ef2a836678c1",
+  "comparison": "results/development/phase15/comparison-v2",
+  "human_validation": "pending",
+  "pilot_started": false
+}

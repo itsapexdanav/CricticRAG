@@ -1,0 +1,8 @@
+{
+  "path": "submission_dist\\CriticRAG_Submission.zip",
+  "sha256": "0e63e18ddaac4bc6d19f7b6d9053e0fda70fbf55c0268effb6ddfaf1b4b4672b",
+  "bytes": 23091624,
+  "files": 213,
+  "excluded": "venv,Git,large model caches,credentials,Python/test caches",
+  "scope": "Clean project, selected benchmark artifacts and simple methodology/metrics paper"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "objective": "completed exploratory finalization",
+  "completed": [
+    "All four predefined exploratory populations with E8/E9/MiniCheck",
+    "Historical development reused without inference",
+    "Original-human localization and separate automated correction scoring",
+    "Official-label AggreFact direct verification",
+    "Six-page dashboard and essential/full tests",
+    "Local completed-run no-call resume and clean-export resume",
+    "Simple methodology/metrics manuscript and figures"
+  ],
+  "pending": [],
+  "scientific_followup": [
+    "Failed semantic qualification",
+    "Gemma correction reference reliability concerns",
+    "Pending genuine human preservation/adjudication",
+    "Adapted MiniCheck windowing and uncalibrated scores",
+    "Balanced sampled AggreFact is not full leaderboard",
+    "Potential training/pretraining contamination unknown",
+    "Single device and seed; exploratory results only"
+  ],
+  "closeout": "results/finalization/closeout.json"
+}

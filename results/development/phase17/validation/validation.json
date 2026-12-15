@@ -1,0 +1,243 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "same_verified_local_GPU_at_closeout",
+      "passed": true,
+      "details": {
+        "current": {
+          "index": "0",
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "uuid": "GPU-2f52a94c-6c60-edb1-5816-452b89d3d5a0",
+          "memory_total_mib": "6144",
+          "memory_used_mib": "291",
+          "utilization_percent": "0",
+          "driver": "610.60",
+          "compute_capability": "8.6"
+        },
+        "recording": "Current discovery plus per-stage fullCUDA placement/telemetry; initial physical host is the verified Phase1.6 host"
+      }
+    },
+    {
+      "name": "prior187_sha256_unchanged",
+      "passed": true,
+      "details": {
+        "files": 187,
+        "changed": []
+      }
+    },
+    {
+      "name": "phase16_artifact_sha256_unchanged",
+      "passed": true,
+      "details": {
+        "files": 138,
+        "changed": []
+      }
+    },
+    {
+      "name": "same20_records_186_claims",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all205_branches_and_E5_only5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actual_outputs_metrics_survivors_and_no_partial_deletion",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "selective_removal_requires_traceable_conflict",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "old_control_answers_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "E13_preserves_every_source_character_and_all_units",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "replay_actual_resume_no_changes",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stages": 20,
+        "events": 0,
+        "output": "Replayed20records;0modelcalls; selective and source-output variants plus independent localization\n"
+      }
+    },
+    {
+      "name": "qwen-qualification_actual_resume_no_changes",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stages": 48,
+        "events": 48,
+        "output": "Completed qwen-qualification jobs 48 new 0\n"
+      }
+    },
+    {
+      "name": "gemma-qualification_actual_resume_no_changes",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stages": 48,
+        "events": 48,
+        "output": "Completed gemma-qualification jobs 48 new 0\n"
+      }
+    },
+    {
+      "name": "evaluator_actual_resume_no_changes",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stages": 40,
+        "events": 40,
+        "output": "Completed evaluator jobs 40 new 0\n"
+      }
+    },
+    {
+      "name": "E13_actual_resume_no_changes",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stages": 58,
+        "events": 58,
+        "output": "Completed E13 jobs 58 new 0\n"
+      }
+    },
+    {
+      "name": "E16_actual_resume_no_changes",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stages": 234,
+        "events": 0,
+        "output": "E16 complete234pairs; new 0\n"
+      }
+    },
+    {
+      "name": "order_actual_resume_no_changes",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "stages": 2,
+        "events": 6,
+        "output": "Six fresh counterbalanced answer presentations completed\n"
+      }
+    },
+    {
+      "name": "phase16_actual_resume_preserves_all138_artifacts",
+      "passed": true,
+      "details": {
+        "returncode": 0,
+        "changed": [],
+        "transient_SQLite_sidecars_restored_from_exact_archived_bytes": [
+          "results/development/phase16/controlled-v2/state.sqlite-shm",
+          "results/development/phase16/controlled-v2/state.sqlite-wal"
+        ],
+        "output": "Completed inference-only run; human evaluation remains separate\n"
+      }
+    },
+    {
+      "name": "new200_LLM_calls_all_fullGPU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "specialized234_pairs_all_CUDA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_new_token_bounds_cover_actual_prompts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "186_blinded_blank_human_claims",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "101_actual_blank_answer_forms",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "independent_fixture_review_honestly_pending",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "source_partitions_still_disjoint_no_scaling",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all84_dashboard_checks_pass",
+      "passed": true,
+      "details": {
+        "artifact": "dashboard-validation-v3.json",
+        "checks": 84
+      }
+    },
+    {
+      "name": "historical_dashboard_passes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "full_tests_GPU_enabled_passed",
+      "passed": true,
+      "details": {
+        "tests": 82,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "artifact": "final-tests-v2.xml"
+      }
+    },
+    {
+      "name": "dependency_versions_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "pip_check",
+      "passed": true,
+      "details": "No broken requirements found.\n"
+    },
+    {
+      "name": "all_source_parses",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "source_archive_sha256": "8efceb944f44878bc8303a8e93f26c8ef2d84f5611a41f58018933e954ede2d7",
+  "git_head": "e721cf1c7367de2e338e3fbd4bfa87e3187097f9",
+  "git_dirty": true,
+  "old_source_changes": [
+    "dashboard/app.py",
+    "docs/EXPERIMENT_LEDGER.md",
+    "docs/HALLUCINATION_LOCALIZATION_ANALYSIS.md",
+    "docs/HUMAN_ANNOTATION_PROTOCOL.md",
+    "docs/METRIC_DEFINITIONS_AND_VALIDATION.md",
+    "docs/RESEARCH_LOG.md",
+    "README.md"
+  ],
+  "interpretation": "Local source/checkpoint reproducibility, not clean-host installation or stochastic replication; no scientific readiness claim",
+  "final_closeout_included": true,
+  "source_files": 253,
+  "final_test_artifact": "final-tests-v2.xml",
+  "final_dashboard_artifact": "dashboard-validation-v3.json",
+  "git_status": " M .gitignore\n M README.md\n M dashboard/app.py\n M docs/EXPERIMENT_LEDGER.md\n M docs/HALLUCINATION_LOCALIZATION_ANALYSIS.md\n M docs/HUMAN_ANNOTATION_PROTOCOL.md\n M docs/METRIC_DEFINITIONS_AND_VALIDATION.md\n M docs/RESEARCH_LOG.md\n M test_verifier_model.py\n?? .streamlit/\n?? CHANGELOG.md\n?? configs/model_candidates/phase17-minicheck-t5.json\n?? dashboard/phase17.py\n?? data/manifests/\n?? docs/EVALUATOR_RELIABILITY_ANALYSIS.md\n?? docs/FAILURE_ATTRIBUTION_ANALYSIS.md\n?? docs/METHODOLOGY_V4.md\n?? docs/MODEL_FEASIBILITY_AND_QUALIFICATION.md\n?? docs/PHASE1_7_RESEARCH_PLAN.md\n?? docs/PHASE1_7_VALIDATION_REPORT.md\n?? docs/PHASE1_FILE_INVENTORY.txt\n?? docs/SELECTIVE_CORRECTION_METHODOLOGY.md\n?? docs/SUMMARIZATION_FAILURE_ANALYSIS.md\n?? phase17/\n?? results/development/phase15/\n?? results/development/phase16/MiniCheck-20261206T145628Z.txt\n?? results/development/phase16/answer-judge-probe-v1/\n?? results/development/phase16/authored-reference-sensitivity.json\n?? results/development/phase16/benchmark/\n?? results/development/phase16/capability-fixtures-v1/\n?? results/development/phase16/capability-fixtures-v2/\n?? results/development/phase16/capability-summary-v2.json\n?? results/development/phase16/comparison-v1/\n?? results/development/phase16/controlled-development-20261206T141126Z.txt\n?? results/development/phase16/controlled-development-20261206T144306Z.txt\n?? results/development/phase16/controlled-v1/\n?? results/development/phase16/controlled-v2/\n?? results/development/phase16/dashboard-final-console.txt\n?? results/development/phase16/dashboard-final-validation.json\n?? results/development/phase16/dashboard-historical-console.txt\n?? results/development/phase16/dashboard-historical-validation.json\n?? results/development/phase16/dataset-v1/\n?? results/development/phase16/engineering-tests-v2.xml\n?? results/development/phase16/engineering-tests-v3.xml\n?? results/development/phase16/engineering-tests-v4.xml\n?? results/development/phase16/engineering-tests.xml\n?? results/development/phase16/evaluation-20261206T145803Z.txt\n?? results/development/phase16/evaluation-20261206T145850Z.txt\n?? results/development/phase16/execution-progress.json\n?? results/development/phase16/extraction-20261206T140126Z.txt\n?? results/development/phase16/extraction-guard-v2-replay.json\n?? results/development/phase16/extraction-v1/\n?? results/development/phase16/final-tests.xml\n?? results/development/phase16/gemma3-benchmark-20261206T135623Z.txt\n?? results/development/phase16/human-answers-20261206T145853Z.txt\n?? results/development/phase16/human-answers-v1/\n?? results/development/phase16/human-review-v1/\n?? results/development/phase16/llama-benchmark-console.txt\n?? results/development/phase16/minicheck-download-console.txt\n?? results/development/phase16/minicheck-download-elevated-console.txt\n?? results/development/phase16/minicheck-v1/\n?? results/development/phase16/postprocessing-progress.json\n?? results/development/phase16/pre-inference-tests.xml\n?? results/development/phase16/progress.json\n?? results/development/phase16/qwen-benchmark-console.txt\n?? results/development/phase16/qwen3-benchmark-20261206T135024Z.txt\n?? results/development/phase16/start/checkpoint-paths.txt\n?? results/development/phase16/start/environment-current.json\n?? results/development/phase16/start/environment-versions.json\n?? results/development/phase16/start/gemma3-tokenizer.json\n?? results/development/phase16/start/qwen3-tokenizer.json\n?? results/development/phase16/tokenizer-conversion-console.txt\n?? results/development/phase16/validation-console.txt\n?? results/development/phase16/validation/\n?? results/development/phase17/E13-20261206T191734Z.txt\n?? results/development/phase17/E16-20261206T192219Z.txt\n?? results/development/phase17/answer-human-v1/\n?? results/development/phase17/audit-console.txt\n?? results/development/phase17/audit-v1/\n?? results/development/phase17/audit-v2/\n?? results/development/phase17/closeout-console.txt\n?? results/development/phase17/comparison-v1/\n?? results/development/phase17/cost.json\n?? results/development/phase17/dashboard-console-v2.txt\n?? results/development/phase17/dashboard-console-v3.txt\n?? results/development/phase17/dashboard-console.txt\n?? results/development/phase17/dashboard-historical-console.txt\n?? results/development/phase17/dashboard-historical-validation.json\n?? results/development/phase17/dashboard-validation-v2.json\n?? results/development/phase17/dashboard-validation-v3.json\n?? results/development/phase17/dashboard-validation.json\n?? results/development/phase17/decision.json\n?? results/development/phase17/engineering-tests-v2.xml\n?? results/development/phase17/engineering-tests.xml\n?? results/development/phase17/evaluation-console.txt\n?? results/development/phase17/evaluator-20261206T191550Z.txt\n?? results/development/phase17/execution-progress.json\n?? results/development/phase17/executor-console.txt\n?? results/development/phase17/final-tests-console-v2.txt\n?? results/development/phase17/final-tests-console.txt\n?? results/development/phase17/final-tests-v2.xml\n?? results/development/phase17/final-tests.xml\n?? results/development/phase17/fixture-review-v1/\n?? results/development/phase17/fixtures-v1/\n?? results/development/phase17/gemma-qualification-20261206T191413Z.txt\n?? results/development/phase17/human-v1/\n?? results/development/phase17/inference-E13-v1/\n?? results/development/phase17/inference-E16-v1/\n?? results/development/phase17/inference-evaluator-v1/\n?? results/development/phase17/inference-gemma-qualification-v1/\n?? results/development/phase17/inference-order-v1/\n?? results/development/phase17/inference-qwen-qualification-v1/\n?? results/development/phase17/model-download-console.txt\n?? results/development/phase17/model-download-elevated-console.txt\n?? results/development/phase17/order-probe-console.txt\n?? results/development/phase17/progress.json\n?? results/development/phase17/qualification-summary.json\n?? results/development/phase17/qwen-qualification-console.txt\n?? results/development/phase17/registration-order-amendment-v1.json\n?? results/development/phase17/registration-v1.json\n?? results/development/phase17/replay-v1/\n?? results/development/phase17/reports-console-v2.txt\n?? results/development/phase17/reports-console.txt\n?? results/development/phase17/start/checkpoint-paths.txt\n?? results/development/phase17/start/localization-report-phase16.json\n?? results/development/phase17/start/phase16-artifacts.zip\n?? results/development/phase17/start/sqlite-sidecar-recovery.json\n?? results/development/phase17/validation-console-v2.txt\n?? results/development/phase17/validation-console.txt\n?? results/development/phase17/validation/\n?? results/infrastructure/\n?? results/qualification/\n?? results/smoke/\n?? scripts/phase17_answers.py\n?? scripts/phase17_audit.py\n?? scripts/phase17_closeout.py\n?? scripts/phase17_dashboard_validate.py\n?? scripts/phase17_diagnoses.py\n?? scripts/phase17_evaluate.py\n?? scripts/phase17_execute.py\n?? scripts/phase17_fixtures.py\n?? scripts/phase17_human.py\n?? scripts/phase17_infer.py\n?? scripts/phase17_order_probe.py\n?? scripts/phase17_prepare_model.py\n?? scripts/phase17_progress.py\n?? scripts/phase17_register.py\n?? scripts/phase17_replay.py\n?? scripts/phase17_reports.py\n?? scripts/phase17_summaries.py\n?? scripts/phase17_supplement.py\n?? scripts/phase17_t5.py\n?? scripts/phase17_validate.py\n?? tests/test_phase17.py\n"
+}

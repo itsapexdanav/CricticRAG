@@ -3,6 +3,10 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# Large local recovery bundles and SQLite runtime state are not source artifacts.
+/submission_history/*.zip
+submission/**/state.sqlite*
 data/raw/**
 data/processed/**
 cache/**
@@ -15,4 +19,9 @@ __pycache__/
 .env
 .env.*
 !.env.example
+nul
+.streamlit/secrets.toml
+results/**/state.sqlite*
+results/**/artifacts/**
+*.log
 .pytest_cache/

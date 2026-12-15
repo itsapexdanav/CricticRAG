@@ -1,0 +1,10 @@
+{
+  "evaluations": [
+    "results\\finalization\\evaluations\\llm-aggrefact\\development",
+    "results\\finalization\\evaluations\\llm-aggrefact\\test",
+    "results\\finalization\\evaluations\\ragtruth\\final",
+    "results\\finalization\\evaluations\\ragtruth\\pilot"
+  ],
+  "development_history": "results/development/phase17/comparison-v1",
+  "scientific_readiness": false
+}

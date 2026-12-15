@@ -1,0 +1,60 @@
+{
+  "reference": "unchanged unvalidated Phase1.6 Gemma3",
+  "records": 20,
+  "claims": 186,
+  "conditions": {
+    "E4": {
+      "tn": 140,
+      "fn": 8,
+      "fp": 30,
+      "tp": 8
+    },
+    "E8": {
+      "tn": 154,
+      "fp": 16,
+      "tp": 12,
+      "fn": 4
+    },
+    "E9": {
+      "tn": 160,
+      "tp": 9,
+      "fp": 10,
+      "fn": 7
+    },
+    "E11": {
+      "tn": 170,
+      "tp": 1,
+      "fn": 15
+    },
+    "E12": {
+      "tn": 166,
+      "tp": 3,
+      "fp": 4,
+      "fn": 13
+    },
+    "E12-source": {
+      "tn": 169,
+      "tp": 1,
+      "fp": 1,
+      "fn": 15
+    },
+    "E13": {
+      "tn": 151,
+      "fp": 19,
+      "tp": 12,
+      "fn": 4
+    },
+    "E16": {
+      "tn": 140,
+      "fp": 30,
+      "tp": 13,
+      "fn": 3
+    },
+    "MiniCheck-adapted": {
+      "tn": 131,
+      "fp": 39,
+      "tp": 10,
+      "fn": 6
+    }
+  }
+}

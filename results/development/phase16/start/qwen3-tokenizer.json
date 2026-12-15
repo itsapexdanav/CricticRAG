@@ -1,0 +1,8 @@
+{
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "gguf_tokenizer_model": "gpt2",
+  "converter": "qwen2",
+  "vocabulary_size": 151936,
+  "source": "exact installed GGUF tokenizer metadata",
+  "runtime_check": "Every call checks backend prompt tokens against bound; no truncation permitted"
+}

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 import json
+import logging
 import os
 from pathlib import Path
 import sqlite3
@@ -22,14 +23,16 @@ def atomic_json(path: Path, value) -> None:
             os.fsync(sink.fileno())
         # Windows indexers/OneDrive can briefly hold a destination handle without
         # FILE_SHARE_DELETE. Retry the same atomic replacement; never unlink the old file.
-        for attempt in range(6):
+        for attempt in range(60):
             try:
                 os.replace(temp, path)
                 break
             except PermissionError:
-                if attempt == 5:
+                if attempt == 59:
                     raise
-                time.sleep(0.05 * 2**attempt)
+                if attempt in {0,5,15,30}:
+                    logging.getLogger(__name__).warning('Transient checkpoint replacement lock: %s (retry %d/59)',path,attempt+1)
+                time.sleep(min(0.05 * 2**attempt,0.5))
     finally:
         if temp.exists():
             temp.unlink()

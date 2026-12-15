@@ -1,0 +1,12 @@
+{
+  "reason": "Explicit user instruction: preserve metric definitions during resumed final evaluation",
+  "sha256": {
+    "finalization/aggregate.py": "ca93f8cf6697faee0ec3ac1895faf5d5ed29179f33049959dcbd3cc9b67d2f94",
+    "metrics/phase15.py": "d4c9dfce102058048a2ac2a03216efde2a5aa324d565a715b5475163f0db291f",
+    "phase16/evaluation.py": "06b7a89bcfbce900739183157e0e28789c9c920ad126f80c01e923ca0008ef43",
+    "evaluation/paired_metrics.py": "709a7235a314af4934f3412e9a44079b329fcc27e5c5865c48deed6f239b65af",
+    "results/finalization/protocol.json": "4d073bd90bcfd48e3b6d23139fc95aafcddd6b16908aa0fdf7bd75db00cb9237"
+  },
+  "all_754_prior_stages_unchanged": true,
+  "all_775_prior_events_unchanged": true
+}

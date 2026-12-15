@@ -1,0 +1,22 @@
+{
+  "records": 5,
+  "successful_records": 0,
+  "partial_records": 0,
+  "failed_records": 5,
+  "conditions": {},
+  "paired_fixed_denominator_difference": {
+    "estimate": null,
+    "ci95": null,
+    "groups": 0
+  },
+  "claim_evaluation_coverage": {
+    "numerator": 0,
+    "denominator": 0,
+    "value": null
+  },
+  "record_stage_latency": {
+    "mean_seconds": 16.643554339982803,
+    "median_seconds": 9.523769299994456,
+    "note": "Per-record task time, excludes amortized stage loading; see GPU stage telemetry for full wall cost"
+  }
+}

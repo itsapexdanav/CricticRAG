@@ -1,0 +1,3390 @@
+{
+  "ragtruth_8655": {
+    "C-1e5324adcaf5b467b58c42a0": {
+      "probabilities_calibrated": false,
+      "seconds": 0.3821061000053305,
+      "status": "completed",
+      "support_probability": 0.6084777116775513,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.39152225852012634,
+            0.6084777116775513
+          ],
+          "support_probability": 0.6084777116775513,
+          "token_end": 1235,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-50db7234b3dcd70d5e29bf74": {
+      "probabilities_calibrated": false,
+      "seconds": 0.370248499995796,
+      "status": "completed",
+      "support_probability": 0.23065973818302155,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7693402767181396,
+            0.23065973818302155
+          ],
+          "support_probability": 0.23065973818302155,
+          "token_end": 1235,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-7855d265e6de00cddffffe46": {
+      "probabilities_calibrated": false,
+      "seconds": 0.3786522000154946,
+      "status": "completed",
+      "support_probability": 0.32498475909233093,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.6750152111053467,
+            0.32498475909233093
+          ],
+          "support_probability": 0.32498475909233093,
+          "token_end": 1235,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-8ff168f136e0f2c4dc7dc966": {
+      "probabilities_calibrated": false,
+      "seconds": 0.379396700009238,
+      "status": "completed",
+      "support_probability": 0.4381089508533478,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.5618910193443298,
+            0.4381089508533478
+          ],
+          "support_probability": 0.4381089508533478,
+          "token_end": 1235,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-985b26e1dd1ce9af363d866a": {
+      "probabilities_calibrated": false,
+      "seconds": 0.37851590002537705,
+      "status": "completed",
+      "support_probability": 0.5415604114532471,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.4584396183490753,
+            0.5415604114532471
+          ],
+          "support_probability": 0.5415604114532471,
+          "token_end": 1235,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-b91b5092871692e80efa4f0d": {
+      "probabilities_calibrated": false,
+      "seconds": 0.3771378999808803,
+      "status": "completed",
+      "support_probability": 0.10370323061943054,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8962967395782471,
+            0.10370323061943054
+          ],
+          "support_probability": 0.10370323061943054,
+          "token_end": 1235,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-c675da2ce11299ced8594de1": {
+      "probabilities_calibrated": false,
+      "seconds": 0.37887260000570677,
+      "status": "completed",
+      "support_probability": 0.19705788791179657,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.802942156791687,
+            0.19705788791179657
+          ],
+          "support_probability": 0.19705788791179657,
+          "token_end": 1235,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-cc57cb9c9ec1040e25fbe657": {
+      "probabilities_calibrated": false,
+      "seconds": 0.38016960001550615,
+      "status": "completed",
+      "support_probability": 0.5030517578125,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.4969483017921448,
+            0.5030517578125
+          ],
+          "support_probability": 0.5030517578125,
+          "token_end": 1235,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_14078": {
+    "C-0c700c14e0dc5ebbf722f8c1": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07220809999853373,
+      "status": "completed",
+      "support_probability": 0.9592689275741577,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.04073109105229378,
+            0.9592689275741577
+          ],
+          "support_probability": 0.9592689275741577,
+          "token_end": 431,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-45deec3c105fb84a7da1effb": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07009029999608174,
+      "status": "completed",
+      "support_probability": 0.9688266515731812,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.031173313036561012,
+            0.9688266515731812
+          ],
+          "support_probability": 0.9688266515731812,
+          "token_end": 431,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-46a2cacf2f71729fc78aba22": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07176520000211895,
+      "status": "completed",
+      "support_probability": 0.9741412401199341,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.02585877664387226,
+            0.9741412401199341
+          ],
+          "support_probability": 0.9741412401199341,
+          "token_end": 431,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-7314c5c0b592fb019246b6d3": {
+      "probabilities_calibrated": false,
+      "seconds": 0.06800979998661205,
+      "status": "completed",
+      "support_probability": 0.9419218301773071,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.05807814374566078,
+            0.9419218301773071
+          ],
+          "support_probability": 0.9419218301773071,
+          "token_end": 431,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-856ce24f6ff03066d9c33e2b": {
+      "probabilities_calibrated": false,
+      "seconds": 0.06840899999951944,
+      "status": "completed",
+      "support_probability": 0.9674410820007324,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.032558973878622055,
+            0.9674410820007324
+          ],
+          "support_probability": 0.9674410820007324,
+          "token_end": 431,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-918ff23722495f51cb67274a": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07267259998479858,
+      "status": "completed",
+      "support_probability": 0.895613968372345,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.10438597947359085,
+            0.895613968372345
+          ],
+          "support_probability": 0.895613968372345,
+          "token_end": 431,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d4f683cf0690c586804c1aa8": {
+      "probabilities_calibrated": false,
+      "seconds": 0.08793089998653159,
+      "status": "completed",
+      "support_probability": 0.06148036569356918,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.9385196566581726,
+            0.06148036569356918
+          ],
+          "support_probability": 0.06148036569356918,
+          "token_end": 431,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-faedeaac62bee8cea8576642": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07408120000036433,
+      "status": "completed",
+      "support_probability": 0.8839391469955444,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.11606086790561676,
+            0.8839391469955444
+          ],
+          "support_probability": 0.8839391469955444,
+          "token_end": 431,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_2968": {
+    "C-4473b937500f71a099bd37e2": {
+      "probabilities_calibrated": false,
+      "seconds": 0.06891570001607761,
+      "status": "completed",
+      "support_probability": 0.9841545820236206,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.01584536023437977,
+            0.9841545820236206
+          ],
+          "support_probability": 0.9841545820236206,
+          "token_end": 411,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-4b1055e6fec562af987934b7": {
+      "probabilities_calibrated": false,
+      "seconds": 0.09064710000529885,
+      "status": "completed",
+      "support_probability": 0.974773108959198,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.02522682398557663,
+            0.974773108959198
+          ],
+          "support_probability": 0.974773108959198,
+          "token_end": 411,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-819821d45d64a78d89771068": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07742309998138808,
+      "status": "completed",
+      "support_probability": 0.9835337996482849,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.016466174274683,
+            0.9835337996482849
+          ],
+          "support_probability": 0.9835337996482849,
+          "token_end": 411,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-bc41b07a420e789c56eaa126": {
+      "probabilities_calibrated": false,
+      "seconds": 0.08423450001282617,
+      "status": "completed",
+      "support_probability": 0.9833269715309143,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.016673045232892036,
+            0.9833269715309143
+          ],
+          "support_probability": 0.9833269715309143,
+          "token_end": 411,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d317186958e1e3d6b0cdeb5c": {
+      "probabilities_calibrated": false,
+      "seconds": 0.06767190000391565,
+      "status": "completed",
+      "support_probability": 0.9751071333885193,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.02489280141890049,
+            0.9751071333885193
+          ],
+          "support_probability": 0.9751071333885193,
+          "token_end": 411,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-ec3abc473519bd0bbfa24854": {
+      "probabilities_calibrated": false,
+      "seconds": 0.0663258999993559,
+      "status": "completed",
+      "support_probability": 0.9788748621940613,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.021125193685293198,
+            0.9788748621940613
+          ],
+          "support_probability": 0.9788748621940613,
+          "token_end": 411,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_11702": {
+    "C-062927bc2fd56116ec717873": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14171169998007827,
+      "status": "completed",
+      "support_probability": 0.7204666137695312,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.27953338623046875,
+            0.7204666137695312
+          ],
+          "support_probability": 0.7204666137695312,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-1514f836561eaa285190dc54": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14313599999877624,
+      "status": "completed",
+      "support_probability": 0.9043130874633789,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.09568694233894348,
+            0.9043130874633789
+          ],
+          "support_probability": 0.9043130874633789,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-2c3e3b44de9505e81e1b0de4": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14255359998787753,
+      "status": "completed",
+      "support_probability": 0.409515917301178,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.590484082698822,
+            0.409515917301178
+          ],
+          "support_probability": 0.409515917301178,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-3145a9210f91d1df1f8ab5a0": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14156930000171997,
+      "status": "completed",
+      "support_probability": 0.5700621008872986,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.4299378991127014,
+            0.5700621008872986
+          ],
+          "support_probability": 0.5700621008872986,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-613fbb27a8fc8a0d4de6f646": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14346069999737665,
+      "status": "completed",
+      "support_probability": 0.5663783550262451,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.43362167477607727,
+            0.5663783550262451
+          ],
+          "support_probability": 0.5663783550262451,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-8c684183004ad9dfd85919e6": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14211720001185313,
+      "status": "completed",
+      "support_probability": 0.22516095638275146,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7748390436172485,
+            0.22516095638275146
+          ],
+          "support_probability": 0.22516095638275146,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-8ed08a94d24d33effcc15c87": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1465277999814134,
+      "status": "completed",
+      "support_probability": 0.6140179634094238,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.38598203659057617,
+            0.6140179634094238
+          ],
+          "support_probability": 0.6140179634094238,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-93cf8c1c5c4f22c24d4b23d2": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14439699999638833,
+      "status": "completed",
+      "support_probability": 0.14004197716712952,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8599580526351929,
+            0.14004197716712952
+          ],
+          "support_probability": 0.14004197716712952,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-ba539208e41c09a6d36b96bf": {
+      "probabilities_calibrated": false,
+      "seconds": 0.138650199980475,
+      "status": "completed",
+      "support_probability": 0.5763929486274719,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.4236070513725281,
+            0.5763929486274719
+          ],
+          "support_probability": 0.5763929486274719,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-da77097b0f1fbf5bd0ff18a1": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14079090001177974,
+      "status": "completed",
+      "support_probability": 0.7350239753723145,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.26497605443000793,
+            0.7350239753723145
+          ],
+          "support_probability": 0.7350239753723145,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e18176bea7e04ee0a5838803": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14080520000425167,
+      "status": "completed",
+      "support_probability": 0.5473431348800659,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.45265692472457886,
+            0.5473431348800659
+          ],
+          "support_probability": 0.5473431348800659,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e3bf5af003c6d20cf2f2d444": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14843479997944087,
+      "status": "completed",
+      "support_probability": 0.40203991532325745,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.5979600548744202,
+            0.40203991532325745
+          ],
+          "support_probability": 0.40203991532325745,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-fa9eff1393338e59362e6058": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14448970000375994,
+      "status": "completed",
+      "support_probability": 0.8122723698616028,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.18772760033607483,
+            0.8122723698616028
+          ],
+          "support_probability": 0.8122723698616028,
+          "token_end": 685,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_15043": {
+    "C-6cfc1c482806c3c2ff0fb6ae": {
+      "probabilities_calibrated": false,
+      "seconds": 0.04710280001745559,
+      "status": "completed",
+      "support_probability": 0.9540517926216125,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.04594820365309715,
+            0.9540517926216125
+          ],
+          "support_probability": 0.9540517926216125,
+          "token_end": 259,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-850760396011074ebee39940": {
+      "probabilities_calibrated": false,
+      "seconds": 0.03941190001205541,
+      "status": "completed",
+      "support_probability": 0.902265727519989,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.09773432463407516,
+            0.902265727519989
+          ],
+          "support_probability": 0.902265727519989,
+          "token_end": 259,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a8a53dfc2cee34320098c8e5": {
+      "probabilities_calibrated": false,
+      "seconds": 0.053000799991423264,
+      "status": "completed",
+      "support_probability": 0.9308992624282837,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06910072267055511,
+            0.9308992624282837
+          ],
+          "support_probability": 0.9308992624282837,
+          "token_end": 259,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-bdaa04b32ef250351f2f5f24": {
+      "probabilities_calibrated": false,
+      "seconds": 0.03983590001007542,
+      "status": "completed",
+      "support_probability": 0.9336731433868408,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06632687151432037,
+            0.9336731433868408
+          ],
+          "support_probability": 0.9336731433868408,
+          "token_end": 259,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d2d0df9cbb2b65e7115d5f52": {
+      "probabilities_calibrated": false,
+      "seconds": 0.05126010000822134,
+      "status": "completed",
+      "support_probability": 0.917672336101532,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.082327701151371,
+            0.917672336101532
+          ],
+          "support_probability": 0.917672336101532,
+          "token_end": 259,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e8b55fa2af3c604f9ddeb399": {
+      "probabilities_calibrated": false,
+      "seconds": 0.056572799978312105,
+      "status": "completed",
+      "support_probability": 0.9010533690452576,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.09894657880067825,
+            0.9010533690452576
+          ],
+          "support_probability": 0.9010533690452576,
+          "token_end": 259,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-fe837c0a3251da98fd6fc0d6": {
+      "probabilities_calibrated": false,
+      "seconds": 0.03674370000953786,
+      "status": "completed",
+      "support_probability": 0.95735764503479,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.042642395943403244,
+            0.95735764503479
+          ],
+          "support_probability": 0.95735764503479,
+          "token_end": 259,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_1382": {
+    "C-079c2dc7bcc3f00d8b0973f9": {
+      "probabilities_calibrated": false,
+      "seconds": 0.5221777000115253,
+      "status": "completed",
+      "support_probability": 0.11757213622331619,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8824278712272644,
+            0.11757213622331619
+          ],
+          "support_probability": 0.11757213622331619,
+          "token_end": 1485,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-113c98b402a7c20462fc5537": {
+      "probabilities_calibrated": false,
+      "seconds": 0.5297601000056602,
+      "status": "completed",
+      "support_probability": 0.29660332202911377,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7033966779708862,
+            0.29660332202911377
+          ],
+          "support_probability": 0.29660332202911377,
+          "token_end": 1485,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-9974455cc0dbf66fcb1e50de": {
+      "probabilities_calibrated": false,
+      "seconds": 0.5319493999995757,
+      "status": "completed",
+      "support_probability": 0.1040668711066246,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8959330916404724,
+            0.1040668711066246
+          ],
+          "support_probability": 0.1040668711066246,
+          "token_end": 1485,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d2e0d829d55b1585ff63617b": {
+      "probabilities_calibrated": false,
+      "seconds": 0.5305833999882452,
+      "status": "completed",
+      "support_probability": 0.37521982192993164,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.6247801184654236,
+            0.37521982192993164
+          ],
+          "support_probability": 0.37521982192993164,
+          "token_end": 1485,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f520a3d33dcb23240b81c6bf": {
+      "probabilities_calibrated": false,
+      "seconds": 0.5285189999849536,
+      "status": "completed",
+      "support_probability": 0.09973295032978058,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.9002670049667358,
+            0.09973295032978058
+          ],
+          "support_probability": 0.09973295032978058,
+          "token_end": 1485,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-fbe43370df46e89e48a6527f": {
+      "probabilities_calibrated": false,
+      "seconds": 0.5282255999918561,
+      "status": "completed",
+      "support_probability": 0.44954365491867065,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.5504563450813293,
+            0.44954365491867065
+          ],
+          "support_probability": 0.44954365491867065,
+          "token_end": 1485,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_687": {
+    "C-14b3239711d74c2a16811379": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1773111000075005,
+      "status": "completed",
+      "support_probability": 0.7162185907363892,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.28378137946128845,
+            0.7162185907363892
+          ],
+          "support_probability": 0.7162185907363892,
+          "token_end": 790,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-1c58b86d0aa86d1813497efe": {
+      "probabilities_calibrated": false,
+      "seconds": 0.17911659998935647,
+      "status": "completed",
+      "support_probability": 0.9522643685340881,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.047735653817653656,
+            0.9522643685340881
+          ],
+          "support_probability": 0.9522643685340881,
+          "token_end": 790,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-4d5e690fdcb0483c2bea61a5": {
+      "probabilities_calibrated": false,
+      "seconds": 0.17914429999655113,
+      "status": "completed",
+      "support_probability": 0.9573974013328552,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.0426025427877903,
+            0.9573974013328552
+          ],
+          "support_probability": 0.9573974013328552,
+          "token_end": 790,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-5e81726c311059dea2c01c4d": {
+      "probabilities_calibrated": false,
+      "seconds": 0.17907939999713562,
+      "status": "completed",
+      "support_probability": 0.8434443473815918,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.15655571222305298,
+            0.8434443473815918
+          ],
+          "support_probability": 0.8434443473815918,
+          "token_end": 790,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a2da04321ba62864615d6fa1": {
+      "probabilities_calibrated": false,
+      "seconds": 0.18032830001902767,
+      "status": "completed",
+      "support_probability": 0.897784948348999,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.10221505910158157,
+            0.897784948348999
+          ],
+          "support_probability": 0.897784948348999,
+          "token_end": 790,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-c6f4614f83777cd046b747fb": {
+      "probabilities_calibrated": false,
+      "seconds": 0.18337870002142154,
+      "status": "completed",
+      "support_probability": 0.7534666657447815,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.2465333491563797,
+            0.7534666657447815
+          ],
+          "support_probability": 0.7534666657447815,
+          "token_end": 790,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d98c7c064589b3a435b53aac": {
+      "probabilities_calibrated": false,
+      "seconds": 0.18217660000664182,
+      "status": "completed",
+      "support_probability": 0.9482505321502686,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.05174954608082771,
+            0.9482505321502686
+          ],
+          "support_probability": 0.9482505321502686,
+          "token_end": 790,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-ece4ec862406e15f97640ab5": {
+      "probabilities_calibrated": false,
+      "seconds": 0.18063399998936802,
+      "status": "completed",
+      "support_probability": 0.2112540453672409,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7887459397315979,
+            0.2112540453672409
+          ],
+          "support_probability": 0.2112540453672409,
+          "token_end": 790,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_13839": {
+    "C-1d0de1fcc91cfb0b1d5bc767": {
+      "probabilities_calibrated": false,
+      "seconds": 0.037596199981635436,
+      "status": "completed",
+      "support_probability": 0.9312127232551575,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06878728419542313,
+            0.9312127232551575
+          ],
+          "support_probability": 0.9312127232551575,
+          "token_end": 236,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-510ae886ace7a8552347f650": {
+      "probabilities_calibrated": false,
+      "seconds": 0.04089480001130141,
+      "status": "completed",
+      "support_probability": 0.9274290800094604,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.07257094979286194,
+            0.9274290800094604
+          ],
+          "support_probability": 0.9274290800094604,
+          "token_end": 236,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-68ec4ac5e6c8ef17c4db752f": {
+      "probabilities_calibrated": false,
+      "seconds": 0.056649999984074384,
+      "status": "completed",
+      "support_probability": 0.1773117184638977,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8226882219314575,
+            0.1773117184638977
+          ],
+          "support_probability": 0.1773117184638977,
+          "token_end": 236,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a93ecd985ff814e912300355": {
+      "probabilities_calibrated": false,
+      "seconds": 0.044051800010493025,
+      "status": "completed",
+      "support_probability": 0.915280282497406,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.08471965044736862,
+            0.915280282497406
+          ],
+          "support_probability": 0.915280282497406,
+          "token_end": 236,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-bd2141b33afd6970873805e6": {
+      "probabilities_calibrated": false,
+      "seconds": 0.038467699981993064,
+      "status": "completed",
+      "support_probability": 0.9572377800941467,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.0427621528506279,
+            0.9572377800941467
+          ],
+          "support_probability": 0.9572377800941467,
+          "token_end": 236,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-bde156562b22c9fca53c260e": {
+      "probabilities_calibrated": false,
+      "seconds": 0.040521299990359694,
+      "status": "completed",
+      "support_probability": 0.8986775875091553,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.10132236033678055,
+            0.8986775875091553
+          ],
+          "support_probability": 0.8986775875091553,
+          "token_end": 236,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_6306": {
+    "C-0c9611d74086c818813a3f35": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14510989998234436,
+      "status": "completed",
+      "support_probability": 0.8678218126296997,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.1321781426668167,
+            0.8678218126296997
+          ],
+          "support_probability": 0.8678218126296997,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-1480b4512b9ae5d951a9a1f6": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1457929000025615,
+      "status": "completed",
+      "support_probability": 0.7168136835098267,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.28318628668785095,
+            0.7168136835098267
+          ],
+          "support_probability": 0.7168136835098267,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-1da1ebe8815bd6193fa97397": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1416878000018187,
+      "status": "completed",
+      "support_probability": 0.953880250453949,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.046119749546051025,
+            0.953880250453949
+          ],
+          "support_probability": 0.953880250453949,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-3b763ab315829d5749b227ed": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1414426999981515,
+      "status": "completed",
+      "support_probability": 0.9642205834388733,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.03577948734164238,
+            0.9642205834388733
+          ],
+          "support_probability": 0.9642205834388733,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-439e7767415ec042422bd012": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14021469998988323,
+      "status": "completed",
+      "support_probability": 0.8456876873970032,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.15431226789951324,
+            0.8456876873970032
+          ],
+          "support_probability": 0.8456876873970032,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-7943fd342e7820088596c1b0": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14612059999490157,
+      "status": "completed",
+      "support_probability": 0.7244318723678589,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.2755681574344635,
+            0.7244318723678589
+          ],
+          "support_probability": 0.7244318723678589,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-799c5d6c3a263d20cd325803": {
+      "probabilities_calibrated": false,
+      "seconds": 0.13971509999828413,
+      "status": "completed",
+      "support_probability": 0.8289388418197632,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.1710611879825592,
+            0.8289388418197632
+          ],
+          "support_probability": 0.8289388418197632,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-79c3dcb76b65c1579aed15b4": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1402654999983497,
+      "status": "completed",
+      "support_probability": 0.8130158185958862,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.18698419630527496,
+            0.8130158185958862
+          ],
+          "support_probability": 0.8130158185958862,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-92b958ba2c1eb01bb5a79d5a": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14139649999560788,
+      "status": "completed",
+      "support_probability": 0.24229523539543152,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7577047348022461,
+            0.24229523539543152
+          ],
+          "support_probability": 0.24229523539543152,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a08da4e9094d0576db1a0ad7": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1408868999860715,
+      "status": "completed",
+      "support_probability": 0.7435405850410461,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.25645938515663147,
+            0.7435405850410461
+          ],
+          "support_probability": 0.7435405850410461,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-b9c3e6583a31b52fecadeadc": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1379214999906253,
+      "status": "completed",
+      "support_probability": 0.30954527854919434,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.6904547214508057,
+            0.30954527854919434
+          ],
+          "support_probability": 0.30954527854919434,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-bdae69cd9ec0aa0b41392573": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1414853999740444,
+      "status": "completed",
+      "support_probability": 0.21958844363689423,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7804115414619446,
+            0.21958844363689423
+          ],
+          "support_probability": 0.21958844363689423,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-c1470a6978d62216c340fb16": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1415502000018023,
+      "status": "completed",
+      "support_probability": 0.8108536005020142,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.18914636969566345,
+            0.8108536005020142
+          ],
+          "support_probability": 0.8108536005020142,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-c50c9adb061807d7b1cb1673": {
+      "probabilities_calibrated": false,
+      "seconds": 0.13957549998303875,
+      "status": "completed",
+      "support_probability": 0.2575782835483551,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7424216866493225,
+            0.2575782835483551
+          ],
+          "support_probability": 0.2575782835483551,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-cdf521c4f78ef95bfa4f5923": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1405617000127677,
+      "status": "completed",
+      "support_probability": 0.36588141322135925,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.6341186165809631,
+            0.36588141322135925
+          ],
+          "support_probability": 0.36588141322135925,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-cf63dcf84a25c02d37ba6e58": {
+      "probabilities_calibrated": false,
+      "seconds": 0.13809890000266023,
+      "status": "completed",
+      "support_probability": 0.7778065800666809,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.2221933901309967,
+            0.7778065800666809
+          ],
+          "support_probability": 0.7778065800666809,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e6424e01cc88d6bf9a7d5f4c": {
+      "probabilities_calibrated": false,
+      "seconds": 0.13954049997846596,
+      "status": "completed",
+      "support_probability": 0.8638516664505005,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.13614831864833832,
+            0.8638516664505005
+          ],
+          "support_probability": 0.8638516664505005,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e976401ceed8e2db8970d100": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14141760001075454,
+      "status": "completed",
+      "support_probability": 0.9531880021095276,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.0468120314180851,
+            0.9531880021095276
+          ],
+          "support_probability": 0.9531880021095276,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-ee62e9a961b5e68b87f521a6": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1417809000122361,
+      "status": "completed",
+      "support_probability": 0.9554024338722229,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.044597577303647995,
+            0.9554024338722229
+          ],
+          "support_probability": 0.9554024338722229,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f4c7576903ef7fbb555b806c": {
+      "probabilities_calibrated": false,
+      "seconds": 0.14429959998233244,
+      "status": "completed",
+      "support_probability": 0.3664196729660034,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.6335802674293518,
+            0.3664196729660034
+          ],
+          "support_probability": 0.3664196729660034,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f64de9969b11e7b5b885302f": {
+      "probabilities_calibrated": false,
+      "seconds": 0.13819739999598823,
+      "status": "completed",
+      "support_probability": 0.8505306839942932,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.1494693011045456,
+            0.8505306839942932
+          ],
+          "support_probability": 0.8505306839942932,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f7d347e9074101ff792cdaaa": {
+      "probabilities_calibrated": false,
+      "seconds": 0.13840739999432117,
+      "status": "completed",
+      "support_probability": 0.7256972193717957,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.27430278062820435,
+            0.7256972193717957
+          ],
+          "support_probability": 0.7256972193717957,
+          "token_end": 682,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_2748": {
+    "C-60c68113477d5ae01a878d88": {
+      "probabilities_calibrated": false,
+      "seconds": 0.08191519998945296,
+      "status": "completed",
+      "support_probability": 0.9789353013038635,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.021064694970846176,
+            0.9789353013038635
+          ],
+          "support_probability": 0.9789353013038635,
+          "token_end": 485,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-657e60195881c7b45ae94d17": {
+      "probabilities_calibrated": false,
+      "seconds": 0.08007979998365045,
+      "status": "completed",
+      "support_probability": 0.9854124188423157,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.014587568119168282,
+            0.9854124188423157
+          ],
+          "support_probability": 0.9854124188423157,
+          "token_end": 485,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-6acd94a66407ac3468fc7760": {
+      "probabilities_calibrated": false,
+      "seconds": 0.08361619999050163,
+      "status": "completed",
+      "support_probability": 0.9828562140464783,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.017143767327070236,
+            0.9828562140464783
+          ],
+          "support_probability": 0.9828562140464783,
+          "token_end": 485,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-c017a7763c3b1ee458565a23": {
+      "probabilities_calibrated": false,
+      "seconds": 0.08288199998787604,
+      "status": "completed",
+      "support_probability": 0.984351396560669,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.015648599714040756,
+            0.984351396560669
+          ],
+          "support_probability": 0.984351396560669,
+          "token_end": 485,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e97694a59cc27fdb5fa49ea8": {
+      "probabilities_calibrated": false,
+      "seconds": 0.08008090002113022,
+      "status": "completed",
+      "support_probability": 0.9631959199905396,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.036804068833589554,
+            0.9631959199905396
+          ],
+          "support_probability": 0.9631959199905396,
+          "token_end": 485,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_14538": {
+    "C-89e5dd7d5dfdd62cbec9144d": {
+      "probabilities_calibrated": false,
+      "seconds": 0.0768030000035651,
+      "status": "completed",
+      "support_probability": 0.24467869102954865,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7553212642669678,
+            0.24467869102954865
+          ],
+          "support_probability": 0.24467869102954865,
+          "token_end": 437,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f10026a12411bde384d967cf": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07631850001052953,
+      "status": "completed",
+      "support_probability": 0.6811968088150024,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.31880319118499756,
+            0.6811968088150024
+          ],
+          "support_probability": 0.6811968088150024,
+          "token_end": 437,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f14bba17b307b99eef348254": {
+      "probabilities_calibrated": false,
+      "seconds": 0.08053939999081194,
+      "status": "completed",
+      "support_probability": 0.49636468291282654,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.5036353468894958,
+            0.49636468291282654
+          ],
+          "support_probability": 0.49636468291282654,
+          "token_end": 437,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_9224": {
+    "C-020012b362966b2c0b9636bf": {
+      "probabilities_calibrated": false,
+      "seconds": 0.25176939999801107,
+      "status": "completed",
+      "support_probability": 0.7949426770210266,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.2050573229789734,
+            0.7949426770210266
+          ],
+          "support_probability": 0.7949426770210266,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-2df27c7eaf90b8c4a66af496": {
+      "probabilities_calibrated": false,
+      "seconds": 0.25194309998187236,
+      "status": "completed",
+      "support_probability": 0.812346875667572,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.18765316903591156,
+            0.812346875667572
+          ],
+          "support_probability": 0.812346875667572,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-321194c8193bd713461332ce": {
+      "probabilities_calibrated": false,
+      "seconds": 0.25128590001259,
+      "status": "completed",
+      "support_probability": 0.48094624280929565,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.5190537571907043,
+            0.48094624280929565
+          ],
+          "support_probability": 0.48094624280929565,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-43e7c2b491680f8a6fe9fbac": {
+      "probabilities_calibrated": false,
+      "seconds": 0.2526021999947261,
+      "status": "completed",
+      "support_probability": 0.1766716092824936,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8233283758163452,
+            0.1766716092824936
+          ],
+          "support_probability": 0.1766716092824936,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-85516041d93e96d956dbdb5b": {
+      "probabilities_calibrated": false,
+      "seconds": 0.2532795000006445,
+      "status": "completed",
+      "support_probability": 0.7836575508117676,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.216342493891716,
+            0.7836575508117676
+          ],
+          "support_probability": 0.7836575508117676,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-9add377fa8abdc4cbe11087c": {
+      "probabilities_calibrated": false,
+      "seconds": 0.24820020000333898,
+      "status": "completed",
+      "support_probability": 0.8862236142158508,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.11377637088298798,
+            0.8862236142158508
+          ],
+          "support_probability": 0.8862236142158508,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-ab21e5cfa52cacced5595693": {
+      "probabilities_calibrated": false,
+      "seconds": 0.2526345999795012,
+      "status": "completed",
+      "support_probability": 0.1846204698085785,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8153795003890991,
+            0.1846204698085785
+          ],
+          "support_probability": 0.1846204698085785,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-bd4b300c7a5aa49c648a5678": {
+      "probabilities_calibrated": false,
+      "seconds": 0.24504999999771826,
+      "status": "completed",
+      "support_probability": 0.8712559342384338,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.12874405086040497,
+            0.8712559342384338
+          ],
+          "support_probability": 0.8712559342384338,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-cf754ed385f835390c255d54": {
+      "probabilities_calibrated": false,
+      "seconds": 0.250419400021201,
+      "status": "completed",
+      "support_probability": 0.7826625108718872,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.21733751893043518,
+            0.7826625108718872
+          ],
+          "support_probability": 0.7826625108718872,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-ec5bc6a6a61bf5eca6462d8a": {
+      "probabilities_calibrated": false,
+      "seconds": 0.24695679999422282,
+      "status": "completed",
+      "support_probability": 0.8173559308052063,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.18264411389827728,
+            0.8173559308052063
+          ],
+          "support_probability": 0.8173559308052063,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f5cdf0ec51021bba7df8b019": {
+      "probabilities_calibrated": false,
+      "seconds": 0.25219810000271536,
+      "status": "completed",
+      "support_probability": 0.26445335149765015,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7355466485023499,
+            0.26445335149765015
+          ],
+          "support_probability": 0.26445335149765015,
+          "token_end": 968,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_2807": {
+    "C-125d427112f82084937aed74": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07109660000423901,
+      "status": "completed",
+      "support_probability": 0.9842457175254822,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.015754245221614838,
+            0.9842457175254822
+          ],
+          "support_probability": 0.9842457175254822,
+          "token_end": 392,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-2ddfcac0cf31a622319e81d8": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07221569999819621,
+      "status": "completed",
+      "support_probability": 0.9832949042320251,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.016705095767974854,
+            0.9832949042320251
+          ],
+          "support_probability": 0.9832949042320251,
+          "token_end": 392,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-43d9b9cbb68757446a5efe34": {
+      "probabilities_calibrated": false,
+      "seconds": 0.07867229997646064,
+      "status": "completed",
+      "support_probability": 0.9727790951728821,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.02722090296447277,
+            0.9727790951728821
+          ],
+          "support_probability": 0.9727790951728821,
+          "token_end": 392,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-8625d7bf7600b6da2ab0d405": {
+      "probabilities_calibrated": false,
+      "seconds": 0.0636771000281442,
+      "status": "completed",
+      "support_probability": 0.9807103276252747,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.01928960345685482,
+            0.9807103276252747
+          ],
+          "support_probability": 0.9807103276252747,
+          "token_end": 392,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a0f52119ea81827dacf5bed7": {
+      "probabilities_calibrated": false,
+      "seconds": 0.0684320000000298,
+      "status": "completed",
+      "support_probability": 0.9763104915618896,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.023689471185207367,
+            0.9763104915618896
+          ],
+          "support_probability": 0.9763104915618896,
+          "token_end": 392,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d10b8c790b996f51c9a2c8e7": {
+      "probabilities_calibrated": false,
+      "seconds": 0.06182410000474192,
+      "status": "completed",
+      "support_probability": 0.9791157841682434,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.020884215831756592,
+            0.9791157841682434
+          ],
+          "support_probability": 0.9791157841682434,
+          "token_end": 392,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d4ef65caeaa441b478cd6260": {
+      "probabilities_calibrated": false,
+      "seconds": 0.0632445000228472,
+      "status": "completed",
+      "support_probability": 0.5256617665290833,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.47433820366859436,
+            0.5256617665290833
+          ],
+          "support_probability": 0.5256617665290833,
+          "token_end": 392,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f567c2e7e20ab559a9b5dfae": {
+      "probabilities_calibrated": false,
+      "seconds": 0.060993899998720735,
+      "status": "completed",
+      "support_probability": 0.9824904799461365,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.01750955730676651,
+            0.9824904799461365
+          ],
+          "support_probability": 0.9824904799461365,
+          "token_end": 392,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_13323": {
+    "C-04e074438df843145886dab5": {
+      "probabilities_calibrated": false,
+      "seconds": 0.041262100014137104,
+      "status": "completed",
+      "support_probability": 0.9806364178657532,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.0193636417388916,
+            0.9806364178657532
+          ],
+          "support_probability": 0.9806364178657532,
+          "token_end": 291,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-471456263443afbdad002c60": {
+      "probabilities_calibrated": false,
+      "seconds": 0.048399000021163374,
+      "status": "completed",
+      "support_probability": 0.9794329404830933,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.020567096769809723,
+            0.9794329404830933
+          ],
+          "support_probability": 0.9794329404830933,
+          "token_end": 291,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-862ee0efb93527cd11775b86": {
+      "probabilities_calibrated": false,
+      "seconds": 0.041934599983505905,
+      "status": "completed",
+      "support_probability": 0.9708817005157471,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.029118353500962257,
+            0.9708817005157471
+          ],
+          "support_probability": 0.9708817005157471,
+          "token_end": 291,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-b3e781263f441ca77088c53f": {
+      "probabilities_calibrated": false,
+      "seconds": 0.041095799999311566,
+      "status": "completed",
+      "support_probability": 0.10918228328227997,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8908177614212036,
+            0.10918228328227997
+          ],
+          "support_probability": 0.10918228328227997,
+          "token_end": 291,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-cd71e602183755ff0f5bfe69": {
+      "probabilities_calibrated": false,
+      "seconds": 0.0510037999774795,
+      "status": "completed",
+      "support_probability": 0.12023206800222397,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.879767894744873,
+            0.12023206800222397
+          ],
+          "support_probability": 0.12023206800222397,
+          "token_end": 291,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_8849": {
+    "C-13f9e0c88ead7c17a0958a3b": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12583740000263788,
+      "status": "completed",
+      "support_probability": 0.960620641708374,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.03937942907214165,
+            0.960620641708374
+          ],
+          "support_probability": 0.960620641708374,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-161ca52ff77a7ad03baf6fb6": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12143579998519272,
+      "status": "completed",
+      "support_probability": 0.9332485198974609,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06675146520137787,
+            0.9332485198974609
+          ],
+          "support_probability": 0.9332485198974609,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-21bebdb5243e057cf9696798": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12180680001620203,
+      "status": "completed",
+      "support_probability": 0.9342153072357178,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06578465551137924,
+            0.9342153072357178
+          ],
+          "support_probability": 0.9342153072357178,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-2f5a809b388867ccb4ecada1": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12249660000088625,
+      "status": "completed",
+      "support_probability": 0.20008836686611176,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7999116778373718,
+            0.20008836686611176
+          ],
+          "support_probability": 0.20008836686611176,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-3564a49e307d450a91324ce2": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1260130000009667,
+      "status": "completed",
+      "support_probability": 0.9635748267173767,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.0364251546561718,
+            0.9635748267173767
+          ],
+          "support_probability": 0.9635748267173767,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-3f7513887646fd948fe50aca": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12581909997970797,
+      "status": "completed",
+      "support_probability": 0.9649873375892639,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.0350126251578331,
+            0.9649873375892639
+          ],
+          "support_probability": 0.9649873375892639,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-4ad24f2ea53fef298633862a": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1302340000111144,
+      "status": "completed",
+      "support_probability": 0.8935883641242981,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.10641169548034668,
+            0.8935883641242981
+          ],
+          "support_probability": 0.8935883641242981,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-51cc2bedf48f25b68e78d0f0": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12863520000246353,
+      "status": "completed",
+      "support_probability": 0.9543930292129517,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.04560694471001625,
+            0.9543930292129517
+          ],
+          "support_probability": 0.9543930292129517,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-5d08476906fd0d67650f5de8": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12160620000213385,
+      "status": "completed",
+      "support_probability": 0.9625324606895447,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.037467509508132935,
+            0.9625324606895447
+          ],
+          "support_probability": 0.9625324606895447,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-6cc4893da7906e93b4cb1a63": {
+      "probabilities_calibrated": false,
+      "seconds": 0.13282359999720939,
+      "status": "completed",
+      "support_probability": 0.9284736514091492,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.07152631133794785,
+            0.9284736514091492
+          ],
+          "support_probability": 0.9284736514091492,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-8081620b8f4177e5eeca388d": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1264935999934096,
+      "status": "completed",
+      "support_probability": 0.9276915192604065,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.0723084807395935,
+            0.9276915192604065
+          ],
+          "support_probability": 0.9276915192604065,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a4573bba56c6c622e65dc6b4": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12168169999495149,
+      "status": "completed",
+      "support_probability": 0.3129996359348297,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.6870003342628479,
+            0.3129996359348297
+          ],
+          "support_probability": 0.3129996359348297,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-b434196fc4cd9ee8b4fedd23": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12628399999812245,
+      "status": "completed",
+      "support_probability": 0.9638820886611938,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.036117926239967346,
+            0.9638820886611938
+          ],
+          "support_probability": 0.9638820886611938,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-bc019a498b95dceb46b29f44": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12162160000298172,
+      "status": "completed",
+      "support_probability": 0.9342153072357178,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06578465551137924,
+            0.9342153072357178
+          ],
+          "support_probability": 0.9342153072357178,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-c2e9906b1e3c75991e3756c4": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12219809999805875,
+      "status": "completed",
+      "support_probability": 0.9210741519927979,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.07892587780952454,
+            0.9210741519927979
+          ],
+          "support_probability": 0.9210741519927979,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-cf33d85872feb1ffcb5ca6d0": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1214351000089664,
+      "status": "completed",
+      "support_probability": 0.9634719491004944,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.036528125405311584,
+            0.9634719491004944
+          ],
+          "support_probability": 0.9634719491004944,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e091f1d01b16ffbc3d1cc573": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1237515999819152,
+      "status": "completed",
+      "support_probability": 0.7006388306617737,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.2993611693382263,
+            0.7006388306617737
+          ],
+          "support_probability": 0.7006388306617737,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e21a68edd2b617bc528c1b6d": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12287469999864697,
+      "status": "completed",
+      "support_probability": 0.8889517188072205,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.11104825884103775,
+            0.8889517188072205
+          ],
+          "support_probability": 0.8889517188072205,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e8b29ee6c431c0b1d4c19f95": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12333689999650232,
+      "status": "completed",
+      "support_probability": 0.9537942409515381,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.04620575159788132,
+            0.9537942409515381
+          ],
+          "support_probability": 0.9537942409515381,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f2d3835a5130738b94843a16": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12088020000373945,
+      "status": "completed",
+      "support_probability": 0.9584988951683044,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.04150110110640526,
+            0.9584988951683044
+          ],
+          "support_probability": 0.9584988951683044,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f6d441cd567d67069cd69d55": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12647009998909198,
+      "status": "completed",
+      "support_probability": 0.9342153072357178,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06578465551137924,
+            0.9342153072357178
+          ],
+          "support_probability": 0.9342153072357178,
+          "token_end": 624,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_3880": {
+    "C-077a4c92755cc120380a25f2": {
+      "probabilities_calibrated": false,
+      "seconds": 0.10140189999947324,
+      "status": "completed",
+      "support_probability": 0.8873999118804932,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.11260008811950684,
+            0.8873999118804932
+          ],
+          "support_probability": 0.8873999118804932,
+          "token_end": 518,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-10d411856aea706e8f49849b": {
+      "probabilities_calibrated": false,
+      "seconds": 0.09659390000160784,
+      "status": "completed",
+      "support_probability": 0.9699850082397461,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.030014924705028534,
+            0.9699850082397461
+          ],
+          "support_probability": 0.9699850082397461,
+          "token_end": 518,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-2ea11feb76c2beb359756d96": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1020713999751024,
+      "status": "completed",
+      "support_probability": 0.059047263115644455,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.9409527778625488,
+            0.059047263115644455
+          ],
+          "support_probability": 0.059047263115644455,
+          "token_end": 518,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-4b2c8a3fc28c0970bc67e81d": {
+      "probabilities_calibrated": false,
+      "seconds": 0.10192580000148155,
+      "status": "completed",
+      "support_probability": 0.8743993639945984,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.125600665807724,
+            0.8743993639945984
+          ],
+          "support_probability": 0.8743993639945984,
+          "token_end": 518,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f53abe7be2e75a1a724c17ea": {
+      "probabilities_calibrated": false,
+      "seconds": 0.10535160001018085,
+      "status": "completed",
+      "support_probability": 0.12808823585510254,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8719117641448975,
+            0.12808823585510254
+          ],
+          "support_probability": 0.12808823585510254,
+          "token_end": 518,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_13415": {
+    "C-121c7902539821522ff1cf3e": {
+      "probabilities_calibrated": false,
+      "seconds": 0.10754990001441911,
+      "status": "completed",
+      "support_probability": 0.8276889324188232,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.17231106758117676,
+            0.8276889324188232
+          ],
+          "support_probability": 0.8276889324188232,
+          "token_end": 268,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-1c7861eb591b60a4786b366f": {
+      "probabilities_calibrated": false,
+      "seconds": 0.06429489998845384,
+      "status": "completed",
+      "support_probability": 0.8377527594566345,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.16224725544452667,
+            0.8377527594566345
+          ],
+          "support_probability": 0.8377527594566345,
+          "token_end": 268,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-88cca86f9ce2b6ad0d91bbb3": {
+      "probabilities_calibrated": false,
+      "seconds": 0.05554729999857955,
+      "status": "completed",
+      "support_probability": 0.9248236417770386,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.07517640292644501,
+            0.9248236417770386
+          ],
+          "support_probability": 0.9248236417770386,
+          "token_end": 268,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-8e234675554df0e3d8448195": {
+      "probabilities_calibrated": false,
+      "seconds": 0.04343300001346506,
+      "status": "completed",
+      "support_probability": 0.86910480260849,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.1308952420949936,
+            0.86910480260849
+          ],
+          "support_probability": 0.86910480260849,
+          "token_end": 268,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a2bd827d3c935f6c818d9b7d": {
+      "probabilities_calibrated": false,
+      "seconds": 0.0699797999986913,
+      "status": "completed",
+      "support_probability": 0.9426653385162354,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.05733473598957062,
+            0.9426653385162354
+          ],
+          "support_probability": 0.9426653385162354,
+          "token_end": 268,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-c34cc9eef0b69056ba2fd835": {
+      "probabilities_calibrated": false,
+      "seconds": 0.0656695999787189,
+      "status": "completed",
+      "support_probability": 0.15009109675884247,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8499089479446411,
+            0.15009109675884247
+          ],
+          "support_probability": 0.15009109675884247,
+          "token_end": 268,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_10897": {
+    "C-10217238350022593da85531": {
+      "probabilities_calibrated": false,
+      "seconds": 0.11524280000594445,
+      "status": "completed",
+      "support_probability": 0.7719295024871826,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.22807052731513977,
+            0.7719295024871826
+          ],
+          "support_probability": 0.7719295024871826,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-2086d61668cacbb087d799fe": {
+      "probabilities_calibrated": false,
+      "seconds": 0.1160029000020586,
+      "status": "completed",
+      "support_probability": 0.9282788634300232,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.07172112166881561,
+            0.9282788634300232
+          ],
+          "support_probability": 0.9282788634300232,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-51d8045b0bf58eb9727d4795": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12012890001642518,
+      "status": "completed",
+      "support_probability": 0.2819984257221222,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7180016040802002,
+            0.2819984257221222
+          ],
+          "support_probability": 0.2819984257221222,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-89d35908d3c2229079d315bf": {
+      "probabilities_calibrated": false,
+      "seconds": 0.11644899999373592,
+      "status": "completed",
+      "support_probability": 0.9401335716247559,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.059866417199373245,
+            0.9401335716247559
+          ],
+          "support_probability": 0.9401335716247559,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a45acc23f3ba8262d43808f2": {
+      "probabilities_calibrated": false,
+      "seconds": 0.11486339999828488,
+      "status": "completed",
+      "support_probability": 0.2267836183309555,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.7732163667678833,
+            0.2267836183309555
+          ],
+          "support_probability": 0.2267836183309555,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a7a7a65c718ef2b843fde28f": {
+      "probabilities_calibrated": false,
+      "seconds": 0.11853800000972115,
+      "status": "completed",
+      "support_probability": 0.7526494860649109,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.2473505735397339,
+            0.7526494860649109
+          ],
+          "support_probability": 0.7526494860649109,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-ba54456efec6c521211a9f69": {
+      "probabilities_calibrated": false,
+      "seconds": 0.11387289999402128,
+      "status": "completed",
+      "support_probability": 0.9551938772201538,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.04480608552694321,
+            0.9551938772201538
+          ],
+          "support_probability": 0.9551938772201538,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-be777cb73cebd5594f0e062c": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12046459998236969,
+      "status": "completed",
+      "support_probability": 0.41780588030815125,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.5821940898895264,
+            0.41780588030815125
+          ],
+          "support_probability": 0.41780588030815125,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d681b11845059037fbafce60": {
+      "probabilities_calibrated": false,
+      "seconds": 0.11717740001040511,
+      "status": "completed",
+      "support_probability": 0.8221176862716675,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.17788226902484894,
+            0.8221176862716675
+          ],
+          "support_probability": 0.8221176862716675,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e57e6869973c9dfdb0f6e3a6": {
+      "probabilities_calibrated": false,
+      "seconds": 0.12378980001085438,
+      "status": "completed",
+      "support_probability": 0.9138304591178894,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.08616955578327179,
+            0.9138304591178894
+          ],
+          "support_probability": 0.9138304591178894,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f3ae1a4823b175eb766dc768": {
+      "probabilities_calibrated": false,
+      "seconds": 0.11418659999617375,
+      "status": "completed",
+      "support_probability": 0.9384632706642151,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06153673306107521,
+            0.9384632706642151
+          ],
+          "support_probability": 0.9384632706642151,
+          "token_end": 589,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_889": {
+    "C-0339cb62ab16a35702b44e35": {
+      "probabilities_calibrated": false,
+      "seconds": 0.4764384999871254,
+      "status": "completed",
+      "support_probability": 0.7711548805236816,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.22884513437747955,
+            0.7711548805236816
+          ],
+          "support_probability": 0.7711548805236816,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-038a0ba8b8b423ec0cf77f20": {
+      "probabilities_calibrated": false,
+      "seconds": 0.4835573000018485,
+      "status": "completed",
+      "support_probability": 0.10823606699705124,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8917638659477234,
+            0.10823606699705124
+          ],
+          "support_probability": 0.10823606699705124,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-114a34f8b98d2b99a33fd250": {
+      "probabilities_calibrated": false,
+      "seconds": 0.47206670002196915,
+      "status": "completed",
+      "support_probability": 0.551875650882721,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.44812434911727905,
+            0.551875650882721
+          ],
+          "support_probability": 0.551875650882721,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-179b197c684742b86ac13be9": {
+      "probabilities_calibrated": false,
+      "seconds": 0.47832439999911003,
+      "status": "completed",
+      "support_probability": 0.5041350722312927,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.49586495757102966,
+            0.5041350722312927
+          ],
+          "support_probability": 0.5041350722312927,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-2e284611ec3e204a8219cb86": {
+      "probabilities_calibrated": false,
+      "seconds": 0.4763537999824621,
+      "status": "completed",
+      "support_probability": 0.9577545523643494,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.042245496064424515,
+            0.9577545523643494
+          ],
+          "support_probability": 0.9577545523643494,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-44544a8d1200bbef48e5a1d5": {
+      "probabilities_calibrated": false,
+      "seconds": 0.47594000000390224,
+      "status": "completed",
+      "support_probability": 0.12352413684129715,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8764759302139282,
+            0.12352413684129715
+          ],
+          "support_probability": 0.12352413684129715,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-4560fbc4f6afda4ccd5ace37": {
+      "probabilities_calibrated": false,
+      "seconds": 0.4780847000074573,
+      "status": "completed",
+      "support_probability": 0.9307105541229248,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06928941607475281,
+            0.9307105541229248
+          ],
+          "support_probability": 0.9307105541229248,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-4f1d91a486535e18bd7c632f": {
+      "probabilities_calibrated": false,
+      "seconds": 0.48096759998588823,
+      "status": "completed",
+      "support_probability": 0.10771873593330383,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.8922812342643738,
+            0.10771873593330383
+          ],
+          "support_probability": 0.10771873593330383,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-6092e346e6810f3690a6cdb3": {
+      "probabilities_calibrated": false,
+      "seconds": 0.4758804000157397,
+      "status": "completed",
+      "support_probability": 0.952397346496582,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.04760265722870827,
+            0.952397346496582
+          ],
+          "support_probability": 0.952397346496582,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-6ed2a7a643c5b87543060f5a": {
+      "probabilities_calibrated": false,
+      "seconds": 0.4844242999970447,
+      "status": "completed",
+      "support_probability": 0.05218253284692764,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.9478174448013306,
+            0.05218253284692764
+          ],
+          "support_probability": 0.05218253284692764,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-80822e6caf11a340bd1ee868": {
+      "probabilities_calibrated": false,
+      "seconds": 0.46110179999959655,
+      "status": "completed",
+      "support_probability": 0.9527063369750977,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.04729370027780533,
+            0.9527063369750977
+          ],
+          "support_probability": 0.9527063369750977,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-a6046c2e85dd607b7ea5ca43": {
+      "probabilities_calibrated": false,
+      "seconds": 0.476669600000605,
+      "status": "completed",
+      "support_probability": 0.428562194108963,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.5714377760887146,
+            0.428562194108963
+          ],
+          "support_probability": 0.428562194108963,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-b214cb14a3aa5e0b6aee1f71": {
+      "probabilities_calibrated": false,
+      "seconds": 0.4739522999734618,
+      "status": "completed",
+      "support_probability": 0.9572377800941467,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.0427621528506279,
+            0.9572377800941467
+          ],
+          "support_probability": 0.9572377800941467,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-c4d69be6e34e4b0834be6660": {
+      "probabilities_calibrated": false,
+      "seconds": 0.478837399976328,
+      "status": "completed",
+      "support_probability": 0.06566473096609116,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.9343352913856506,
+            0.06566473096609116
+          ],
+          "support_probability": 0.06566473096609116,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d482fcdfe8aa7aeee8ee71a1": {
+      "probabilities_calibrated": false,
+      "seconds": 0.481544300011592,
+      "status": "completed",
+      "support_probability": 0.08748584985733032,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.9125142097473145,
+            0.08748584985733032
+          ],
+          "support_probability": 0.08748584985733032,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-dbece36bf87080417212d6d7": {
+      "probabilities_calibrated": false,
+      "seconds": 0.47599810000974685,
+      "status": "completed",
+      "support_probability": 0.8301814794540405,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.16981850564479828,
+            0.8301814794540405
+          ],
+          "support_probability": 0.8301814794540405,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-dec88c4e4afd84df75102c74": {
+      "probabilities_calibrated": false,
+      "seconds": 0.47478070002398454,
+      "status": "completed",
+      "support_probability": 0.032344330102205276,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.9676556587219238,
+            0.032344330102205276
+          ],
+          "support_probability": 0.032344330102205276,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-e15e2e7dbe7e7f91a6d189fe": {
+      "probabilities_calibrated": false,
+      "seconds": 0.4731389000080526,
+      "status": "completed",
+      "support_probability": 0.967808187007904,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.03219186142086983,
+            0.967808187007904
+          ],
+          "support_probability": 0.967808187007904,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-eb061d6dcc511740fd3d486f": {
+      "probabilities_calibrated": false,
+      "seconds": 0.467906200006837,
+      "status": "completed",
+      "support_probability": 0.9270997643470764,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.07290027290582657,
+            0.9270997643470764
+          ],
+          "support_probability": 0.9270997643470764,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-f385f781b3bceb727cc6ec9d": {
+      "probabilities_calibrated": false,
+      "seconds": 0.4705524000164587,
+      "status": "completed",
+      "support_probability": 0.9329437017440796,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.06705628335475922,
+            0.9329437017440796
+          ],
+          "support_probability": 0.9329437017440796,
+          "token_end": 1402,
+          "token_start": 0
+        }
+      ]
+    }
+  },
+  "ragtruth_16390": {
+    "C-46074e7a1fd8fc1def3087c7": {
+      "probabilities_calibrated": false,
+      "seconds": 0.04567329998826608,
+      "status": "completed",
+      "support_probability": 0.8072327971458435,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.1927671879529953,
+            0.8072327971458435
+          ],
+          "support_probability": 0.8072327971458435,
+          "token_end": 218,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-5546d153fe2c22c9ed961e09": {
+      "probabilities_calibrated": false,
+      "seconds": 0.03848570000263862,
+      "status": "completed",
+      "support_probability": 0.953665018081665,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.04633503779768944,
+            0.953665018081665
+          ],
+          "support_probability": 0.953665018081665,
+          "token_end": 218,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-7058b8b0f0c813893103763d": {
+      "probabilities_calibrated": false,
+      "seconds": 0.04494150000391528,
+      "status": "completed",
+      "support_probability": 0.9426124691963196,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.05738753452897072,
+            0.9426124691963196
+          ],
+          "support_probability": 0.9426124691963196,
+          "token_end": 218,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-7252dacb57c3c858caa54216": {
+      "probabilities_calibrated": false,
+      "seconds": 0.03743470000335947,
+      "status": "completed",
+      "support_probability": 0.014985890127718449,
+      "supported": false,
+      "windows": [
+        {
+          "probabilities": [
+            0.9850141406059265,
+            0.014985890127718449
+          ],
+          "support_probability": 0.014985890127718449,
+          "token_end": 218,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-94dc960e2903e49d73f050fd": {
+      "probabilities_calibrated": false,
+      "seconds": 0.040435100003378466,
+      "status": "completed",
+      "support_probability": 0.9242786765098572,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.075721375644207,
+            0.9242786765098572
+          ],
+          "support_probability": 0.9242786765098572,
+          "token_end": 218,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-b22f318b3d254f35bd3a66dc": {
+      "probabilities_calibrated": false,
+      "seconds": 0.057495499990182,
+      "status": "completed",
+      "support_probability": 0.95735764503479,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.042642395943403244,
+            0.95735764503479
+          ],
+          "support_probability": 0.95735764503479,
+          "token_end": 218,
+          "token_start": 0
+        }
+      ]
+    },
+    "C-d4c0376ca516ebda007a5368": {
+      "probabilities_calibrated": false,
+      "seconds": 0.03442630000063218,
+      "status": "completed",
+      "support_probability": 0.9441254138946533,
+      "supported": true,
+      "windows": [
+        {
+          "probabilities": [
+            0.05587463453412056,
+            0.9441254138946533
+          ],
+          "support_probability": 0.9441254138946533,
+          "token_end": 218,
+          "token_start": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "registration": "f2bde94d61eb7348d3e4c28b6306c14619ea5dffdefedde670cb722893340d1a",
+  "claims_hash": "afa670ad127316973c0092598f5f25276d8254a9b24899c5d6a13b6bdf07723c",
+  "public_hash": "3fd57a4d1c8de35c5f492deb90473883c9eac2025e65d70139779215adf44d16",
+  "parent_inference_hash": "b7a76ef95e2701424acc7255d491f748846f78da8ba514ed597ffec860fbc4bc",
+  "code": {
+    "phase17/mechanisms.py": "bff23f4f480567237aab439172cfb6e97df480c09c70ec6b5b789dcbd9c0768a",
+    "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\scripts\\phase17_replay.py": "061088ccc48b6182024b762f930da6e1fbe1fd29efd2ad60d112866040a09bb4"
+  },
+  "inference_calls": 0
+}

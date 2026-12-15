@@ -1,0 +1,1 @@
+Benchmark selections, public inputs and evaluation-only references are under results/finalization/datasets. RAGTruth revision and official LLM-AggreFact access/license are pinned in manifests. No training is performed. Do not expose reference files to inference. Full historical raw datasets are in the separate research archive.

@@ -1,0 +1,887 @@
+[
+  {
+    "item_id": "A-5628e6487cfe9d77",
+    "conditions": [
+      "E1"
+    ],
+    "answer_hash": "c1ced77c82100b8acabba81cbdc67e3466cae1afa4db834cafda7b1570c0d1c4",
+    "record_id": "ragtruth_8655"
+  },
+  {
+    "item_id": "A-c17ddf29cd5033c8",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "2d1e09c91c1eeeaf2d3041dc57aab7bf7c2557bf3deda4113882156b78cbae0d",
+    "record_id": "ragtruth_8655"
+  },
+  {
+    "item_id": "A-c15adea937f0455f",
+    "conditions": [
+      "E8"
+    ],
+    "answer_hash": "a60cbb84116bfef82f2f5fd3e0013c4734c79583a10d2bfed772ebd12c83745d",
+    "record_id": "ragtruth_8655"
+  },
+  {
+    "item_id": "A-82dd82599e431d1b",
+    "conditions": [
+      "E9"
+    ],
+    "answer_hash": "690d66d7a8ae0c22240960a7cc4644254b75630c78e12f8ffa65d82e01d3d4b6",
+    "record_id": "ragtruth_8655"
+  },
+  {
+    "item_id": "A-ecda5dce7c221e74",
+    "conditions": [
+      "E5"
+    ],
+    "answer_hash": "35e6ede60b86ebc1ede220a2b9496049dcab3cbcc7eba2e90b49da8b93b6900e",
+    "record_id": "ragtruth_8655"
+  },
+  {
+    "item_id": "A-508d056468920963",
+    "conditions": [
+      "E11"
+    ],
+    "answer_hash": "adf2adc29658ab49ab939ff5414433cf7c11ed4f8fd0309237d0c9d3176d4245",
+    "record_id": "ragtruth_8655"
+  },
+  {
+    "item_id": "A-1020ed4d44c80166",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "b3e7a71ba80e9254ba638dd24edbca8a6de0c85c1f21f31acec340f0f1f862d6",
+    "record_id": "ragtruth_8655"
+  },
+  {
+    "item_id": "F-4eb64fa4d8757017",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_8655"
+  },
+  {
+    "item_id": "F-750bd802fd3d8cd3",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_8655"
+  },
+  {
+    "item_id": "A-4341e056e024d5e4",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "8b3b9c4f6db16c4e4e11b237ac808933abfdd96f62959b2178e778180078cb0b",
+    "record_id": "ragtruth_14078"
+  },
+  {
+    "item_id": "A-e55ab2fffb2f2c97",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "c78a0e5604458d3464541fd3f91a916b2e6beadf01778a9cefec7a50d69cbb99",
+    "record_id": "ragtruth_14078"
+  },
+  {
+    "item_id": "A-674c2465534121c1",
+    "conditions": [
+      "E8"
+    ],
+    "answer_hash": "25361b5e47aeeae08bb36f353ab2c5911b47d6577f7e69ec4abd3035a079092f",
+    "record_id": "ragtruth_14078"
+  },
+  {
+    "item_id": "A-7ea2eac37e247ccd",
+    "conditions": [
+      "E9",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "b7d97ef6530abe432fb834b89c7d7b325f7b95ba805622c7da7c0573b038cf52",
+    "record_id": "ragtruth_14078"
+  },
+  {
+    "item_id": "A-2ae1b83f45c41f69",
+    "conditions": [
+      "E5"
+    ],
+    "answer_hash": "35e6ede60b86ebc1ede220a2b9496049dcab3cbcc7eba2e90b49da8b93b6900e",
+    "record_id": "ragtruth_14078"
+  },
+  {
+    "item_id": "F-5c11ee3858897262",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_14078"
+  },
+  {
+    "item_id": "F-a60d066d453b50c1",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_14078"
+  },
+  {
+    "item_id": "A-af49176b9ebccc88",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "ed225cf6a23a4a6853441dd6c7e9b19bdc4af1fbf914105618e59086debe1fa9",
+    "record_id": "ragtruth_2968"
+  },
+  {
+    "item_id": "A-695a71118c51131b",
+    "conditions": [
+      "E4",
+      "E8",
+      "E9",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "365df11115887ec2951ab983d30be3eee324a0cf9b1e22d9e605f747c202eb22",
+    "record_id": "ragtruth_2968"
+  },
+  {
+    "item_id": "A-c56eb5eebe3f8647",
+    "conditions": [
+      "E5"
+    ],
+    "answer_hash": "35e6ede60b86ebc1ede220a2b9496049dcab3cbcc7eba2e90b49da8b93b6900e",
+    "record_id": "ragtruth_2968"
+  },
+  {
+    "item_id": "F-535766f39f0f646b",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_2968"
+  },
+  {
+    "item_id": "F-f91f1bb76881eae4",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_2968"
+  },
+  {
+    "item_id": "A-40dd2e9412b5bd4e",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "cdc47c70b1468b10b0f89ab972d95aa61217df1d6587cf64528ba8bf25e8e8e1",
+    "record_id": "ragtruth_11702"
+  },
+  {
+    "item_id": "A-230edde9c0c01488",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "0df1d7f753172bde0278d60c2578ee3c3b5d9dfc5c931e5b85bc35caf87ffa30",
+    "record_id": "ragtruth_11702"
+  },
+  {
+    "item_id": "A-3a767d38bf4041a0",
+    "conditions": [
+      "E8"
+    ],
+    "answer_hash": "ad32aa0244d7d18586dda16f980d76ee03452d766a31c0972be0cad21032032f",
+    "record_id": "ragtruth_11702"
+  },
+  {
+    "item_id": "A-280e6f10f6c00cd5",
+    "conditions": [
+      "E9"
+    ],
+    "answer_hash": "cc1caf7928ab956eae414293ccbfcc33039cc6d560c7e72ebc4414c4f4b1d220",
+    "record_id": "ragtruth_11702"
+  },
+  {
+    "item_id": "A-6e99cc6504db6bbb",
+    "conditions": [
+      "E5"
+    ],
+    "answer_hash": "b43a6e3232575dc3699c35a3c118808f1fc9242b07a95c0a1d216eaa353b4367",
+    "record_id": "ragtruth_11702"
+  },
+  {
+    "item_id": "A-54e8d2d48b9eaa06",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "ab2dcc93b5b521f6346fc142ba4b5677d274d833fe1ece554fdbc62f68f26511",
+    "record_id": "ragtruth_11702"
+  },
+  {
+    "item_id": "F-eb708e7b67662ebb",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_11702"
+  },
+  {
+    "item_id": "F-6d5566635f6be672",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_11702"
+  },
+  {
+    "item_id": "A-9bacc68c313cacf8",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "bda8c822c9736827d20fc0ee8491db3fbb0ffa26946d8e75bae9768b322c6176",
+    "record_id": "ragtruth_15043"
+  },
+  {
+    "item_id": "A-c1ab33dbb126e643",
+    "conditions": [
+      "E4",
+      "E8",
+      "E9",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "6546858dda19d3061cf19f6c5f65a8e8a2cb1b37f24aac3a448a4795c042fe3a",
+    "record_id": "ragtruth_15043"
+  },
+  {
+    "item_id": "A-6541eb103c304803",
+    "conditions": [
+      "E5"
+    ],
+    "answer_hash": "87c46dae750d1b11f3ff1dd18e9888a73010a4d919e62bddb7e867574f633cb3",
+    "record_id": "ragtruth_15043"
+  },
+  {
+    "item_id": "F-59dfbe2e34ad8609",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_15043"
+  },
+  {
+    "item_id": "F-592d6dc17c28c773",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_15043"
+  },
+  {
+    "item_id": "A-aaafa51a59142d16",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "a7bafe60eaa8336a800fa77383465e312b9c0652a41af48236cf0126c2c53926",
+    "record_id": "ragtruth_1382"
+  },
+  {
+    "item_id": "A-fa56a85a6b6b4fc1",
+    "conditions": [
+      "E4",
+      "E8"
+    ],
+    "answer_hash": "ab25fb1705b49bcd867a7751cb5a18cf2a1e5e75b9beea8d95487bbe8d3bfe2e",
+    "record_id": "ragtruth_1382"
+  },
+  {
+    "item_id": "A-9f8e25d53ac66d80",
+    "conditions": [
+      "E9"
+    ],
+    "answer_hash": "1f0ddcc4aa26213f71faf9924eb4bde68b761672714b8d32829a2fbf4f7891e0",
+    "record_id": "ragtruth_1382"
+  },
+  {
+    "item_id": "A-86f2e429434570c5",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "35e6ede60b86ebc1ede220a2b9496049dcab3cbcc7eba2e90b49da8b93b6900e",
+    "record_id": "ragtruth_1382"
+  },
+  {
+    "item_id": "F-f3e0620fecdb7217",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_1382"
+  },
+  {
+    "item_id": "F-62b718e61c82c389",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_1382"
+  },
+  {
+    "item_id": "A-f3d26ee4d552b955",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "5fa0abc2d1b808ad7bba6f2988bebf9a3240563110cfdffe8d6a8254169c534d",
+    "record_id": "ragtruth_687"
+  },
+  {
+    "item_id": "A-4802d7fca929487c",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "cab3c6b2d4ebc2302ca784d563131433d005bb6d7107cac75e41f8fdd8a71d83",
+    "record_id": "ragtruth_687"
+  },
+  {
+    "item_id": "A-6ba51ef975eea184",
+    "conditions": [
+      "E8",
+      "E9"
+    ],
+    "answer_hash": "76c32ab107de0611843f3fcd2ec741e1e5c3ae6d540a715bf65d71c96f2a8f87",
+    "record_id": "ragtruth_687"
+  },
+  {
+    "item_id": "A-fc27960251f38661",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "233bc06b5942b7df4f1c921a7d7052c248d846d8d6656d183e954a555825e5c0",
+    "record_id": "ragtruth_687"
+  },
+  {
+    "item_id": "F-d89bb12104ccb279",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_687"
+  },
+  {
+    "item_id": "F-ce5c28aef267124e",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_687"
+  },
+  {
+    "item_id": "A-93a388579a0df453",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "78687f6c1a17ae97ef7725042baca4dddc6321bb1ea1a0e52ec5237a06af8f85",
+    "record_id": "ragtruth_13839"
+  },
+  {
+    "item_id": "A-d465f3d300c01455",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "976f5377f240315f63803b2cd4a7888ee2467fba39aceadd82a5f34585b999ac",
+    "record_id": "ragtruth_13839"
+  },
+  {
+    "item_id": "A-38ab49a27fe59eb0",
+    "conditions": [
+      "E8",
+      "E9",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "88c3209a6e97e002b4492ea3e5b8196569258b8c1f868cc8898ff1b75ef515bc",
+    "record_id": "ragtruth_13839"
+  },
+  {
+    "item_id": "F-c8b4c43b56c70842",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_13839"
+  },
+  {
+    "item_id": "F-7ad2387a0b916caa",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_13839"
+  },
+  {
+    "item_id": "A-617c91d99159ecb4",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "8837df933cb12ae7d856a15a01cbd5c85a8323958041f986aa99db885c69e237",
+    "record_id": "ragtruth_6306"
+  },
+  {
+    "item_id": "A-258c289f6b982f74",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "6a37df679c2213d9c959b6920db563065d118f65071362d565564d96e8e9d9ff",
+    "record_id": "ragtruth_6306"
+  },
+  {
+    "item_id": "A-874bac5df2e4b74b",
+    "conditions": [
+      "E8"
+    ],
+    "answer_hash": "ea1b7218e73b529adaa7a2ad382f2aa294b537a40b2ad190b7fc81dd9e3f40f8",
+    "record_id": "ragtruth_6306"
+  },
+  {
+    "item_id": "A-05aa7c31d5a8fbc7",
+    "conditions": [
+      "E9"
+    ],
+    "answer_hash": "bd9b717c689f7c66df4302d5e67cb0b1367517ad0c961c6d5c1bcbf21376d1f6",
+    "record_id": "ragtruth_6306"
+  },
+  {
+    "item_id": "A-50907b812a5d7d77",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "1738a8c1591c564f724473950eddf0ec3310a560a6e2e8680f92f2647ef454af",
+    "record_id": "ragtruth_6306"
+  },
+  {
+    "item_id": "F-913c11c57b840937",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_6306"
+  },
+  {
+    "item_id": "F-0d5d273b05f200d6",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_6306"
+  },
+  {
+    "item_id": "A-462bea7a11b6634f",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "56cefb9a11ebf85af9eefa3b956f6ebfc6e41a94a7a5bd0ad5b6f2a921e8bd1b",
+    "record_id": "ragtruth_2748"
+  },
+  {
+    "item_id": "A-a89f0f9548696cc2",
+    "conditions": [
+      "E4",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "18782121dbebf8fb55fafd5cff2f69958cf1e0761bb028e0f096994c144f5168",
+    "record_id": "ragtruth_2748"
+  },
+  {
+    "item_id": "A-de3ff3768fe71766",
+    "conditions": [
+      "E8",
+      "E9"
+    ],
+    "answer_hash": "17e4053031f6fd34c69e1e4b03f28b0fbf247dafe033b219d2bcdafc03d0d41a",
+    "record_id": "ragtruth_2748"
+  },
+  {
+    "item_id": "F-ca599093b6c9c14a",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_2748"
+  },
+  {
+    "item_id": "F-c33dfa3bdb7d1590",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_2748"
+  },
+  {
+    "item_id": "A-c0189d3a2c1a58e5",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "9bb6ee9ceba901a81016bc113f0fc3a40638d4874806d1cd5fe1b994cac6e32a",
+    "record_id": "ragtruth_14538"
+  },
+  {
+    "item_id": "A-f9acd9db0b531204",
+    "conditions": [
+      "E4",
+      "E8",
+      "E9"
+    ],
+    "answer_hash": "2386e03432a1d07c2a281100783f3bef4ed87abf63cc4ddeba3a3853a89c0d94",
+    "record_id": "ragtruth_14538"
+  },
+  {
+    "item_id": "A-6832b73bc4fc1904",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "180746847d55d17a71585488372986ab1986517a378bc2c32020e99ce5da1048",
+    "record_id": "ragtruth_14538"
+  },
+  {
+    "item_id": "F-1a2e25dd0b646c3d",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_14538"
+  },
+  {
+    "item_id": "F-a73599c54e42c13e",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_14538"
+  },
+  {
+    "item_id": "A-0eb28f621a7d8129",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "b5893a9a497842eb8b54bd07fc85d0c4d44c3108be021e62fd71461fde1c71bd",
+    "record_id": "ragtruth_9224"
+  },
+  {
+    "item_id": "A-75e29077b960f772",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "b37b13b3dbcb55980f7c28f12250f45afe818e9a408f65032462374b6130d465",
+    "record_id": "ragtruth_9224"
+  },
+  {
+    "item_id": "A-b2cd364e4dd1cf65",
+    "conditions": [
+      "E8"
+    ],
+    "answer_hash": "7f918483e850dc56dff5ec2424fa0c82e1c132bfbeec2ca1415225d889d3dc6b",
+    "record_id": "ragtruth_9224"
+  },
+  {
+    "item_id": "A-c427e5a160c6b141",
+    "conditions": [
+      "E9"
+    ],
+    "answer_hash": "a196fa4c8642b563c7eee2ffcc452fd6286f3f7f2793896590a09dca886edc63",
+    "record_id": "ragtruth_9224"
+  },
+  {
+    "item_id": "A-1dddc511944720aa",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "1ce6b49d70c0a3bf26fac17b9baeaec0827f9f0f44f6ea90764bea55f0c72f39",
+    "record_id": "ragtruth_9224"
+  },
+  {
+    "item_id": "F-da1ddc922033d6d2",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_9224"
+  },
+  {
+    "item_id": "F-1921abe660483537",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_9224"
+  },
+  {
+    "item_id": "A-31e3ce18c0ea65dc",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "dc347f02df2eb81f5e873b5a88f45910de05995bd635c6ae8e903a3c2bc25a0c",
+    "record_id": "ragtruth_2807"
+  },
+  {
+    "item_id": "A-d12fe953f345048f",
+    "conditions": [
+      "E4",
+      "E9",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "52ff88d746c62c4fe93694fa6924db1726c7fa123d504b21804827a02c0adec7",
+    "record_id": "ragtruth_2807"
+  },
+  {
+    "item_id": "A-0f1c88aa9a417981",
+    "conditions": [
+      "E8"
+    ],
+    "answer_hash": "f2c525f83c1f7c6319dcbccd7af7e5e1801f2b25cd680dc7165a1503a115141a",
+    "record_id": "ragtruth_2807"
+  },
+  {
+    "item_id": "F-6a883c0c90a96837",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_2807"
+  },
+  {
+    "item_id": "F-e24f0467f9e8a83a",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_2807"
+  },
+  {
+    "item_id": "A-c3663a3b5bb651ed",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "1a89e878706edb752a9f4a758adf51af27350d72e46d5c3ef6e645dd706fed6b",
+    "record_id": "ragtruth_13323"
+  },
+  {
+    "item_id": "A-691575e9249c1c72",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "00bec17782a014d6876c80d2c4757f8e03026ed211addb7f4fd725aee611e311",
+    "record_id": "ragtruth_13323"
+  },
+  {
+    "item_id": "A-71df968f14d474be",
+    "conditions": [
+      "E8",
+      "E9",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "e45e5842ba6a7c6920534a9b2551e7f8881f132d6e6608fefc14d1e6805b641b",
+    "record_id": "ragtruth_13323"
+  },
+  {
+    "item_id": "F-e8e33d0e62b7b0aa",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_13323"
+  },
+  {
+    "item_id": "F-7d4c720663532ddb",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_13323"
+  },
+  {
+    "item_id": "A-44b55417c83352b9",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "7ac3606445880ba34cc34822029ae1e7e79558180268d9becd7ac2a2b0d5077a",
+    "record_id": "ragtruth_8849"
+  },
+  {
+    "item_id": "A-7872380fafa1cc08",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "88e512142fadc8c3b05a0e28ffbd08f9bf77d570b573bc56d8222a94649f2fe4",
+    "record_id": "ragtruth_8849"
+  },
+  {
+    "item_id": "A-a81e90a6bb12f5a8",
+    "conditions": [
+      "E8"
+    ],
+    "answer_hash": "b71a01356ae5ccc70c1ad48dc48ed6cfd48cc6e4bda88929f7077fb29e816704",
+    "record_id": "ragtruth_8849"
+  },
+  {
+    "item_id": "A-48cd630fc46e4a7b",
+    "conditions": [
+      "E9",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "7c41fc514b61bbfab650afadb0c08e5527a8a84f6d60ac7177287ce30c89661e",
+    "record_id": "ragtruth_8849"
+  },
+  {
+    "item_id": "F-7f99c80db0c7b2e6",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_8849"
+  },
+  {
+    "item_id": "F-5b16084ed60bb506",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_8849"
+  },
+  {
+    "item_id": "A-47b78d57c90bdfe3",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "6a9d2b7e833b09e8339c66a83a0df0033cdb05ddf0efeb2daea08d09dbabbae5",
+    "record_id": "ragtruth_3880"
+  },
+  {
+    "item_id": "A-65f5bf0f5dff1000",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "e139323e2426949388d9c87832aa4fc5e1b1fbfd1255b324e7274c1808e29e28",
+    "record_id": "ragtruth_3880"
+  },
+  {
+    "item_id": "A-67f072569eca6a9e",
+    "conditions": [
+      "E8"
+    ],
+    "answer_hash": "a318f598c20038eee1e3b9cf0f7537649642edeeb3bf70be9cda35f6563a3ced",
+    "record_id": "ragtruth_3880"
+  },
+  {
+    "item_id": "A-58fae7b653840348",
+    "conditions": [
+      "E9"
+    ],
+    "answer_hash": "e178e8e154daae6c44621cf8bf19e8417bb5555cd852fcb52a03c688edb4a2f1",
+    "record_id": "ragtruth_3880"
+  },
+  {
+    "item_id": "A-9ab899ba2fc9ffdc",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "279e523a97b4159a5a08948c2e887b753325978b0690f19449b71f404937a299",
+    "record_id": "ragtruth_3880"
+  },
+  {
+    "item_id": "F-68f91fc3bb533b60",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_3880"
+  },
+  {
+    "item_id": "F-b662bc0f100b75a5",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_3880"
+  },
+  {
+    "item_id": "A-c0555279d1b9ba9c",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "97d66705c0238de83ee3ab328524ad8192de2e252d01a7d8bfe63913ef7a6f53",
+    "record_id": "ragtruth_13415"
+  },
+  {
+    "item_id": "A-e0255abcd31f8529",
+    "conditions": [
+      "E4",
+      "E8",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "8ea371b02b88f1f2725b5b3d9ac5a76ad27d175309d7dfe3bf458102de8c7c70",
+    "record_id": "ragtruth_13415"
+  },
+  {
+    "item_id": "A-cc85f153226352a3",
+    "conditions": [
+      "E9"
+    ],
+    "answer_hash": "743f8d71d206174dcbcfd1876bd77f793535a8f1ebd850fa70c573759c53a9bc",
+    "record_id": "ragtruth_13415"
+  },
+  {
+    "item_id": "F-ccc352d4c2d60157",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_13415"
+  },
+  {
+    "item_id": "F-67f41bd0e035d471",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_13415"
+  },
+  {
+    "item_id": "A-1fd9002ff8bcd320",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "82f26f866cc567c555d1abb31051bd6b21f77caf25baea7240d6873f09cfb8c2",
+    "record_id": "ragtruth_10897"
+  },
+  {
+    "item_id": "A-b9a76faf5a307e71",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "7ca61a176e1fec339f96bd43110e9a0d058c8955cc80b5270ff08f0a1f130e29",
+    "record_id": "ragtruth_10897"
+  },
+  {
+    "item_id": "A-2da117b21928f45b",
+    "conditions": [
+      "E8",
+      "E9"
+    ],
+    "answer_hash": "0019db177432fd9507ebed67b138d9cfec4f3f8c12bf006173808b807fdd5b44",
+    "record_id": "ragtruth_10897"
+  },
+  {
+    "item_id": "A-9f1da62276203ad6",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "666f80312e1daeff34f7b75ac21c18b0038b82e34713d2c04c7837a7557241eb",
+    "record_id": "ragtruth_10897"
+  },
+  {
+    "item_id": "F-2f58c94783174694",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_10897"
+  },
+  {
+    "item_id": "F-22b1fbf5d5cee4bd",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_10897"
+  },
+  {
+    "item_id": "A-b6d56039ea8931c7",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "f69db77c30b370b6e295e0cd169413ea248193361408c0a2156643eb427afb8c",
+    "record_id": "ragtruth_889"
+  },
+  {
+    "item_id": "A-e67ebbbe59911fc5",
+    "conditions": [
+      "E4"
+    ],
+    "answer_hash": "51ea520706f303205420705c6b7ecf90c9061120174b1c15088fe881e35a79b3",
+    "record_id": "ragtruth_889"
+  },
+  {
+    "item_id": "A-34cf1840c7e3774e",
+    "conditions": [
+      "E8",
+      "E9"
+    ],
+    "answer_hash": "f4e38b98124cd001c0874eb49dad1b5b7447185ca4f749e3df46963c2cbed258",
+    "record_id": "ragtruth_889"
+  },
+  {
+    "item_id": "A-285af4d7893766a3",
+    "conditions": [
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "0c81594096ba9dc53ec3eb3368a07494463c750fb27c736894885399efa973bb",
+    "record_id": "ragtruth_889"
+  },
+  {
+    "item_id": "F-67091f35c340f886",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_889"
+  },
+  {
+    "item_id": "F-b5883345d9a6042d",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_889"
+  },
+  {
+    "item_id": "A-25b9abcd7d87b4c7",
+    "conditions": [
+      "E1",
+      "E11"
+    ],
+    "answer_hash": "3a1ae04e21f65c5aa1a0239e7e7e83df69cd7aa03f323e2ab1038139a1fab84a",
+    "record_id": "ragtruth_16390"
+  },
+  {
+    "item_id": "A-cb1185a2a8e5af15",
+    "conditions": [
+      "E4",
+      "E8"
+    ],
+    "answer_hash": "e37cfc50fa8333d80911bddbe8f69357e42180062b9a26b73624820b68752b33",
+    "record_id": "ragtruth_16390"
+  },
+  {
+    "item_id": "A-1edb2b3a358825a7",
+    "conditions": [
+      "E9",
+      "MiniCheck-adapted"
+    ],
+    "answer_hash": "cd1298f9c731e2b90aa17bbd9ecf5cec7a5e6080ed44419f6e1f3c4dc7db84d1",
+    "record_id": "ragtruth_16390"
+  },
+  {
+    "item_id": "F-ca81f65467ce9743",
+    "extraction_variant": "phi",
+    "record_id": "ragtruth_16390"
+  },
+  {
+    "item_id": "F-3e80bf2c0d20cd2b",
+    "extraction_variant": "qwen3",
+    "record_id": "ragtruth_16390"
+  }
+]

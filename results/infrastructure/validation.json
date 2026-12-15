@@ -1,0 +1,229 @@
+{
+  "timestamp": "2026-12-05T22:27:32.574645+00:00",
+  "python_sources_parsed": 88,
+  "current_core_matches_smoke_source_snapshot": true,
+  "source_hashes": {
+    "critic/correction.py": true,
+    "critic/evidence_checker.py": true,
+    "critic/nli.py": true,
+    "critic/verification.py": true,
+    "critic/verifier.py": true,
+    "critic/__init__.py": true,
+    "generation/claim_extractor.py": true,
+    "generation/generator.py": true,
+    "generation/token_budget.py": true,
+    "generation/__init__.py": true,
+    "gpu/discovery.py": true,
+    "gpu/lifecycle.py": true,
+    "gpu/policy.py": true,
+    "gpu/telemetry.py": true,
+    "gpu/__init__.py": true,
+    "ingestion/chunker.py": true,
+    "ingestion/fiqa.py": true,
+    "ingestion/ragtruth.py": true,
+    "ingestion/__init__.py": true,
+    "retrieval/bm25.py": true,
+    "retrieval/dense_search.py": true,
+    "retrieval/hybrid.py": true,
+    "retrieval/reranker.py": true,
+    "retrieval/rrf.py": true,
+    "retrieval/__init__.py": true,
+    "pipeline/additional_retrieval.py": true,
+    "pipeline/baseline.py": true,
+    "pipeline/critic_rag.py": true,
+    "pipeline/paired.py": true,
+    "pipeline/retrieval_cache.py": true,
+    "pipeline/schemas.py": true,
+    "pipeline/spans.py": true,
+    "pipeline/__init__.py": true,
+    "evaluation/aggregate.py": true,
+    "evaluation/answer_metrics.py": true,
+    "evaluation/citation_metrics.py": true,
+    "evaluation/claim_metrics.py": true,
+    "evaluation/human_annotations.py": true,
+    "evaluation/independent.py": true,
+    "evaluation/paired_metrics.py": true,
+    "evaluation/retrieval_metrics.py": true,
+    "evaluation/run_summary.py": true,
+    "evaluation/semantic_citations.py": true,
+    "evaluation/statistical_tests.py": true,
+    "evaluation/__init__.py": true,
+    "experiments/ablations.py": true,
+    "experiments/calculate_metrics.py": true,
+    "experiments/export_run.py": true,
+    "experiments/freeze_protocol.py": true,
+    "experiments/model_comparison.py": true,
+    "experiments/qualify_encoders.py": true,
+    "experiments/run_baseline.py": true,
+    "experiments/run_critic.py": true,
+    "experiments/run_extension.py": true,
+    "experiments/run_paired.py": true,
+    "experiments/run_rag.py": true,
+    "experiments/sampling.py": true,
+    "experiments/storage.py": true,
+    "experiments/__init__.py": true
+  },
+  "documentation_file_links": [
+    {
+      "document": "README.md",
+      "target": "docs/PHASE1_IMPLEMENTATION_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/SMOKE_TEST_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/REPRODUCIBILITY.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/METHODOLOGY.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ISSUE_RESOLUTION_MATRIX.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/REPRODUCIBILITY.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/EXPERIMENT_LOG.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ERROR_ANALYSIS.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/RESEARCH_LOG.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/project_guide.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/CriticRAG_Project_Guide.pdf",
+      "exists": true
+    },
+    {
+      "document": "docs\\EXISTING_PROJECT_AUDIT.md",
+      "target": "PROBLEM_ANALYSIS.md",
+      "exists": true
+    },
+    {
+      "document": "docs\\EXISTING_PROJECT_AUDIT.md",
+      "target": "IMPLEMENTATION_PLAN.md",
+      "exists": true
+    },
+    {
+      "document": "docs\\EXISTING_PROJECT_AUDIT.md",
+      "target": "HARDWARE_INVENTORY.md",
+      "exists": true
+    },
+    {
+      "document": "docs\\IMPLEMENTATION_PLAN.md",
+      "target": "PROBLEM_ANALYSIS.md",
+      "exists": true
+    },
+    {
+      "document": "docs\\PHASE1_IMPLEMENTATION_REPORT.md",
+      "target": "PHASE1_FILE_INVENTORY.txt",
+      "exists": true
+    },
+    {
+      "document": "docs\\PHASE1_IMPLEMENTATION_REPORT.md",
+      "target": "ISSUE_RESOLUTION_MATRIX.md",
+      "exists": true
+    },
+    {
+      "document": "docs\\PHASE1_IMPLEMENTATION_REPORT.md",
+      "target": "SMOKE_TEST_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "docs\\PHASE1_IMPLEMENTATION_REPORT.md",
+      "target": "REPRODUCIBILITY.md",
+      "exists": true
+    },
+    {
+      "document": "docs\\PROBLEM_ANALYSIS.md",
+      "target": "ISSUE_RESOLUTION_MATRIX.md",
+      "exists": true
+    }
+  ],
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'configs/dataset.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'configs/retrieval.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'critic/correction.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'experiments/ablations.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'experiments/calculate_metrics.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'experiments/model_comparison.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'experiments/run_baseline.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'experiments/run_critic.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'experiments/run_rag.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'generation/generator.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'ingestion/fiqa.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'pipeline/critic_rag.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'pyproject.toml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'retrieval/bm25.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'retrieval/dense_search.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'retrieval/hybrid.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'retrieval/reranker.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'retrieval/rrf.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'test_verifier_model.py', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--exit-code",
+        "--",
+        "results/metrics",
+        "results/raw",
+        "data/raw"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "executed_test_evidence": {
+    "offline": {
+      "command": ".venv/Scripts/python.exe -m pytest -q",
+      "passed": 33,
+      "skipped": 2,
+      "failed": 0,
+      "warnings": 1,
+      "seconds": 8.64
+    },
+    "cuda": {
+      "command": "CRITICRAG_TEST_GPU=1 .venv/Scripts/python.exe -m pytest tests/test_gpu_retrieval.py -q",
+      "passed": 2,
+      "skipped": 0,
+      "failed": 0,
+      "seconds": 2.13
+    },
+    "note": "These test results were observed in the session before this final static validation; this script does not rerun tests or inference."
+  },
+  "powershell_source_parse": {
+    "files": 5,
+    "passed": true,
+    "note": "Observed separately using System.Management.Automation.Language.Parser.ParseFile on all five scripts; no services launched."
+  },
+  "passed": true
+}

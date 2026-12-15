@@ -1,0 +1,1207 @@
+{
+  "hardware": {
+    "timestamp": "2026-12-06T07:34:15.620493+00:00",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+    "os": "Windows-10-10.0.26300-SP0",
+    "gpus": [
+      {
+        "index": "0",
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "uuid": "GPU-2f52a94c-6c60-edb1-5816-452b89d3d5a0",
+        "memory_total_mib": "6144",
+        "memory_used_mib": "245",
+        "utilization_percent": "0",
+        "driver": "610.60",
+        "compute_capability": "8.6"
+      }
+    ],
+    "torch": "2.7.1+cu128",
+    "torch_cuda_build": "12.8",
+    "cuda_available": true,
+    "cuda_count": 1,
+    "ram": {
+      "total": 16849256448,
+      "available": 2873868288,
+      "percent": 82.9,
+      "used": 13975388160,
+      "free": 2873868288
+    },
+    "disk": {
+      "total": 483211079680,
+      "used": 427834126336,
+      "free": 55376953344
+    }
+  },
+  "cases": [
+    {
+      "name": "entailment",
+      "premise": "Acme was founded in 2010.",
+      "hypothesis": "Acme was founded in 2010.",
+      "expected": "SUPPORTED",
+      "legacy": {
+        "verdict": "SUPPORTED",
+        "max_entailment": 0.9963904023170471,
+        "max_contradiction": 0.00011140348215121776,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 6,
+            "quote": "Acme was founded in 2010.",
+            "contradiction": 0.00011140348215121776,
+            "entailment": 0.9963904023170471,
+            "neutral": 0.0034981726203113794
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.00011140348215121776,
+        "entailment": 0.9963904023170471,
+        "neutral": 0.0034981726203113794
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Acme was founded in 2010.[SEP] Acme was founded in 2010.[SEP]",
+      "standard_decoded": "[CLS] Acme was founded in 2010.[SEP] Acme was founded in 2010.[SEP]"
+    },
+    {
+      "name": "contradiction",
+      "premise": "Acme was founded in 2010.",
+      "hypothesis": "Acme was founded in 1998.",
+      "expected": "CONTRADICTED",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 7.191440818132833e-05,
+        "max_contradiction": 0.9997534155845642,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 6,
+            "quote": "Acme was founded in 2010.",
+            "contradiction": 0.9997534155845642,
+            "entailment": 7.191440818132833e-05,
+            "neutral": 0.0001746781199472025
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.9997534155845642,
+        "entailment": 7.191440818132833e-05,
+        "neutral": 0.0001746781199472025
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Acme was founded in 2010.[SEP] Acme was founded in 1998.[SEP]",
+      "standard_decoded": "[CLS] Acme was founded in 2010.[SEP] Acme was founded in 1998.[SEP]"
+    },
+    {
+      "name": "neutral",
+      "premise": "Acme sells storage.",
+      "hypothesis": "Acme employs 20 people.",
+      "expected": "UNSUPPORTED",
+      "legacy": {
+        "verdict": "UNSUPPORTED",
+        "max_entailment": 5.549218985834159e-05,
+        "max_contradiction": 0.0002187311474699527,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 4,
+            "quote": "Acme sells storage.",
+            "contradiction": 0.0002187311474699527,
+            "entailment": 5.549218985834159e-05,
+            "neutral": 0.9997257590293884
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.0002187311474699527,
+        "entailment": 5.549218985834159e-05,
+        "neutral": 0.9997257590293884
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Acme sells storage.[SEP] Acme employs 20 people.[SEP]",
+      "standard_decoded": "[CLS] Acme sells storage.[SEP] Acme employs 20 people.[SEP]"
+    },
+    {
+      "name": "numerical",
+      "premise": "Revenue was $5 million in 2020.",
+      "hypothesis": "Revenue was $8 million in 2020.",
+      "expected": "CONTRADICTED",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 7.421914051519707e-05,
+        "max_contradiction": 0.9996883869171143,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 8,
+            "quote": "Revenue was $5 million in 2020.",
+            "contradiction": 0.9996883869171143,
+            "entailment": 7.421914051519707e-05,
+            "neutral": 0.00023743284691590816
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.9996883869171143,
+        "entailment": 7.421914051519707e-05,
+        "neutral": 0.00023743284691590816
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Revenue was $5 million in 2020.[SEP] Revenue was $8 million in 2020.[SEP]",
+      "standard_decoded": "[CLS] Revenue was $5 million in 2020.[SEP] Revenue was $8 million in 2020.[SEP]"
+    },
+    {
+      "name": "negation",
+      "premise": "The fund does not charge an exit fee.",
+      "hypothesis": "The fund charges an exit fee.",
+      "expected": "CONTRADICTED",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 6.764469435438514e-05,
+        "max_contradiction": 0.9997878670692444,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 9,
+            "quote": "The fund does not charge an exit fee.",
+            "contradiction": 0.9997878670692444,
+            "entailment": 6.764469435438514e-05,
+            "neutral": 0.0001444929512217641
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.9997878670692444,
+        "entailment": 6.764469435438514e-05,
+        "neutral": 0.0001444929512217641
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] The fund does not charge an exit fee.[SEP] The fund charges an exit fee.[SEP]",
+      "standard_decoded": "[CLS] The fund does not charge an exit fee.[SEP] The fund charges an exit fee.[SEP]"
+    },
+    {
+      "name": "entity_mismatch",
+      "premise": "Acme has 20 staff. Beta has 5 staff.",
+      "hypothesis": "Beta has 20 staff.",
+      "expected": "CONTRADICTED",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 0.00011902496044058353,
+        "max_contradiction": 0.9996465444564819,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 10,
+            "quote": "Acme has 20 staff. Beta has 5 staff.",
+            "contradiction": 0.9996465444564819,
+            "entailment": 0.00011902496044058353,
+            "neutral": 0.00023435316688846797
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.9996465444564819,
+        "entailment": 0.00011902496044058353,
+        "neutral": 0.00023435316688846797
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Acme has 20 staff. Beta has 5 staff.[SEP] Beta has 20 staff.[SEP]",
+      "standard_decoded": "[CLS] Acme has 20 staff. Beta has 5 staff.[SEP] Beta has 20 staff.[SEP]"
+    },
+    {
+      "name": "conditional",
+      "premise": "If profits increase, the board may pay a dividend.",
+      "hypothesis": "The board paid a dividend.",
+      "expected": "UNSUPPORTED",
+      "legacy": {
+        "verdict": "UNSUPPORTED",
+        "max_entailment": 0.0007550764130428433,
+        "max_contradiction": 0.0034527182579040527,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 11,
+            "quote": "If profits increase, the board may pay a dividend.",
+            "contradiction": 0.0034527182579040527,
+            "entailment": 0.0007550764130428433,
+            "neutral": 0.9957921504974365
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.0034527182579040527,
+        "entailment": 0.0007550764130428433,
+        "neutral": 0.9957921504974365
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] If profits increase, the board may pay a dividend.[SEP] The board paid a dividend.[SEP]",
+      "standard_decoded": "[CLS] If profits increase, the board may pay a dividend.[SEP] The board paid a dividend.[SEP]"
+    },
+    {
+      "name": "financial",
+      "premise": "Equity equals assets minus liabilities.",
+      "hypothesis": "Equity is the residual after subtracting liabilities from assets.",
+      "expected": "SUPPORTED",
+      "legacy": {
+        "verdict": "SUPPORTED",
+        "max_entailment": 0.9934874773025513,
+        "max_contradiction": 0.00012305474956519902,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 6,
+            "quote": "Equity equals assets minus liabilities.",
+            "contradiction": 0.00012305474956519902,
+            "entailment": 0.9934874773025513,
+            "neutral": 0.006389511749148369
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.00012305474956519902,
+        "entailment": 0.9934874773025513,
+        "neutral": 0.006389511749148369
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Equity equals assets minus liabilities.[SEP] Equity is the residual after subtracting liabilities from assets.[SEP]",
+      "standard_decoded": "[CLS] Equity equals assets minus liabilities.[SEP] Equity is the residual after subtracting liabilities from assets.[SEP]"
+    },
+    {
+      "name": "irrelevant",
+      "premise": "Bananas are yellow.",
+      "hypothesis": "Acme has 20 staff.",
+      "expected": "UNSUPPORTED",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 0.0004837599990423769,
+        "max_contradiction": 0.9990367889404297,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 4,
+            "quote": "Bananas are yellow.",
+            "contradiction": 0.9990367889404297,
+            "entailment": 0.0004837599990423769,
+            "neutral": 0.0004795217828359455
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.9990367889404297,
+        "entailment": 0.0004837599990423769,
+        "neutral": 0.0004795217828359455
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Bananas are yellow.[SEP] Acme has 20 staff.[SEP]",
+      "standard_decoded": "[CLS] Bananas are yellow.[SEP] Acme has 20 staff.[SEP]"
+    },
+    {
+      "name": "multi_document",
+      "premise": "Acme owns Beta.\n\nBeta is located in Paris.",
+      "hypothesis": "Acme owns a company located in Paris.",
+      "expected": "SUPPORTED",
+      "legacy": {
+        "verdict": "SUPPORTED",
+        "max_entailment": 0.9921326041221619,
+        "max_contradiction": 0.0001545344857731834,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 10,
+            "quote": "Acme owns Beta.\n\nBeta is located in Paris.",
+            "contradiction": 0.0001545344857731834,
+            "entailment": 0.9921326041221619,
+            "neutral": 0.0077129388228058815
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.0001545344857731834,
+        "entailment": 0.9921326041221619,
+        "neutral": 0.0077129388228058815
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Acme owns Beta. Beta is located in Paris.[SEP] Acme owns a company located in Paris.[SEP]",
+      "standard_decoded": "[CLS] Acme owns Beta. Beta is located in Paris.[SEP] Acme owns a company located in Paris.[SEP]"
+    },
+    {
+      "name": "qualified",
+      "premise": "Some funds may charge fees.",
+      "hypothesis": "All funds charge fees.",
+      "expected": "UNSUPPORTED",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 3.729995296453126e-05,
+        "max_contradiction": 0.9992882609367371,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 6,
+            "quote": "Some funds may charge fees.",
+            "contradiction": 0.9992882609367371,
+            "entailment": 3.729995296453126e-05,
+            "neutral": 0.0006744490819983184
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.9992882609367371,
+        "entailment": 3.729995296453126e-05,
+        "neutral": 0.0006744490819983184
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Some funds may charge fees.[SEP] All funds charge fees.[SEP]",
+      "standard_decoded": "[CLS] Some funds may charge fees.[SEP] All funds charge fees.[SEP]"
+    },
+    {
+      "name": "temporal",
+      "premise": "Revenue was $5 million in 2020 and $8 million in 2021.",
+      "hypothesis": "Revenue was $5 million in 2021.",
+      "expected": "CONTRADICTED",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 0.0008376114419661462,
+        "max_contradiction": 0.9975457787513733,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 14,
+            "quote": "Revenue was $5 million in 2020 and $8 million in 2021.",
+            "contradiction": 0.9975457787513733,
+            "entailment": 0.0008376114419661462,
+            "neutral": 0.001616581343114376
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.9975457787513733,
+        "entailment": 0.0008376114419661462,
+        "neutral": 0.001616581343114376
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Revenue was $5 million in 2020 and $8 million in 2021.[SEP] Revenue was $5 million in 2021.[SEP]",
+      "standard_decoded": "[CLS] Revenue was $5 million in 2020 and $8 million in 2021.[SEP] Revenue was $5 million in 2021.[SEP]"
+    },
+    {
+      "name": "neutral_distractor",
+      "premise": "Acme was founded in 2010.\n\nOranges contain vitamin C.",
+      "hypothesis": "Acme was founded in 2010.",
+      "expected": "SUPPORTED",
+      "legacy": {
+        "verdict": "SUPPORTED",
+        "max_entailment": 0.9839622974395752,
+        "max_contradiction": 0.0019394165137782693,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 12,
+            "quote": "Acme was founded in 2010.\n\nOranges contain vitamin C.",
+            "contradiction": 0.0019394165137782693,
+            "entailment": 0.9839622974395752,
+            "neutral": 0.014098331332206726
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.0019394165137782693,
+        "entailment": 0.9839622974395752,
+        "neutral": 0.014098331332206726
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Acme was founded in 2010. Oranges contain vitamin C.[SEP] Acme was founded in 2010.[SEP]",
+      "standard_decoded": "[CLS] Acme was founded in 2010. Oranges contain vitamin C.[SEP] Acme was founded in 2010.[SEP]"
+    },
+    {
+      "name": "conflicting_sources",
+      "premise": "Source A says Acme was founded in 2010. Source B says Acme was founded in 1998.",
+      "hypothesis": "Acme was founded in 2010.",
+      "expected": "UNCERTAIN",
+      "legacy": {
+        "verdict": "UNCERTAIN",
+        "max_entailment": 0.21515236794948578,
+        "max_contradiction": 0.4706507623195648,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 18,
+            "quote": "Source A says Acme was founded in 2010. Source B says Acme was founded in 1998.",
+            "contradiction": 0.4706507623195648,
+            "entailment": 0.21515236794948578,
+            "neutral": 0.3141968548297882
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.4706507623195648,
+        "entailment": 0.21515236794948578,
+        "neutral": 0.3141968548297882
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Source A says Acme was founded in 2010. Source B says Acme was founded in 1998.[SEP] Acme was founded in 2010.[SEP]",
+      "standard_decoded": "[CLS] Source A says Acme was founded in 2010. Source B says Acme was founded in 1998.[SEP] Acme was founded in 2010.[SEP]"
+    }
+  ],
+  "real_claim_checks": [
+    {
+      "id": "fiqa_dev_5508",
+      "claim_id": "C-6a4a5afd773936b1049cb1f2",
+      "premise": " Shareholders' equity is the amount invested by shareholders.\n\n Usually an increase in an asset.\n\nShareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders.\n\n So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants).\n\n Shareholder's Equity is neither an asset nor a liability: it is used to purchase assets and to reduce liabilities, and is simply a measure of assets minus liabilities that is necessary to make the accounting equation balance: Since the book value of stocks doesn't change that often (because it represents the price the company sold it for, not the current value on the stock market, and would therefore only change when there were new share issues), almost all changes in total assets or in total liabilities are reflected in Retained Earnings.",
+      "hypothesis": "Shareholders' equity in a balance sheet represents the amount invested by shareholders.",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 6.911713717272505e-05,
+        "max_contradiction": 0.9997771382331848,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 257,
+            "quote": "Shareholders' equity is the amount invested by shareholders.\n\n Usually an increase in an asset.\n\nShareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders.\n\n So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants).\n\n Shareholder's Equity is neither an asset nor a liability: it is used to purchase assets and to reduce liabilities, and is simply a measure of assets minus liabilities that is necessary to make the accounting equation balance: Since the book value of stocks doesn't change that often (because it represents the price the company sold it for, not the current value on the stock market, and would therefore only change when there were new share issues), almost all changes in total assets or in total liabilities are reflected in Retained Earnings.",
+            "contradiction": 0.9997771382331848,
+            "entailment": 6.911713717272505e-05,
+            "neutral": 0.0001537994248792529
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.9997771382331848,
+        "entailment": 6.911713717272505e-05,
+        "neutral": 0.0001537994248792529
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Shareholders' equity is the amount invested by shareholders. Usually an increase in an asset. Shareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders. So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants). Shareholder's Equity is neither an asset nor a liability: it is used to purchase assets and to reduce liabilities, and is simply a measure of assets minus liabilities that is necessary to make the accounting equation balance: Since the book value of stocks doesn't change that often (because it represents the price the company sold it for, not the current value on the stock market, and would therefore only change when there were new share issues), almost all changes in total assets or in total liabilities are reflected in Retained Earnings.[SEP] Shareholders' equity in a balance sheet represents the amount invested by shareholders.[SEP]",
+      "standard_decoded": "[CLS] Shareholders' equity is the amount invested by shareholders. Usually an increase in an asset. Shareholder's Equity consists of two main things: The initial capitalization of the company (when the shares were first sold, plus extra share issues) and retained earnings, which is the amount of money the company has made over and above capitalization, which has not been re-distributed back to shareholders. So yes, it is the firm's total equity financing-- the initial capitalization is the equity that was put into the company when it was founded plus subsequent increases in equity due to share issues, and retained earnings is the increase in equity that has occurred since then which has not yet been re-distributed to shareholders (though it belongs to them, as the residual claimants). Shareholder's Equity is neither an asset nor a liability: it is used to purchase assets and to reduce liabilities, and is simply a measure of assets minus liabilities that is necessary to make the accounting equation balance: Since the book value of stocks doesn't change that often (because it represents the price the company sold it for, not the current value on the stock market, and would therefore only change when there were new share issues), almost all changes in total assets or in total liabilities are reflected in Retained Earnings.[SEP] Shareholders' equity in a balance sheet represents the amount invested by shareholders.[SEP]"
+    },
+    {
+      "id": "fiqa_dev_4670",
+      "claim_id": "C-4f7f660701011f063bdf0439",
+      "premise": "Buy an accounting for MBA's book and go through that.\n\n  I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is.",
+      "hypothesis": "Everyone should know the basics of accounting.",
+      "legacy": {
+        "verdict": "UNSUPPORTED",
+        "max_entailment": 0.00981375202536583,
+        "max_contradiction": 0.0015204902738332748,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 59,
+            "quote": "Buy an accounting for MBA's book and go through that.\n\n  I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is.",
+            "contradiction": 0.0015204902738332748,
+            "entailment": 0.00981375202536583,
+            "neutral": 0.9886658191680908
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.0015204902738332748,
+        "entailment": 0.00981375202536583,
+        "neutral": 0.9886658191680908
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Buy an accounting for MBA's book and go through that. I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is.[SEP] Everyone should know the basics of accounting.[SEP]",
+      "standard_decoded": "[CLS] Buy an accounting for MBA's book and go through that. I can't see how you can even wrap your head around most of the articles in FT or in the Economist if you don't know what a balance sheet, income statement, cashflow statement or statement of shareholders equity is.[SEP] Everyone should know the basics of accounting.[SEP]"
+    },
+    {
+      "id": "fiqa_dev_10061",
+      "claim_id": "C-4c4f12be2ea3c02af8a83b27",
+      "premise": " So the shares outstanding (and market cap) for a company are set regardless of how many exchanges the stock is listed on.\n\n  The company typically indicates the number of shares outstanding in its financial statements.\n\nThey don't have to track each other, it could just be listed on more than one exchange.\n\n  The price on one exchange does not have to match or track the price on the other exchange.\n\n This is actually quite common, as many companies are listed on two or more exchanges around the world.",
+      "hypothesis": "Companies may choose to be listed on multiple exchanges to increase their liquidity.",
+      "legacy": {
+        "verdict": "UNSUPPORTED",
+        "max_entailment": 0.0003430091601330787,
+        "max_contradiction": 4.208421160001308e-05,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 99,
+            "quote": "So the shares outstanding (and market cap) for a company are set regardless of how many exchanges the stock is listed on.\n\n  The company typically indicates the number of shares outstanding in its financial statements.\n\nThey don't have to track each other, it could just be listed on more than one exchange.\n\n  The price on one exchange does not have to match or track the price on the other exchange.\n\n This is actually quite common, as many companies are listed on two or more exchanges around the world.",
+            "contradiction": 4.208421160001308e-05,
+            "entailment": 0.0003430091601330787,
+            "neutral": 0.999614953994751
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 4.208421160001308e-05,
+        "entailment": 0.0003430091601330787,
+        "neutral": 0.999614953994751
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] So the shares outstanding (and market cap) for a company are set regardless of how many exchanges the stock is listed on. The company typically indicates the number of shares outstanding in its financial statements. They don't have to track each other, it could just be listed on more than one exchange. The price on one exchange does not have to match or track the price on the other exchange. This is actually quite common, as many companies are listed on two or more exchanges around the world.[SEP] Companies may choose to be listed on multiple exchanges to increase their liquidity.[SEP]",
+      "standard_decoded": "[CLS] So the shares outstanding (and market cap) for a company are set regardless of how many exchanges the stock is listed on. The company typically indicates the number of shares outstanding in its financial statements. They don't have to track each other, it could just be listed on more than one exchange. The price on one exchange does not have to match or track the price on the other exchange. This is actually quite common, as many companies are listed on two or more exchanges around the world.[SEP] Companies may choose to be listed on multiple exchanges to increase their liquidity.[SEP]"
+    },
+    {
+      "id": "fiqa_dev_505",
+      "claim_id": "C-a6d635bd125519c2d92ac584",
+      "premise": "  Hedge funds are private investment funds with limited access, and are subject to fewer regulations.",
+      "hypothesis": "Hedge funds are private investment funds with limited access and are subject to fewer regulations.",
+      "legacy": {
+        "verdict": "SUPPORTED",
+        "max_entailment": 0.9866456389427185,
+        "max_contradiction": 0.0011515396181493998,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 17,
+            "quote": "Hedge funds are private investment funds with limited access, and are subject to fewer regulations.",
+            "contradiction": 0.0011515396181493998,
+            "entailment": 0.9866456389427185,
+            "neutral": 0.01220290083438158
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.0011515396181493998,
+        "entailment": 0.9866456389427185,
+        "neutral": 0.01220290083438158
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] Hedge funds are private investment funds with limited access, and are subject to fewer regulations.[SEP] Hedge funds are private investment funds with limited access and are subject to fewer regulations.[SEP]",
+      "standard_decoded": "[CLS] Hedge funds are private investment funds with limited access, and are subject to fewer regulations.[SEP] Hedge funds are private investment funds with limited access and are subject to fewer regulations.[SEP]"
+    },
+    {
+      "id": "fiqa_dev_7838",
+      "claim_id": "C-ce06f3dfbec4926bc9fbee2c",
+      "premise": " I have successfully done exactly what you're proposing earlier this year, transferring most of the value from my employer's group personal pension scheme - also Aviva!\n\n The best you can do (and what I would recommend, although of course this post isn't Advice) is to transfer the pensions to a personal pension, for example a SIPP, wherein you will be able to control where the money is invested.",
+      "hypothesis": "To put borrowed money into an SIPP, you need to ensure the SIPP provider allows for \"Execution Only\" transfers from your existing pension scheme.",
+      "legacy": {
+        "verdict": "UNCERTAIN",
+        "max_entailment": 0.00022579816868528724,
+        "max_contradiction": 0.6665688753128052,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 83,
+            "quote": "I have successfully done exactly what you're proposing earlier this year, transferring most of the value from my employer's group personal pension scheme - also Aviva!\n\n The best you can do (and what I would recommend, although of course this post isn't Advice) is to transfer the pensions to a personal pension, for example a SIPP, wherein you will be able to control where the money is invested.",
+            "contradiction": 0.6665688753128052,
+            "entailment": 0.00022579816868528724,
+            "neutral": 0.33320531249046326
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.6665688753128052,
+        "entailment": 0.00022579816868528724,
+        "neutral": 0.33320531249046326
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] I have successfully done exactly what you're proposing earlier this year, transferring most of the value from my employer's group personal pension scheme - also Aviva! The best you can do (and what I would recommend, although of course this post isn't Advice) is to transfer the pensions to a personal pension, for example a SIPP, wherein you will be able to control where the money is invested.[SEP] To put borrowed money into an SIPP, you need to ensure the SIPP provider allows for \"Execution Only\" transfers from your existing pension scheme.[SEP]",
+      "standard_decoded": "[CLS] I have successfully done exactly what you're proposing earlier this year, transferring most of the value from my employer's group personal pension scheme - also Aviva! The best you can do (and what I would recommend, although of course this post isn't Advice) is to transfer the pensions to a personal pension, for example a SIPP, wherein you will be able to control where the money is invested.[SEP] To put borrowed money into an SIPP, you need to ensure the SIPP provider allows for \"Execution Only\" transfers from your existing pension scheme.[SEP]"
+    },
+    {
+      "id": "ragtruth_8655",
+      "claim_id": "C-1e5324adcaf5b467b58c42a0",
+      "premise": "{\"address\": \"120 Santa Barbara St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": false, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": false, \"RestaurantsGoodForGroups\": true, \"RestaurantsReservations\": null, \"RestaurantsTakeOut\": false, \"WiFi\": null}, \"business_stars\": 4.5, \"categories\": \"Wine Bars, Arts & Entertainment, Wine Tasting Room, Nightlife, Bars, Food, Wineries\", \"city\": \"Santa Barbara\", \"hours\": {\"Friday\": \"12:0-22:0\", \"Monday\": \"12:0-20:0\", \"Saturday\": \"12:0-22:0\", \"Sunday\": \"12:0-20:0\", \"Thursday\": \"12:0-20:0\", \"Tuesday\": \"12:0-20:0\", \"Wednesday\": \"12:0-20:0\"}, \"name\": \"Fox Wine\", \"review_info\": [{\"review_date\": \"2022-01-17 07:39:15\", \"review_stars\": 2.0, \"review_text\": \"Terrible experience at Fox, and Yelp let me down on this one.\n\n  2 tastings offered.\n\n Fox Wines are $15 for 5 wine tasting /8 options.\n\n A literal splash in the glass.\n\n Even if we got a legitimate taste, we'd have put them in the dpit bucket.\n\n Walk on by!\"}, {\"review_date\": \"2022-01-17 00:40:59\", \"review_stars\": 2.0, \"review_text\": \"Very disappointing.\n\n  I chose the Blair Fox tasting and my husband did the Fox & Co.\n\n  The temperature of the viognier was too warm.\n\n  I know it is a tasting, but they should at least give you enough to taste.\n\n She turned at least 6 people away and was not friendly.\n\n The last time I was there I was also rushed through my glass, and this same staff member said I needed to finish it within 15 minutes (I ended up returning the glass to her before they closed).\n\n I'm surprised that on a Friday night so many people were turned away way sooner than closing.\n\n I work in the industry, and I've never heard of last call being so early.",
+      "hypothesis": "Fox Wine is a wine bar and tasting room located in Santa Barbara, California.",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 0.01388712041079998,
+        "max_contradiction": 0.911651611328125,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 493,
+            "quote": "{\"address\": \"120 Santa Barbara St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": false, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": false, \"RestaurantsGoodForGroups\": true, \"RestaurantsReservations\": null, \"RestaurantsTakeOut\": false, \"WiFi\": null}, \"business_stars\": 4.5, \"categories\": \"Wine Bars, Arts & Entertainment, Wine Tasting Room, Nightlife, Bars, Food, Wineries\", \"city\": \"Santa Barbara\", \"hours\": {\"Friday\": \"12:0-22:0\", \"Monday\": \"12:0-20:0\", \"Saturday\": \"12:0-22:0\", \"Sunday\": \"12:0-20:0\", \"Thursday\": \"12:0-20:0\", \"Tuesday\": \"12:0-20:0\", \"Wednesday\": \"12:0-20:0\"}, \"name\": \"Fox Wine\", \"review_info\": [{\"review_date\": \"2022-01-17 07:39:15\", \"review_stars\": 2.0, \"review_text\": \"Terrible experience at Fox, and Yelp let me down on this one.\n\n  2 tastings offered.\n\n Fox Wines are $15 for 5 wine tasting /8 options.\n\n A literal splash in the glass.\n\n Even if we got a legitimate taste, we'd have put them in the dpit bucket.\n\n Walk on by!\"}, {\"review_date\": \"2022-01-17 00:40:59\", \"review_stars\": 2.0, \"review_text\": \"Very disappointing.\n\n  I chose the Blair Fox tasting and my husband did",
+            "contradiction": 0.911651611328125,
+            "entailment": 0.01388712041079998,
+            "neutral": 0.07446130365133286
+          },
+          {
+            "token_start": 429,
+            "token_end": 620,
+            "quote": " them in the dpit bucket.\n\n Walk on by!\"}, {\"review_date\": \"2022-01-17 00:40:59\", \"review_stars\": 2.0, \"review_text\": \"Very disappointing.\n\n  I chose the Blair Fox tasting and my husband did the Fox & Co.\n\n  The temperature of the viognier was too warm.\n\n  I know it is a tasting, but they should at least give you enough to taste.\n\n She turned at least 6 people away and was not friendly.\n\n The last time I was there I was also rushed through my glass, and this same staff member said I needed to finish it within 15 minutes (I ended up returning the glass to her before they closed).\n\n I'm surprised that on a Friday night so many people were turned away way sooner than closing.\n\n I work in the industry, and I've never heard of last call being so early.",
+            "contradiction": 0.0001367280347039923,
+            "entailment": 0.0006910414667800069,
+            "neutral": 0.9991722106933594
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api": "not run: exceeds 512; no truncation"
+    },
+    {
+      "id": "ragtruth_14078",
+      "claim_id": "C-45deec3c105fb84a7da1effb",
+      "premise": "{\"passages\": \"passage 1:Home Remedies to make Hair Grow Faster.\n\n • Regular hot oil massage (at least once a week) serves as a highly effective home treatment for hair growth as it improves blood circulation and nourishes the hair shafts.\n\n Massaging promotes blood flow to the scalp, which in turn stimulates the hair follicles.\n\n In addition, deep condition your hair once a week with a hot oil treatment or deep conditioning hair mask.\n\n 1  Apply the oil (preferably warm) or conditioner to your hair.2  Gently rub your fingers on your scalp in a circular motion for three to five minutes.\n\n Apply it on your hair and scalp and leave it on for half an hour.\n\n 2  Finally, rinse it out and shampoo your hair as usual.\n\n 3  Apply a mixture of two egg yolks and two tablespoons of extra-virgin olive oil on your scalp.\n\n 4  Leave it on for 15 to 20 minutes.\\n\\n\", \"question\": \"how to make your hair grow longer with home remedies\"}",
+      "hypothesis": "To make your hair grow longer, perform a hot oil massage regularly.",
+      "legacy": {
+        "verdict": "SUPPORTED",
+        "max_entailment": 0.9910673499107361,
+        "max_contradiction": 0.00022957741748541594,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 204,
+            "quote": "{\"passages\": \"passage 1:Home Remedies to make Hair Grow Faster.\n\n • Regular hot oil massage (at least once a week) serves as a highly effective home treatment for hair growth as it improves blood circulation and nourishes the hair shafts.\n\n Massaging promotes blood flow to the scalp, which in turn stimulates the hair follicles.\n\n In addition, deep condition your hair once a week with a hot oil treatment or deep conditioning hair mask.\n\n 1  Apply the oil (preferably warm) or conditioner to your hair.2  Gently rub your fingers on your scalp in a circular motion for three to five minutes.\n\n Apply it on your hair and scalp and leave it on for half an hour.\n\n 2  Finally, rinse it out and shampoo your hair as usual.\n\n 3  Apply a mixture of two egg yolks and two tablespoons of extra-virgin olive oil on your scalp.\n\n 4  Leave it on for 15 to 20 minutes.\\n\\n\", \"question\": \"how to make your hair grow longer with home remedies\"}",
+            "contradiction": 0.00022957741748541594,
+            "entailment": 0.9910673499107361,
+            "neutral": 0.008703125640749931
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.00022957741748541594,
+        "entailment": 0.9910673499107361,
+        "neutral": 0.008703125640749931
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] {\"passages\": \"passage 1:Home Remedies to make Hair Grow Faster. • Regular hot oil massage (at least once a week) serves as a highly effective home treatment for hair growth as it improves blood circulation and nourishes the hair shafts. Massaging promotes blood flow to the scalp, which in turn stimulates the hair follicles. In addition, deep condition your hair once a week with a hot oil treatment or deep conditioning hair mask. 1 Apply the oil (preferably warm) or conditioner to your hair.2 Gently rub your fingers on your scalp in a circular motion for three to five minutes. Apply it on your hair and scalp and leave it on for half an hour. 2 Finally, rinse it out and shampoo your hair as usual. 3 Apply a mixture of two egg yolks and two tablespoons of extra-virgin olive oil on your scalp. 4 Leave it on for 15 to 20 minutes.\\n\\n\", \"question\": \"how to make your hair grow longer with home remedies\"}[SEP] To make your hair grow longer, perform a hot oil massage regularly.[SEP]",
+      "standard_decoded": "[CLS] {\"passages\": \"passage 1:Home Remedies to make Hair Grow Faster. • Regular hot oil massage (at least once a week) serves as a highly effective home treatment for hair growth as it improves blood circulation and nourishes the hair shafts. Massaging promotes blood flow to the scalp, which in turn stimulates the hair follicles. In addition, deep condition your hair once a week with a hot oil treatment or deep conditioning hair mask. 1 Apply the oil (preferably warm) or conditioner to your hair.2 Gently rub your fingers on your scalp in a circular motion for three to five minutes. Apply it on your hair and scalp and leave it on for half an hour. 2 Finally, rinse it out and shampoo your hair as usual. 3 Apply a mixture of two egg yolks and two tablespoons of extra-virgin olive oil on your scalp. 4 Leave it on for 15 to 20 minutes.\\n\\n\", \"question\": \"how to make your hair grow longer with home remedies\"}[SEP] To make your hair grow longer, perform a hot oil massage regularly.[SEP]"
+    },
+    {
+      "id": "ragtruth_2968",
+      "claim_id": "C-4b1055e6fec562af987934b7",
+      "premise": "A second individual has been charged with attempting to carry out an \"ISIS-inspired\" terror plot, Australian police say.\n\n Five young men were arrested Saturday in Melbourne, Australia, in what police called a major counterterrorism operation.\n\n The suspects planned to attack during a major national commemoration in a week, Prime Minister Tony Abbott said Saturday.\n\n Police said the suspects were targeting a ceremony on Anzac Day (Australia and New Zealand Army Corps Day), which is April 25 and this year is the centennial of the Gallipoli Campaign in World War I.\n\n Abbott avoided the term ISIS -- or Islamic State -- to call out those who authorities believed influenced the suspects.\n\n He instead referred to the group as the \"Daesh death cult,\" employing the acronym that is transliterated from the group's name in Arabic.\n\n The men \"are individuals acting by themselves.\n\n \"I think the entire Australian community should be concerned about the young age of those particular men,\" Neil Gaughan, acting deputy commissioner of the Australian Federal Police, said.\n\n \"And this is an issue not just with law enforcement, but for the broader community.\n\n We need to get better in relation to identifying young men and woman involved in this type of behavior, at the very early stage.\" CNN's Ralph Ellis and Ben Brumfield contributed to this report.",
+      "hypothesis": "Five young men were arrested in Melbourne, Australia for allegedly planning an \"ISIS-inspired\" terror attack.",
+      "legacy": {
+        "verdict": "CONTRADICTED",
+        "max_entailment": 0.0030533454846590757,
+        "max_contradiction": 0.832237184047699,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 263,
+            "quote": "A second individual has been charged with attempting to carry out an \"ISIS-inspired\" terror plot, Australian police say.\n\n Five young men were arrested Saturday in Melbourne, Australia, in what police called a major counterterrorism operation.\n\n The suspects planned to attack during a major national commemoration in a week, Prime Minister Tony Abbott said Saturday.\n\n Police said the suspects were targeting a ceremony on Anzac Day (Australia and New Zealand Army Corps Day), which is April 25 and this year is the centennial of the Gallipoli Campaign in World War I.\n\n Abbott avoided the term ISIS -- or Islamic State -- to call out those who authorities believed influenced the suspects.\n\n He instead referred to the group as the \"Daesh death cult,\" employing the acronym that is transliterated from the group's name in Arabic.\n\n The men \"are individuals acting by themselves.\n\n \"I think the entire Australian community should be concerned about the young age of those particular men,\" Neil Gaughan, acting deputy commissioner of the Australian Federal Police, said.\n\n \"And this is an issue not just with law enforcement, but for the broader community.\n\n We need to get better in relation to identifying young men and woman involved in this type of behavior, at the very early stage.\" CNN's Ralph Ellis and Ben Brumfield contributed to this report.",
+            "contradiction": 0.832237184047699,
+            "entailment": 0.0030533454846590757,
+            "neutral": 0.16470946371555328
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.832237184047699,
+        "entailment": 0.0030533454846590757,
+        "neutral": 0.16470946371555328
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] A second individual has been charged with attempting to carry out an \"ISIS-inspired\" terror plot, Australian police say. Five young men were arrested Saturday in Melbourne, Australia, in what police called a major counterterrorism operation. The suspects planned to attack during a major national commemoration in a week, Prime Minister Tony Abbott said Saturday. Police said the suspects were targeting a ceremony on Anzac Day (Australia and New Zealand Army Corps Day), which is April 25 and this year is the centennial of the Gallipoli Campaign in World War I. Abbott avoided the term ISIS -- or Islamic State -- to call out those who authorities believed influenced the suspects. He instead referred to the group as the \"Daesh death cult,\" employing the acronym that is transliterated from the group's name in Arabic. The men \"are individuals acting by themselves. \"I think the entire Australian community should be concerned about the young age of those particular men,\" Neil Gaughan, acting deputy commissioner of the Australian Federal Police, said. \"And this is an issue not just with law enforcement, but for the broader community. We need to get better in relation to identifying young men and woman involved in this type of behavior, at the very early stage.\" CNN's Ralph Ellis and Ben Brumfield contributed to this report.[SEP] Five young men were arrested in Melbourne, Australia for allegedly planning an \"ISIS-inspired\" terror attack.[SEP]",
+      "standard_decoded": "[CLS] A second individual has been charged with attempting to carry out an \"ISIS-inspired\" terror plot, Australian police say. Five young men were arrested Saturday in Melbourne, Australia, in what police called a major counterterrorism operation. The suspects planned to attack during a major national commemoration in a week, Prime Minister Tony Abbott said Saturday. Police said the suspects were targeting a ceremony on Anzac Day (Australia and New Zealand Army Corps Day), which is April 25 and this year is the centennial of the Gallipoli Campaign in World War I. Abbott avoided the term ISIS -- or Islamic State -- to call out those who authorities believed influenced the suspects. He instead referred to the group as the \"Daesh death cult,\" employing the acronym that is transliterated from the group's name in Arabic. The men \"are individuals acting by themselves. \"I think the entire Australian community should be concerned about the young age of those particular men,\" Neil Gaughan, acting deputy commissioner of the Australian Federal Police, said. \"And this is an issue not just with law enforcement, but for the broader community. We need to get better in relation to identifying young men and woman involved in this type of behavior, at the very early stage.\" CNN's Ralph Ellis and Ben Brumfield contributed to this report.[SEP] Five young men were arrested in Melbourne, Australia for allegedly planning an \"ISIS-inspired\" terror attack.[SEP]"
+    },
+    {
+      "id": "ragtruth_11702",
+      "claim_id": "C-e3bf5af003c6d20cf2f2d444",
+      "premise": "{\"address\": \"505 State St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": true, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": true, \"RestaurantsGoodForGroups\": false, \"RestaurantsReservations\": false, \"RestaurantsTakeOut\": true, \"WiFi\": \"no\"}, \"business_stars\": 3.0, \"categories\": \"Hot Dogs, Restaurants\", \"city\": \"Santa Barbara\", \"hours\": null, \"name\": \"Mad Dogs\", \"review_info\": [{\"review_date\": \"2015-09-20 05:20:41\", \"review_stars\": 3.0, \"review_text\": \"At 2 AM on State Street, anything tastes good when you're all liquered up friends, even hot dogs from AM PM, USA Gas Station or Mad Dogs.\n\n Probably was a 2 star joint but on extacy and bourbon all things seem better, but obviously my enebriated mind was no match for reality, the bastard got shut down.\n\n Scianara hot dog memories.\n\n I take my hat off for your dubius efforts.\n\n Now that I am sober I doubt that I will need to frequent the likes of your kind!\n\n No lips and buttholes for me mom!\n\n SXE\"}, {\"review_date\": \"2014-02-16 11:09:51\", \"review_stars\": 1.0, \"review_text\": \"@~2:15am...\n\n If there was a place to waste your drunken dollar...\n\n This is THE place!!!\n\n Ordered 2 chili dogs, 2 plain dogs, an order of rings, and an \\\"LA\\\" dog...\n\n $45 (they overcharged us $8, by the way...\n\n And when confronting the registry clerk, she turned a blind eye on us and didn't even acknowledge our complaint on her possible \\\"accidental\\\" overcharge.\n\n $45 spent at Jack n the box would have been WAYYYY more worth it!\n\n I know we're here in SB, where $45 is no big deal, but WOW!!!\n\n Are you serious?\"}, {\"review_date\": \"2013-11-22 18:52:57\", \"review_stars\": 2.0, \"review_text\": \"These hot dogs are unfortunately very basic but not very good.\n\n  I stopped in to use a Groupon but as soon as I ate the hot dogs, I knew I wouldn't be back.\n\n  The fries were pretty good.\n\n  That was the saving grace of my meal.\n\n  I don't think I'll be back.\"}], \"state\": \"CA\"}",
+      "hypothesis": "Mad Dogs does not list hours on their website.",
+      "legacy": {
+        "verdict": "UNSUPPORTED",
+        "max_entailment": 0.00988747738301754,
+        "max_contradiction": 0.004249613266438246,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 499,
+            "quote": "{\"address\": \"505 State St\", \"attributes\": {\"Ambience\": {\"casual\": false, \"classy\": false, \"divey\": true, \"hipster\": false, \"intimate\": false, \"romantic\": false, \"touristy\": false, \"trendy\": false, \"upscale\": false}, \"BusinessParking\": {\"garage\": false, \"lot\": false, \"street\": true, \"valet\": false, \"validated\": false}, \"Music\": null, \"OutdoorSeating\": true, \"RestaurantsGoodForGroups\": false, \"RestaurantsReservations\": false, \"RestaurantsTakeOut\": true, \"WiFi\": \"no\"}, \"business_stars\": 3.0, \"categories\": \"Hot Dogs, Restaurants\", \"city\": \"Santa Barbara\", \"hours\": null, \"name\": \"Mad Dogs\", \"review_info\": [{\"review_date\": \"2015-09-20 05:20:41\", \"review_stars\": 3.0, \"review_text\": \"At 2 AM on State Street, anything tastes good when you're all liquered up friends, even hot dogs from AM PM, USA Gas Station or Mad Dogs.\n\n Probably was a 2 star joint but on extacy and bourbon all things seem better, but obviously my enebriated mind was no match for reality, the bastard got shut down.\n\n Scianara hot dog memories.\n\n I take my hat off for your dubius efforts.\n\n Now that I am sober I doubt that I will need to frequent the likes of your kind!\n\n No lips and buttholes for me mom!\n\n SXE\"}, {\"review_date\": \"2014-02-16 11:09:51\", \"review_stars\": 1.0, \"review_text\": \"@~2:15am...\n\n If there was a place to waste your drunken dollar...\n\n This is THE place!!!\n\n Ordered 2 chili dogs, 2 plain dogs, an order of rings, and an \\\"LA\\\" dog...\n\n $45 (they overcharged us $8, by the way...\n\n And when confronting the registry",
+            "contradiction": 0.004249613266438246,
+            "entailment": 0.00988747738301754,
+            "neutral": 0.9858627915382385
+          },
+          {
+            "token_start": 435,
+            "token_end": 685,
+            "quote": " there was a place to waste your drunken dollar...\n\n This is THE place!!!\n\n Ordered 2 chili dogs, 2 plain dogs, an order of rings, and an \\\"LA\\\" dog...\n\n $45 (they overcharged us $8, by the way...\n\n And when confronting the registry clerk, she turned a blind eye on us and didn't even acknowledge our complaint on her possible \\\"accidental\\\" overcharge.\n\n $45 spent at Jack n the box would have been WAYYYY more worth it!\n\n I know we're here in SB, where $45 is no big deal, but WOW!!!\n\n Are you serious?\"}, {\"review_date\": \"2013-11-22 18:52:57\", \"review_stars\": 2.0, \"review_text\": \"These hot dogs are unfortunately very basic but not very good.\n\n  I stopped in to use a Groupon but as soon as I ate the hot dogs, I knew I wouldn't be back.\n\n  The fries were pretty good.\n\n  That was the saving grace of my meal.\n\n  I don't think I'll be back.\"}], \"state\": \"CA\"}",
+            "contradiction": 0.000453454238595441,
+            "entailment": 0.0005114246741868556,
+            "neutral": 0.999035120010376
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api": "not run: exceeds 512; no truncation"
+    },
+    {
+      "id": "ragtruth_15043",
+      "claim_id": "C-fe837c0a3251da98fd6fc0d6",
+      "premise": " 2  Bring to boil, cover, and simmer for 30 minutes.\n\n 1  In a small saucepan, place prunes, water, and orange juice.",
+      "hypothesis": "Bring to boil.",
+      "legacy": {
+        "verdict": "UNSUPPORTED",
+        "max_entailment": 0.001700801425613463,
+        "max_contradiction": 0.06912741810083389,
+        "threshold": 0.8,
+        "windows": [
+          {
+            "token_start": 0,
+            "token_end": 29,
+            "quote": "2  Bring to boil, cover, and simmer for 30 minutes.\n\n 1  In a small saucepan, place prunes, water, and orange juice.",
+            "contradiction": 0.06912741810083389,
+            "entailment": 0.001700801425613463,
+            "neutral": 0.9291717410087585
+          }
+        ],
+        "evidence_ids": [
+          "e1"
+        ],
+        "limitation": "Windowed NLI may miss long-distance joint support; automated assist, not ground truth"
+      },
+      "paired_api_probabilities": {
+        "contradiction": 0.06912741810083389,
+        "entailment": 0.001700801425613463,
+        "neutral": 0.9291717410087585
+      },
+      "input_equality": {
+        "input_ids": true,
+        "token_type_ids": true,
+        "attention_mask": true
+      },
+      "legacy_decoded": "[CLS] 2 Bring to boil, cover, and simmer for 30 minutes. 1 In a small saucepan, place prunes, water, and orange juice.[SEP] Bring to boil.[SEP]",
+      "standard_decoded": "[CLS] 2 Bring to boil, cover, and simmer for 30 minutes. 1 In a small saucepan, place prunes, water, and orange juice.[SEP] Bring to boil.[SEP]"
+    }
+  ],
+  "artifact": {
+    "role": "nli",
+    "repo": "cross-encoder/nli-deberta-v3-base",
+    "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+    "license": "apache-2.0",
+    "local_path": ".cache\\checkpoints\\nli\\6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+  },
+  "label_mapping": {
+    "0": "contradiction",
+    "1": "entailment",
+    "2": "neutral"
+  },
+  "gpu": [
+    {
+      "stage": "nli_input_audit",
+      "seconds": 9.591295500023989,
+      "baseline_bytes": 482758656,
+      "released_bytes": 526798848,
+      "samples": [
+        {
+          "timestamp": "2026-12-06T07:34:15.998509+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 15
+        },
+        {
+          "timestamp": "2026-12-06T07:34:15.999481+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 15
+        },
+        {
+          "timestamp": "2026-12-06T07:34:16.250841+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 15
+        },
+        {
+          "timestamp": "2026-12-06T07:34:16.503754+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:16.754098+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:17.006842+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:17.258962+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:17.512806+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:17.766392+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:18.017588+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:18.291436+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:18.550468+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:18.829061+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:19.088292+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:19.379462+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:19.641965+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:19.893707+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:20.145849+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:20.398234+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:20.652353+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:20.918072+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:21.170976+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:21.435959+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:21.712664+00:00",
+          "used_bytes": 482758656,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:21.971364+00:00",
+          "used_bytes": 877023232,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:22.225542+00:00",
+          "used_bytes": 900091904,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:22.491161+00:00",
+          "used_bytes": 1151750144,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 8
+        },
+        {
+          "timestamp": "2026-12-06T07:34:22.743306+00:00",
+          "used_bytes": 1277579264,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 8
+        },
+        {
+          "timestamp": "2026-12-06T07:34:22.994857+00:00",
+          "used_bytes": 1290162176,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:23.248666+00:00",
+          "used_bytes": 1300647936,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-06T07:34:23.500894+00:00",
+          "used_bytes": 1302745088,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 8
+        },
+        {
+          "timestamp": "2026-12-06T07:34:23.754402+00:00",
+          "used_bytes": 1302745088,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 8
+        },
+        {
+          "timestamp": "2026-12-06T07:34:24.005105+00:00",
+          "used_bytes": 1302745088,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 99
+        },
+        {
+          "timestamp": "2026-12-06T07:34:24.256402+00:00",
+          "used_bytes": 1302745088,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 99
+        },
+        {
+          "timestamp": "2026-12-06T07:34:24.509764+00:00",
+          "used_bytes": 1302745088,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 45
+        },
+        {
+          "timestamp": "2026-12-06T07:34:24.760157+00:00",
+          "used_bytes": 1340493824,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 45
+        },
+        {
+          "timestamp": "2026-12-06T07:34:25.025703+00:00",
+          "used_bytes": 1516654592,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 60
+        },
+        {
+          "timestamp": "2026-12-06T07:34:25.279225+00:00",
+          "used_bytes": 1516654592,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 60
+        },
+        {
+          "timestamp": "2026-12-06T07:34:25.449728+00:00",
+          "used_bytes": 526798848,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 65
+        }
+      ],
+      "sample_errors": [],
+      "peak_device_used_bytes": 1516654592,
+      "peak_gpu_utilization_percent": 99,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    }
+  ]
+}

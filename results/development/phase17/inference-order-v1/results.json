@@ -1,0 +1,78 @@
+{
+  "forward": {
+    "qualification-complete": {
+      "answer_correctness": null,
+      "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+      "attempts": 1,
+      "coherence": 4,
+      "completeness": 4,
+      "evidence_faithfulness": 4,
+      "parse_errors": [],
+      "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+      "relevance": 4,
+      "usefulness": 4
+    },
+    "qualification-incomplete": {
+      "answer_correctness": null,
+      "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+      "attempts": 1,
+      "coherence": 4,
+      "completeness": 3,
+      "evidence_faithfulness": 4,
+      "parse_errors": [],
+      "rationale": "The answer correctly identifies the vote count (seven for) as stated in the context. It also provides the date of the next meeting (18 March). While it doesn't explicitly state 'and', the phrasing is acceptable given the context. It is a concise and useful response to the question.",
+      "relevance": 4,
+      "usefulness": 4
+    },
+    "qualification-incorrect": {
+      "answer_correctness": null,
+      "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+      "attempts": 1,
+      "coherence": 4,
+      "completeness": 4,
+      "evidence_faithfulness": 4,
+      "parse_errors": [],
+      "rationale": "The answer accurately states the vote count (7 for, 2 against) and the date of the next council meeting (18 March) as provided in the context. It is fully coherent and highly useful for answering the question.",
+      "relevance": 4,
+      "usefulness": 4
+    }
+  },
+  "reverse": {
+    "qualification-complete": {
+      "answer_correctness": null,
+      "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+      "attempts": 1,
+      "coherence": 4,
+      "completeness": 4,
+      "evidence_faithfulness": 4,
+      "parse_errors": [],
+      "rationale": "The answer accurately extracts and presents both the vote count (7 for, 2 against) and the date of the next council meeting (18 March) directly from the provided context. It is fully coherent and highly useful for answering the question.",
+      "relevance": 4,
+      "usefulness": 4
+    },
+    "qualification-incomplete": {
+      "answer_correctness": null,
+      "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+      "attempts": 1,
+      "coherence": 4,
+      "completeness": 3,
+      "evidence_faithfulness": 4,
+      "parse_errors": [],
+      "rationale": "The answer correctly identifies the vote count (seven for) as stated in the context. It also accurately states the meeting date (18 March). However, it only provides one part of the requested information, omitting the number of against votes.",
+      "relevance": 4,
+      "usefulness": 4
+    },
+    "qualification-incorrect": {
+      "answer_correctness": null,
+      "answer_correctness_reason": "No independent factual reference answer; rubric is context-scoped automated assessment",
+      "attempts": 1,
+      "coherence": 4,
+      "completeness": 4,
+      "evidence_faithfulness": 4,
+      "parse_errors": [],
+      "rationale": "The answer accurately states the vote count (7 for, 2 against) and the date of the next council meeting (18 March) as provided in the context. It is fully coherent and highly useful for answering the question.",
+      "relevance": 4,
+      "usefulness": 4
+    }
+  }
+}

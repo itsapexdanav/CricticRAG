@@ -1,0 +1,14 @@
+{
+  "reason": "The first four fresh presentation jobs use identical single-answer prompts: they measure deterministic repetition, not changed presentation position. Add six counterbalanced presentations with unchanged rubric; no qualification tuning or revised references.",
+  "cases": [
+    "qualification-complete",
+    "qualification-incomplete",
+    "qualification-incorrect"
+  ],
+  "orders": [
+    "forward",
+    "reverse"
+  ],
+  "maximum_calls_without_parse_retries": 6,
+  "interpretation": "Physical execution order and opaque position ID vary jointly; independent per-answer context prevents conversational carryover. This cannot establish all judge-order biases."
+}

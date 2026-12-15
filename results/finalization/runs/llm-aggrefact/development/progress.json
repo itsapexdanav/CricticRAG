@@ -1,0 +1,28 @@
+{
+  "dataset": "llm-aggrefact",
+  "population": "development",
+  "method": "all",
+  "last_checkpoint": [
+    "aggrefact_14183740a324b4698412bb35",
+    "MiniCheck"
+  ],
+  "stages": [
+    [
+      "E8",
+      50
+    ],
+    [
+      "E9",
+      50
+    ],
+    [
+      "MiniCheck",
+      50
+    ],
+    [
+      "extraction",
+      50
+    ]
+  ],
+  "resume": "python main.py evaluate --dataset llm-aggrefact --population development --method all"
+}

@@ -1,0 +1,561 @@
+{
+  "schema_version": "2.0",
+  "planned_records": 10,
+  "datasets": {
+    "fiqa": {
+      "records": 5,
+      "successful_records": 2,
+      "partial_records": 0,
+      "failed_records": 3,
+      "conditions": {
+        "E1": {
+          "coverage": {
+            "numerator": 2,
+            "denominator": 5,
+            "value": 0.4
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 2,
+            "value": 0.0
+          },
+          "empty_answers": 0,
+          "original_claim_count": 17,
+          "retained_claim_count": 17,
+          "metrics": {
+            "draft_unsupported_rate": {
+              "micro": {
+                "numerator": 1,
+                "denominator": 17,
+                "value": 0.058823529411764705
+              },
+              "macro": 0.08333333333333333,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "evaluation_coverage": {
+              "micro": {
+                "numerator": 17,
+                "denominator": 17,
+                "value": 1.0
+              },
+              "macro": 1.0,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "final_unsupported_rate": {
+              "micro": {
+                "numerator": 1,
+                "denominator": 17,
+                "value": 0.058823529411764705
+              },
+              "macro": 0.08333333333333333,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "fixed_denominator_residual_rate": {
+              "micro": {
+                "numerator": 1,
+                "denominator": 17,
+                "value": 0.058823529411764705
+              },
+              "macro": 0.08333333333333333,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "removal_f1": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 1,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 1,
+              "planned_records": 5
+            },
+            "removal_precision": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 0,
+                "value": null
+              },
+              "macro": null,
+              "eligible_records": 0,
+              "planned_records": 5
+            },
+            "removal_recall": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 1,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 1,
+              "planned_records": 5
+            },
+            "supported_loss": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 16,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "supported_retention": {
+              "micro": {
+                "numerator": 16,
+                "denominator": 16,
+                "value": 1.0
+              },
+              "macro": 1.0,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "unsupported_removal": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 1,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 1,
+              "planned_records": 5
+            }
+          }
+        },
+        "E5": {
+          "coverage": {
+            "numerator": 2,
+            "denominator": 5,
+            "value": 0.4
+          },
+          "abstention_rate": {
+            "numerator": 1,
+            "denominator": 2,
+            "value": 0.5
+          },
+          "empty_answers": 0,
+          "original_claim_count": 17,
+          "retained_claim_count": 1,
+          "metrics": {
+            "draft_unsupported_rate": {
+              "micro": {
+                "numerator": 1,
+                "denominator": 17,
+                "value": 0.058823529411764705
+              },
+              "macro": 0.08333333333333333,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "evaluation_coverage": {
+              "micro": {
+                "numerator": 17,
+                "denominator": 17,
+                "value": 1.0
+              },
+              "macro": 1.0,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "final_unsupported_rate": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 1,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 1,
+              "planned_records": 5
+            },
+            "fixed_denominator_residual_rate": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 17,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "removal_f1": {
+              "micro": {
+                "numerator": 2,
+                "denominator": 17,
+                "value": 0.11764705882352941
+              },
+              "macro": 0.14285714285714285,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "removal_precision": {
+              "micro": {
+                "numerator": 1,
+                "denominator": 16,
+                "value": 0.0625
+              },
+              "macro": 0.08333333333333333,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "removal_recall": {
+              "micro": {
+                "numerator": 1,
+                "denominator": 1,
+                "value": 1.0
+              },
+              "macro": 1.0,
+              "eligible_records": 1,
+              "planned_records": 5
+            },
+            "supported_loss": {
+              "micro": {
+                "numerator": 15,
+                "denominator": 16,
+                "value": 0.9375
+              },
+              "macro": 0.9545454545454546,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "supported_retention": {
+              "micro": {
+                "numerator": 1,
+                "denominator": 16,
+                "value": 0.0625
+              },
+              "macro": 0.045454545454545456,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "unsupported_removal": {
+              "micro": {
+                "numerator": 1,
+                "denominator": 1,
+                "value": 1.0
+              },
+              "macro": 1.0,
+              "eligible_records": 1,
+              "planned_records": 5
+            }
+          }
+        }
+      },
+      "paired_fixed_denominator_difference": {
+        "estimate": -0.08333333333333333,
+        "ci95": [
+          -0.16666666666666666,
+          0.0
+        ],
+        "groups": 2,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "claim_evaluation_coverage": {
+        "numerator": 17,
+        "denominator": 26,
+        "value": 0.6538461538461539
+      },
+      "record_stage_latency": {
+        "mean_seconds": 30.547948780003935,
+        "median_seconds": 29.247984800022095,
+        "note": "Per-record task time, excludes amortized stage loading; see GPU stage telemetry for full wall cost"
+      }
+    },
+    "ragtruth": {
+      "records": 5,
+      "successful_records": 2,
+      "partial_records": 2,
+      "failed_records": 1,
+      "conditions": {
+        "E1": {
+          "coverage": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "abstention_rate": {
+            "numerator": 0,
+            "denominator": 4,
+            "value": 0.0
+          },
+          "empty_answers": 0,
+          "original_claim_count": 34,
+          "retained_claim_count": 34,
+          "metrics": {
+            "draft_unsupported_rate": {
+              "micro": {
+                "numerator": 7,
+                "denominator": 31,
+                "value": 0.22580645161290322
+              },
+              "macro": 0.20625,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "evaluation_coverage": {
+              "micro": {
+                "numerator": 31,
+                "denominator": 34,
+                "value": 0.9117647058823529
+              },
+              "macro": 0.9305555555555556,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "final_unsupported_rate": {
+              "micro": {
+                "numerator": 7,
+                "denominator": 31,
+                "value": 0.22580645161290322
+              },
+              "macro": 0.20625,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "fixed_denominator_residual_rate": {
+              "micro": {
+                "numerator": 7,
+                "denominator": 31,
+                "value": 0.22580645161290322
+              },
+              "macro": 0.20625,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "removal_f1": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 7,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 3,
+              "planned_records": 5
+            },
+            "removal_precision": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 0,
+                "value": null
+              },
+              "macro": null,
+              "eligible_records": 0,
+              "planned_records": 5
+            },
+            "removal_recall": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 7,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 3,
+              "planned_records": 5
+            },
+            "supported_loss": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 24,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "supported_retention": {
+              "micro": {
+                "numerator": 24,
+                "denominator": 24,
+                "value": 1.0
+              },
+              "macro": 1.0,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "unsupported_removal": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 7,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 3,
+              "planned_records": 5
+            }
+          }
+        },
+        "E5": {
+          "coverage": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "abstention_rate": {
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5
+          },
+          "empty_answers": 0,
+          "original_claim_count": 34,
+          "retained_claim_count": 10,
+          "metrics": {
+            "draft_unsupported_rate": {
+              "micro": {
+                "numerator": 7,
+                "denominator": 31,
+                "value": 0.22580645161290322
+              },
+              "macro": 0.20625,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "evaluation_coverage": {
+              "micro": {
+                "numerator": 31,
+                "denominator": 34,
+                "value": 0.9117647058823529
+              },
+              "macro": 0.9305555555555556,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "final_unsupported_rate": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 10,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 2,
+              "planned_records": 5
+            },
+            "fixed_denominator_residual_rate": {
+              "micro": {
+                "numerator": 0,
+                "denominator": 31,
+                "value": 0.0
+              },
+              "macro": 0.0,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "removal_f1": {
+              "micro": {
+                "numerator": 2,
+                "denominator": 7,
+                "value": null
+              },
+              "macro": 0.16666666666666666,
+              "eligible_records": 2,
+              "planned_records": 5,
+              "reason": "Unjudged removed claims prevent complete removal scoring"
+            },
+            "removal_precision": {
+              "micro": {
+                "numerator": 1,
+                "denominator": 6,
+                "value": null
+              },
+              "macro": 0.1,
+              "eligible_records": 2,
+              "planned_records": 5,
+              "reason": "Unjudged removed claims prevent complete removal scoring"
+            },
+            "removal_recall": {
+              "micro": {
+                "numerator": 7,
+                "denominator": 7,
+                "value": 1.0
+              },
+              "macro": 1.0,
+              "eligible_records": 3,
+              "planned_records": 5
+            },
+            "supported_loss": {
+              "micro": {
+                "numerator": 14,
+                "denominator": 24,
+                "value": 0.5833333333333334
+              },
+              "macro": 0.63125,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "supported_retention": {
+              "micro": {
+                "numerator": 10,
+                "denominator": 24,
+                "value": 0.4166666666666667
+              },
+              "macro": 0.36875,
+              "eligible_records": 4,
+              "planned_records": 5
+            },
+            "unsupported_removal": {
+              "micro": {
+                "numerator": 7,
+                "denominator": 7,
+                "value": 1.0
+              },
+              "macro": 1.0,
+              "eligible_records": 3,
+              "planned_records": 5
+            }
+          }
+        }
+      },
+      "paired_fixed_denominator_difference": {
+        "estimate": -0.20625,
+        "ci95": [
+          -0.40625,
+          -0.05
+        ],
+        "groups": 4,
+        "seed": 17,
+        "repetitions": 2000,
+        "warning": "Small smoke samples do not establish research effectiveness"
+      },
+      "response_detection": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "tn": 2,
+        "precision": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "recall": {
+          "numerator": 1,
+          "denominator": 3,
+          "value": 0.3333333333333333
+        },
+        "f1": {
+          "numerator": 2,
+          "denominator": 4,
+          "value": 0.5
+        }
+      },
+      "detection_coverage": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0
+      },
+      "claim_evaluation_coverage": {
+        "numerator": 31,
+        "denominator": 42,
+        "value": 0.7380952380952381
+      },
+      "record_stage_latency": {
+        "mean_seconds": 38.25660090000601,
+        "median_seconds": 27.17173620001995,
+        "note": "Per-record task time, excludes amortized stage loading; see GPU stage telemetry for full wall cost"
+      }
+    }
+  },
+  "warning": "Smoke engineering validation; automated judgments are not human-validated research findings"
+}

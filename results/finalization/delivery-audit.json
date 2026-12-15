@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "historical_protected_files": 464,
+  "historical_changes": [],
+  "submission_member_SHA256_verified": 212,
+  "historical_extra_scope_coverage": {
+    "results/raw": true,
+    "results/metrics": true,
+    ".streamlit": true
+  },
+  "paper_matches_review": true
+}

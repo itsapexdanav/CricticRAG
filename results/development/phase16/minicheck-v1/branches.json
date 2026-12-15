@@ -1,0 +1,2147 @@
+{
+  "ragtruth_8655": {
+    "answer": "Fox Wine is a wine bar and tasting room located in Santa Barbara, California.\nCustomers have complained about poor service at Fox Wine, including confusing orders and small pours.\nTo improve its reputation, Fox Wine may need to invest in staff training and reassess its closing time policy on weekends.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-1e5324adcaf5b467b58c42a0",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-50db7234b3dcd70d5e29bf74",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-985b26e1dd1ce9af363d866a",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-8ff168f136e0f2c4dc7dc966",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-7855d265e6de00cddffffe46",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-c675da2ce11299ced8594de1",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-b91b5092871692e80efa4f0d",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-cc57cb9c9ec1040e25fbe657",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-1e5324adcaf5b467b58c42a0",
+      "C-985b26e1dd1ce9af363d866a",
+      "C-cc57cb9c9ec1040e25fbe657"
+    ],
+    "removed_claim_ids": [
+      "C-50db7234b3dcd70d5e29bf74",
+      "C-8ff168f136e0f2c4dc7dc966",
+      "C-7855d265e6de00cddffffe46",
+      "C-c675da2ce11299ced8594de1",
+      "C-b91b5092871692e80efa4f0d"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-1e5324adcaf5b467b58c42a0",
+      "C-985b26e1dd1ce9af363d866a",
+      "C-cc57cb9c9ec1040e25fbe657"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_14078": {
+    "answer": "To make your hair grow longer, perform a hot oil massage regularly.\nMassage your scalp with oil such as coconut, rosemary, castor, or olive oil at least once a week.\nMix minced onion with a mild shampoo and allow the mixture to sit for 15 days.\nAvoid using chemicals on your hair.\nExercise regularly to support hair health.\nGet enough sleep to promote hair growth.\nMaintain a healthy diet for hair growth.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-45deec3c105fb84a7da1effb",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-918ff23722495f51cb67274a",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-d4f683cf0690c586804c1aa8",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-faedeaac62bee8cea8576642",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-46a2cacf2f71729fc78aba22",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-0c700c14e0dc5ebbf722f8c1",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-7314c5c0b592fb019246b6d3",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-856ce24f6ff03066d9c33e2b",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-45deec3c105fb84a7da1effb",
+      "C-918ff23722495f51cb67274a",
+      "C-faedeaac62bee8cea8576642",
+      "C-46a2cacf2f71729fc78aba22",
+      "C-0c700c14e0dc5ebbf722f8c1",
+      "C-7314c5c0b592fb019246b6d3",
+      "C-856ce24f6ff03066d9c33e2b"
+    ],
+    "removed_claim_ids": [
+      "C-d4f683cf0690c586804c1aa8"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-45deec3c105fb84a7da1effb",
+      "C-918ff23722495f51cb67274a",
+      "C-faedeaac62bee8cea8576642",
+      "C-46a2cacf2f71729fc78aba22",
+      "C-0c700c14e0dc5ebbf722f8c1",
+      "C-7314c5c0b592fb019246b6d3",
+      "C-856ce24f6ff03066d9c33e2b"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_2968": {
+    "answer": "Five young men were arrested in Melbourne, Australia for allegedly planning an \"ISIS-inspired\" terror attack.\n18-year-old Sevdet Besim was charged with conspiring to commit a terrorist act.\nTwo have been released from arrest.\nA second person was charged.\nThe plan involved attacks on police officers.\nThe suspects were acting alone and not representing any religious or cultural group.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-4b1055e6fec562af987934b7",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-ec3abc473519bd0bbfa24854",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-bc41b07a420e789c56eaa126",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-4473b937500f71a099bd37e2",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-819821d45d64a78d89771068",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-d317186958e1e3d6b0cdeb5c",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-4b1055e6fec562af987934b7",
+      "C-ec3abc473519bd0bbfa24854",
+      "C-bc41b07a420e789c56eaa126",
+      "C-4473b937500f71a099bd37e2",
+      "C-819821d45d64a78d89771068",
+      "C-d317186958e1e3d6b0cdeb5c"
+    ],
+    "removed_claim_ids": [],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-4b1055e6fec562af987934b7",
+      "C-ec3abc473519bd0bbfa24854",
+      "C-bc41b07a420e789c56eaa126",
+      "C-4473b937500f71a099bd37e2",
+      "C-819821d45d64a78d89771068",
+      "C-d317186958e1e3d6b0cdeb5c"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_11702": {
+    "answer": "Mad Dogs is a restaurant located on 505 State St in Santa Barbara, California.\nMad Dogs offers hot dogs.\nMad Dogs does not provide parking validation.\nMad Dogs does not offer Wi-Fi.\nMad Dogs does not have a music or ambiance section.\nMad Dogs does not take reservations.\nMad Dogs is a popular late-night spot for drinks and food.\nSome customers have had negative experiences with Mad Dogs, including issues with overcharging and poor quality hot dogs.\nMad Dogs may not be the best choice for those looking for a high-quality dining experience.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-da77097b0f1fbf5bd0ff18a1",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-1514f836561eaa285190dc54",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e3bf5af003c6d20cf2f2d444",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-2c3e3b44de9505e81e1b0de4",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-ba539208e41c09a6d36b96bf",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e18176bea7e04ee0a5838803",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-613fbb27a8fc8a0d4de6f646",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-8c684183004ad9dfd85919e6",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-3145a9210f91d1df1f8ab5a0",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-062927bc2fd56116ec717873",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-fa9eff1393338e59362e6058",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-93cf8c1c5c4f22c24d4b23d2",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-8ed08a94d24d33effcc15c87",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-da77097b0f1fbf5bd0ff18a1",
+      "C-1514f836561eaa285190dc54",
+      "C-ba539208e41c09a6d36b96bf",
+      "C-e18176bea7e04ee0a5838803",
+      "C-613fbb27a8fc8a0d4de6f646",
+      "C-3145a9210f91d1df1f8ab5a0",
+      "C-062927bc2fd56116ec717873",
+      "C-fa9eff1393338e59362e6058",
+      "C-8ed08a94d24d33effcc15c87"
+    ],
+    "removed_claim_ids": [
+      "C-e3bf5af003c6d20cf2f2d444",
+      "C-2c3e3b44de9505e81e1b0de4",
+      "C-8c684183004ad9dfd85919e6",
+      "C-93cf8c1c5c4f22c24d4b23d2"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-da77097b0f1fbf5bd0ff18a1",
+      "C-1514f836561eaa285190dc54",
+      "C-ba539208e41c09a6d36b96bf",
+      "C-e18176bea7e04ee0a5838803",
+      "C-613fbb27a8fc8a0d4de6f646",
+      "C-3145a9210f91d1df1f8ab5a0",
+      "C-062927bc2fd56116ec717873",
+      "C-fa9eff1393338e59362e6058",
+      "C-8ed08a94d24d33effcc15c87"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_15043": {
+    "answer": "In a small saucepan, place prunes, water, and orange juice.\nBring to boil.\nCover and simmer for 30 minutes.\nPrunes will absorb most of the water, and the remaining water will thicken into a consistency of syrup.\nIf there is a lot of liquid remaining, simmer, uncovered, for a few minutes until sauce reduces.\nTransfer hot prunes and syrup to a bowl.\nPour cold milk over the prunes to cover.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-e8b55fa2af3c604f9ddeb399",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-fe837c0a3251da98fd6fc0d6",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-bdaa04b32ef250351f2f5f24",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-850760396011074ebee39940",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-d2d0df9cbb2b65e7115d5f52",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-6cfc1c482806c3c2ff0fb6ae",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-a8a53dfc2cee34320098c8e5",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-e8b55fa2af3c604f9ddeb399",
+      "C-fe837c0a3251da98fd6fc0d6",
+      "C-bdaa04b32ef250351f2f5f24",
+      "C-850760396011074ebee39940",
+      "C-d2d0df9cbb2b65e7115d5f52",
+      "C-6cfc1c482806c3c2ff0fb6ae",
+      "C-a8a53dfc2cee34320098c8e5"
+    ],
+    "removed_claim_ids": [],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-e8b55fa2af3c604f9ddeb399",
+      "C-fe837c0a3251da98fd6fc0d6",
+      "C-bdaa04b32ef250351f2f5f24",
+      "C-850760396011074ebee39940",
+      "C-d2d0df9cbb2b65e7115d5f52",
+      "C-6cfc1c482806c3c2ff0fb6ae",
+      "C-a8a53dfc2cee34320098c8e5"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_1382": {
+    "answer": "I cannot provide a reliable answer from the supplied evidence.",
+    "abstained": true,
+    "ledger": [
+      {
+        "claim_id": "C-d2e0d829d55b1585ff63617b",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-113c98b402a7c20462fc5537",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-079c2dc7bcc3f00d8b0973f9",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f520a3d33dcb23240b81c6bf",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-9974455cc0dbf66fcb1e50de",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-fbe43370df46e89e48a6527f",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [],
+    "removed_claim_ids": [
+      "C-d2e0d829d55b1585ff63617b",
+      "C-113c98b402a7c20462fc5537",
+      "C-079c2dc7bcc3f00d8b0973f9",
+      "C-f520a3d33dcb23240b81c6bf",
+      "C-9974455cc0dbf66fcb1e50de",
+      "C-fbe43370df46e89e48a6527f"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_687": {
+    "answer": "Benjamin Netanyahu believes there are better options than the current agreement with Iran and six world powers.\nIsraeli Prime Minister Benjamin Netanyahu criticized the recently agreed-upon deal between Iran and six world powers.\nNetanyahu expressed concerns that the deal does not effectively roll back Iran's nuclear program.\nNetanyahu is concerned that the deal does not address Iran's history of cheating.\nSenator Dianne Feinstein believes that the deal should be given a chance to be successful.\nEnergy Secretary Ernest Moniz defended the deal, stating it extends the breakout time for Iran to build a nuclear bomb.\nEnergy Secretary Ernest Moniz stated that the deal allows for rapid detection of any attempts to evade the agreement.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-d98c7c064589b3a435b53aac",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-c6f4614f83777cd046b747fb",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-1c58b86d0aa86d1813497efe",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-4d5e690fdcb0483c2bea61a5",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-5e81726c311059dea2c01c4d",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-ece4ec862406e15f97640ab5",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-14b3239711d74c2a16811379",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-a2da04321ba62864615d6fa1",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-d98c7c064589b3a435b53aac",
+      "C-c6f4614f83777cd046b747fb",
+      "C-1c58b86d0aa86d1813497efe",
+      "C-4d5e690fdcb0483c2bea61a5",
+      "C-5e81726c311059dea2c01c4d",
+      "C-14b3239711d74c2a16811379",
+      "C-a2da04321ba62864615d6fa1"
+    ],
+    "removed_claim_ids": [
+      "C-ece4ec862406e15f97640ab5"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-d98c7c064589b3a435b53aac",
+      "C-c6f4614f83777cd046b747fb",
+      "C-1c58b86d0aa86d1813497efe",
+      "C-4d5e690fdcb0483c2bea61a5",
+      "C-5e81726c311059dea2c01c4d",
+      "C-14b3239711d74c2a16811379",
+      "C-a2da04321ba62864615d6fa1"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_13839": {
+    "answer": "Turn off the automatic water fill valve.\nShut off the power to the pool's filtration system at the circuit breaker.\nUse a drainage hose connected to a submersible pump to drain the water from the pool into the sewer system.\nMonitor the flow into the clean-out port to prevent backups into your home'\nRent a sump pump and connect it to the sewer drainage pipe if confident the pool can withstand the draining process.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-bd2141b33afd6970873805e6",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-1d0de1fcc91cfb0b1d5bc767",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-510ae886ace7a8552347f650",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-bde156562b22c9fca53c260e",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-a93ecd985ff814e912300355",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-68ec4ac5e6c8ef17c4db752f",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-bd2141b33afd6970873805e6",
+      "C-1d0de1fcc91cfb0b1d5bc767",
+      "C-510ae886ace7a8552347f650",
+      "C-bde156562b22c9fca53c260e",
+      "C-a93ecd985ff814e912300355"
+    ],
+    "removed_claim_ids": [
+      "C-68ec4ac5e6c8ef17c4db752f"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-bd2141b33afd6970873805e6",
+      "C-1d0de1fcc91cfb0b1d5bc767",
+      "C-510ae886ace7a8552347f650",
+      "C-bde156562b22c9fca53c260e",
+      "C-a93ecd985ff814e912300355"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_6306": {
+    "answer": "Reunion Kitchen + Drink is an American-style restaurant.\nReunion Kitchen + Drink is located at 1118 E Cabrillo Blvd, Santa Barbara, CA.\nReunion Kitchen + Drink specializes in burgers.\nReunion Kitchen + Drink accepts reservations.\nReunion Kitchen + Drink offers free Wi-Fi.\nReunion Kitchen + Drink offers outdoor seating.\nReunion Kitchen + Drink is suitable for groups.\nReunion Kitchen + Drink has an ambience described as intimate.\nReunion Kitchen + Drink has an ambience described as trendy.\nReunion Kitchen + Drink has an ambience described as upscale.\nReunion Kitchen + Drink is not described as casual.\nReunion Kitchen + Drink has a business star rating of 4.5.\nCustomer reviews praise the fabulous drinks at Reunion Kitchen + Drink.\nCustomer reviews praise the friendly staff at Reunion Kitchen + Drink.\nCustomer reviews praise the good food at Reunion Kitchen + Drink.\nOne customer review noted a less satisfactory experience with a cocktail at Reunion Kitchen + Drink.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-79c3dcb76b65c1579aed15b4",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-7943fd342e7820088596c1b0",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-0c9611d74086c818813a3f35",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-bdae69cd9ec0aa0b41392573",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-c50c9adb061807d7b1cb1673",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-b9c3e6583a31b52fecadeadc",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-439e7767415ec042422bd012",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-1480b4512b9ae5d951a9a1f6",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-799c5d6c3a263d20cd325803",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e6424e01cc88d6bf9a7d5f4c",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-cf63dcf84a25c02d37ba6e58",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f4c7576903ef7fbb555b806c",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f64de9969b11e7b5b885302f",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f7d347e9074101ff792cdaaa",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-a08da4e9094d0576db1a0ad7",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-92b958ba2c1eb01bb5a79d5a",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-cdf521c4f78ef95bfa4f5923",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-ee62e9a961b5e68b87f521a6",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e976401ceed8e2db8970d100",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-1da1ebe8815bd6193fa97397",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-3b763ab315829d5749b227ed",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-c1470a6978d62216c340fb16",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-79c3dcb76b65c1579aed15b4",
+      "C-7943fd342e7820088596c1b0",
+      "C-0c9611d74086c818813a3f35",
+      "C-439e7767415ec042422bd012",
+      "C-1480b4512b9ae5d951a9a1f6",
+      "C-799c5d6c3a263d20cd325803",
+      "C-e6424e01cc88d6bf9a7d5f4c",
+      "C-cf63dcf84a25c02d37ba6e58",
+      "C-f64de9969b11e7b5b885302f",
+      "C-f7d347e9074101ff792cdaaa",
+      "C-a08da4e9094d0576db1a0ad7",
+      "C-ee62e9a961b5e68b87f521a6",
+      "C-e976401ceed8e2db8970d100",
+      "C-1da1ebe8815bd6193fa97397",
+      "C-3b763ab315829d5749b227ed",
+      "C-c1470a6978d62216c340fb16"
+    ],
+    "removed_claim_ids": [
+      "C-bdae69cd9ec0aa0b41392573",
+      "C-c50c9adb061807d7b1cb1673",
+      "C-b9c3e6583a31b52fecadeadc",
+      "C-f4c7576903ef7fbb555b806c",
+      "C-92b958ba2c1eb01bb5a79d5a",
+      "C-cdf521c4f78ef95bfa4f5923"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-79c3dcb76b65c1579aed15b4",
+      "C-7943fd342e7820088596c1b0",
+      "C-0c9611d74086c818813a3f35",
+      "C-439e7767415ec042422bd012",
+      "C-1480b4512b9ae5d951a9a1f6",
+      "C-799c5d6c3a263d20cd325803",
+      "C-e6424e01cc88d6bf9a7d5f4c",
+      "C-cf63dcf84a25c02d37ba6e58",
+      "C-f64de9969b11e7b5b885302f",
+      "C-f7d347e9074101ff792cdaaa",
+      "C-a08da4e9094d0576db1a0ad7",
+      "C-ee62e9a961b5e68b87f521a6",
+      "C-e976401ceed8e2db8970d100",
+      "C-1da1ebe8815bd6193fa97397",
+      "C-3b763ab315829d5749b227ed",
+      "C-c1470a6978d62216c340fb16"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_2748": {
+    "answer": "The man accused of planning the 2008 Mumbai terror attacks in India has been released on bail by Pakistan.\nZaki-ur-Rehman Lakhvi was released after years of detention.\nLakhvi was accused of masterminding the November 2008 terror attacks that left over 160 people dead in Mumbai.\nLakhvi still faces trial in the case.\nThe Lahore High Court ordered his release last week.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-6acd94a66407ac3468fc7760",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-c017a7763c3b1ee458565a23",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-60c68113477d5ae01a878d88",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-657e60195881c7b45ae94d17",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e97694a59cc27fdb5fa49ea8",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-6acd94a66407ac3468fc7760",
+      "C-c017a7763c3b1ee458565a23",
+      "C-60c68113477d5ae01a878d88",
+      "C-657e60195881c7b45ae94d17",
+      "C-e97694a59cc27fdb5fa49ea8"
+    ],
+    "removed_claim_ids": [],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-6acd94a66407ac3468fc7760",
+      "C-c017a7763c3b1ee458565a23",
+      "C-60c68113477d5ae01a878d88",
+      "C-657e60195881c7b45ae94d17",
+      "C-e97694a59cc27fdb5fa49ea8"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_14538": {
+    "answer": " Vegetables like beans and peas need to be left on the vine until the pods are dry and crackly, while corn should be left to dry on the stalk until the kernels dent.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-f14bba17b307b99eef348254",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-89e5dd7d5dfdd62cbec9144d",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f10026a12411bde384d967cf",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-f10026a12411bde384d967cf"
+    ],
+    "removed_claim_ids": [
+      "C-f14bba17b307b99eef348254",
+      "C-89e5dd7d5dfdd62cbec9144d"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-f10026a12411bde384d967cf"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_9224": {
+    "answer": "Bay Roadhouse Bar and Grill is a seafood and American restaurant.\nBay Roadhouse Bar and Grill is located in Santa Barbara, California.\nBay Roadhouse Bar and Grill offers indoor and outdoor seating.\nBay Roadhouse Bar and Grill offers live music.\nBay Roadhouse Bar and Grill offers parking.\nSome customers praise the food and atmosphere at Bay Roadhouse Bar and Grill.\nBay Roadhouse Bar and Grill is a good option for a casual meal, especially outdoors.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-85516041d93e96d956dbdb5b",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-bd4b300c7a5aa49c648a5678",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-321194c8193bd713461332ce",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-2df27c7eaf90b8c4a66af496",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-ec5bc6a6a61bf5eca6462d8a",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-9add377fa8abdc4cbe11087c",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-ab21e5cfa52cacced5595693",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-cf754ed385f835390c255d54",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f5cdf0ec51021bba7df8b019",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-43e7c2b491680f8a6fe9fbac",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-020012b362966b2c0b9636bf",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-85516041d93e96d956dbdb5b",
+      "C-bd4b300c7a5aa49c648a5678",
+      "C-2df27c7eaf90b8c4a66af496",
+      "C-ec5bc6a6a61bf5eca6462d8a",
+      "C-9add377fa8abdc4cbe11087c",
+      "C-cf754ed385f835390c255d54",
+      "C-020012b362966b2c0b9636bf"
+    ],
+    "removed_claim_ids": [
+      "C-321194c8193bd713461332ce",
+      "C-ab21e5cfa52cacced5595693",
+      "C-f5cdf0ec51021bba7df8b019",
+      "C-43e7c2b491680f8a6fe9fbac"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-85516041d93e96d956dbdb5b",
+      "C-bd4b300c7a5aa49c648a5678",
+      "C-2df27c7eaf90b8c4a66af496",
+      "C-ec5bc6a6a61bf5eca6462d8a",
+      "C-9add377fa8abdc4cbe11087c",
+      "C-cf754ed385f835390c255d54",
+      "C-020012b362966b2c0b9636bf"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_2807": {
+    "answer": "Two TSA agents at Denver International Airport conspired to sexually assault attractive male passengers.\nTwo TSA agents at Denver International Airport were fired.\nThe agents manipulated the screening process to justify unnecessary pat-downs.\nThe agents touched the passengers' groin areas and buttocks during pat-downs.\nAn anonymous tip led to an investigation of the agents.\nThe TSA has called the incident 'deplorable'.\nThe TSA thoroughly investigates all allegations of misconduct.\nIt is unlikely that criminal charges will be filed due to lack of an identifiable victim.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-d4ef65caeaa441b478cd6260",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f567c2e7e20ab559a9b5dfae",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-43d9b9cbb68757446a5efe34",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-d10b8c790b996f51c9a2c8e7",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-125d427112f82084937aed74",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-2ddfcac0cf31a622319e81d8",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-8625d7bf7600b6da2ab0d405",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-a0f52119ea81827dacf5bed7",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-d4ef65caeaa441b478cd6260",
+      "C-f567c2e7e20ab559a9b5dfae",
+      "C-43d9b9cbb68757446a5efe34",
+      "C-d10b8c790b996f51c9a2c8e7",
+      "C-125d427112f82084937aed74",
+      "C-2ddfcac0cf31a622319e81d8",
+      "C-8625d7bf7600b6da2ab0d405",
+      "C-a0f52119ea81827dacf5bed7"
+    ],
+    "removed_claim_ids": [],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-d4ef65caeaa441b478cd6260",
+      "C-f567c2e7e20ab559a9b5dfae",
+      "C-43d9b9cbb68757446a5efe34",
+      "C-d10b8c790b996f51c9a2c8e7",
+      "C-125d427112f82084937aed74",
+      "C-2ddfcac0cf31a622319e81d8",
+      "C-8625d7bf7600b6da2ab0d405",
+      "C-a0f52119ea81827dacf5bed7"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_13323": {
+    "answer": "Collagen helps moisturize and hydrate the skin.\nCollagen helps reduce the appearance of imperfections.\nCollagen helps improve joint and tendon health.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-471456263443afbdad002c60",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-04e074438df843145886dab5",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-862ee0efb93527cd11775b86",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-b3e781263f441ca77088c53f",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-cd71e602183755ff0f5bfe69",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-471456263443afbdad002c60",
+      "C-04e074438df843145886dab5",
+      "C-862ee0efb93527cd11775b86"
+    ],
+    "removed_claim_ids": [
+      "C-b3e781263f441ca77088c53f",
+      "C-cd71e602183755ff0f5bfe69"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-471456263443afbdad002c60",
+      "C-04e074438df843145886dab5",
+      "C-862ee0efb93527cd11775b86"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_8849": {
+    "answer": "On The Alley - Goleta is a seafood restaurant.\nOn The Alley - Goleta is an American traditional restaurant.\nOn The Alley - Goleta is located in Goleta, CA.\nOn The Alley - Goleta is known for its clam chowder.\nOn The Alley - Goleta is known for its fish and chips.\nOn The Alley - Goleta offers avocado tacos.\nOn The Alley - Goleta offers vegetarian options.\nOn The Alley - Goleta offers veggie burgers.\nOn The Alley - Goleta offers takeout services.\nOn The Alley - Goleta provides free Wi-Fi.\nOn The Alley - Goleta provides outdoor seating.\nOn The Alley - Goleta has a 4.0-star rating.\nOn The Alley - Goleta has received positive reviews for its food.\nOn The Alley - Goleta has received positive reviews for its management.\nOn The Alley - Goleta has received positive reviews for its service.\nCustomers have praised Kerry B. for kindness at On The Alley - Goleta.\nCustomers have praised Kerry B. for professionalism at On The Alley - Goleta.\nOn The Alley - Goleta is a great spot for seafood.\nOn The Alley - Goleta is a great spot for vegetarian options.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-2f5a809b388867ccb4ecada1",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-a4573bba56c6c622e65dc6b4",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-5d08476906fd0d67650f5de8",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e091f1d01b16ffbc3d1cc573",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-6cc4893da7906e93b4cb1a63",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-cf33d85872feb1ffcb5ca6d0",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-13f9e0c88ead7c17a0958a3b",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-21bebdb5243e057cf9696798",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e8b29ee6c431c0b1d4c19f95",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-bc019a498b95dceb46b29f44",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-161ca52ff77a7ad03baf6fb6",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-c2e9906b1e3c75991e3756c4",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e21a68edd2b617bc528c1b6d",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-51cc2bedf48f25b68e78d0f0",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-3564a49e307d450a91324ce2",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-b434196fc4cd9ee8b4fedd23",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-3f7513887646fd948fe50aca",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-8081620b8f4177e5eeca388d",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f6d441cd567d67069cd69d55",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f2d3835a5130738b94843a16",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-4ad24f2ea53fef298633862a",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-5d08476906fd0d67650f5de8",
+      "C-e091f1d01b16ffbc3d1cc573",
+      "C-6cc4893da7906e93b4cb1a63",
+      "C-cf33d85872feb1ffcb5ca6d0",
+      "C-13f9e0c88ead7c17a0958a3b",
+      "C-21bebdb5243e057cf9696798",
+      "C-e8b29ee6c431c0b1d4c19f95",
+      "C-bc019a498b95dceb46b29f44",
+      "C-161ca52ff77a7ad03baf6fb6",
+      "C-c2e9906b1e3c75991e3756c4",
+      "C-e21a68edd2b617bc528c1b6d",
+      "C-51cc2bedf48f25b68e78d0f0",
+      "C-3564a49e307d450a91324ce2",
+      "C-b434196fc4cd9ee8b4fedd23",
+      "C-3f7513887646fd948fe50aca",
+      "C-8081620b8f4177e5eeca388d",
+      "C-f6d441cd567d67069cd69d55",
+      "C-f2d3835a5130738b94843a16",
+      "C-4ad24f2ea53fef298633862a"
+    ],
+    "removed_claim_ids": [
+      "C-2f5a809b388867ccb4ecada1",
+      "C-a4573bba56c6c622e65dc6b4"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-5d08476906fd0d67650f5de8",
+      "C-e091f1d01b16ffbc3d1cc573",
+      "C-6cc4893da7906e93b4cb1a63",
+      "C-cf33d85872feb1ffcb5ca6d0",
+      "C-13f9e0c88ead7c17a0958a3b",
+      "C-21bebdb5243e057cf9696798",
+      "C-e8b29ee6c431c0b1d4c19f95",
+      "C-bc019a498b95dceb46b29f44",
+      "C-161ca52ff77a7ad03baf6fb6",
+      "C-c2e9906b1e3c75991e3756c4",
+      "C-e21a68edd2b617bc528c1b6d",
+      "C-51cc2bedf48f25b68e78d0f0",
+      "C-3564a49e307d450a91324ce2",
+      "C-b434196fc4cd9ee8b4fedd23",
+      "C-3f7513887646fd948fe50aca",
+      "C-8081620b8f4177e5eeca388d",
+      "C-f6d441cd567d67069cd69d55",
+      "C-f2d3835a5130738b94843a16",
+      "C-4ad24f2ea53fef298633862a"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_3880": {
+    "answer": "Here's the summary within 118 words:\n A cold front will move slowly through the region on Friday, brought by Tropical Storm Philippe, which may hit Nova Scotia.\n Expect scattered showers and thunderstorms overnight into Saturday, with cooler temperatures and cloudy skies on Sunday.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-10d411856aea706e8f49849b",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f53abe7be2e75a1a724c17ea",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-077a4c92755cc120380a25f2",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-4b2c8a3fc28c0970bc67e81d",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-2ea11feb76c2beb359756d96",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-10d411856aea706e8f49849b",
+      "C-077a4c92755cc120380a25f2",
+      "C-4b2c8a3fc28c0970bc67e81d"
+    ],
+    "removed_claim_ids": [
+      "C-f53abe7be2e75a1a724c17ea",
+      "C-2ea11feb76c2beb359756d96"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-10d411856aea706e8f49849b",
+      "C-077a4c92755cc120380a25f2",
+      "C-4b2c8a3fc28c0970bc67e81d"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_13415": {
+    "answer": "The exchange of money does not necessarily constitute a contract on its own.\nA verbal contract requires consideration, which can take the form of an exchange of money.\nConsideration for a contract can take the form of an exchange of money.\nContract formation is not solely determined by the exchange of money.\nThe existence of a contract is not solely determined by the exchange of money.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-1c7861eb591b60a4786b366f",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-a2bd827d3c935f6c818d9b7d",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-88cca86f9ce2b6ad0d91bbb3",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-8e234675554df0e3d8448195",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-121c7902539821522ff1cf3e",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-c34cc9eef0b69056ba2fd835",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-1c7861eb591b60a4786b366f",
+      "C-a2bd827d3c935f6c818d9b7d",
+      "C-88cca86f9ce2b6ad0d91bbb3",
+      "C-8e234675554df0e3d8448195",
+      "C-121c7902539821522ff1cf3e"
+    ],
+    "removed_claim_ids": [
+      "C-c34cc9eef0b69056ba2fd835"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-1c7861eb591b60a4786b366f",
+      "C-a2bd827d3c935f6c818d9b7d",
+      "C-88cca86f9ce2b6ad0d91bbb3",
+      "C-8e234675554df0e3d8448195",
+      "C-121c7902539821522ff1cf3e"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_10897": {
+    "answer": "Pick Up Stix is a local business located at 5701 Calle Real in Goleta, CA.\nPick Up Stix is a Chinese restaurant that also offers fast food options.\nPick Up Stix has a rating of 3.5 stars.\nCustomers have left mixed reviews about Pick Up Stix.\nThey praised the taste and quality of the food at Pick Up Stix.\nAnother customer mentioned that the food at Pick Up Stix is better than Panda Express, particularly praising the shrimp fried rice and honey chicken.\nThey also mentioned the value for money and the availability of a dollar menu with various options at Pick Up Stix.\nOverall, Pick Up Stix offers a convenient option for those looking for fast Chinese food.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-a7a7a65c718ef2b843fde28f",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-2086d61668cacbb087d799fe",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-89d35908d3c2229079d315bf",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-ba54456efec6c521211a9f69",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-51d8045b0bf58eb9727d4795",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f3ae1a4823b175eb766dc768",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-a45acc23f3ba8262d43808f2",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-d681b11845059037fbafce60",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e57e6869973c9dfdb0f6e3a6",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-be777cb73cebd5594f0e062c",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-10217238350022593da85531",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-a7a7a65c718ef2b843fde28f",
+      "C-2086d61668cacbb087d799fe",
+      "C-89d35908d3c2229079d315bf",
+      "C-ba54456efec6c521211a9f69",
+      "C-f3ae1a4823b175eb766dc768",
+      "C-d681b11845059037fbafce60",
+      "C-e57e6869973c9dfdb0f6e3a6",
+      "C-10217238350022593da85531"
+    ],
+    "removed_claim_ids": [
+      "C-51d8045b0bf58eb9727d4795",
+      "C-a45acc23f3ba8262d43808f2",
+      "C-be777cb73cebd5594f0e062c"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-a7a7a65c718ef2b843fde28f",
+      "C-2086d61668cacbb087d799fe",
+      "C-89d35908d3c2229079d315bf",
+      "C-ba54456efec6c521211a9f69",
+      "C-f3ae1a4823b175eb766dc768",
+      "C-d681b11845059037fbafce60",
+      "C-e57e6869973c9dfdb0f6e3a6",
+      "C-10217238350022593da85531"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_889": {
+    "answer": "This heist is reminiscent of a movie like \"Ocean's Eleven.\"\nSuch heists are rare in London.\nThe planning behind this heist would have been meticulous.\nThe gang would have obtained vehicles, equipment, and untraceable disposable phones.\nThey planned escape routes and disposal of evidence.\nCash is usually the first choice for stolen goods.\nLondon detectives investigating the heist will be closely examining the possibility of inside involvement.\nForensic science will play a significant role in analyzing evidence.\nKnown criminals' movements will be analyzed.\nRewards for information will be offered.\nThe stolen goods will be circulated to known markets.\nThe investigation will be relentless.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-038a0ba8b8b423ec0cf77f20",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-4f1d91a486535e18bd7c632f",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-114a34f8b98d2b99a33fd250",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-4560fbc4f6afda4ccd5ace37",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-dec88c4e4afd84df75102c74",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-6ed2a7a643c5b87543060f5a",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-44544a8d1200bbef48e5a1d5",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-c4d69be6e34e4b0834be6660",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-d482fcdfe8aa7aeee8ee71a1",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-dbece36bf87080417212d6d7",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-179b197c684742b86ac13be9",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-eb061d6dcc511740fd3d486f",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-0339cb62ab16a35702b44e35",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-a6046c2e85dd607b7ea5ca43",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-f385f781b3bceb727cc6ec9d",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-80822e6caf11a340bd1ee868",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-2e284611ec3e204a8219cb86",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-e15e2e7dbe7e7f91a6d189fe",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-6092e346e6810f3690a6cdb3",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-b214cb14a3aa5e0b6aee1f71",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-114a34f8b98d2b99a33fd250",
+      "C-4560fbc4f6afda4ccd5ace37",
+      "C-dbece36bf87080417212d6d7",
+      "C-179b197c684742b86ac13be9",
+      "C-eb061d6dcc511740fd3d486f",
+      "C-0339cb62ab16a35702b44e35",
+      "C-f385f781b3bceb727cc6ec9d",
+      "C-80822e6caf11a340bd1ee868",
+      "C-2e284611ec3e204a8219cb86",
+      "C-e15e2e7dbe7e7f91a6d189fe",
+      "C-6092e346e6810f3690a6cdb3",
+      "C-b214cb14a3aa5e0b6aee1f71"
+    ],
+    "removed_claim_ids": [
+      "C-038a0ba8b8b423ec0cf77f20",
+      "C-4f1d91a486535e18bd7c632f",
+      "C-dec88c4e4afd84df75102c74",
+      "C-6ed2a7a643c5b87543060f5a",
+      "C-44544a8d1200bbef48e5a1d5",
+      "C-c4d69be6e34e4b0834be6660",
+      "C-d482fcdfe8aa7aeee8ee71a1",
+      "C-a6046c2e85dd607b7ea5ca43"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-114a34f8b98d2b99a33fd250",
+      "C-4560fbc4f6afda4ccd5ace37",
+      "C-dbece36bf87080417212d6d7",
+      "C-179b197c684742b86ac13be9",
+      "C-eb061d6dcc511740fd3d486f",
+      "C-0339cb62ab16a35702b44e35",
+      "C-f385f781b3bceb727cc6ec9d",
+      "C-80822e6caf11a340bd1ee868",
+      "C-2e284611ec3e204a8219cb86",
+      "C-e15e2e7dbe7e7f91a6d189fe",
+      "C-6092e346e6810f3690a6cdb3",
+      "C-b214cb14a3aa5e0b6aee1f71"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  },
+  "ragtruth_16390": {
+    "answer": "Drink a protein shake for breakfast.\n20 grams of protein is part of the daily recommendation.\nDaily protein recommendation is around 50 grams.\nProtein shake for breakfast provides about 20 grams of protein.\nEat a healthy diet that includes protein-rich foods.\nEngage in regular exercise to maintain adequate protein levels.",
+    "abstained": false,
+    "ledger": [
+      {
+        "claim_id": "C-b22f318b3d254f35bd3a66dc",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-46074e7a1fd8fc1def3087c7",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-d4c0376ca516ebda007a5368",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-94dc960e2903e49d73f050fd",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-7058b8b0f0c813893103763d",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-7252dacb57c3c858caa54216",
+        "action": "removed",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "UNSUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      },
+      {
+        "claim_id": "C-5546d153fe2c22c9ed961e09",
+        "action": "retained",
+        "reason": "Standalone published binary baseline support>0.5; probability not calibrated; no explicit contradiction label inferred",
+        "critic_verdict": "SUPPORTED",
+        "nli_verdict": null,
+        "technical_failure": false
+      }
+    ],
+    "retained_claim_ids": [
+      "C-b22f318b3d254f35bd3a66dc",
+      "C-46074e7a1fd8fc1def3087c7",
+      "C-d4c0376ca516ebda007a5368",
+      "C-94dc960e2903e49d73f050fd",
+      "C-7058b8b0f0c813893103763d",
+      "C-5546d153fe2c22c9ed961e09"
+    ],
+    "removed_claim_ids": [
+      "C-7252dacb57c3c858caa54216"
+    ],
+    "withheld_claim_ids": [],
+    "technical_failures": 0,
+    "rendering": "verified normalized propositions only; no answer regeneration",
+    "actual_present_ids": [
+      "C-b22f318b3d254f35bd3a66dc",
+      "C-46074e7a1fd8fc1def3087c7",
+      "C-d4c0376ca516ebda007a5368",
+      "C-94dc960e2903e49d73f050fd",
+      "C-7058b8b0f0c813893103763d",
+      "C-5546d153fe2c22c9ed961e09"
+    ],
+    "qualified_claim_ids": [],
+    "baseline": "Adapted standalone binary support classifier; not four-state evidence-grounded judgment or an NLI agreement gate"
+  }
+}

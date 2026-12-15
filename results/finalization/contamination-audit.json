@@ -1,0 +1,9 @@
+{
+  "RAGTruth_constituent_excluded": true,
+  "exact_normalized_document_overlap": [],
+  "duplicate_aggrefact_pairs_excluded": true,
+  "dev_test_document_groups_disjoint": true,
+  "MiniCheck_documented_training": "ANLI plus synthetic fact-checking data; official benchmark intended as unseen evaluation",
+  "model_pretraining_overlap": "unknown for all models; no guaranteed contamination-free claim",
+  "comparison_scope": "Exact normalization only; paraphrased or partial document overlap may remain."
+}

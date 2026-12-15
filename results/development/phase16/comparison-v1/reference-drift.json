@@ -1,0 +1,91 @@
+{
+  "Phase1-frozen": {
+    "same": 36,
+    "total": 42,
+    "pairs": [
+      {
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "count": 30
+      },
+      {
+        "old": "INVALID",
+        "new": "CONTRADICTED",
+        "count": 1
+      },
+      {
+        "old": "UNSUPPORTED",
+        "new": "UNSUPPORTED",
+        "count": 3
+      },
+      {
+        "old": "CONTRADICTED",
+        "new": "SUPPORTED",
+        "count": 2
+      },
+      {
+        "old": "CONTRADICTED",
+        "new": "UNSUPPORTED",
+        "count": 1
+      },
+      {
+        "old": "CONTRADICTED",
+        "new": "CONTRADICTED",
+        "count": 3
+      },
+      {
+        "old": "SUPPORTED",
+        "new": "CONTRADICTED",
+        "count": 1
+      },
+      {
+        "old": "UNSUPPORTED",
+        "new": "SUPPORTED",
+        "count": 1
+      }
+    ],
+    "interpretation": "Automated reference drift, not adjudicated error rate"
+  },
+  "Phase15-revised": {
+    "same": 29,
+    "total": 42,
+    "pairs": [
+      {
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "count": 26
+      },
+      {
+        "old": "CONTRADICTED",
+        "new": "SUPPORTED",
+        "count": 4
+      },
+      {
+        "old": "CONTRADICTED",
+        "new": "CONTRADICTED",
+        "count": 3
+      },
+      {
+        "old": "SUPPORTED",
+        "new": "UNSUPPORTED",
+        "count": 2
+      },
+      {
+        "old": "UNSUPPORTED",
+        "new": "SUPPORTED",
+        "count": 3
+      },
+      {
+        "old": "CONTRADICTED",
+        "new": "UNSUPPORTED",
+        "count": 2
+      },
+      {
+        "old": "SUPPORTED",
+        "new": "CONTRADICTED",
+        "count": 2
+      }
+    ],
+    "interpretation": "Automated reference drift, not adjudicated error rate"
+  }
+}

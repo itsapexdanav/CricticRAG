@@ -1,0 +1,9 @@
+{
+  "passed": false,
+  "status": "Rejected shared-delete reader probe",
+  "reason": "Atomic replacement still failed while the probe reader was open; this mechanism is not used",
+  "active_approach": "Monitor SQLite only; postprocessor waits for result-file existence without reading live progress JSON",
+  "followup": "Existing atomic JSON export retry extended; seven boundary tests passed",
+  "frozen_scientific_code_changed": false,
+  "temporary_probe_files_removed": true
+}

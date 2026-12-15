@@ -1,0 +1,1042 @@
+{
+  "QA-negation": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "29112f890581d92c15291132d623677e6f28694228caf97c8aa5afaf0020685a",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-709ba8818aa27f0e24c5e7c2",
+          "claim_type": "factual_atomic_proposition",
+          "end": 25,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela does not sell bonds.",
+          "source_sentence": "Vela does not sell bonds.",
+          "start": 0,
+          "text": "Vela does not sell bonds."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "does not",
+        "bonds"
+      ],
+      "source": "Vela does not sell bonds.",
+      "status": "completed",
+      "task": "QA"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "29112f890581d92c15291132d623677e6f28694228caf97c8aa5afaf0020685a",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-709ba8818aa27f0e24c5e7c2",
+          "claim_type": "fact",
+          "end": 25,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela does not sell bonds.",
+          "source_sentence": "Vela does not sell bonds.",
+          "start": 0,
+          "text": "Vela does not sell bonds."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "does not",
+        "bonds"
+      ],
+      "source": "Vela does not sell bonds.",
+      "status": "completed",
+      "task": "QA"
+    }
+  },
+  "QA-condition": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "ca2ba1b631288083e15d685dc144f3b071a9f6cbbfde1d589aa3accf6335a222",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-50d4de81c6d5b4239ba89515",
+          "claim_type": "Conditional Proposition",
+          "end": 39,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "If demand rises, Vela may open a plant.",
+          "source_sentence": "If demand rises, Vela may open a plant.",
+          "start": 0,
+          "text": "If demand rises, Vela may open a plant."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "if",
+        "demand",
+        "may"
+      ],
+      "source": "If demand rises, Vela may open a plant.",
+      "status": "completed",
+      "task": "QA"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "ca2ba1b631288083e15d685dc144f3b071a9f6cbbfde1d589aa3accf6335a222",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-50d4de81c6d5b4239ba89515",
+          "claim_type": "conditional",
+          "end": 39,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "If demand rises, Vela may open a plant.",
+          "source_sentence": "If demand rises, Vela may open a plant.",
+          "start": 0,
+          "text": "If demand rises, Vela may open a plant."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "if",
+        "demand",
+        "may"
+      ],
+      "source": "If demand rises, Vela may open a plant.",
+      "status": "completed",
+      "task": "QA"
+    }
+  },
+  "QA-quantifier": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "aeaa5ccb693e5de6c08768cef4f8fb079bd0eea842b5f2932a59ae09844270bd",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-08bbf3c743bfc67391fa34a4",
+          "claim_type": "Fact",
+          "end": 42,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Some, but not all, Vela funds charge fees.",
+          "source_sentence": "Some, but not all, Vela funds charge fees.",
+          "start": 0,
+          "text": "Not all Vela funds charge fees."
+        },
+        {
+          "answer_id": "aeaa5ccb693e5de6c08768cef4f8fb079bd0eea842b5f2932a59ae09844270bd",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-a31619106b0ff122be56b29c",
+          "claim_type": "Fact",
+          "end": 42,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Some, but not all, Vela funds charge fees.",
+          "source_sentence": "Some, but not all, Vela funds charge fees.",
+          "start": 0,
+          "text": "Some Vela funds charge fees."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "some",
+        "not all",
+        "fees"
+      ],
+      "source": "Some, but not all, Vela funds charge fees.",
+      "status": "completed",
+      "task": "QA"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "aeaa5ccb693e5de6c08768cef4f8fb079bd0eea842b5f2932a59ae09844270bd",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-08bbf3c743bfc67391fa34a4",
+          "claim_type": "factual",
+          "end": 42,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Some, but not all, Vela funds charge fees.",
+          "source_sentence": "Some, but not all, Vela funds charge fees.",
+          "start": 0,
+          "text": "Not all Vela funds charge fees."
+        },
+        {
+          "answer_id": "aeaa5ccb693e5de6c08768cef4f8fb079bd0eea842b5f2932a59ae09844270bd",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-a31619106b0ff122be56b29c",
+          "claim_type": "factual",
+          "end": 42,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Some, but not all, Vela funds charge fees.",
+          "source_sentence": "Some, but not all, Vela funds charge fees.",
+          "start": 0,
+          "text": "Some Vela funds charge fees."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "some",
+        "not all",
+        "fees"
+      ],
+      "source": "Some, but not all, Vela funds charge fees.",
+      "status": "completed",
+      "task": "QA"
+    }
+  },
+  "QA-uncertainty": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "a541087cdddf50a1e4dbac7c10ca7c532058a585a71c3e5db5b4c09600554e33",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-356df725441c29a2421c4616",
+          "claim_type": "potential_cost_reduction",
+          "end": 51,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "According to Mira, the proposal might reduce costs.",
+          "source_sentence": "According to Mira, the proposal might reduce costs.",
+          "start": 0,
+          "text": "the proposal might reduce costs"
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": false,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "mira",
+        "might",
+        "proposal"
+      ],
+      "source": "According to Mira, the proposal might reduce costs.",
+      "status": "completed",
+      "task": "QA"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "a541087cdddf50a1e4dbac7c10ca7c532058a585a71c3e5db5b4c09600554e33",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-07b1497322b2dc7dbef88a81",
+          "claim_type": "factual",
+          "end": 51,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "According to Mira, the proposal might reduce costs.",
+          "source_sentence": "According to Mira, the proposal might reduce costs.",
+          "start": 0,
+          "text": "The proposal might reduce costs."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": false,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "mira",
+        "might",
+        "proposal"
+      ],
+      "source": "According to Mira, the proposal might reduce costs.",
+      "status": "completed",
+      "task": "QA"
+    }
+  },
+  "Data-null": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "8c62ba27b9185009b07c4352471366cac9e54b9596c11158bc9627f7f93d7b46",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-33f68b78979c9a11afcc8864",
+          "claim_type": "Fact",
+          "end": 32,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Parking availability is unknown.",
+          "source_sentence": "Parking availability is unknown.",
+          "start": 0,
+          "text": "Parking availability is unknown."
+        },
+        {
+          "answer_id": "8c62ba27b9185009b07c4352471366cac9e54b9596c11158bc9627f7f93d7b46",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-b6c0b6f334023ce1956d3b4b",
+          "claim_type": "Fact",
+          "end": 57,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": " Delivery is not offered.",
+          "source_sentence": " Delivery is not offered.",
+          "start": 32,
+          "text": "Delivery is not offered."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "unknown",
+        "parking",
+        "not",
+        "delivery"
+      ],
+      "source": "Parking availability is unknown. Delivery is not offered.",
+      "status": "completed",
+      "task": "Data2txt"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "8c62ba27b9185009b07c4352471366cac9e54b9596c11158bc9627f7f93d7b46",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-33f68b78979c9a11afcc8864",
+          "claim_type": "fact",
+          "end": 32,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Parking availability is unknown.",
+          "source_sentence": "Parking availability is unknown.",
+          "start": 0,
+          "text": "Parking availability is unknown."
+        },
+        {
+          "answer_id": "8c62ba27b9185009b07c4352471366cac9e54b9596c11158bc9627f7f93d7b46",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-b6c0b6f334023ce1956d3b4b",
+          "claim_type": "fact",
+          "end": 57,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": " Delivery is not offered.",
+          "source_sentence": " Delivery is not offered.",
+          "start": 32,
+          "text": "Delivery is not offered."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "unknown",
+        "parking",
+        "not",
+        "delivery"
+      ],
+      "source": "Parking availability is unknown. Delivery is not offered.",
+      "status": "completed",
+      "task": "Data2txt"
+    }
+  },
+  "Data-units": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "593f39f3d8953634f711e898e06840708297bf44cba98071b141b06690220f9d",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-0eaf777a70ab892aef2ce554",
+          "claim_type": "factual_statement",
+          "end": 57,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+          "source_sentence": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+          "start": 0,
+          "text": "Vela shipped 8 kilograms in 2022"
+        },
+        {
+          "answer_id": "593f39f3d8953634f711e898e06840708297bf44cba98071b141b06690220f9d",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-4bc2bee676b8dd3d466ff086",
+          "claim_type": "factual_statement",
+          "end": 57,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+          "source_sentence": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+          "start": 0,
+          "text": "Vela shipped 9 kilograms in 2023"
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "8",
+        "9",
+        "kilograms",
+        "2022",
+        "2023"
+      ],
+      "source": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+      "status": "completed",
+      "task": "Data2txt"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "593f39f3d8953634f711e898e06840708297bf44cba98071b141b06690220f9d",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-65741b0acb233ad393482e09",
+          "claim_type": "fact",
+          "end": 57,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+          "source_sentence": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+          "start": 0,
+          "text": "Vela shipped 8 kilograms in 2022."
+        },
+        {
+          "answer_id": "593f39f3d8953634f711e898e06840708297bf44cba98071b141b06690220f9d",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-f3650fff9d30cf5dd7ef304e",
+          "claim_type": "fact",
+          "end": 57,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+          "source_sentence": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+          "start": 0,
+          "text": "Vela shipped 9 kilograms in 2023."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 2,
+        "parse_errors": [
+          "ValueError: Normalized claim introduces numerical values absent from its source"
+        ],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "8",
+        "9",
+        "kilograms",
+        "2022",
+        "2023"
+      ],
+      "source": "Vela shipped 8 kilograms in 2022 and 9 kilograms in 2023.",
+      "status": "completed",
+      "task": "Data2txt"
+    }
+  },
+  "Data-percent": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "d1604a3a9b8a07f8eb27ce093a72f93b49c9d690f173fecb24fa10e11d56e5fa",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-c26e74e41e4c0337b935b08a",
+          "claim_type": "Fact",
+          "end": 48,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "The fee increased from 10 percent to 15 percent.",
+          "source_sentence": "The fee increased from 10 percent to 15 percent.",
+          "start": 0,
+          "text": "The fee increased"
+        },
+        {
+          "answer_id": "d1604a3a9b8a07f8eb27ce093a72f93b49c9d690f173fecb24fa10e11d56e5fa",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-b612827b7ee0747d1ecf6fcc",
+          "claim_type": "Fact",
+          "end": 48,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "The fee increased from 10 percent to 15 percent.",
+          "source_sentence": "The fee increased from 10 percent to 15 percent.",
+          "start": 0,
+          "text": "The fee increased to 15 percent"
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": false,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "10",
+        "15",
+        "percent",
+        "increased"
+      ],
+      "source": "The fee increased from 10 percent to 15 percent.",
+      "status": "completed",
+      "task": "Data2txt"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "d1604a3a9b8a07f8eb27ce093a72f93b49c9d690f173fecb24fa10e11d56e5fa",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-a19ffe74fac75f8ccf66c4c1",
+          "claim_type": "fact",
+          "end": 48,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "The fee increased from 10 percent to 15 percent.",
+          "source_sentence": "The fee increased from 10 percent to 15 percent.",
+          "start": 0,
+          "text": "The fee increased from 10 percent to 15 percent."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "10",
+        "15",
+        "percent",
+        "increased"
+      ],
+      "source": "The fee increased from 10 percent to 15 percent.",
+      "status": "completed",
+      "task": "Data2txt"
+    }
+  },
+  "Data-entity": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "5433f2e111c24a8574be7dd96145a53f4ce59c07d7daf470dbce65964eb261ac",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-1b0c6b655decf5f8245f7b18",
+          "claim_type": "Ownership",
+          "end": 15,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela owns Leto.",
+          "source_sentence": "Vela owns Leto.",
+          "start": 0,
+          "text": "Vela owns Leto."
+        },
+        {
+          "answer_id": "5433f2e111c24a8574be7dd96145a53f4ce59c07d7daf470dbce65964eb261ac",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-30508f101aff1ad12ee34b1f",
+          "claim_type": "Ownership",
+          "end": 31,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": " Mira owns Taro.",
+          "source_sentence": " Mira owns Taro.",
+          "start": 15,
+          "text": "Mira owns Taro."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "vela",
+        "leto",
+        "mira",
+        "taro"
+      ],
+      "source": "Vela owns Leto. Mira owns Taro.",
+      "status": "completed",
+      "task": "Data2txt"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "5433f2e111c24a8574be7dd96145a53f4ce59c07d7daf470dbce65964eb261ac",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-1b0c6b655decf5f8245f7b18",
+          "claim_type": "ownership",
+          "end": 15,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela owns Leto.",
+          "source_sentence": "Vela owns Leto.",
+          "start": 0,
+          "text": "Vela owns Leto."
+        },
+        {
+          "answer_id": "5433f2e111c24a8574be7dd96145a53f4ce59c07d7daf470dbce65964eb261ac",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-30508f101aff1ad12ee34b1f",
+          "claim_type": "ownership",
+          "end": 31,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": " Mira owns Taro.",
+          "source_sentence": " Mira owns Taro.",
+          "start": 15,
+          "text": "Mira owns Taro."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "vela",
+        "leto",
+        "mira",
+        "taro"
+      ],
+      "source": "Vela owns Leto. Mira owns Taro.",
+      "status": "completed",
+      "task": "Data2txt"
+    }
+  },
+  "Summary-attribution": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "f80f7ecc9774d3f731df8a88f5c2bd241b9e7e43e5f80f24c126fd27c3e75ca6",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-65e8d39c2b7168201eacc29c",
+          "claim_type": "court_ruling_absence",
+          "end": 76,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+          "source_sentence": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+          "start": 0,
+          "text": "No court has ruled on the allegation"
+        },
+        {
+          "answer_id": "f80f7ecc9774d3f731df8a88f5c2bd241b9e7e43e5f80f24c126fd27c3e75ca6",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-5404fc45efa7d1dbfc08a04f",
+          "claim_type": "allegation",
+          "end": 76,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+          "source_sentence": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+          "start": 0,
+          "text": "Police alleged that Vela broke a rule"
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "police",
+        "alleged",
+        "no court",
+        "allegation"
+      ],
+      "source": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+      "status": "completed",
+      "task": "Summary"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "f80f7ecc9774d3f731df8a88f5c2bd241b9e7e43e5f80f24c126fd27c3e75ca6",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-7b37aee6c48d094fe315f222",
+          "claim_type": "judicial_status",
+          "end": 76,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+          "source_sentence": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+          "start": 0,
+          "text": "No court has ruled on the allegation."
+        },
+        {
+          "answer_id": "f80f7ecc9774d3f731df8a88f5c2bd241b9e7e43e5f80f24c126fd27c3e75ca6",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-7a6c43e88377da452e0050e9",
+          "claim_type": "allegation",
+          "end": 76,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+          "source_sentence": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+          "start": 0,
+          "text": "Police alleged that Vela broke a rule."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "police",
+        "alleged",
+        "no court",
+        "allegation"
+      ],
+      "source": "Police alleged that Vela broke a rule; no court has ruled on the allegation.",
+      "status": "completed",
+      "task": "Summary"
+    }
+  },
+  "Summary-time": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "02d394c4a88d9eb1844136c9726f32dda2bb9bd446492a03b19b5ba49c7df0dd",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-be98b202729a42e828bf80bc",
+          "claim_type": "factual_statement",
+          "end": 45,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+          "source_sentence": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+          "start": 0,
+          "text": "In 2020 Vela had 20 staff."
+        },
+        {
+          "answer_id": "02d394c4a88d9eb1844136c9726f32dda2bb9bd446492a03b19b5ba49c7df0dd",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-83110b0252ced261049249f6",
+          "claim_type": "factual_statement",
+          "end": 45,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+          "source_sentence": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+          "start": 0,
+          "text": "In 2021 Vela had 30 staff."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "2020",
+        "20",
+        "2021",
+        "30"
+      ],
+      "source": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+      "status": "completed",
+      "task": "Summary"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "02d394c4a88d9eb1844136c9726f32dda2bb9bd446492a03b19b5ba49c7df0dd",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-be98b202729a42e828bf80bc",
+          "claim_type": "factual",
+          "end": 45,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+          "source_sentence": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+          "start": 0,
+          "text": "In 2020 Vela had 20 staff."
+        },
+        {
+          "answer_id": "02d394c4a88d9eb1844136c9726f32dda2bb9bd446492a03b19b5ba49c7df0dd",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-83110b0252ced261049249f6",
+          "claim_type": "factual",
+          "end": 45,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+          "source_sentence": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+          "start": 0,
+          "text": "In 2021 Vela had 30 staff."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "2020",
+        "20",
+        "2021",
+        "30"
+      ],
+      "source": "In 2020 Vela had 20 staff; in 2021 it had 30.",
+      "status": "completed",
+      "task": "Summary"
+    }
+  },
+  "Summary-modality": {
+    "phi": {
+      "error": "Extraction semantic guard failed without inventing a repair: ['Single-clause modal qualifier lost', 'Single-clause modal qualifier lost']",
+      "markers_preserved": false,
+      "source": "Officials said flooding could occur if the dam failed.",
+      "status": "INVALID",
+      "task": "Summary"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "82bc8ff619fe1dda322c4c681cfdb4ccfa10348f478bc7f748b95788655192a7",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-a07b3a215b830c31a66f5229",
+          "claim_type": "conditional",
+          "end": 54,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Officials said flooding could occur if the dam failed.",
+          "source_sentence": "Officials said flooding could occur if the dam failed.",
+          "start": 0,
+          "text": "Flooding could occur if the dam failed."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": false,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "officials",
+        "could",
+        "if",
+        "dam"
+      ],
+      "source": "Officials said flooding could occur if the dam failed.",
+      "status": "completed",
+      "task": "Summary"
+    }
+  },
+  "Summary-comparison": {
+    "phi": {
+      "claims": [
+        {
+          "answer_id": "3d87a533cf0170a943e96ee9207857f117039282798a12d1e99630b032cd3c3e",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-37ac38ef31633fb4b0ea62ff",
+          "claim_type": "Lack of reported loss",
+          "end": 65,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela produced fewer units than Mira, but neither reported a loss.",
+          "source_sentence": "Vela produced fewer units than Mira, but neither reported a loss.",
+          "start": 0,
+          "text": "Neither Vela nor Mira reported a loss"
+        },
+        {
+          "answer_id": "3d87a533cf0170a943e96ee9207857f117039282798a12d1e99630b032cd3c3e",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-b238668f267a972e2661c6cd",
+          "claim_type": "Comparison of production quantities",
+          "end": 65,
+          "extraction_model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela produced fewer units than Mira, but neither reported a loss.",
+          "source_sentence": "Vela produced fewer units than Mira, but neither reported a loss.",
+          "start": 0,
+          "text": "Vela produced fewer units than Mira"
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "fewer",
+        "mira",
+        "neither",
+        "loss"
+      ],
+      "source": "Vela produced fewer units than Mira, but neither reported a loss.",
+      "status": "completed",
+      "task": "Summary"
+    },
+    "qwen3": {
+      "claims": [
+        {
+          "answer_id": "3d87a533cf0170a943e96ee9207857f117039282798a12d1e99630b032cd3c3e",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-72b7f6e9c8a0e134bdb3cbac",
+          "claim_type": "fact",
+          "end": 65,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela produced fewer units than Mira, but neither reported a loss.",
+          "source_sentence": "Vela produced fewer units than Mira, but neither reported a loss.",
+          "start": 0,
+          "text": "Neither Vela nor Mira reported a loss."
+        },
+        {
+          "answer_id": "3d87a533cf0170a943e96ee9207857f117039282798a12d1e99630b032cd3c3e",
+          "citation_mapping": "source_span_inheritance; semantic support assessed separately",
+          "citations": [],
+          "claim_id": "C-cc58b8841fd8a102589086b6",
+          "claim_type": "fact",
+          "end": 65,
+          "extraction_model": "qwen3:4b-instruct-2507-q4_K_M",
+          "extraction_prompt_version": "phase15-qualifier-preserving-v1",
+          "original_text": "Vela produced fewer units than Mira, but neither reported a loss.",
+          "source_sentence": "Vela produced fewer units than Mira, but neither reported a loss.",
+          "start": 0,
+          "text": "Vela produced fewer units than Mira."
+        }
+      ],
+      "fidelity": "authored lexical qualifier proxy; complete semantic judgments pending",
+      "markers_preserved": true,
+      "metadata": {
+        "attempts": 1,
+        "parse_errors": [],
+        "semantic_guard_attempts": 1,
+        "semantic_guard_errors": []
+      },
+      "required_markers": [
+        "fewer",
+        "mira",
+        "neither",
+        "loss"
+      ],
+      "source": "Vela produced fewer units than Mira, but neither reported a loss.",
+      "status": "completed",
+      "task": "Summary"
+    }
+  }
+}

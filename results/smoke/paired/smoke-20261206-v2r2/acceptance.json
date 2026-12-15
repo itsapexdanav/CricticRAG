@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "exactly_ten_unique_manifest_records": true,
+    "five_each": true,
+    "stage_checksums": true,
+    "draft_and_claim_source_integrity": true,
+    "all_ten_have_paired_branches": true,
+    "paired_identity_and_population": true,
+    "original_ledger_preserved": true,
+    "nonempty_answers": true,
+    "explicit_abstention": true,
+    "ten_ranked_fiqa_documents": true,
+    "ragtruth_original_responses": true,
+    "decisions_before_independent": true,
+    "observed_calls_fully_resident": true,
+    "independent_payload_isolation": true,
+    "independent_did_not_change_decisions": true
+  },
+  "all_engineering_invariants_passed": true,
+  "status": {
+    "completed": 8,
+    "completed_with_verification_failures": 2
+  },
+  "observed_local_llm_calls": 203,
+  "immutable_draft_hashes": {
+    "fiqa_dev_5508": "accee1c49668a4aea5aaecf28cf9be29ac6e66c6dbda9e4417886b3559ac6639",
+    "fiqa_dev_4670": "0bb0f781d5e6a19c1ef0a86d98ea2df146600a99d37d4ffa5e42b08a85a6bd32",
+    "fiqa_dev_10061": "c4705457379de3b34902e3c903216430513df9e5e8dbbd42a9baa5a70d08a883",
+    "fiqa_dev_505": "14c8931bfa70ad7c3623be33a52b6426e6796d17b3638a63a75678a04b5b83fc",
+    "fiqa_dev_7838": "41cc8b28bab5c740462426f4f48c5232431210a3113f6f4ec6b4303c3ffcb6ac",
+    "ragtruth_8655": "c1ced77c82100b8acabba81cbdc67e3466cae1afa4db834cafda7b1570c0d1c4",
+    "ragtruth_14078": "8b3b9c4f6db16c4e4e11b237ac808933abfdd96f62959b2178e778180078cb0b",
+    "ragtruth_2968": "ed225cf6a23a4a6853441dd6c7e9b19bdc4af1fbf914105618e59086debe1fa9",
+    "ragtruth_11702": "cdc47c70b1468b10b0f89ab972d95aa61217df1d6587cf64528ba8bf25e8e8e1",
+    "ragtruth_15043": "bda8c822c9736827d20fc0ee8491db3fbb0ffa26946d8e75bae9768b322c6176"
+  },
+  "warning": "INVALID/UNCERTAIN labels and scientific effectiveness are separate from these engineering invariants"
+}

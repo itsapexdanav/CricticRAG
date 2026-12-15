@@ -1,0 +1,10 @@
+{
+  "claims": 42,
+  "reviewers": 2,
+  "actual_human_annotations": 0,
+  "annotation_status": "pending",
+  "changed_reference_items": 14,
+  "blinding": "No policy/model/verdict/annotation-span fields in reviewer forms; source/claim wording may reveal some treatment effects",
+  "answer_tasks": "Prepared by phase16_human_answers.py after controlled run",
+  "human_action": "Two reviewers independently fill forms, then run phase16_annotation_workflow.py; coordinator adjudicates disagreements using evidence, never majority voting."
+}

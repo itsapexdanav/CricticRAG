@@ -1,0 +1,26 @@
+{
+  "candidate": "E8",
+  "competing_control": "E9",
+  "scientific_readiness": false,
+  "pilot_recommended": false,
+  "pilot_started": false,
+  "final_started": false,
+  "laboratory_started": false,
+  "new_conditions": {
+    "E12": "rejected:recall18.75%",
+    "E12-source": "rejected:recall6.25%",
+    "E13": "rejected:extra cleanFP/supported loss despite annotation recall gain",
+    "E14": "rejected:no union-span improvement",
+    "E15": "not executed:components failjointcriteria",
+    "E16": "rejected:30supported losses and qualification failure"
+  },
+  "blockers": [
+    "genuine human claim/fidelity/answer adjudication",
+    "independent fixture review",
+    "critical verifier/evaluator capability failures",
+    "summary annotation interpretation",
+    "faithful extraction/source alignment",
+    "joint preservation-mitigation improvement",
+    "frozen justified pilot precision/effect protocol"
+  ]
+}

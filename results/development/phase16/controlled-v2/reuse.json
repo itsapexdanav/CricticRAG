@@ -1,0 +1,6 @@
+{
+  "parent_manifest_hash": "63bd45be5b8426493612ac63729cd8f2dfb8fb2f6f58c7c57149f31945128925",
+  "stage_count": 65,
+  "event_count": 559,
+  "reason": "Evaluator input8510+output1024 exceeded8192; pending evaluator context12288; no truncation or successful inference repeated"
+}

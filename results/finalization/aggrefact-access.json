@@ -1,0 +1,13 @@
+{
+  "accessible": true,
+  "repo": "lytang/LLM-AggreFact",
+  "revision": "981dfd0bd8e58e7238a9ab92b2e6ea44bce918e4",
+  "files": [
+    "data/dev-00000-of-00001.parquet",
+    "data/test-00000-of-00001.parquet"
+  ],
+  "first_file": "data/dev-00000-of-00001.parquet",
+  "local_path": ".cache\\datasets\\llm-aggrefact\\data\\dev-00000-of-00001.parquet",
+  "license": "cc-by-nd-4.0",
+  "usage": "evaluation only; no pretraining/fine-tuning"
+}

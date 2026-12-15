@@ -1,0 +1,129 @@
+{
+  "confusion": {
+    "E1": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 16,
+      "tn": 170,
+      "unknown_retained": 0,
+      "unknown_removed": 0
+    },
+    "E4": {
+      "tp": 8,
+      "fp": 30,
+      "fn": 8,
+      "tn": 140,
+      "unknown_retained": 0,
+      "unknown_removed": 0
+    },
+    "E8": {
+      "tp": 12,
+      "fp": 16,
+      "fn": 4,
+      "tn": 154,
+      "unknown_retained": 0,
+      "unknown_removed": 0
+    },
+    "E9": {
+      "tp": 9,
+      "fp": 10,
+      "fn": 7,
+      "tn": 160,
+      "unknown_retained": 0,
+      "unknown_removed": 0
+    },
+    "E5": {
+      "tp": 9,
+      "fp": 24,
+      "fn": 0,
+      "tn": 9,
+      "unknown_retained": 0,
+      "unknown_removed": 0
+    },
+    "E11": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 15,
+      "tn": 170,
+      "unknown_retained": 0,
+      "unknown_removed": 0
+    },
+    "MiniCheck-adapted": {
+      "tp": 10,
+      "fp": 39,
+      "fn": 6,
+      "tn": 131,
+      "unknown_retained": 0,
+      "unknown_removed": 0
+    }
+  },
+  "detection": {
+    "E4": {
+      "overlap": 319,
+      "predicted": 4122,
+      "gold": 496,
+      "exact": 0,
+      "gold_spans": 11,
+      "character_f1": {
+        "numerator": 638,
+        "denominator": 4618,
+        "value": 0.13815504547423127
+      }
+    },
+    "E8": {
+      "overlap": 117,
+      "predicted": 1135,
+      "gold": 496,
+      "exact": 0,
+      "gold_spans": 11,
+      "character_f1": {
+        "numerator": 234,
+        "denominator": 1631,
+        "value": 0.14347026364193746
+      }
+    },
+    "E9": {
+      "overlap": 269,
+      "predicted": 1015,
+      "gold": 496,
+      "exact": 0,
+      "gold_spans": 11,
+      "character_f1": {
+        "numerator": 538,
+        "denominator": 1511,
+        "value": 0.3560555923229649
+      }
+    },
+    "E11": {
+      "overlap": 36,
+      "predicted": 203,
+      "gold": 496,
+      "exact": 0,
+      "gold_spans": 11,
+      "character_f1": {
+        "numerator": 72,
+        "denominator": 699,
+        "value": 0.10300429184549356
+      }
+    },
+    "MiniCheck-adapted": {
+      "overlap": 405,
+      "predicted": 6114,
+      "gold": 496,
+      "exact": 0,
+      "gold_spans": 11,
+      "character_f1": {
+        "numerator": 810,
+        "denominator": 6610,
+        "value": 0.12254160363086233
+      }
+    }
+  },
+  "records": 20,
+  "propositions": 186,
+  "gold_spans": 11,
+  "gold_characters": 496,
+  "git_checkpoint": "e721cf1c7367de2e338e3fbd4bfa87e3187097f9",
+  "representation_errors": [],
+  "independence": "Direct source/answer reconstruction and set arithmetic; does not call Phase1.6 metric implementations or trust stored membership."
+}

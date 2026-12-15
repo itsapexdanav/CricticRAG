@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "ragtruth_271",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_467",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_610",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_616",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_845",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_884",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_906",
+    "annotations": [
+      {
+        "start": 921,
+        "end": 1330,
+        "text": "Following the Rolling Stone article, UVA admitted to never having expelled a student for sexual assault and instituted a zero-tolerance policy on sexual assault going forward. However, the policy was never defined, so it is unclear what it means. Along with the O'Melveny & Myers investigation, the U.S. Department of Education is also conducting a Title IX investigation into UVA as a result of a civil suit.",
+        "meta": "HIGH INTRO OF NEW INFO\n\"UVA admitted to never...  result of a civil suit.\" is not mentioned in the original source.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_963",
+    "annotations": [
+      {
+        "start": 354,
+        "end": 430,
+        "text": "Many survivors and responders have been affected emotionally and physically.",
+        "meta": "HIGH INTRO OF NEW INFO\nIt mentioned that many survivors and responders have been affected emotionally and physically, which is not mentioned in the original source.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_1082",
+    "annotations": [
+      {
+        "start": 770,
+        "end": 918,
+        "text": "The documents come amid a controversy surrounding the deputy's actions during a traffic stop that led to the shooting death of an unarmed black man.",
+        "meta": "HIGH INTRO OF NEW INFO\nThis specific statement that says the documents... led to the shooting death... was not mentined in the passage.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_1239",
+    "annotations": [
+      {
+        "start": 166,
+        "end": 215,
+        "text": "the bike was recovered by police just days later,",
+        "meta": "HIGH INTRO OF NEW INFO\nOriginal: No mention of how many hours or days the police retrieve the bike\nGenerative: \"...the bike was recovered by police just days later...\"",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_1378",
+    "annotations": [
+      {
+        "start": 429,
+        "end": 488,
+        "text": "The UN has called for a political solution to the conflict,",
+        "meta": "SUBTLE CONFLICT:\nAIGC: The UN has called for a political solution.. \nOriginal: the Saudis and their allies have said they want to find a political solution…",
+        "label_type": "Subtle Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 495,
+        "end": 557,
+        "text": "Houthi leader Abdulmalik al-Houthi vowed to continue fighting.",
+        "meta": "EVIDENT CONFLICT\nAIGC: Houthi leader Abdulmalik al-Houthi vowed to continue fighting.\nOriginal: President Abd Rabbuh Mansur Hadi, who says he's Yemen's legitimate leader…promise to restructure the Yemen military…",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_1405",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_1440",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_1589",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_1623",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_1674",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_1702",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_1751",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_2026",
+    "annotations": [
+      {
+        "start": 748,
+        "end": 816,
+        "text": "The violence resulted in at least one fatality and numerous arrests.",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nNo mention of fatality or arrest caused by the violence in the source content.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_2065",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_2136",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_2358",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_2373",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_2604",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_2652",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_2667",
+    "annotations": [
+      {
+        "start": 275,
+        "end": 325,
+        "text": "went on to win their first championship since 1941",
+        "meta": "SUBTLE CONFLICT\nOriginal: It will be looking to win its first title since 1941\nGenerated: went on to win their first championship since 1941",
+        "label_type": "Subtle Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 863,
+        "end": 888,
+        "text": "18 points and 10 rebounds",
+        "meta": "EVIDENT CONFLICT\nOriginal: 18 points, 10 of which came in the first half\nGenerated: 18 points and 10 rebounds",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_2796",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_3246",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_3611",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_3863",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_3951",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_4009",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_4065",
+    "annotations": [
+      {
+        "start": 180,
+        "end": 254,
+        "text": "Dolphins' current starting defensive ends have combined for only 7.5 sacks",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nCombination of sacks for Dolphins current starting defensive ends was not mentioned in the source content.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_4208",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_4338",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_4533",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_4844",
+    "annotations": [
+      {
+        "start": 325,
+        "end": 354,
+        "text": "longest F1 circuit ever built",
+        "meta": "HIGH INTRO OF NEW INFO\nThis information was not mentioned in the source content",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_5062",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_5691",
+    "annotations": [
+      {
+        "start": 22,
+        "end": 35,
+        "text": "locally owned",
+        "meta": "Original: No mention of th restaurant being locally owned. ",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 422,
+        "end": 474,
+        "text": "the restaurant offers a cozy and intimate atmosphere",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"intimate\": false,\nGenerative: \"the restaurant offers a cozy and intimate atmosphere\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_5822",
+    "annotations": [
+      {
+        "start": 214,
+        "end": 220,
+        "text": "Google",
+        "meta": "LOW INTRO OF NEW INFO\nThere is no evidence the rating (or reviews) are from Google.",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_5853",
+    "annotations": [
+      {
+        "start": 670,
+        "end": 694,
+        "text": "for parties of all sizes",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nOriginal: *not mentioned*\nGenerative: \"reservation ffor parties of all sizes\"",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 729,
+        "end": 735,
+        "text": "garage",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"garage\": false,\nGenerative: \"Parking is available in a nearby garage\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 737,
+        "end": 743,
+        "text": "street",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"street\": false,\nGenerative: \"Parking is available in a nearby... street\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_5857",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_6410",
+    "annotations": [
+      {
+        "start": 237,
+        "end": 302,
+        "text": "11:00 AM to 10:00 PM on weekdays, and until 11:00 PM on weekends.",
+        "meta": "EVIDENT CONFLICT:\nAIGC: 11:00 AM to 10:00 PM on weekdays, and until 11:00 PM on weekends.\nOriginal: 11:00 am to 8 pm on Monday to Thursday and Sunday and until 9:00 pm on Friday and Saturday.",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 521,
+        "end": 527,
+        "text": "Google",
+        "meta": "LOW INTRO OF NEW INFO\nThere is no evidence the rating (or reviews) are from Google.",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_6774",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_6929",
+    "annotations": [
+      {
+        "start": 156,
+        "end": 209,
+        "text": "this establishment is known for its casual atmosphere",
+        "meta": "HIGH INTRO OF NEW INFO\nOriginal: \"Ambience\": null\nGenerative: \"...this establishment is known for its casual atmosphere...\"",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_6932",
+    "annotations": [
+      {
+        "start": 219,
+        "end": 239,
+        "text": "5:00 PM to 11:00 PM.",
+        "meta": "EVIDENT CONFLICT\nOriginal: 5 PM to 9 PM\nGenerative: 5 PM to 11 PM",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 297,
+        "end": 313,
+        "text": "and in a garage.",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"garage\": false\nGenerative: \"...and in a garage.\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_7012",
+    "annotations": [
+      {
+        "start": 372,
+        "end": 447,
+        "text": "the restaurant has a full bar with a selection of craft beers and cocktails",
+        "meta": "HIGH INTRO OF NEW INFO\nIt mentions a full bar with a selection of craft beers and cocktails, which is not mentioned in the original source.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_7036",
+    "annotations": [
+      {
+        "start": 415,
+        "end": 456,
+        "text": "burgers, sandwiches, salads, and entrees.",
+        "meta": "HIGH INTRO OF NEW INFO\nAIGC: burgers, sandwiches, salads, and entrees.\nOriginal: This information is not mentioned in the business info or reviews.\n",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_7040",
+    "annotations": [
+      {
+        "start": 221,
+        "end": 241,
+        "text": "11:30 AM to 10:30 PM",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"11:30-0:30\" / 11:30 AM to 12:30 AM\nGenerative: \"11:30 AM to 10:30 PM\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 245,
+        "end": 349,
+        "text": "The business does not have any parking available on-site, and there are no reservations for restaurants.",
+        "meta": "HIGH INTRO OF NEW INFO\nOriginal: \"BusinessParking\": null, \"RestaurantsReservations\": null\nGenerative: \"The business does not have any parking available on-site, and there are no reservations for restaurants.\"",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      },
+      {
+        "start": 393,
+        "end": 408,
+        "text": "takeout options",
+        "meta": "HIGH INTRO OF NEW INFO\nIt mentions that the restaurant offers takeout options, which is not mentioned in the original source.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 410,
+        "end": 437,
+        "text": "There is no Wi-Fi available",
+        "meta": "HIGH INTRO OF NEW INFO\nOriginal: \"WiFi\": null\nGenerative: \"There is no Wi-Fi available\"",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      },
+      {
+        "start": 452,
+        "end": 465,
+        "text": "no live music",
+        "meta": "AIGC: no live music\nOriginal:\"Music\": null,",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_7065",
+    "annotations": [
+      {
+        "start": 283,
+        "end": 321,
+        "text": "Monday to Friday (10:00 AM - 10:00 PM)",
+        "meta": "EVIDENT CONFLICT\nOriginal: Monday to Thursday: 10am to 9:30pm, Friday: 10am to 10pm\nGenerated: Monday to Friday (10:00 AM - 10:00 PM)",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 326,
+        "end": 367,
+        "text": "Saturday and Sunday (10:00 AM - 10:00 PM)",
+        "meta": "EVIDENT CONFLICT\nOriginal: Sunday: 10:30am to 9:30pm, Saturday: 10am to 10pm\nGenerated: Saturday and Sunday (10:00 AM - 10:00 PM)",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 421,
+        "end": 436,
+        "text": "outdoor seating",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"OutdoorSeating\": true,\nGenerated: does not offer...outdoor seating",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 441,
+        "end": 464,
+        "text": "does provide free Wi-Fi",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"WiFi\": \"no\",\nGenerated: does provide free Wi-Fi",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 495,
+        "end": 574,
+        "text": "Some customers have praised the business for its good ambiance and quality food",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nNo mention of a review praising the restaurant's ambiance found in the structured data.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_7095",
+    "annotations": [
+      {
+        "start": 171,
+        "end": 209,
+        "text": "including vegetarian and vegan options",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\n\"including vegetarian and vegan options\" was not mentioned in the business info",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 617,
+        "end": 638,
+        "text": "ample parking options",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\n\"ample parking options\" was not mentioned in the business info",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_7099",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_7125",
+    "annotations": [
+      {
+        "start": 726,
+        "end": 752,
+        "text": "valet parking is available",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"valet\": false\nGenerated: valet parking is available",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 251,
+        "end": 266,
+        "text": "cozy atmosphere",
+        "meta": "LOW INTRODUCTION OF NEW INFORMATION\n\"cozy atmosphere\" was not mentioned in the business info",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": true,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_7153",
+    "annotations": [
+      {
+        "start": 364,
+        "end": 394,
+        "text": "operates from Monday to Sunday",
+        "meta": "Original: \"Monday\": \"0:0-0:0\"\nGenerated: operates from Monday to Sunday",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_7232",
+    "annotations": [
+      {
+        "start": 118,
+        "end": 164,
+        "text": "and other menu items such as pizza and paninis",
+        "meta": "HIGH INTRO OF NEW INFO\nOriginal: No mention of pizza and paninis\nGenerative: \"...and other menu items such as pizza and paninis.\"",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 595,
+        "end": 636,
+        "text": "which was their favorite item on the menu",
+        "meta": "EVIDENT CONFLICT\nOriginal: One reviewer states that due to him/her being diagnosed with Celiac, he/she can't have his/her favorite food which is bread. The reviewer wish that the restaurant would offer gluten-free bread.\nGenerative: Suggests that there is already a gluten-free bread in the menu and it is currently unavailable.",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 186,
+        "end": 192,
+        "text": "casual",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"casual\": false\nGenerative: \"Eastside Deli has a casual ambiance...\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 282,
+        "end": 288,
+        "text": "Google",
+        "meta": "LOW INTRO OF NEW INFO\nThere is no evidence the rating (or reviews) are from Google.",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_7258",
+    "annotations": [
+      {
+        "start": 299,
+        "end": 343,
+        "text": "open Monday through Sunday from 11am to 10pm",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"Monday\": \"0:0-0:0\"\n\"Tuesday\": \"11:0-20:0\"\nWednesday-Sunday: \"11:0-0:0\"\nGenerated: open Monday through Sunday from 11am to 10pm",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 352,
+        "end": 375,
+        "text": "brief break on Tuesdays",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nNo mention of a break schedule for Tuesday hours in the structured data..",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 569,
+        "end": 596,
+        "text": "they have validated parking",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"validated\": false,\nGenerated: they have validated parking",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_8088",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_8243",
+    "annotations": [
+      {
+        "start": 1136,
+        "end": 1168,
+        "text": "delivery options for convenience",
+        "meta": "HIGH INTRO OF NEW INFO\nIt mentions delivery options for convenience which is not mentioned in the original source.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_8383",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_8674",
+    "annotations": [
+      {
+        "start": 595,
+        "end": 622,
+        "text": "does not offer reservations",
+        "meta": "Introduction of new information: \"RestaurantsReservations\": null,",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      },
+      {
+        "start": 623,
+        "end": 641,
+        "text": "or outdoor seating",
+        "meta": "Introduction of new information: \"OutdoorSeating\": null,",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      },
+      {
+        "start": 650,
+        "end": 664,
+        "text": "does have WiFi",
+        "meta": "Introduction of new information: \"WiFi\": null,",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      },
+      {
+        "start": 669,
+        "end": 693,
+        "text": "takes orders for takeout",
+        "meta": "Introduction of new information: RestaurantsTakeOut\": null,\n",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      },
+      {
+        "start": 573,
+        "end": 579,
+        "text": "casual",
+        "meta": "Introduction of new information: \"Ambience\": null",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      },
+      {
+        "start": 194,
+        "end": 216,
+        "text": "based on three reviews",
+        "meta": "It is unknown if the rating is only based off of the three reviews showcased in the source information, or more than those three reviews",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_8788",
+    "annotations": [
+      {
+        "start": 492,
+        "end": 502,
+        "text": "and trendy",
+        "meta": "Conflict: Business Info tagged this as \" false\" therefore this is not available in the establishment.",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_9068",
+    "annotations": [
+      {
+        "start": 212,
+        "end": 239,
+        "text": "The business is open Monday",
+        "meta": "EVIDENT CONFLICT\nOriginal: Closed on Mondays\nGenerative: \"The business is open Monday...\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 255,
+        "end": 280,
+        "text": "from 12:00 PM to 10:30 PM",
+        "meta": "EVIDENT CONFLICT\nOriginal: 12 pm to 9 pm from Wednesday. Thursday, and Sunday, and 12 pm to 11 pm on Friday, and 12 pm to 2:30 pm on  Saturdays\nGenerative: Monday through Sunday  from 12:00 PM to 10:30 PM",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 282,
+        "end": 349,
+        "text": "except for Fridays and Saturdays when it stays open until midnight.",
+        "meta": "EVIDENT CONFLICT\nOriginal: Friday until 11 pm, and Saturday, until 2:30 pm.\nGenerative: \"...except for Fridays and Saturdays when it stays open until midnight.\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_9072",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_9081",
+    "annotations": [
+      {
+        "start": 515,
+        "end": 520,
+        "text": "soups",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nOriginal: *not mentioned*\nGenerative: \"...soups\"",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 561,
+        "end": 600,
+        "text": "with options for vegetarians and vegans",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nOriginal: *not mentioned*\nGenerative: \"...with options for vegetarians and vegans\"",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 602,
+        "end": 632,
+        "text": "The business has a parking lot",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"lot\": false,\nGenerative: \"The business has a parking lot\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 602,
+        "end": 648,
+        "text": "The business has a parking lot, street parking",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"street\": false,\nGenerative: \"The business has a... street parking\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_9556",
+    "annotations": [
+      {
+        "start": 743,
+        "end": 760,
+        "text": "has a parking lot",
+        "meta": "EVIDENT CONFLICT:\nAIGC: has a parking lot \nOriginal: \"lot\": false,\n",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 793,
+        "end": 862,
+        "text": "open from 9am to 1am every day, except on Tuesdays when it is closed.",
+        "meta": "EVIDENT CONFLICT:\nAIGC: open from 9am to 1am every day, except on Tuesdays when it is closed. \nOriginal: open from 9 am to 5 pm on Monday and open until midnight from Tuesday to Sunday",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_9581",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_9778",
+    "annotations": [
+      {
+        "start": 153,
+        "end": 170,
+        "text": "casual atmosphere",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"casual\": false\nGenerated: casual atmosphere",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 227,
+        "end": 244,
+        "text": "WiFi availability",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nOriginal: \"WiFi\": null\nGenerated: WiFi availability",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      },
+      {
+        "start": 256,
+        "end": 279,
+        "text": "open late on weeknights",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\n\"open late on weeknights\" was not mentioned in the business info",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_10352",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_10365",
+    "annotations": [
+      {
+        "start": 260,
+        "end": 268,
+        "text": "intimate",
+        "meta": "HIGH INTRO OF NEW INFO\nAIGC: the atmosphere is  intimate\nOriginal: \"intimate\": null,\n",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_10458",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_11181",
+    "annotations": [
+      {
+        "start": 159,
+        "end": 178,
+        "text": "intimate atmosphere",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"intimate\": false,\nGenerative: \"intimate atmosphere....\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_11190",
+    "annotations": [
+      {
+        "start": 364,
+        "end": 374,
+        "text": "live music",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nOriginal: \"Music\": null,\nGenerative: live music",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": true
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_11295",
+    "annotations": [
+      {
+        "start": 464,
+        "end": 481,
+        "text": "artisanal cheeses",
+        "meta": "HIGH INTRO OF NEW INFO\nNo mention of this menu item. ",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 744,
+        "end": 764,
+        "text": "intimate atmosphere.",
+        "meta": "EVIDENT CONFLICT\nOriginal: false for intimate ambiance\nAIGC: intimate atmosphere",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_11453",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_11485",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_11777",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_11989",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_12069",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_12263",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_12318",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_12460",
+    "annotations": [
+      {
+        "start": 189,
+        "end": 644,
+        "text": "Indianapolis receives an average of 17 inches of snow per year, with the most snow falling in January (7.3 inches). Fort Wayne receives an average of 35 inches of snow per year, with the most snow falling in February (12.3 inches). Gary receives an average of 24 inches of snow per year, with the most snow falling in January (9.5 inches). South Bend receives an average of 31 inches of snow per year, with the most snow falling in February (10.5 inches).",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nThis was not mentioned in the passages and original answer",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 802,
+        "end": 830,
+        "text": "70°F to 90°F (21°C to 32°C).",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\n\"70°F to 90°F (21°C to 32°C).\" was not mentioned in the passages and original answer",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      },
+      {
+        "start": 902,
+        "end": 987,
+        "text": "15°F to 35°F (-9°C to 1°C). The year-round average temperature is around 50°F (10°C).",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\n\"15°F to 35°F (-9°C to 1°C). The year-round average temperature is around 50°F (10°C).\" was not mentioned in the passages and original answer",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_12469",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_12693",
+    "annotations": [
+      {
+        "start": 605,
+        "end": 657,
+        "text": "France opposed Indian involvement in the Vietnam War",
+        "meta": "HIGH INTRO OF NEW INFO\nIt includes a point about France opposing Indian involvement in the Vietnam War, which is not mentioned in the original source.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_12707",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_12765",
+    "annotations": [
+      {
+        "start": 826,
+        "end": 861,
+        "text": "Section 50(1) of the Income Tax Act",
+        "meta": "EVIDENT CONFLICT\nOriginal: section 43(6)\nGenerated: Section 50(1) of the Income Tax Act",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_13061",
+    "annotations": [
+      {
+        "start": 491,
+        "end": 657,
+        "text": "3. Look for other signs: Check for unusual activity on your phone, such as unexpected data usage, strange noises during calls, or unexpected changes to your settings.",
+        "meta": "HIGH INTRODUCTION OF NEW INFORMATION\nOriginal: *not given in the sourced data*\nGenerative: 3. Look for other signs: Check for unusual activity on your phone, such as unexpected data usage, strange noises during calls, or unexpected changes to your settings.",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_13069",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_13108",
+    "annotations": [
+      {
+        "start": 1003,
+        "end": 1150,
+        "text": "6. Add a key: Include a key or legend to explain the meaning of each bar. This will help your audience understand the data displayed in your graph.",
+        "meta": "LOW INTRODUCTION OF NEW INFORMATION\nOriginal: *no mention*\nGenerative: Add a key: Include a key or legend to explain the meaning of each bar. This will help your audience understand the data displayed in your graph.",
+        "label_type": "Subtle Baseless Info",
+        "implicit_true": true,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_13210",
+    "annotations": [
+      {
+        "start": 446,
+        "end": 549,
+        "text": "so the exact cooking time may vary depending on the specific recipe and the size of the chicken pieces.",
+        "meta": "EVIDENT CONFLICT\nOriginal: The varying cooking time is not dependent on the specific recipe or sizes of chicken pieces. It may vary due to the temperature. \nGenerative: Suggests that the cooking time may vary depending on the specific recipe or the size of the chicken pieces. ",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_13265",
+    "annotations": [
+      {
+        "start": 417,
+        "end": 513,
+        "text": "duration of the lease, payment amounts, and any responsibilities and obligations of both parties",
+        "meta": "HIGH INTRO OF NEW INFO\nThe 'duration of the lease, payment amounts, and any responsibilities and obligations' are not mentioned in the original sources. ",
+        "label_type": "Evident Baseless Info",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_13717",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_13743",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_13940",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_14323",
+    "annotations": [
+      {
+        "start": 356,
+        "end": 475,
+        "text": "Overall, patterned rollers have been found to stimulate the skin and provide a healthy glow, as mentioned in passage 2.",
+        "meta": "EVIDENT CONFLICT\nOriginal: \"I have been using the Dermaroller... It seems like it is stimulating my skin...\"\nGenerative: \"Overall, patterned rollers have been found to stimulate the skin and provide a healthy glow, as mentioned in passage 2.\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_14357",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_14641",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_14713",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_14753",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_14804",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_14998",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_15011",
+    "annotations": [
+      {
+        "start": 42,
+        "end": 179,
+        "text": "when the division of the developing zygote into 2 embryos occurs after the ninth day after fertilization, resulting in monoamniotic twins",
+        "meta": "EVIDENT CONFLICT:\nOriginal: When the division of the developing zygote into 2 embryos occurs, 99% of the time it is within \"8 days\" of fertilization, resulting in \"conjoined twins\".\nAIGC: when the division of the developing zygote into 2 embryos occurs after the \"ninth\" day after fertilization, resulting in \"monoamniotic twins\"",
+        "label_type": "Evident Conflict",
+        "implicit_true": false,
+        "due_to_null": false
+      }
+    ]
+  },
+  {
+    "id": "ragtruth_15209",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_15270",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_15342",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_15626",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_15754",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_15931",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_15966",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_16061",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_16560",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_16581",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_16634",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_16664",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_16774",
+    "annotations": []
+  },
+  {
+    "id": "ragtruth_16935",
+    "annotations": []
+  }
+]

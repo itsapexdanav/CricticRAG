@@ -1,0 +1,572 @@
+{
+  "smoke-20261206-v2": {
+    "status": {
+      "error": 10
+    },
+    "reconstructed": {
+      "fiqa": {
+        "counts": {},
+        "supported_loss_mechanisms": {},
+        "critic_nli_states": {},
+        "baseline_bad_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "supported_retention": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "residual_original_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "final_bad_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "removal_precision_evaluable": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "removal_recall_evaluable": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "removal_f1_evaluable": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "complete_population_precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "abstention": {
+          "numerator": 0,
+          "denominator": 5,
+          "value": 0.0
+        },
+        "completeness": {
+          "E1": null,
+          "E5": null
+        }
+      },
+      "ragtruth": {
+        "counts": {
+          "claims": 12,
+          "evaluable": 3,
+          "supported": 3,
+          "unsupported": 0,
+          "contradicted": 0,
+          "bad": 0,
+          "retained_supported": 0,
+          "residual_bad": 0,
+          "retained_evaluable": 0,
+          "tp_removed": 0,
+          "fp_removed": 3,
+          "fn_retained_bad": 0,
+          "unjudged_removed": 9,
+          "ledger_render_mismatch": 0
+        },
+        "supported_loss_mechanisms": {
+          "mandatory_nli_veto": 3
+        },
+        "critic_nli_states": {
+          "SUPPORTED/UNSUPPORTED": 3,
+          "INVALID/UNSUPPORTED": 1,
+          "UNSUPPORTED/SUPPORTED": 2,
+          "UNSUPPORTED/UNCERTAIN": 1,
+          "INVALID/SUPPORTED": 3,
+          "INVALID/UNCERTAIN": 2
+        },
+        "baseline_bad_rate": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "supported_retention": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "residual_original_rate": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "final_bad_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "removal_precision_evaluable": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "removal_recall_evaluable": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null
+        },
+        "removal_f1_evaluable": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "complete_population_precision": null,
+        "abstention": {
+          "numerator": 2,
+          "denominator": 5,
+          "value": 0.4
+        },
+        "completeness": {
+          "E1": null,
+          "E5": null
+        },
+        "detection": {
+          "response_counts": {
+            "fn": 3,
+            "tn": 1,
+            "fp": 1
+          },
+          "response_f1": {
+            "numerator": 0,
+            "denominator": 4,
+            "value": 0.0
+          },
+          "character_precision": {
+            "numerator": 0,
+            "denominator": 93,
+            "value": 0.0
+          },
+          "character_recall": {
+            "numerator": 0,
+            "denominator": 117,
+            "value": 0.0
+          },
+          "character_f1": {
+            "numerator": 0,
+            "denominator": 210,
+            "value": 0.0
+          },
+          "exact_span_precision": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0.0
+          },
+          "exact_span_recall": {
+            "numerator": 0,
+            "denominator": 6,
+            "value": 0.0
+          }
+        }
+      }
+    }
+  },
+  "smoke-20261206-v2r1": {
+    "status": {
+      "completed": 4,
+      "error": 4,
+      "completed_with_verification_failures": 2
+    },
+    "reconstructed": {
+      "fiqa": {
+        "counts": {
+          "claims": 26,
+          "evaluable": 17,
+          "supported": 16,
+          "unsupported": 1,
+          "contradicted": 0,
+          "bad": 1,
+          "retained_supported": 1,
+          "residual_bad": 0,
+          "retained_evaluable": 1,
+          "tp_removed": 1,
+          "fp_removed": 15,
+          "fn_retained_bad": 0,
+          "unjudged_removed": 9,
+          "ledger_render_mismatch": 0
+        },
+        "supported_loss_mechanisms": {
+          "mandatory_nli_veto": 14,
+          "primary_reference_disagreement": 1
+        },
+        "critic_nli_states": {
+          "SUPPORTED/CONTRADICTED": 10,
+          "SUPPORTED/SUPPORTED": 1,
+          "SUPPORTED/UNSUPPORTED": 4,
+          "CONTRADICTED/CONTRADICTED": 1,
+          "UNSUPPORTED/SUPPORTED": 1,
+          "MISSING/MISSING": 9
+        },
+        "baseline_bad_rate": {
+          "numerator": 1,
+          "denominator": 17,
+          "value": 0.058823529411764705
+        },
+        "supported_retention": {
+          "numerator": 1,
+          "denominator": 16,
+          "value": 0.0625
+        },
+        "residual_original_rate": {
+          "numerator": 0,
+          "denominator": 17,
+          "value": 0.0
+        },
+        "final_bad_rate": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "removal_precision_evaluable": {
+          "numerator": 1,
+          "denominator": 16,
+          "value": 0.0625
+        },
+        "removal_recall_evaluable": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "removal_f1_evaluable": {
+          "numerator": 2,
+          "denominator": 17,
+          "value": 0.11764705882352941
+        },
+        "complete_population_precision": null,
+        "abstention": {
+          "numerator": 1,
+          "denominator": 5,
+          "value": 0.2
+        },
+        "completeness": {
+          "E1": 3.5,
+          "E5": 1.5
+        }
+      },
+      "ragtruth": {
+        "counts": {
+          "claims": 42,
+          "evaluable": 31,
+          "supported": 24,
+          "unsupported": 4,
+          "contradicted": 3,
+          "bad": 7,
+          "retained_supported": 10,
+          "residual_bad": 0,
+          "retained_evaluable": 10,
+          "tp_removed": 7,
+          "fp_removed": 14,
+          "fn_retained_bad": 0,
+          "unjudged_removed": 11,
+          "ledger_render_mismatch": 0
+        },
+        "supported_loss_mechanisms": {
+          "mandatory_nli_veto": 14
+        },
+        "critic_nli_states": {
+          "SUPPORTED/UNCERTAIN": 5,
+          "SUPPORTED/UNSUPPORTED": 21,
+          "SUPPORTED/CONTRADICTED": 5,
+          "SUPPORTED/SUPPORTED": 10,
+          "UNSUPPORTED/CONTRADICTED": 1
+        },
+        "baseline_bad_rate": {
+          "numerator": 7,
+          "denominator": 31,
+          "value": 0.22580645161290322
+        },
+        "supported_retention": {
+          "numerator": 10,
+          "denominator": 24,
+          "value": 0.4166666666666667
+        },
+        "residual_original_rate": {
+          "numerator": 0,
+          "denominator": 31,
+          "value": 0.0
+        },
+        "final_bad_rate": {
+          "numerator": 0,
+          "denominator": 10,
+          "value": 0.0
+        },
+        "removal_precision_evaluable": {
+          "numerator": 7,
+          "denominator": 21,
+          "value": 0.3333333333333333
+        },
+        "removal_recall_evaluable": {
+          "numerator": 7,
+          "denominator": 7,
+          "value": 1.0
+        },
+        "removal_f1_evaluable": {
+          "numerator": 14,
+          "denominator": 28,
+          "value": 0.5
+        },
+        "complete_population_precision": null,
+        "abstention": {
+          "numerator": 2,
+          "denominator": 5,
+          "value": 0.4
+        },
+        "completeness": {
+          "E1": 3.5,
+          "E5": 1.75
+        },
+        "detection": {
+          "response_counts": {
+            "fn": 2,
+            "tn": 2,
+            "tp": 1
+          },
+          "response_f1": {
+            "numerator": 2,
+            "denominator": 4,
+            "value": 0.5
+          },
+          "character_precision": {
+            "numerator": 37,
+            "denominator": 124,
+            "value": 0.29838709677419356
+          },
+          "character_recall": {
+            "numerator": 37,
+            "denominator": 117,
+            "value": 0.3162393162393162
+          },
+          "character_f1": {
+            "numerator": 74,
+            "denominator": 241,
+            "value": 0.3070539419087137
+          },
+          "exact_span_precision": {
+            "numerator": 0,
+            "denominator": 1,
+            "value": 0.0
+          },
+          "exact_span_recall": {
+            "numerator": 0,
+            "denominator": 6,
+            "value": 0.0
+          }
+        }
+      }
+    }
+  },
+  "smoke-20261206-v2r2": {
+    "status": {
+      "completed": 8,
+      "completed_with_verification_failures": 2
+    },
+    "reconstructed": {
+      "fiqa": {
+        "counts": {
+          "claims": 42,
+          "evaluable": 41,
+          "supported": 39,
+          "unsupported": 0,
+          "contradicted": 2,
+          "bad": 2,
+          "retained_supported": 4,
+          "residual_bad": 0,
+          "retained_evaluable": 4,
+          "tp_removed": 2,
+          "fp_removed": 35,
+          "fn_retained_bad": 0,
+          "unjudged_removed": 0,
+          "ledger_render_mismatch": 0
+        },
+        "supported_loss_mechanisms": {
+          "mandatory_nli_veto": 32,
+          "primary_reference_disagreement": 3
+        },
+        "critic_nli_states": {
+          "SUPPORTED/CONTRADICTED": 10,
+          "SUPPORTED/SUPPORTED": 5,
+          "SUPPORTED/UNSUPPORTED": 19,
+          "SUPPORTED/UNCERTAIN": 3,
+          "CONTRADICTED/UNSUPPORTED": 1,
+          "CONTRADICTED/CONTRADICTED": 1,
+          "UNSUPPORTED/UNCERTAIN": 1,
+          "UNCERTAIN/UNSUPPORTED": 1,
+          "UNSUPPORTED/UNSUPPORTED": 1
+        },
+        "baseline_bad_rate": {
+          "numerator": 2,
+          "denominator": 41,
+          "value": 0.04878048780487805
+        },
+        "supported_retention": {
+          "numerator": 4,
+          "denominator": 39,
+          "value": 0.10256410256410256
+        },
+        "residual_original_rate": {
+          "numerator": 0,
+          "denominator": 41,
+          "value": 0.0
+        },
+        "final_bad_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "removal_precision_evaluable": {
+          "numerator": 2,
+          "denominator": 37,
+          "value": 0.05405405405405406
+        },
+        "removal_recall_evaluable": {
+          "numerator": 2,
+          "denominator": 2,
+          "value": 1.0
+        },
+        "removal_f1_evaluable": {
+          "numerator": 4,
+          "denominator": 39,
+          "value": 0.10256410256410256
+        },
+        "complete_population_precision": {
+          "numerator": 2,
+          "denominator": 37,
+          "value": 0.05405405405405406
+        },
+        "abstention": {
+          "numerator": 2,
+          "denominator": 5,
+          "value": 0.4
+        },
+        "completeness": {
+          "E1": 3.4,
+          "E5": 2
+        }
+      },
+      "ragtruth": {
+        "counts": {
+          "claims": 42,
+          "evaluable": 41,
+          "supported": 31,
+          "unsupported": 4,
+          "contradicted": 6,
+          "bad": 10,
+          "retained_supported": 9,
+          "residual_bad": 0,
+          "retained_evaluable": 9,
+          "tp_removed": 10,
+          "fp_removed": 22,
+          "fn_retained_bad": 0,
+          "unjudged_removed": 1,
+          "ledger_render_mismatch": 0
+        },
+        "supported_loss_mechanisms": {
+          "mandatory_nli_veto": 21,
+          "primary_reference_disagreement": 1
+        },
+        "critic_nli_states": {
+          "SUPPORTED/UNCERTAIN": 4,
+          "SUPPORTED/UNSUPPORTED": 21,
+          "SUPPORTED/CONTRADICTED": 4,
+          "CONTRADICTED/UNSUPPORTED": 1,
+          "UNSUPPORTED/UNSUPPORTED": 1,
+          "SUPPORTED/SUPPORTED": 9,
+          "UNCERTAIN/UNCERTAIN": 1,
+          "UNSUPPORTED/CONTRADICTED": 1
+        },
+        "baseline_bad_rate": {
+          "numerator": 10,
+          "denominator": 41,
+          "value": 0.24390243902439024
+        },
+        "supported_retention": {
+          "numerator": 9,
+          "denominator": 31,
+          "value": 0.2903225806451613
+        },
+        "residual_original_rate": {
+          "numerator": 0,
+          "denominator": 41,
+          "value": 0.0
+        },
+        "final_bad_rate": {
+          "numerator": 0,
+          "denominator": 9,
+          "value": 0.0
+        },
+        "removal_precision_evaluable": {
+          "numerator": 10,
+          "denominator": 32,
+          "value": 0.3125
+        },
+        "removal_recall_evaluable": {
+          "numerator": 10,
+          "denominator": 10,
+          "value": 1.0
+        },
+        "removal_f1_evaluable": {
+          "numerator": 20,
+          "denominator": 42,
+          "value": 0.47619047619047616
+        },
+        "complete_population_precision": null,
+        "abstention": {
+          "numerator": 3,
+          "denominator": 5,
+          "value": 0.6
+        },
+        "completeness": {
+          "E1": 3.4,
+          "E5": 1.4
+        },
+        "detection": {
+          "response_counts": {
+            "fn": 1,
+            "tp": 2,
+            "tn": 2
+          },
+          "response_f1": {
+            "numerator": 4,
+            "denominator": 5,
+            "value": 0.8
+          },
+          "character_precision": {
+            "numerator": 37,
+            "denominator": 402,
+            "value": 0.09203980099502487
+          },
+          "character_recall": {
+            "numerator": 37,
+            "denominator": 117,
+            "value": 0.3162393162393162
+          },
+          "character_f1": {
+            "numerator": 74,
+            "denominator": 519,
+            "value": 0.14258188824662812
+          },
+          "exact_span_precision": {
+            "numerator": 0,
+            "denominator": 3,
+            "value": 0.0
+          },
+          "exact_span_recall": {
+            "numerator": 0,
+            "denominator": 6,
+            "value": 0.0
+          }
+        }
+      }
+    }
+  }
+}

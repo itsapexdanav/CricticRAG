@@ -1,0 +1,2881 @@
+{
+  "schema_version": "2.0",
+  "run_id": "smoke-20261206-v2r1",
+  "phase": "smoke",
+  "created_at": "2026-12-05T21:40:34.183605+00:00",
+  "configuration": {
+    "schema_version": "2.0",
+    "phase": "smoke",
+    "seed": 17,
+    "device": "cuda:0",
+    "conditions": [
+      "E1",
+      "E5"
+    ],
+    "fiqa_root": "data/raw/fiqa/fiqa",
+    "retrieval": {
+      "method": "hybrid_rerank",
+      "candidate_k": 50,
+      "evaluation_k": 10,
+      "context_k": 5,
+      "rrf_constant": 60
+    },
+    "nli_threshold": 0.8,
+    "nli_threshold_status": "development setting, uncalibrated, no final research use",
+    "roles": {
+      "generator": {
+        "context": 8192,
+        "max_tokens": 1024,
+        "seed": 17
+      },
+      "extractor": {
+        "context": 6144,
+        "max_tokens": 1536,
+        "seed": 17
+      },
+      "critic": {
+        "context": 8192,
+        "max_tokens": 512,
+        "seed": 17
+      },
+      "evaluator": {
+        "context": 8192,
+        "max_tokens": 512,
+        "seed": 17
+      }
+    }
+  },
+  "config_hash": "aa06adbe81868dc7586dcfc8dd6e441767ad99dccac7cfd3e91a27d66a9fae7b",
+  "models": {
+    "embedding": {
+      "role": "embedding",
+      "repo": "BAAI/bge-base-en-v1.5",
+      "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+      "license": "mit",
+      "local_path": ".cache/models\\models--BAAI--bge-base-en-v1.5\\snapshots\\a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+    },
+    "extractor": {
+      "role": "extractor",
+      "tag": "phi3.5:3.8b-mini-instruct-q4_K_M",
+      "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "phi3",
+        "families": [
+          "phi3"
+        ],
+        "parameter_size": "3.8B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "phi3",
+        "general.basename": "Phi-3.5",
+        "general.file_type": 15,
+        "general.finetune": "instruct",
+        "general.languages": [
+          "multilingual"
+        ],
+        "general.license": "mit",
+        "general.license.link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+        "general.parameter_count": 3821079648,
+        "general.quantization_version": 2,
+        "general.size_label": "mini",
+        "general.tags": [
+          "nlp",
+          "code",
+          "text-generation"
+        ],
+        "general.type": "model",
+        "phi3.attention.head_count": 32,
+        "phi3.attention.head_count_kv": 32,
+        "phi3.attention.layer_norm_rms_epsilon": 1e-05,
+        "phi3.attention.sliding_window": 262144,
+        "phi3.block_count": 32,
+        "phi3.context_length": 131072,
+        "phi3.embedding_length": 3072,
+        "phi3.feed_forward_length": 8192,
+        "phi3.rope.dimension_count": 96,
+        "phi3.rope.freq_base": 10000,
+        "phi3.rope.scaling.attn_factor": 1.1902381,
+        "phi3.rope.scaling.original_context_length": 4096,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.bos_token_id": 1,
+        "tokenizer.ggml.eos_token_id": 32000,
+        "tokenizer.ggml.model": "llama",
+        "tokenizer.ggml.padding_token_id": 32000,
+        "tokenizer.ggml.pre": "default",
+        "tokenizer.ggml.scores": [],
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": [],
+        "tokenizer.ggml.unknown_token_id": 0
+      },
+      "license": "MIT License\n\nCopyright (c) Microsoft Corporation.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+      "parameters": "stop                           \"<|system|>\"\nstop                           \"<|user|>\"\nstop                           \"<|end|>\"\nstop                           \"<|assistant|>\"",
+      "template": "{{ if .System }}<|system|>\n{{ .System }}<|end|>\n{{ end }}{{ if .Prompt }}<|user|>\n{{ .Prompt }}<|end|>\n{{ end }}<|assistant|>\n{{ .Response }}<|end|>\n",
+      "size_bytes": 2393234077
+    },
+    "evaluator": {
+      "role": "evaluator",
+      "tag": "gemma2:2b-instruct-q4_K_M",
+      "digest": "cb2d06dce81356b9799c814de8dab1f2dd265084d16ea22f88e1bff70206fabd",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "gemma2",
+        "families": [
+          "gemma2"
+        ],
+        "parameter_size": "2.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 8192,
+        "embedding_length": 2304,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "gemma2.attention.head_count": 8,
+        "gemma2.attention.head_count_kv": 4,
+        "gemma2.attention.key_length": 256,
+        "gemma2.attention.layer_norm_rms_epsilon": 1e-06,
+        "gemma2.attention.sliding_window": 4096,
+        "gemma2.attention.value_length": 256,
+        "gemma2.attn_logit_softcapping": 50,
+        "gemma2.block_count": 26,
+        "gemma2.context_length": 8192,
+        "gemma2.embedding_length": 2304,
+        "gemma2.feed_forward_length": 9216,
+        "gemma2.final_logit_softcapping": 30,
+        "general.architecture": "gemma2",
+        "general.basename": "gemma-2.0",
+        "general.file_type": 15,
+        "general.finetune": "it-transformers",
+        "general.license": "gemma",
+        "general.parameter_count": 2614341888,
+        "general.quantization_version": 2,
+        "general.size_label": "2B",
+        "general.type": "model",
+        "tokenizer.ggml.add_bos_token": true,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.add_space_prefix": false,
+        "tokenizer.ggml.bos_token_id": 2,
+        "tokenizer.ggml.eos_token_id": 1,
+        "tokenizer.ggml.model": "llama",
+        "tokenizer.ggml.padding_token_id": 0,
+        "tokenizer.ggml.pre": "default",
+        "tokenizer.ggml.scores": [],
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": [],
+        "tokenizer.ggml.unknown_token_id": 3
+      },
+      "license": "Gemma Terms of Use \n\nLast modified: February 21, 2024\n\nBy using, reproducing, modifying, distributing, performing or displaying any portion or element of Gemma, Model Derivatives including via any Hosted Service, (each as defined below) (collectively, the \"Gemma Services\") or otherwise accepting the terms of this Agreement, you agree to be bound by this Agreement.\n\nSection 1: DEFINITIONS\n1.1 Definitions\n(a) \"Agreement\" or \"Gemma Terms of Use\" means these terms and conditions that govern the use, reproduction, Distribution or modification of the Gemma Services and any terms and conditions incorporated by reference.\n\n(b) \"Distribution\" or \"Distribute\" means any transmission, publication, or other sharing of Gemma or Model Derivatives to a third party, including by providing or making Gemma or its functionality available as a hosted service via API, web access, or any other electronic or remote means (\"Hosted Service\").\n\n(c) \"Gemma\" means the set of machine learning language models, trained model weights and parameters identified at ai.google.dev/gemma, regardless of the source that you obtained it from.\n\n(d) \"Google\" means Google LLC.\n\n(e) \"Model Derivatives\" means all (i) modifications to Gemma, (ii) works based on Gemma, or (iii) any other machine learning model which is created by transfer of patterns of the weights, parameters, operations, or Output of Gemma, to that model in order to cause that model to perform similarly to Gemma, including distillation methods that use intermediate data representations or methods based on the generation of synthetic data Outputs by Gemma for training that model. For clarity, Outputs are not deemed Model Derivatives.\n\n(f) \"Output\" means the information content output of Gemma or a Model Derivative that results from operating or otherwise using Gemma or the Model Derivative, including via a Hosted Service.\n\n1.2\nAs used in this Agreement, \"including\" means \"including without limitation\".\n\nSection 2: ELIGIBILITY AND USAGE\n2.1 Eligibility\nYou represent and warrant that you have the legal capacity to enter into this Agreement (including being of sufficient age of consent). If you are accessing or using any of the Gemma Services for or on behalf of a legal entity, (a) you are entering into this Agreement on behalf of yourself and that legal entity, (b) you represent and warrant that you have the authority to act on behalf of and bind that entity to this Agreement and (c) references to \"you\" or \"your\" in the remainder of this Agreement refers to both you (as an individual) and that entity.\n\n2.2 Use\nYou may use, reproduce, modify, Distribute, perform or display any of the Gemma Services only in accordance with the terms of this Agreement, and must not violate (or encourage or permit anyone else to violate) any term of this Agreement.\n\nSection 3: DISTRIBUTION AND RESTRICTIONS\n3.1 Distribution and Redistribution\nYou may reproduce or Distribute copies of Gemma or Model Derivatives if you meet all of the following conditions:\n\nYou must include the use restrictions referenced in Section 3.2 as an enforceable provision in any agreement (e.g., license agreement, terms of use, etc.) governing the use and/or distribution of Gemma or Model Derivatives and you must provide notice to subsequent users you Distribute to that Gemma or Model Derivatives are subject to the use restrictions in Section 3.2.\nYou must provide all third party recipients of Gemma or Model Derivatives a copy of this Agreement.\nYou must cause any modified files to carry prominent notices stating that you modified the files.\nAll Distributions (other than through a Hosted Service) must be accompanied by a \"Notice\" text file that contains the following notice: \"Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms\".\nYou may add your own intellectual property statement to your modifications and, except as set forth in this Section, may provide additional or different terms and conditions for use, reproduction, or Distribution of your modifications, or for any such Model Derivatives as a whole, provided your use, reproduction, modification, Distribution, performance, and display of Gemma otherwise complies with the terms and conditions of this Agreement. Any additional or different terms and conditions you impose must not conflict with the terms of this Agreement.\n\n3.2 Use Restrictions\nYou must not use any of the Gemma Services:\n\nfor the restricted uses set forth in the Gemma Prohibited Use Policy at ai.google.dev/gemma/prohibited_use_policy (\"Prohibited Use Policy\"), which is hereby incorporated by reference into this Agreement; or\nin violation of applicable laws and regulations.\nTo the maximum extent permitted by law, Google reserves the right to restrict (remotely or otherwise) usage of any of the Gemma Services that Google reasonably believes are in violation of this Agreement.\n\n3.3 Generated Output\nGoogle claims no rights in Outputs you generate using Gemma. You and your users are solely responsible for Outputs and their subsequent uses.\n\nSection 4: ADDITIONAL PROVISIONS\n4.1 Updates\nGoogle may update Gemma from time to time, and you must make reasonable efforts to use the latest version of Gemma.\n\n4.2 Trademarks\nNothing in this Agreement grants you any rights to use Google's trademarks, trade names, logos or to otherwise suggest endorsement or misrepresent the relationship between you and Google. Google reserves any rights not expressly granted herein.\n\n4.3 DISCLAIMER OF WARRANTY\nUNLESS REQUIRED BY APPLICABLE LAW, THE GEMMA SERVICES, AND OUTPUTS, ARE PROVIDED ON AN \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USING, REPRODUCING, MODIFYING, PERFORMING, DISPLAYING OR OR DISTRIBUTING ANY OF THE GEMMA SERVICES OR OUTPUTS AND ASSUME ANY AND ALL RISKS ASSOCIATED WITH YOUR USE OR DISTRIBUTION OF ANY OF THE GEMMA SERVICES OR OUTPUTS AND YOUR EXERCISE OF RIGHTS AND PERMISSIONS UNDER THIS AGREEMENT.\n\n4.4 LIMITATION OF LIABILITY\nTO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT AND UNDER NO LEGAL THEORY, WHETHER IN TORT (INCLUDING NEGLIGENCE), PRODUCT LIABILITY, CONTRACT, OR OTHERWISE, UNLESS REQUIRED BY APPLICABLE LAW, SHALL GOOGLE OR ITS AFFILIATES BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOST PROFITS OF ANY KIND ARISING FROM THIS AGREEMENT OR RELATED TO, ANY OF THE GEMMA SERVICES OR OUTPUTS EVEN IF GOOGLE OR ITS AFFILIATES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\n\n4.5 Term, Termination, and Survival\nThe term of this Agreement will commence upon your acceptance of this Agreement (including acceptance by your use, modification, or Distribution, reproduction, performance or display of any portion or element of the Gemma Services) and will continue in full force and effect until terminated in accordance with the terms of this Agreement. Google may terminate this Agreement if you are in breach of any term of this Agreement. Upon termination of this Agreement, you must delete and cease use and Distribution of all copies of Gemma and Model Derivatives in your possession or control. Sections 1, 2.1, 3.3, 4.2 to 4.9 shall survive the termination of this Agreement.\n\n4.6 Governing Law and Jurisdiction\nThis Agreement will be governed by the laws of the State of California without regard to choice of law principles. The UN Convention on Contracts for the International Sale of Goods does not apply to this Agreement. The state and federal courts of Santa Clara County, California shall have exclusive jurisdiction of any dispute arising out of this Agreement.\n\n4.7 Severability\nIf any provision of this Agreement is held to be invalid, illegal or unenforceable, the remaining provisions shall be unaffected thereby and remain valid as if such provision had not been set forth herein.\n\n4.8 Entire Agreement\nThis Agreement states all the terms agreed between the parties and supersedes all other agreements between the parties as of the date of acceptance relating to its subject matter.\n\n4.9 No Waiver\nGoogle will not be treated as having waived any rights by not exercising (or delaying the exercise of) any rights under this Agreement.\n\n",
+      "parameters": "stop                           \"<start_of_turn>\"\nstop                           \"<end_of_turn>\"",
+      "template": "{{- range $i, $_ := .Messages }}\n{{- $last := eq (len (slice $.Messages $i)) 1 }}\n{{- if or (eq .Role \"user\") (eq .Role \"system\") }}<start_of_turn>user\n{{ .Content }}<end_of_turn>\n{{ if $last }}<start_of_turn>model\n{{ end }}\n{{- else if eq .Role \"assistant\" }}<start_of_turn>model\n{{ .Content }}{{ if not $last }}<end_of_turn>\n{{ end }}\n{{- end }}\n{{- end }}",
+      "size_bytes": 1708591777
+    },
+    "reranker": {
+      "role": "reranker",
+      "repo": "BAAI/bge-reranker-base",
+      "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+      "license": "mit",
+      "local_path": ".cache\\checkpoints\\reranker\\2cfc18c9415c912f9d8155881c133215df768a70"
+    },
+    "nli": {
+      "role": "nli",
+      "repo": "cross-encoder/nli-deberta-v3-base",
+      "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+      "license": "apache-2.0",
+      "local_path": ".cache\\checkpoints\\nli\\6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+    },
+    "critic": {
+      "role": "critic",
+      "tag": "llama3:8b-instruct-q4_0",
+      "digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "8.0B",
+        "quantization_level": "Q4_0",
+        "context_length": 8192,
+        "embedding_length": 4096,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "llama",
+        "general.file_type": 2,
+        "general.parameter_count": 8030261248,
+        "general.quantization_version": 2,
+        "llama.attention.head_count": 32,
+        "llama.attention.head_count_kv": 8,
+        "llama.attention.layer_norm_rms_epsilon": 1e-05,
+        "llama.block_count": 32,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 4096,
+        "llama.feed_forward_length": 14336,
+        "llama.rope.dimension_count": 128,
+        "llama.rope.freq_base": 500000,
+        "llama.vocab_size": 128256,
+        "tokenizer.ggml.bos_token_id": 128000,
+        "tokenizer.ggml.eos_token_id": 128009,
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.pre": "llama-bpe",
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": []
+      },
+      "license": "META LLAMA 3 COMMUNITY LICENSE AGREEMENT\n\nMeta Llama 3 Version Release Date: April 18, 2024\n“Agreement” means the terms and conditions for use, reproduction, distribution and modification of the Llama Materials set forth herein.\n\n“Documentation” means the specifications, manuals and documentation accompanying Meta Llama 3 distributed by Meta at https://llama.meta.com/get-started/.\n\n“Licensee” or “you” means you, or your employer or any other person or entity (if you are entering into this Agreement on such person or entity’s behalf), of the age required under applicable laws, rules or regulations to provide legal consent and that has legal authority to bind your employer or such other person or entity if you are entering in this Agreement on their behalf.\n\n“Meta Llama 3” means the foundational large language models and software and algorithms, including machine-learning model code, trained model weights, inference-enabling code, training-enabling code, fine-tuning enabling code and other elements of the foregoing distributed by Meta at https://llama.meta.com/llama-downloads.\n\n“Llama Materials” means, collectively, Meta’s proprietary Meta Llama 3 and Documentation (and any portion thereof) made available under this Agreement.\n\n“Meta” or “we” means Meta Platforms Ireland Limited (if you are located in or, if you are an entity, your principal place of business is in the EEA or Switzerland) and Meta Platforms, Inc. (if you are located outside of the EEA or Switzerland). \n\nBy clicking “I Accept” below or by using or distributing any portion or element of the Llama Materials, you agree to be bound by this Agreement.\n\n1. License Rights and Redistribution.\n\n\ta. Grant of Rights. You are granted a non-exclusive, worldwide, non-transferable and royalty-free limited license under Meta’s intellectual property or other rights owned by Meta embodied in the Llama Materials to use, reproduce, distribute, copy, create derivative works of, and make modifications to the Llama Materials. \n\tb. Redistribution and Use.  \n\t\ti. If you distribute or make available the Llama Materials (or any derivative works thereof), or a product or service that uses any of them, including another AI model, you shall (A) provide a copy of this Agreement with any such Llama Materials; and (B) prominently display “Built with Meta Llama 3” on a related website, user interface, blogpost, about page, or product documentation. If you use the Llama Materials to create, train, fine tune, or otherwise improve an AI model, which is distributed or made available, you shall also include “Llama 3” at the beginning of any such AI model name.\n\t\tii. If you receive Llama Materials, or any derivative works thereof, from a Licensee as part of an integrated end user product, then Section 2 of this Agreement will not apply to you. \n\t\tiii. You must retain in all copies of the Llama Materials that you distribute the following attribution notice within a “Notice” text file distributed as a part of such copies: “Meta Llama 3 is licensed under the Meta Llama 3 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.”\n\t\tiv. Your use of the Llama Materials must comply with applicable laws and regulations (including trade compliance laws and regulations) and adhere to the Acceptable Use Policy for the Llama Materials (available at https://llama.meta.com/llama3/use-policy), which is hereby incorporated by reference into this Agreement.\n\t\tv. You will not use the Llama Materials or any output or results of the Llama Materials to improve any other large language model (excluding Meta Llama 3 or derivative works thereof).  \n\n2. Additional Commercial Terms. If, on the Meta Llama 3 version release date, the monthly active users of the products or services made available by or for Licensee, or Licensee’s affiliates, is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta, which Meta may grant to you in its sole discretion, and you are not authorized to exercise any of the rights under this Agreement unless or until Meta otherwise expressly grants you such rights.\n\n3. Disclaimer of Warranty. UNLESS REQUIRED BY APPLICABLE LAW, THE LLAMA MATERIALS AND ANY OUTPUT AND RESULTS THEREFROM ARE PROVIDED ON AN “AS IS” BASIS, WITHOUT WARRANTIES OF ANY KIND, AND META DISCLAIMS ALL WARRANTIES OF ANY KIND, BOTH EXPRESS AND IMPLIED, INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. YOU ARE SOLELY RESPONSIBLE FOR DETERMINING THE APPROPRIATENESS OF USING OR REDISTRIBUTING THE LLAMA MATERIALS AND ASSUME ANY RISKS ASSOCIATED WITH YOUR USE OF THE LLAMA MATERIALS AND ANY OUTPUT AND RESULTS.\n\n4. Limitation of Liability. IN NO EVENT WILL META OR ITS AFFILIATES BE LIABLE UNDER ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, TORT, NEGLIGENCE, PRODUCTS LIABILITY, OR OTHERWISE, ARISING OUT OF THIS AGREEMENT, FOR ANY LOST PROFITS OR ANY INDIRECT, SPECIAL, CONSEQUENTIAL, INCIDENTAL, EXEMPLARY OR PUNITIVE DAMAGES, EVEN IF META OR ITS AFFILIATES HAVE BEEN ADVISED OF THE POSSIBILITY OF ANY OF THE FOREGOING.\n \n5. Intellectual Property.\n\ta. No trademark licenses are granted under this Agreement, and in connection with the Llama Materials, neither Meta nor Licensee may use any name or mark owned by or associated with the other or any of its affiliates, except as required for reasonable and customary use in describing and redistributing the Llama Materials or as set forth in this Section 5(a). Meta hereby grants you a license to use “Llama 3” (the “Mark”) solely as required to comply with the last sentence of Section 1.b.i. You will comply with Meta’s brand guidelines (currently accessible at https://about.meta.com/brand/resources/meta/company-brand/  ). All goodwill arising out of your use of the Mark will inure to the benefit of Meta.\n\tb. Subject to Meta’s ownership of Llama Materials and derivatives made by or for Meta, with respect to any derivative works and modifications of the Llama Materials that are made by you, as between you and Meta, you are and will be the owner of such derivative works and modifications.\n\tc. If you institute litigation or other proceedings against Meta or any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Llama Materials or Meta Llama 3 outputs or results, or any portion of any of the foregoing, constitutes infringement of intellectual property or other rights owned or licensable by you, then any licenses granted to you under this Agreement shall terminate as of the date such litigation or claim is filed or instituted. You will indemnify and hold harmless Meta from and against any claim by any third party arising out of or related to your use or distribution of the Llama Materials.\n\n6. Term and Termination. The term of this Agreement will commence upon your acceptance of this Agreement or access to the Llama Materials and will continue in full force and effect until terminated in accordance with the terms and conditions herein. Meta may terminate this Agreement if you are in breach of any term or condition of this Agreement. Upon termination of this Agreement, you shall delete and cease use of the Llama Materials. Sections 3, 4 and 7 shall survive the termination of this Agreement. \n\n7. Governing Law and Jurisdiction. This Agreement will be governed and construed under the laws of the State of California without regard to choice of law principles, and the UN Convention on Contracts for the International Sale of Goods does not apply to this Agreement. The courts of California shall have exclusive jurisdiction of any dispute arising out of this Agreement. \n\n\nMeta Llama 3 Acceptable Use Policy\nMeta is committed to promoting safe and fair use of its tools and features, including Meta Llama 3. If you access or use Meta Llama 3, you agree to this Acceptable Use Policy (“Policy”). The most recent copy of this policy can be found at https://llama.meta.com/llama3/use-policy\nProhibited Uses\nWe want everyone to use Meta Llama 3 safely and responsibly. You agree you will not use, or allow others to use, Meta Llama 3 to: \n1. Violate the law or others’ rights, including to:\n\ta. Engage in, promote, generate, contribute to, encourage, plan, incite, or further illegal or unlawful activity or content, such as: \n      \t\ti. Violence or terrorism \n      \t\tii. Exploitation or harm to children, including the solicitation, creation, acquisition, or dissemination of child exploitative content or failure to report Child Sexual Abuse Material\n      \t\tiii. Human trafficking, exploitation, and sexual violence\n      \t\tiv. The illegal distribution of information or materials to minors, including obscene materials, or failure to employ legally required age-gating in connection with such information or materials.\n      \t\tv. Sexual solicitation\n      \t\tvi. Any other criminal activity\n   \tb. Engage in, promote, incite, or facilitate the harassment, abuse, threatening, or bullying of individuals or groups of individuals\n   \tc. Engage in, promote, incite, or facilitate discrimination or other unlawful or harmful conduct in the provision of employment, employment benefits, credit, housing, other economic benefits, or other essential goods and services\n   \td. Engage in the unauthorized or unlicensed practice of any profession including, but not limited to, financial, legal, medical/health, or related professional practices \n   \te. Collect, process, disclose, generate, or infer health, demographic, or other sensitive personal or private information about individuals without rights and consents required by applicable laws\n   \tf. Engage in or facilitate any action or generate any content that infringes, misappropriates, or otherwise violates any third-party rights, including the outputs or results of any products or services using the Llama Materials\n   \tg. Create, generate, or facilitate the creation of malicious code, malware, computer viruses or do anything else that could disable, overburden, interfere with or impair the proper working, integrity, operation or appearance of a website or computer system \n\n2. Engage in, promote, incite, facilitate, or assist in the planning or development of activities that present a risk of death or bodily harm to individuals, including use of Meta Llama 3 related to the following:\n   \ta. Military, warfare, nuclear industries or applications, espionage, use for materials or activities that are subject to the International Traffic Arms Regulations (ITAR) maintained by the United States Department of State\n   \tb. Guns and illegal weapons (including weapon development)\n   \tc. Illegal drugs and regulated/controlled substances\n   \td. Operation of critical infrastructure, transportation technologies, or heavy machinery\n   \te. Self-harm or harm to others, including suicide, cutting, and eating disorders\n   \tf. Any content intended to incite or promote violence, abuse, or any infliction of bodily harm to an individual\n\n3. Intentionally deceive or mislead others, including use of Meta Llama 3 related to the following:\n   \ta. Generating, promoting, or furthering fraud or the creation or promotion of disinformation\n   \tb. Generating, promoting, or furthering defamatory content, including the creation of defamatory statements, images, or other content\n   \tc. Generating, promoting, or further distributing spam\n   \td. Impersonating another individual without consent, authorization, or legal right\n   \te. Representing that the use of Meta Llama 3 or outputs are human-generated\n   \tf. Generating or facilitating false online engagement, including fake reviews and other means of fake online engagement \n   \tg. Fail to appropriately disclose to end users any known dangers of your AI system \n\nPlease report any violation of this Policy, software “bug,” or other problems that could lead to a violation of this Policy through one of the following means:\n   \t* Reporting issues with the model: https://github.com/meta-llama/llama3\n   \t* Reporting risky content generated by the model: developers.facebook.com/llama_output_feedback\n   \t* Reporting bugs and security concerns: facebook.com/whitehat/info\n   \t* Reporting violations of the Acceptable Use Policy or unlicensed uses of Meta Llama 3: LlamaUseReport@meta.com\n",
+      "parameters": "num_keep                       24\nstop                           \"<|start_header_id|>\"\nstop                           \"<|end_header_id|>\"\nstop                           \"<|eot_id|>\"",
+      "template": "{{ if .System }}<|start_header_id|>system<|end_header_id|>\n\n{{ .System }}<|eot_id|>{{ end }}{{ if .Prompt }}<|start_header_id|>user<|end_header_id|>\n\n{{ .Prompt }}<|eot_id|>{{ end }}<|start_header_id|>assistant<|end_header_id|>\n\n{{ .Response }}<|eot_id|>",
+      "size_bytes": 4661224676
+    },
+    "generator": {
+      "role": "generator",
+      "tag": "qwen2.5:3b-instruct-q4_K_M",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      },
+      "model_info": {
+        "general.architecture": "qwen2",
+        "general.base_model.0.name": "Qwen2.5 3B",
+        "general.base_model.0.organization": "Qwen",
+        "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen2.5-3B",
+        "general.base_model.count": 1,
+        "general.basename": "Qwen2.5",
+        "general.file_type": 15,
+        "general.finetune": "Instruct",
+        "general.languages": [
+          "en"
+        ],
+        "general.license": "other",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE",
+        "general.license.name": "qwen-research",
+        "general.parameter_count": 3085938688,
+        "general.quantization_version": 2,
+        "general.size_label": "3B",
+        "general.tags": [
+          "chat",
+          "text-generation"
+        ],
+        "general.type": "model",
+        "qwen2.attention.head_count": 16,
+        "qwen2.attention.head_count_kv": 2,
+        "qwen2.attention.layer_norm_rms_epsilon": 1e-06,
+        "qwen2.block_count": 36,
+        "qwen2.context_length": 32768,
+        "qwen2.embedding_length": 2048,
+        "qwen2.feed_forward_length": 11008,
+        "qwen2.rope.freq_base": 1000000,
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.bos_token_id": 151643,
+        "tokenizer.ggml.eos_token_id": 151645,
+        "tokenizer.ggml.merges": [],
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.padding_token_id": 151643,
+        "tokenizer.ggml.pre": "qwen2",
+        "tokenizer.ggml.token_type": [],
+        "tokenizer.ggml.tokens": []
+      },
+      "license": "Qwen RESEARCH LICENSE AGREEMENT\n\nQwen RESEARCH LICENSE AGREEMENT Release Date: September 19, 2024\n\nBy clicking to agree or by using or distributing any portion or element of the Qwen Materials, you will be deemed to have recognized and accepted the content of this Agreement, which is effective immediately.\n\n1. Definitions\n    a. This Qwen RESEARCH LICENSE AGREEMENT (this \"Agreement\") shall mean the terms and conditions for use, reproduction, distribution and modification of the Materials as defined by this Agreement.\n    b. \"We\" (or \"Us\") shall mean Alibaba Cloud.\n    c. \"You\" (or \"Your\") shall mean a natural person or legal entity exercising the rights granted by this Agreement and/or using the Materials for any purpose and in any field of use.\n    d. \"Third Parties\" shall mean individuals or legal entities that are not under common control with us or you.\n    e. \"Qwen\" shall mean the large language models, and software and algorithms, consisting of trained model weights, parameters (including optimizer states), machine-learning model code, inference-enabling code, training-enabling code, fine-tuning enabling code and other elements of the foregoing distributed by us.\n    f. \"Materials\" shall mean, collectively, Alibaba Cloud's proprietary Qwen and Documentation (and any portion thereof) made available under this Agreement.\n    g. \"Source\" form shall mean the preferred form for making modifications, including but not limited to model source code, documentation source, and configuration files.\n    h. \"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\n    i. \"Non-Commercial\" shall mean for research or evaluation purposes only.\n\n2. Grant of Rights\n    a. You are granted a non-exclusive, worldwide, non-transferable and royalty-free limited license under Alibaba Cloud's intellectual property or other rights owned by us embodied in the Materials to use, reproduce, distribute, copy, create derivative works of, and make modifications to the Materials FOR NON-COMMERCIAL PURPOSES ONLY. \n    b. If you are commercially using the Materials, you shall request a license from us.\n\n3. Redistribution\nYou may distribute copies or make the Materials, or derivative works thereof, available as part of a product or service that contains any of them, with or without modifications, and in Source or Object form, provided that you meet the following conditions:\n    a. You shall give any other recipients of the Materials or derivative works a copy of this Agreement;\n    b. You shall cause any modified files to carry prominent notices stating that you changed the files;\n    c. You shall retain in all copies of the Materials that you distribute the following attribution notices within a \"Notice\" text file distributed as a part of such copies: \"Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.\"; and\n    d. You may add your own copyright statement to your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of your modifications, or for any such derivative works as a whole, provided your use, reproduction, and distribution of the work otherwise complies with the terms and conditions of this Agreement.\n\n4. Rules of use\n    a. The Materials may be subject to export controls or restrictions in China, the United States or other countries or regions. You shall comply with applicable laws and regulations in your use of the Materials.\n    b. If you use the Materials or any outputs or results therefrom to create, train, fine-tune, or improve an AI model that is distributed or made available, you shall prominently display “Built with Qwen” or “Improved using Qwen” in the related product documentation.\n\n5. Intellectual Property\n    a. We retain ownership of all intellectual property rights in and to the Materials and derivatives made by or for us. Conditioned upon compliance with the terms and conditions of this Agreement, with respect to any derivative works and modifications of the Materials that are made by you, you are and will be the owner of such derivative works and modifications.\n    b. No trademark license is granted to use the trade names, trademarks, service marks, or product names of us, except as required to fulfill notice requirements under this Agreement or as required for reasonable and customary use in describing and redistributing the Materials.\n    c. If you commence a lawsuit or other proceedings (including a cross-claim or counterclaim in a lawsuit) against us or any entity alleging that the Materials or any output therefrom, or any part of the foregoing, infringe any intellectual property or other right owned or licensable by you, then all licenses granted to you under this Agreement shall terminate as of the date such lawsuit or other proceeding is commenced or brought.\n\n6. Disclaimer of Warranty and Limitation of Liability\n    a. We are not obligated to support, update, provide training for, or develop any further version of the Qwen Materials or to grant any license thereto.\n    b. THE MATERIALS ARE PROVIDED \"AS IS\" WITHOUT ANY EXPRESS OR IMPLIED WARRANTY OF ANY KIND INCLUDING WARRANTIES OF MERCHANTABILITY, NONINFRINGEMENT, OR FITNESS FOR A PARTICULAR PURPOSE. WE MAKE NO WARRANTY AND ASSUME NO RESPONSIBILITY FOR THE SAFETY OR STABILITY OF THE MATERIALS AND ANY OUTPUT THEREFROM.\n    c. IN NO EVENT SHALL WE BE LIABLE TO YOU FOR ANY DAMAGES, INCLUDING, BUT NOT LIMITED TO ANY DIRECT, OR INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING FROM YOUR USE OR INABILITY TO USE THE MATERIALS OR ANY OUTPUT OF IT, NO MATTER HOW IT’S CAUSED.\n    d. You will defend, indemnify and hold harmless us from and against any claim by any third party arising out of or related to your use or distribution of the Materials.\n\n7. Survival and Termination.\n    a. The term of this Agreement shall commence upon your acceptance of this Agreement or access to the Materials and will continue in full force and effect until terminated in accordance with the terms and conditions herein.\n    b. We may terminate this Agreement if you breach any of the terms or conditions of this Agreement. Upon termination of this Agreement, you must delete and cease use of the Materials. Sections 6 and 8 shall survive the termination of this Agreement.\n\n8. Governing Law and Jurisdiction.\n    a. This Agreement and any dispute arising out of or relating to it will be governed by the laws of China, without regard to conflict of law principles, and the UN Convention on Contracts for the International Sale of Goods does not apply to this Agreement.\n    b. The People's Courts in Hangzhou City shall have exclusive jurisdiction over any dispute arising out of this Agreement.\n\n9. Other Terms and Conditions.\n    a. Any arrangements, understandings, or agreements regarding the Material not stated herein are separate from and independent of the terms and conditions of this Agreement. You shall request a separate license from us, if you use the Materials in ways not expressly agreed to in this Agreement. \n    b. We shall not be bound by any additional or different terms or conditions communicated by you unless expressly agreed.",
+      "parameters": null,
+      "template": "{{- if .Messages }}\n{{- if or .System .Tools }}<|im_start|>system\n{{- if .System }}\n{{ .System }}\n{{- end }}\n{{- if .Tools }}\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{{- range .Tools }}\n{\"type\": \"function\", \"function\": {{ .Function }}}\n{{- end }}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call>\n{{- end }}<|im_end|>\n{{ end }}\n{{- range $i, $_ := .Messages }}\n{{- $last := eq (len (slice $.Messages $i)) 1 -}}\n{{- if eq .Role \"user\" }}<|im_start|>user\n{{ .Content }}<|im_end|>\n{{ else if eq .Role \"assistant\" }}<|im_start|>assistant\n{{ if .Content }}{{ .Content }}\n{{- else if .ToolCalls }}<tool_call>\n{{ range .ToolCalls }}{\"name\": \"{{ .Function.Name }}\", \"arguments\": {{ .Function.Arguments }}}\n{{ end }}</tool_call>\n{{- end }}{{ if not $last }}<|im_end|>\n{{ end }}\n{{- else if eq .Role \"tool\" }}<|im_start|>user\n<tool_response>\n{{ .Content }}\n</tool_response><|im_end|>\n{{ end }}\n{{- if and (ne .Role \"assistant\") $last }}<|im_start|>assistant\n{{ end }}\n{{- end }}\n{{- else }}\n{{- if .System }}<|im_start|>system\n{{ .System }}<|im_end|>\n{{ end }}{{ if .Prompt }}<|im_start|>user\n{{ .Prompt }}<|im_end|>\n{{ end }}<|im_start|>assistant\n{{ end }}{{ .Response }}{{ if .Response }}<|im_end|>{{ end }}",
+      "size_bytes": 1929912432
+    }
+  },
+  "models_hash": "49141477e0393b47e79984ae0fca2121c12aafb9a9bc58b6476361811f3fbcd5",
+  "dataset_manifest": {
+    "schema_version": "2.0",
+    "seed": 17,
+    "sampling": "sorted IDs, seeded source-group selection, task round-robin",
+    "historical_fiqa_exclusions": [
+      "fiqa_test_15",
+      "fiqa_test_18",
+      "fiqa_test_26",
+      "fiqa_test_34",
+      "fiqa_test_42",
+      "fiqa_test_56",
+      "fiqa_test_68",
+      "fiqa_test_8",
+      "fiqa_test_89",
+      "fiqa_test_90",
+      "fiqa_test_94"
+    ],
+    "phases": {
+      "smoke": {
+        "fiqa": [
+          {
+            "id": "fiqa_dev_5508",
+            "source_id": "fiqa_dev_5508",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_4670",
+            "source_id": "fiqa_dev_4670",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_10061",
+            "source_id": "fiqa_dev_10061",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_505",
+            "source_id": "fiqa_dev_505",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_7838",
+            "source_id": "fiqa_dev_7838",
+            "split": "dev",
+            "task_type": "QA"
+          }
+        ],
+        "ragtruth": [
+          {
+            "id": "ragtruth_8655",
+            "source_id": "14529",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_14078",
+            "source_id": "15266",
+            "split": "train",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_2968",
+            "source_id": "11960",
+            "split": "train",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_11702",
+            "source_id": "15064",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15043",
+            "source_id": "15428",
+            "split": "train",
+            "task_type": "QA"
+          }
+        ]
+      },
+      "pilot": {
+        "fiqa": [
+          {
+            "id": "fiqa_dev_5871",
+            "source_id": "fiqa_dev_5871",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_1630",
+            "source_id": "fiqa_dev_1630",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_6850",
+            "source_id": "fiqa_dev_6850",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_1874",
+            "source_id": "fiqa_dev_1874",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_6913",
+            "source_id": "fiqa_dev_6913",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_7826",
+            "source_id": "fiqa_dev_7826",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_6310",
+            "source_id": "fiqa_dev_6310",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_6185",
+            "source_id": "fiqa_dev_6185",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_6205",
+            "source_id": "fiqa_dev_6205",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_7715",
+            "source_id": "fiqa_dev_7715",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_9010",
+            "source_id": "fiqa_dev_9010",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_2303",
+            "source_id": "fiqa_dev_2303",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_8701",
+            "source_id": "fiqa_dev_8701",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_7996",
+            "source_id": "fiqa_dev_7996",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_3133",
+            "source_id": "fiqa_dev_3133",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_2409",
+            "source_id": "fiqa_dev_2409",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_4177",
+            "source_id": "fiqa_dev_4177",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_8715",
+            "source_id": "fiqa_dev_8715",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_10677",
+            "source_id": "fiqa_dev_10677",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_8272",
+            "source_id": "fiqa_dev_8272",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_4986",
+            "source_id": "fiqa_dev_4986",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_6067",
+            "source_id": "fiqa_dev_6067",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_8030",
+            "source_id": "fiqa_dev_8030",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_3449",
+            "source_id": "fiqa_dev_3449",
+            "split": "dev",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_dev_4709",
+            "source_id": "fiqa_dev_4709",
+            "split": "dev",
+            "task_type": "QA"
+          }
+        ],
+        "ragtruth": [
+          {
+            "id": "ragtruth_7755",
+            "source_id": "14164",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_17466",
+            "source_id": "12404",
+            "split": "train",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_13",
+            "source_id": "15594",
+            "split": "train",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_10829",
+            "source_id": "14909",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_14908",
+            "source_id": "15405",
+            "split": "train",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_3748",
+            "source_id": "12091",
+            "split": "train",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7711",
+            "source_id": "14157",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12426",
+            "source_id": "14389",
+            "split": "train",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_3973",
+            "source_id": "13833",
+            "split": "train",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9733",
+            "source_id": "14720",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_17630",
+            "source_id": "12434",
+            "split": "train",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1227",
+            "source_id": "15798",
+            "split": "train",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_6800",
+            "source_id": "13999",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_16476",
+            "source_id": "12238",
+            "split": "train",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1166",
+            "source_id": "15788",
+            "split": "train",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9588",
+            "source_id": "14691",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13644",
+            "source_id": "15194",
+            "split": "train",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1045",
+            "source_id": "15768",
+            "split": "train",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_5848",
+            "source_id": "13636",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_17150",
+            "source_id": "12350",
+            "split": "train",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_3448",
+            "source_id": "12041",
+            "split": "train",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_8699",
+            "source_id": "14536",
+            "split": "train",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_17764",
+            "source_id": "12456",
+            "split": "train",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4392",
+            "source_id": "13903",
+            "split": "train",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_11415",
+            "source_id": "15013",
+            "split": "train",
+            "task_type": "Data2txt"
+          }
+        ]
+      },
+      "final": {
+        "fiqa": [
+          {
+            "id": "fiqa_test_2445",
+            "source_id": "fiqa_test_2445",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5343",
+            "source_id": "fiqa_test_5343",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2895",
+            "source_id": "fiqa_test_2895",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7747",
+            "source_id": "fiqa_test_7747",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4845",
+            "source_id": "fiqa_test_4845",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7145",
+            "source_id": "fiqa_test_7145",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2587",
+            "source_id": "fiqa_test_2587",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2549",
+            "source_id": "fiqa_test_2549",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2590",
+            "source_id": "fiqa_test_2590",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3612",
+            "source_id": "fiqa_test_3612",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6221",
+            "source_id": "fiqa_test_6221",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7622",
+            "source_id": "fiqa_test_7622",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5402",
+            "source_id": "fiqa_test_5402",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7431",
+            "source_id": "fiqa_test_7431",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4504",
+            "source_id": "fiqa_test_4504",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_515",
+            "source_id": "fiqa_test_515",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5940",
+            "source_id": "fiqa_test_5940",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4142",
+            "source_id": "fiqa_test_4142",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7992",
+            "source_id": "fiqa_test_7992",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4011",
+            "source_id": "fiqa_test_4011",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6410",
+            "source_id": "fiqa_test_6410",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4125",
+            "source_id": "fiqa_test_4125",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4047",
+            "source_id": "fiqa_test_4047",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9735",
+            "source_id": "fiqa_test_9735",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3254",
+            "source_id": "fiqa_test_3254",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5264",
+            "source_id": "fiqa_test_5264",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5993",
+            "source_id": "fiqa_test_5993",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9646",
+            "source_id": "fiqa_test_9646",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_622",
+            "source_id": "fiqa_test_622",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9296",
+            "source_id": "fiqa_test_9296",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6611",
+            "source_id": "fiqa_test_6611",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3534",
+            "source_id": "fiqa_test_3534",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9329",
+            "source_id": "fiqa_test_9329",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2388",
+            "source_id": "fiqa_test_2388",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_503",
+            "source_id": "fiqa_test_503",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2598",
+            "source_id": "fiqa_test_2598",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5030",
+            "source_id": "fiqa_test_5030",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5231",
+            "source_id": "fiqa_test_5231",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5427",
+            "source_id": "fiqa_test_5427",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3148",
+            "source_id": "fiqa_test_3148",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4116",
+            "source_id": "fiqa_test_4116",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2181",
+            "source_id": "fiqa_test_2181",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3822",
+            "source_id": "fiqa_test_3822",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4414",
+            "source_id": "fiqa_test_4414",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_849",
+            "source_id": "fiqa_test_849",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6890",
+            "source_id": "fiqa_test_6890",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_689",
+            "source_id": "fiqa_test_689",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3781",
+            "source_id": "fiqa_test_3781",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9548",
+            "source_id": "fiqa_test_9548",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_10809",
+            "source_id": "fiqa_test_10809",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8874",
+            "source_id": "fiqa_test_8874",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_10979",
+            "source_id": "fiqa_test_10979",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9108",
+            "source_id": "fiqa_test_9108",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8475",
+            "source_id": "fiqa_test_8475",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7911",
+            "source_id": "fiqa_test_7911",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6004",
+            "source_id": "fiqa_test_6004",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_932",
+            "source_id": "fiqa_test_932",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4846",
+            "source_id": "fiqa_test_4846",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3909",
+            "source_id": "fiqa_test_3909",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7705",
+            "source_id": "fiqa_test_7705",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3115",
+            "source_id": "fiqa_test_3115",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2593",
+            "source_id": "fiqa_test_2593",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5646",
+            "source_id": "fiqa_test_5646",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_10034",
+            "source_id": "fiqa_test_10034",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_988",
+            "source_id": "fiqa_test_988",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4306",
+            "source_id": "fiqa_test_4306",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5356",
+            "source_id": "fiqa_test_5356",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2551",
+            "source_id": "fiqa_test_2551",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4946",
+            "source_id": "fiqa_test_4946",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6121",
+            "source_id": "fiqa_test_6121",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_559",
+            "source_id": "fiqa_test_559",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9385",
+            "source_id": "fiqa_test_9385",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_620",
+            "source_id": "fiqa_test_620",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6713",
+            "source_id": "fiqa_test_6713",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4700",
+            "source_id": "fiqa_test_4700",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_10122",
+            "source_id": "fiqa_test_10122",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4767",
+            "source_id": "fiqa_test_4767",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8507",
+            "source_id": "fiqa_test_8507",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4756",
+            "source_id": "fiqa_test_4756",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8247",
+            "source_id": "fiqa_test_8247",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2416",
+            "source_id": "fiqa_test_2416",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_1994",
+            "source_id": "fiqa_test_1994",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2010",
+            "source_id": "fiqa_test_2010",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_98",
+            "source_id": "fiqa_test_98",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_1393",
+            "source_id": "fiqa_test_1393",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7141",
+            "source_id": "fiqa_test_7141",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_547",
+            "source_id": "fiqa_test_547",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6562",
+            "source_id": "fiqa_test_6562",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3480",
+            "source_id": "fiqa_test_3480",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3837",
+            "source_id": "fiqa_test_3837",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5616",
+            "source_id": "fiqa_test_5616",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2676",
+            "source_id": "fiqa_test_2676",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9556",
+            "source_id": "fiqa_test_9556",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_475",
+            "source_id": "fiqa_test_475",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6644",
+            "source_id": "fiqa_test_6644",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2383",
+            "source_id": "fiqa_test_2383",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5503",
+            "source_id": "fiqa_test_5503",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7928",
+            "source_id": "fiqa_test_7928",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_1812",
+            "source_id": "fiqa_test_1812",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4411",
+            "source_id": "fiqa_test_4411",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_1530",
+            "source_id": "fiqa_test_1530",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_10526",
+            "source_id": "fiqa_test_10526",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7512",
+            "source_id": "fiqa_test_7512",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7509",
+            "source_id": "fiqa_test_7509",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3932",
+            "source_id": "fiqa_test_3932",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7534",
+            "source_id": "fiqa_test_7534",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3357",
+            "source_id": "fiqa_test_3357",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7071",
+            "source_id": "fiqa_test_7071",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3394",
+            "source_id": "fiqa_test_3394",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_699",
+            "source_id": "fiqa_test_699",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7925",
+            "source_id": "fiqa_test_7925",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3006",
+            "source_id": "fiqa_test_3006",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_604",
+            "source_id": "fiqa_test_604",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5710",
+            "source_id": "fiqa_test_5710",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3801",
+            "source_id": "fiqa_test_3801",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6896",
+            "source_id": "fiqa_test_6896",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8013",
+            "source_id": "fiqa_test_8013",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3934",
+            "source_id": "fiqa_test_3934",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8378",
+            "source_id": "fiqa_test_8378",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8937",
+            "source_id": "fiqa_test_8937",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2648",
+            "source_id": "fiqa_test_2648",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5086",
+            "source_id": "fiqa_test_5086",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7879",
+            "source_id": "fiqa_test_7879",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_10246",
+            "source_id": "fiqa_test_10246",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_859",
+            "source_id": "fiqa_test_859",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8296",
+            "source_id": "fiqa_test_8296",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8934",
+            "source_id": "fiqa_test_8934",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4188",
+            "source_id": "fiqa_test_4188",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2724",
+            "source_id": "fiqa_test_2724",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_11039",
+            "source_id": "fiqa_test_11039",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9565",
+            "source_id": "fiqa_test_9565",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_1819",
+            "source_id": "fiqa_test_1819",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2856",
+            "source_id": "fiqa_test_2856",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_5741",
+            "source_id": "fiqa_test_5741",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3888",
+            "source_id": "fiqa_test_3888",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8592",
+            "source_id": "fiqa_test_8592",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4499",
+            "source_id": "fiqa_test_4499",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_3189",
+            "source_id": "fiqa_test_3189",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4339",
+            "source_id": "fiqa_test_4339",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_6441",
+            "source_id": "fiqa_test_6441",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4539",
+            "source_id": "fiqa_test_4539",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_853",
+            "source_id": "fiqa_test_853",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8537",
+            "source_id": "fiqa_test_8537",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8512",
+            "source_id": "fiqa_test_8512",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_4777",
+            "source_id": "fiqa_test_4777",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_9332",
+            "source_id": "fiqa_test_9332",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7590",
+            "source_id": "fiqa_test_7590",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_2318",
+            "source_id": "fiqa_test_2318",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_7758",
+            "source_id": "fiqa_test_7758",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "fiqa_test_8456",
+            "source_id": "fiqa_test_8456",
+            "split": "test",
+            "task_type": "QA"
+          }
+        ],
+        "ragtruth": [
+          {
+            "id": "ragtruth_8728",
+            "source_id": "14541",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15192",
+            "source_id": "15453",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_5016",
+            "source_id": "13492",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_8671",
+            "source_id": "14532",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_16464",
+            "source_id": "12236",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4263",
+            "source_id": "13881",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_5685",
+            "source_id": "13603",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12233",
+            "source_id": "14355",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_853",
+            "source_id": "15735",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9601",
+            "source_id": "14694",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_14860",
+            "source_id": "15397",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_2800",
+            "source_id": "11932",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_8076",
+            "source_id": "14223",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12469",
+            "source_id": "14396",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_5037",
+            "source_id": "13495",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7066",
+            "source_id": "14045",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13431",
+            "source_id": "15158",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1566",
+            "source_id": "11349",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9937",
+            "source_id": "14756",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13159",
+            "source_id": "15112",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1684",
+            "source_id": "11384",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_8320",
+            "source_id": "14268",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13378",
+            "source_id": "15149",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_3951",
+            "source_id": "13829",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9835",
+            "source_id": "14737",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_16121",
+            "source_id": "12177",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4211",
+            "source_id": "13872",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7088",
+            "source_id": "14051",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_14131",
+            "source_id": "15275",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_271",
+            "source_id": "15638",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_11442",
+            "source_id": "15018",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_14716",
+            "source_id": "15373",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_587",
+            "source_id": "15690",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_6860",
+            "source_id": "14009",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_17568",
+            "source_id": "12423",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4950",
+            "source_id": "13481",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7239",
+            "source_id": "14077",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13440",
+            "source_id": "15160",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_929",
+            "source_id": "15747",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9731",
+            "source_id": "14719",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15555",
+            "source_id": "15513",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1965",
+            "source_id": "11791",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_10110",
+            "source_id": "14785",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_11908",
+            "source_id": "14300",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_149",
+            "source_id": "15617",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_10713",
+            "source_id": "14890",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12258",
+            "source_id": "14360",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_723",
+            "source_id": "15713",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9556",
+            "source_id": "14685",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_17397",
+            "source_id": "12391",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1605",
+            "source_id": "11356",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_8662",
+            "source_id": "14530",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_14762",
+            "source_id": "15381",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_433",
+            "source_id": "15665",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_11489",
+            "source_id": "15025",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_16507",
+            "source_id": "12243",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_3913",
+            "source_id": "13823",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_11190",
+            "source_id": "14974",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13157",
+            "source_id": "15111",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4027",
+            "source_id": "13842",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_6925",
+            "source_id": "14021",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13943",
+            "source_id": "15243",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_448",
+            "source_id": "15667",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_10820",
+            "source_id": "14908",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13042",
+            "source_id": "15092",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_59",
+            "source_id": "15601",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9922",
+            "source_id": "14753",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13311",
+            "source_id": "15138",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4224",
+            "source_id": "13875",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_6781",
+            "source_id": "13996",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15342",
+            "source_id": "15478",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1732",
+            "source_id": "11400",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7282",
+            "source_id": "14084",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_14752",
+            "source_id": "15379",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_3863",
+            "source_id": "13814",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7055",
+            "source_id": "14043",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12012",
+            "source_id": "14318",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_907",
+            "source_id": "15744",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9525",
+            "source_id": "14680",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_17755",
+            "source_id": "12455",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1054",
+            "source_id": "15769",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_5691",
+            "source_id": "13604",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13533",
+            "source_id": "15175",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_616",
+            "source_id": "15695",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_6634",
+            "source_id": "13775",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_16895",
+            "source_id": "12307",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4011",
+            "source_id": "13839",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7953",
+            "source_id": "14200",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15456",
+            "source_id": "15497",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_3980",
+            "source_id": "13834",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_6714",
+            "source_id": "13790",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_16563",
+            "source_id": "12252",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_998",
+            "source_id": "15759",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_6053",
+            "source_id": "13673",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12296",
+            "source_id": "14366",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_5061",
+            "source_id": "13499",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9066",
+            "source_id": "14603",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15750",
+            "source_id": "15546",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_2118",
+            "source_id": "11817",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7102",
+            "source_id": "14053",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12912",
+            "source_id": "14470",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1341",
+            "source_id": "15817",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9779",
+            "source_id": "14727",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15905",
+            "source_id": "15572",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4534",
+            "source_id": "13926",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7155",
+            "source_id": "14062",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_14367",
+            "source_id": "15315",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4842",
+            "source_id": "13979",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_5672",
+            "source_id": "13601",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15732",
+            "source_id": "15543",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_540",
+            "source_id": "15683",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7037",
+            "source_id": "14040",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_14355",
+            "source_id": "15313",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4119",
+            "source_id": "13857",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_6689",
+            "source_id": "13785",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_13716",
+            "source_id": "15206",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_2425",
+            "source_id": "11870",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_6138",
+            "source_id": "13688",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15786",
+            "source_id": "15552",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_2469",
+            "source_id": "11877",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_8475",
+            "source_id": "14498",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12068",
+            "source_id": "14327",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_69",
+            "source_id": "15604",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_5823",
+            "source_id": "13632",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15968",
+            "source_id": "15583",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_655",
+            "source_id": "15702",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_10006",
+            "source_id": "14767",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12020",
+            "source_id": "14319",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4802",
+            "source_id": "13972",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_8573",
+            "source_id": "14515",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12557",
+            "source_id": "14410",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_1156",
+            "source_id": "15786",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_9081",
+            "source_id": "14605",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_17100",
+            "source_id": "12342",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_3560",
+            "source_id": "12060",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_10070",
+            "source_id": "14778",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12707",
+            "source_id": "14435",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_4445",
+            "source_id": "13911",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_8057",
+            "source_id": "14219",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12622",
+            "source_id": "14421",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_2066",
+            "source_id": "11808",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7290",
+            "source_id": "14086",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15674",
+            "source_id": "15533",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_643",
+            "source_id": "15700",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_7138",
+            "source_id": "14059",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_15926",
+            "source_id": "15576",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_408",
+            "source_id": "15661",
+            "split": "test",
+            "task_type": "Summary"
+          },
+          {
+            "id": "ragtruth_11290",
+            "source_id": "14990",
+            "split": "test",
+            "task_type": "Data2txt"
+          },
+          {
+            "id": "ragtruth_12900",
+            "source_id": "14468",
+            "split": "test",
+            "task_type": "QA"
+          },
+          {
+            "id": "ragtruth_963",
+            "source_id": "15753",
+            "split": "test",
+            "task_type": "Summary"
+          }
+        ]
+      }
+    },
+    "dataset_provenance": {
+      "fiqa": {
+        "source": "https://github.com/beir-cellar/beir",
+        "files": {
+          "corpus.jsonl": "ff593e4df9933955dc3af83be0c3fa28ac7465f627e08c2e53593e734d506517",
+          "qrels/dev.tsv": "03b27e547cd29dc721c3b93ce8ddd70df6b2d0ce954d8ef3659d386e8cd72c11",
+          "qrels/test.tsv": "6adc2a640dcdd22bb8b3858f89107adef2a7c3db20a63550dfa7a0f71e379e44",
+          "qrels/train.tsv": "e46a99529aa61b12e086a5c057e4e0ecaeda9502e53d5fe855efce778f1ec59a",
+          "queries.jsonl": "eede1e61d4a0188940239b53ebc2da91f577a6a34679c812d1eb9090c29877bc"
+        }
+      },
+      "ragtruth": {
+        "dataset": "RAGTruth",
+        "repository": "https://github.com/ParticleMedia/RAGTruth",
+        "revision": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+        "sha256": {
+          "response.jsonl": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+          "source_info.jsonl": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+          "LICENSE": "b7fd7d6bdfe0cbba63c63a310914beb4a4acb8bf08da73849219f45385f5b244",
+          "README.md": "3686178d505a38cb20a94827917369bcb9d0aa44cf5154d7ddbac740ee06628d"
+        },
+        "license": "Repository MIT; underlying source material retains its own terms"
+      }
+    },
+    "human_review": {
+      "fiqa": [
+        "fiqa_test_10034",
+        "fiqa_test_10246",
+        "fiqa_test_11039",
+        "fiqa_test_1994",
+        "fiqa_test_2010",
+        "fiqa_test_2383",
+        "fiqa_test_2416",
+        "fiqa_test_2445",
+        "fiqa_test_2551",
+        "fiqa_test_2593",
+        "fiqa_test_2895",
+        "fiqa_test_3006",
+        "fiqa_test_3357",
+        "fiqa_test_3480",
+        "fiqa_test_3888",
+        "fiqa_test_3932",
+        "fiqa_test_3934",
+        "fiqa_test_4125",
+        "fiqa_test_4142",
+        "fiqa_test_4499",
+        "fiqa_test_4700",
+        "fiqa_test_4777",
+        "fiqa_test_4846",
+        "fiqa_test_503",
+        "fiqa_test_515",
+        "fiqa_test_5264",
+        "fiqa_test_547",
+        "fiqa_test_559",
+        "fiqa_test_5940",
+        "fiqa_test_5993",
+        "fiqa_test_622",
+        "fiqa_test_6221",
+        "fiqa_test_6441",
+        "fiqa_test_6562",
+        "fiqa_test_6611",
+        "fiqa_test_6713",
+        "fiqa_test_689",
+        "fiqa_test_6890",
+        "fiqa_test_699",
+        "fiqa_test_7071",
+        "fiqa_test_7622",
+        "fiqa_test_7705",
+        "fiqa_test_7758",
+        "fiqa_test_7911",
+        "fiqa_test_7925",
+        "fiqa_test_8296",
+        "fiqa_test_8378",
+        "fiqa_test_8456",
+        "fiqa_test_8507",
+        "fiqa_test_9296"
+      ],
+      "ragtruth": [
+        "ragtruth_10070",
+        "ragtruth_11190",
+        "ragtruth_1156",
+        "ragtruth_11908",
+        "ragtruth_12258",
+        "ragtruth_12296",
+        "ragtruth_12622",
+        "ragtruth_13042",
+        "ragtruth_13159",
+        "ragtruth_13311",
+        "ragtruth_13431",
+        "ragtruth_13440",
+        "ragtruth_13943",
+        "ragtruth_14131",
+        "ragtruth_14355",
+        "ragtruth_14367",
+        "ragtruth_14762",
+        "ragtruth_15926",
+        "ragtruth_16464",
+        "ragtruth_17100",
+        "ragtruth_1732",
+        "ragtruth_2066",
+        "ragtruth_2469",
+        "ragtruth_3913",
+        "ragtruth_3980",
+        "ragtruth_4224",
+        "ragtruth_4263",
+        "ragtruth_4445",
+        "ragtruth_448",
+        "ragtruth_4842",
+        "ragtruth_540",
+        "ragtruth_5685",
+        "ragtruth_587",
+        "ragtruth_6053",
+        "ragtruth_6138",
+        "ragtruth_616",
+        "ragtruth_643",
+        "ragtruth_6634",
+        "ragtruth_6714",
+        "ragtruth_6781",
+        "ragtruth_6860",
+        "ragtruth_7088",
+        "ragtruth_7102",
+        "ragtruth_7138",
+        "ragtruth_7239",
+        "ragtruth_7282",
+        "ragtruth_7290",
+        "ragtruth_929",
+        "ragtruth_9731",
+        "ragtruth_9835"
+      ]
+    },
+    "checksum": "5e00998e584e52d1830c4b5e2aed6ec22bc4715b1ee306ab03a23f045e80ab95"
+  },
+  "hardware": {
+    "timestamp": "2026-12-05T21:40:33.956537+00:00",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+    "os": "Windows-10-10.0.26300-SP0",
+    "gpus": [
+      {
+        "index": "0",
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "uuid": "GPU-2f52a94c-6c60-edb1-5816-452b89d3d5a0",
+        "memory_total_mib": "6144",
+        "memory_used_mib": "195",
+        "utilization_percent": "0",
+        "driver": "610.60",
+        "compute_capability": "8.6"
+      }
+    ],
+    "torch": "2.7.1+cu128",
+    "torch_cuda_build": "12.8",
+    "cuda_available": true,
+    "cuda_count": 1,
+    "ram": {
+      "total": 16849256448,
+      "available": 5269811200,
+      "percent": 68.7,
+      "used": 11579445248,
+      "free": 5269811200
+    },
+    "disk": {
+      "total": 483211079680,
+      "used": 420229120000,
+      "free": 62981959680
+    }
+  },
+  "ollama_version": {
+    "version": "0.40.19"
+  },
+  "git_commit": "d91d4ddaefe79276d91726b0254c81e5357ed32d",
+  "git_diff_sha256": "6b5e0609985e2c9a29f810d20dbd710d00d1a9efb17b8656b79f9ecdb5e9d2ee",
+  "environment": {
+    "criticrag": "0.2.0",
+    "altair": "6.3.0",
+    "annotated-doc": "0.0.7",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "attrs": "26.1.0",
+    "blinker": "1.9.0",
+    "cachetools": "7.3.6",
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "click": "8.5.1",
+    "cloudpickle": "3.1.3",
+    "colorama": "0.4.6",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "fastapi": "0.124.0",
+    "filelock": "4.2.4",
+    "fonttools": "4.69.1",
+    "fsspec": "2026.9.0",
+    "gitdb": "4.0.12",
+    "GitPython": "3.2.1",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httptools": "0.9.0",
+    "httpx": "0.28.1",
+    "huggingface-hub": "0.36.0",
+    "idna": "3.21",
+    "iniconfig": "2.3.1",
+    "itsdangerous": "2.2.0",
+    "Jinja2": "3.1.6",
+    "joblib": "1.6.0",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "kiwisolver": "1.5.1",
+    "MarkupSafe": "3.0.3",
+    "matplotlib": "3.10.7",
+    "mpmath": "1.3.0",
+    "narwhals": "2.30.0",
+    "networkx": "3.6.1",
+    "numpy": "2.2.6",
+    "nvidia-ml-py": "13.615.71",
+    "packaging": "26.4",
+    "pandas": "2.2.3",
+    "pillow": "12.3.0",
+    "pip": "24.0",
+    "plotly": "6.5.0",
+    "pluggy": "1.7.0",
+    "protobuf": "7.36.2",
+    "psutil": "7.1.3",
+    "pyarrow": "26.0.1",
+    "pydantic": "2.12.5",
+    "pydantic_core": "2.41.5",
+    "pydeck": "0.9.3",
+    "Pygments": "2.21.0",
+    "pyparsing": "3.3.3",
+    "pytest": "8.4.2",
+    "python-dateutil": "4.0.0",
+    "python-multipart": "0.0.34",
+    "pytz": "2026.6",
+    "PyYAML": "6.0.2",
+    "referencing": "0.37.0",
+    "regex": "2026.12.2",
+    "requests": "2.34.2",
+    "rpds-py": "2026.9.1",
+    "safetensors": "0.8.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "sentencepiece": "0.2.1",
+    "sentence-transformers": "3.4.1",
+    "setuptools": "65.5.0",
+    "smmap": "5.0.3",
+    "starlette": "0.50.0",
+    "streamlit": "1.57.0",
+    "sympy": "1.14.0",
+    "tenacity": "9.2.1",
+    "threadpoolctl": "3.8.0",
+    "tokenizers": "0.21.4",
+    "toml": "0.10.2",
+    "torch": "2.7.1+cu128",
+    "tqdm": "4.70.1",
+    "transformers": "4.51.3",
+    "typing_extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.0",
+    "uvicorn": "0.38.0",
+    "watchdog": "6.0.0",
+    "websockets": "17.4"
+  },
+  "records": [
+    {
+      "id": "fiqa_dev_5508",
+      "dataset": "fiqa",
+      "source_id": null
+    },
+    {
+      "id": "fiqa_dev_4670",
+      "dataset": "fiqa",
+      "source_id": null
+    },
+    {
+      "id": "fiqa_dev_10061",
+      "dataset": "fiqa",
+      "source_id": null
+    },
+    {
+      "id": "fiqa_dev_505",
+      "dataset": "fiqa",
+      "source_id": null
+    },
+    {
+      "id": "fiqa_dev_7838",
+      "dataset": "fiqa",
+      "source_id": null
+    },
+    {
+      "id": "ragtruth_8655",
+      "dataset": "ragtruth",
+      "source_id": "14529"
+    },
+    {
+      "id": "ragtruth_14078",
+      "dataset": "ragtruth",
+      "source_id": "15266"
+    },
+    {
+      "id": "ragtruth_2968",
+      "dataset": "ragtruth",
+      "source_id": "11960"
+    },
+    {
+      "id": "ragtruth_11702",
+      "dataset": "ragtruth",
+      "source_id": "15064"
+    },
+    {
+      "id": "ragtruth_15043",
+      "dataset": "ragtruth",
+      "source_id": "15428"
+    }
+  ],
+  "prompt_versions": {
+    "generation": "grounded-v2",
+    "extraction": "atomic-v2.2-source-anchors",
+    "critic": "verification-v2.3-source-anchors",
+    "evaluator": "independent-v2.3-source-anchors"
+  },
+  "human_annotations": "pending actual annotator judgments",
+  "reuse_run": null,
+  "source_hashes": {
+    "critic/correction.py": "9a76257e71b11405a63f07bc362ee6a827cd200c02906e2566d3a2dd981f6773",
+    "critic/evidence_checker.py": "c52ac8ccfc9e91b363512e34fe4839a55a31f43d27bf6b5f2e276ad3395fd0c8",
+    "critic/nli.py": "f6f81ff8566580db33d63c1bd9c62e6a89de517c5773d030b5cb4137cd8c900b",
+    "critic/verification.py": "9378942863b9db6b3e30063afad55a36a5fa92a4dc2a863a0f1e1c2823bbeebc",
+    "critic/verifier.py": "84d36e103b10a2ec5257aeb7c326997a82e1c1e8b9a162bec2598645816d2011",
+    "critic/__init__.py": "349892f76abc910a5bef2b02417e4c1739f8cceac4d36c7d672407954fef96e2",
+    "generation/claim_extractor.py": "bd3aed8d3b25568875d0ad1e3bd9f49ef8aaee42314c028bf8d58864aa3de592",
+    "generation/generator.py": "5e0d3d24849f1f54884319369c4bfcc7ee4d9d34f068da7fa43fdbe8f243fda9",
+    "generation/__init__.py": "43e89f2ff0aa66b3a4405b83c62062b1eb6998bd245a7eb877aa1e335d38be60",
+    "gpu/discovery.py": "ef2e87f11bdd6a4b1a7a4cd758572d06e4f0c944799d3981e608edb1d6fb5994",
+    "gpu/lifecycle.py": "42f71c02d2223ab3197f9602652aba815a6336defc034336520f6ee101ba668a",
+    "gpu/policy.py": "778e7d192d23fe9ce2dac1dec2498fd12b2b3b38a1a321e2d542afb67b35f374",
+    "gpu/telemetry.py": "53c82a2d9ea86e780ac6138f25ae01d2daddededd82945923afe5fec9e0088d9",
+    "gpu/__init__.py": "3a82f0e6199196ed0291b8f8850fe18771a4320a89c91c91fe6d55ecdfd68a3c",
+    "ingestion/chunker.py": "a21748a43ff3bb8ce273f718f5b8b2eb08b5378c70250652270b7a100e0f9a0e",
+    "ingestion/fiqa.py": "f497a66a5eb62f73e05f0be01b1ed605c36504b2ff00d0cba9f43c8a24baf138",
+    "ingestion/ragtruth.py": "9c04e62277e6cc05066fdb2aa7959536e910c423bb9dfa1bf45836e89cc92f18",
+    "ingestion/__init__.py": "5b13c083082c2832a239fb5b32d335de047e3fe948a533659b84a59a3138975f",
+    "retrieval/bm25.py": "426caa494c6a77775f85ab91f0bc27223b79c1cf1f18982152518514c9892426",
+    "retrieval/dense_search.py": "8df7f45d0c7c48a4dbc4d1a3b54c2143266bbe120d981c325d2d81238c679021",
+    "retrieval/hybrid.py": "043ab520070cbdbb88c14381e2a4f27fe96553f5af943a15fb199452cf15d612",
+    "retrieval/reranker.py": "2cd7a44956be11e153b6d34bf2d696cce6697bc47c237b9103da2b5117e18148",
+    "retrieval/rrf.py": "3626a4af7461f2c0b98b7a497ef2b6df0079b05d2e91be6858ca46744348a7f6",
+    "retrieval/__init__.py": "cd819820a3a9f6cfe1ec9e35b04bd938ce0a27757dc677be875b603041b0aeb2",
+    "pipeline/additional_retrieval.py": "eec0a661932fdfcf0ab4361442e24e283207a78d29050942b8dc87a40a70a36c",
+    "pipeline/baseline.py": "c44c49b27c8621524b65254b71c5a1c788dd1865b6e62c5b77d6186e318e50e8",
+    "pipeline/critic_rag.py": "df5cbaeb432c10a3efdfbf2eb2486be31bdf18a26c05b09f86a1a475ab829383",
+    "pipeline/paired.py": "d62623818bb1231b73ca601d56083f223b164cf1541a7c81ff0a087482b63b9e",
+    "pipeline/retrieval_cache.py": "45673ad725d1a3a243c177d487f54b5eb6fee477676e201d42c9236975eaaf45",
+    "pipeline/schemas.py": "004db0d5cd11ce53ca3114bd4065c6874e7d936b9464f167fae6272b4c88bed7",
+    "pipeline/spans.py": "8a218fa8f3c3e172a06e70a78fa495486a127b07cbb27f702173f74b77ae473c",
+    "pipeline/__init__.py": "20327d1cebbba1e74d4909d80d1ba5cde63aca835f0363df9ca3b18ad7e91eb9",
+    "evaluation/aggregate.py": "73ec87ae01d844da3671a4b23ae83cd09125ea4cae7a60d158db2c351ab6502a",
+    "evaluation/answer_metrics.py": "1a591db134e1ce52095943812072137463cdd3eada48741514b24d2e660cd7ca",
+    "evaluation/citation_metrics.py": "157f45347b6e31189d41c945daf9a8e815140a4b688a6ab520569d80765c026e",
+    "evaluation/claim_metrics.py": "eaa316ed082321a234d1bafec2c6d4e5b2f28561624fa0168aedf825eb1229fb",
+    "evaluation/human_annotations.py": "01ad8d7832f5b10b29a6df12be3d50453fbaf6c729abd367e126de6acf0a568f",
+    "evaluation/independent.py": "11c402a986aa1c1e12a89c9b2cefeb73b8345d58a895ace88099222a2624fe71",
+    "evaluation/paired_metrics.py": "4fc1f3b3a97a0c812cc96d0b935850d74df866bcb3c62f84ae9d32ce26d9a54e",
+    "evaluation/retrieval_metrics.py": "440abcc0e6531e75dad663dbc85aea2b19976d28e3e3463e0a4688c7e769da83",
+    "evaluation/run_summary.py": "8d5ffa0a9d264fa8cee0c0333f3f15423b0c92b0a8474490d023403302782d81",
+    "evaluation/semantic_citations.py": "f02d2176badc6ab452195942fa6c95996940cb024d1fb47e219fa05f31e109b0",
+    "evaluation/statistical_tests.py": "cba80ee09b2643c6893c9c4483c1b650749de53998f18b28eb2c2e0c132d0738",
+    "evaluation/__init__.py": "2dbe727197aa03db988c1ac3cf3ce521f1d7597701b5b1ca969a8ed430b37bea",
+    "experiments/ablations.py": "f2a20c1f543a7012f4e41fefc1b6c44feadd3efe71da6abe79872049cbfaf77e",
+    "experiments/calculate_metrics.py": "d6f8a30f1f484c9d4f643516840d7cc22a0013660a5dace3564cfe93bc86e013",
+    "experiments/export_run.py": "dc3cc561b152646e71f472321dcf9ac52b80da6ff93659c33823f987baa93b3c",
+    "experiments/freeze_protocol.py": "b64e0b8b020159f73275d569adc851ee85fa05c0f4354f2c341dd8ab10448cb5",
+    "experiments/model_comparison.py": "4d03dd7f715f78c12a0b41696d93b35b19b59003522f5b0b10947a71961d59dc",
+    "experiments/qualify_encoders.py": "91b07dcc938a88b19da44d3a25bc3a47613b2e0085669caecd8937040b0eb5ed",
+    "experiments/run_baseline.py": "13eddecdf1439853e3fcde1185bf269b66b27c271d5a5a2ff9212019c124333c",
+    "experiments/run_critic.py": "a2b255f963ade4cbc0d7fe81efeca8c60b36ac57517e3ace3dca09153f927f7b",
+    "experiments/run_extension.py": "322bbdf76dd40abdae458738a3038988cf847f80a25dec03101bfa21e90e0f27",
+    "experiments/run_paired.py": "63957f4412e121dcda8089eb6d0b4aa552493023d34ad73917792451aa2d3754",
+    "experiments/run_rag.py": "38bd865468bea23c115d76a3b62a5e0343aaa9feac1bd7d1048c5caeeaf10d4e",
+    "experiments/sampling.py": "f8e26bed5bc597a9b085411bc3655589c3ce5a3eeef743251c2b783f6fc69c39",
+    "experiments/storage.py": "1bf23776f9fac0f57aef8c3899bd400e8c4175a5088a71436e8d7f8162c3b50d",
+    "experiments/__init__.py": "ebdb337adab9b02c07fae8dc3b1444d8a3b7bef10f1cc93671de9900c6b0fac3"
+  }
+}

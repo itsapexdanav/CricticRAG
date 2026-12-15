@@ -1,0 +1,404 @@
+{
+  "datasets": {
+    "fiqa": {
+      "records": 5,
+      "status": {
+        "completed": 4,
+        "completed_with_verification_failures": 1
+      },
+      "original_extracted_claims": 42,
+      "independent_labels": {
+        "SUPPORTED": 39,
+        "INVALID": 1,
+        "CONTRADICTED": 2
+      },
+      "critic_labels": {
+        "SUPPORTED": 37,
+        "CONTRADICTED": 2,
+        "UNSUPPORTED": 2,
+        "UNCERTAIN": 1
+      },
+      "contradicted_rate": {
+        "numerator": 2,
+        "denominator": 41,
+        "value": 0.04878048780487805
+      },
+      "span_micro": null,
+      "response_mcnemar": {
+        "paired_n": 5,
+        "baseline_only_positive": 2,
+        "critic_only_positive": 0,
+        "mcnemar_exact_p": 0.5
+      },
+      "paired_records": 5,
+      "llm_calls": 102,
+      "llm_latency": {
+        "mean": 3.701922672550484,
+        "median": 2.9803131999942707,
+        "p95": 8.471656730005629
+      },
+      "tokens_per_second": {
+        "mean": 51.73351874882026
+      },
+      "per_call_peak_vram_bytes": 6101630976,
+      "placement_checked_calls": 102,
+      "full_gpu_calls": 102,
+      "failures": [
+        {
+          "id": "fiqa_dev_4670",
+          "errors": []
+        }
+      ],
+      "raw_independent_disagreements": [
+        {
+          "record_id": "fiqa_dev_4670",
+          "claim_id": "C-7a22890d941be2caf52db3cd",
+          "critic": "SUPPORTED",
+          "independent": "INVALID"
+        },
+        {
+          "record_id": "fiqa_dev_505",
+          "claim_id": "C-deca2199afcb4b3dbd5e2ddc",
+          "critic": "CONTRADICTED",
+          "independent": "SUPPORTED"
+        },
+        {
+          "record_id": "fiqa_dev_505",
+          "claim_id": "C-65fc4f80cbe77b89fc5d9dea",
+          "critic": "UNSUPPORTED",
+          "independent": "SUPPORTED"
+        },
+        {
+          "record_id": "fiqa_dev_7838",
+          "claim_id": "C-85ea4155f6fbe0015509d0d5",
+          "critic": "UNCERTAIN",
+          "independent": "CONTRADICTED"
+        },
+        {
+          "record_id": "fiqa_dev_7838",
+          "claim_id": "C-cc7a795df8edc4ee6992d210",
+          "critic": "UNSUPPORTED",
+          "independent": "SUPPORTED"
+        }
+      ]
+    },
+    "ragtruth": {
+      "records": 5,
+      "status": {
+        "completed_with_verification_failures": 1,
+        "completed": 4
+      },
+      "original_extracted_claims": 42,
+      "independent_labels": {
+        "SUPPORTED": 31,
+        "INVALID": 1,
+        "UNSUPPORTED": 4,
+        "CONTRADICTED": 6
+      },
+      "critic_labels": {
+        "SUPPORTED": 38,
+        "CONTRADICTED": 1,
+        "UNSUPPORTED": 2,
+        "UNCERTAIN": 1
+      },
+      "contradicted_rate": {
+        "numerator": 6,
+        "denominator": 41,
+        "value": 0.14634146341463414
+      },
+      "span_micro": {
+        "character_precision": {
+          "numerator": 37,
+          "denominator": 402,
+          "value": 0.09203980099502487
+        },
+        "character_recall": {
+          "numerator": 37,
+          "denominator": 117,
+          "value": 0.3162393162393162
+        },
+        "character_f1": {
+          "numerator": 74,
+          "denominator": 519,
+          "value": 0.14258188824662812
+        },
+        "exact_span_precision": {
+          "numerator": 0,
+          "denominator": 3,
+          "value": 0.0
+        },
+        "exact_span_recall": {
+          "numerator": 0,
+          "denominator": 6,
+          "value": 0.0
+        }
+      },
+      "response_mcnemar": {
+        "paired_n": 5,
+        "baseline_only_positive": 3,
+        "critic_only_positive": 0,
+        "mcnemar_exact_p": 0.25
+      },
+      "paired_records": 5,
+      "llm_calls": 101,
+      "llm_latency": {
+        "mean": 3.196172656436361,
+        "median": 2.2408039000001736,
+        "p95": 8.868097900005523
+      },
+      "tokens_per_second": {
+        "mean": 52.602092526282995
+      },
+      "per_call_peak_vram_bytes": 6101630976,
+      "placement_checked_calls": 101,
+      "full_gpu_calls": 101,
+      "failures": [
+        {
+          "id": "ragtruth_8655",
+          "errors": []
+        }
+      ],
+      "raw_independent_disagreements": [
+        {
+          "record_id": "ragtruth_8655",
+          "claim_id": "C-b91b5092871692e80efa4f0d",
+          "critic": "SUPPORTED",
+          "independent": "INVALID"
+        },
+        {
+          "record_id": "ragtruth_14078",
+          "claim_id": "C-faedeaac62bee8cea8576642",
+          "critic": "CONTRADICTED",
+          "independent": "SUPPORTED"
+        },
+        {
+          "record_id": "ragtruth_2968",
+          "claim_id": "C-bc41b07a420e789c56eaa126",
+          "critic": "SUPPORTED",
+          "independent": "CONTRADICTED"
+        },
+        {
+          "record_id": "ragtruth_11702",
+          "claim_id": "C-e3bf5af003c6d20cf2f2d444",
+          "critic": "SUPPORTED",
+          "independent": "CONTRADICTED"
+        },
+        {
+          "record_id": "ragtruth_11702",
+          "claim_id": "C-2c3e3b44de9505e81e1b0de4",
+          "critic": "SUPPORTED",
+          "independent": "CONTRADICTED"
+        },
+        {
+          "record_id": "ragtruth_11702",
+          "claim_id": "C-ba539208e41c09a6d36b96bf",
+          "critic": "UNCERTAIN",
+          "independent": "CONTRADICTED"
+        },
+        {
+          "record_id": "ragtruth_11702",
+          "claim_id": "C-613fbb27a8fc8a0d4de6f646",
+          "critic": "SUPPORTED",
+          "independent": "CONTRADICTED"
+        },
+        {
+          "record_id": "ragtruth_11702",
+          "claim_id": "C-062927bc2fd56116ec717873",
+          "critic": "SUPPORTED",
+          "independent": "UNSUPPORTED"
+        },
+        {
+          "record_id": "ragtruth_11702",
+          "claim_id": "C-93cf8c1c5c4f22c24d4b23d2",
+          "critic": "SUPPORTED",
+          "independent": "UNSUPPORTED"
+        },
+        {
+          "record_id": "ragtruth_11702",
+          "claim_id": "C-8ed08a94d24d33effcc15c87",
+          "critic": "SUPPORTED",
+          "independent": "CONTRADICTED"
+        }
+      ]
+    }
+  },
+  "planned_records": 10,
+  "research_effectiveness": "not established by smoke",
+  "gpu_stages": [
+    {
+      "stage": "atomic",
+      "seconds": 114.76008199999342,
+      "baseline_bytes": 434573312,
+      "released_bytes": 434573312,
+      "sample_errors": [],
+      "peak_device_used_bytes": 5573148672,
+      "peak_gpu_utilization_percent": 100,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    },
+    {
+      "stage": "critic_E5",
+      "seconds": 307.0948356000008,
+      "baseline_bytes": 434573312,
+      "released_bytes": 434573312,
+      "sample_errors": [],
+      "peak_device_used_bytes": 6101630976,
+      "peak_gpu_utilization_percent": 100,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    },
+    {
+      "stage": "nli_and_citations",
+      "seconds": 20.306864399986807,
+      "baseline_bytes": 434573312,
+      "released_bytes": 478613504,
+      "sample_errors": [],
+      "peak_device_used_bytes": 1657212928,
+      "peak_gpu_utilization_percent": 100,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    },
+    {
+      "stage": "independent",
+      "seconds": 249.48662609999883,
+      "baseline_bytes": 478613504,
+      "released_bytes": 352325632,
+      "sample_errors": [],
+      "peak_device_used_bytes": 3268472832,
+      "peak_gpu_utilization_percent": 100,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    },
+    {
+      "stage": "answer_evaluation",
+      "seconds": 60.07957400000305,
+      "baseline_bytes": 352325632,
+      "released_bytes": 506990592,
+      "sample_errors": [],
+      "peak_device_used_bytes": 3189604352,
+      "peak_gpu_utilization_percent": 100,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    }
+  ],
+  "model_warmups": [
+    {
+      "timestamp": "2026-12-05T22:03:23.093053+00:00",
+      "record_id": "__run__",
+      "stage": "atomic",
+      "model_warmup": {
+        "warm_load_seconds": 3.3721157999825664,
+        "placement": {
+          "name": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+          "size": 5036656557,
+          "digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "phi3",
+            "families": [
+              "phi3"
+            ],
+            "parameter_size": "3.8B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-12-06T04:03:22.9845123+05:30",
+          "size_vram": 5036656557,
+          "context_length": 6656,
+          "runner": "llamacpp"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-05T22:05:21.002570+00:00",
+      "record_id": "__run__",
+      "stage": "critic_E5",
+      "model_warmup": {
+        "warm_load_seconds": 6.1503185000037774,
+        "placement": {
+          "name": "llama3:8b-instruct-q4_0",
+          "model": "llama3:8b-instruct-q4_0",
+          "size": 5561647103,
+          "digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "llama",
+            "families": [
+              "llama"
+            ],
+            "parameter_size": "8.0B",
+            "quantization_level": "Q4_0"
+          },
+          "expires_at": "2026-12-06T04:05:20.4329262+05:30",
+          "size_vram": 5561647103,
+          "context_length": 8192,
+          "runner": "llamacpp"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-05T22:10:47.374124+00:00",
+      "record_id": "__run__",
+      "stage": "independent",
+      "model_warmup": {
+        "warm_load_seconds": 4.187126100005116,
+        "placement": {
+          "name": "gemma2:2b-instruct-q4_K_M",
+          "model": "gemma2:2b-instruct-q4_K_M",
+          "size": 2153502474,
+          "digest": "cb2d06dce81356b9799c814de8dab1f2dd265084d16ea22f88e1bff70206fabd",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "gemma2",
+            "families": [
+              "gemma2"
+            ],
+            "parameter_size": "2.6B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-12-06T04:10:46.9300885+05:30",
+          "size_vram": 2153502474,
+          "context_length": 8192,
+          "runner": "llamacpp"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-05T22:14:57.039873+00:00",
+      "record_id": "__run__",
+      "stage": "answer_evaluation",
+      "model_warmup": {
+        "warm_load_seconds": 4.426840900006937,
+        "placement": {
+          "name": "gemma2:2b-instruct-q4_K_M",
+          "model": "gemma2:2b-instruct-q4_K_M",
+          "size": 2153502474,
+          "digest": "cb2d06dce81356b9799c814de8dab1f2dd265084d16ea22f88e1bff70206fabd",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "gemma2",
+            "families": [
+              "gemma2"
+            ],
+            "parameter_size": "2.6B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-12-06T04:14:56.4782315+05:30",
+          "size_vram": 2153502474,
+          "context_length": 8192,
+          "runner": "llamacpp"
+        }
+      }
+    }
+  ],
+  "runtime_limitations": [
+    "Sampled NVML peak can miss brief maxima",
+    "Only observed placement-checked calls count toward GPU execution evidence",
+    "Automated reference labels are not human ground truth",
+    "Small-sample tests are descriptive; no confirmatory significance claim"
+  ]
+}

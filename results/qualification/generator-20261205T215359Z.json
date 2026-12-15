@@ -1,0 +1,661 @@
+{
+  "role": "generator",
+  "artifact": {
+    "role": "generator",
+    "tag": "qwen2.5:3b-instruct-q4_K_M",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 2048,
+      "runner": "ggml"
+    },
+    "model_info": {
+      "general.architecture": "qwen2",
+      "general.base_model.0.name": "Qwen2.5 3B",
+      "general.base_model.0.organization": "Qwen",
+      "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen2.5-3B",
+      "general.base_model.count": 1,
+      "general.basename": "Qwen2.5",
+      "general.file_type": 15,
+      "general.finetune": "Instruct",
+      "general.languages": [
+        "en"
+      ],
+      "general.license": "other",
+      "general.license.link": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE",
+      "general.license.name": "qwen-research",
+      "general.parameter_count": 3085938688,
+      "general.quantization_version": 2,
+      "general.size_label": "3B",
+      "general.tags": [
+        "chat",
+        "text-generation"
+      ],
+      "general.type": "model",
+      "qwen2.attention.head_count": 16,
+      "qwen2.attention.head_count_kv": 2,
+      "qwen2.attention.layer_norm_rms_epsilon": 1e-06,
+      "qwen2.block_count": 36,
+      "qwen2.context_length": 32768,
+      "qwen2.embedding_length": 2048,
+      "qwen2.feed_forward_length": 11008,
+      "qwen2.rope.freq_base": 1000000,
+      "tokenizer.ggml.add_bos_token": false,
+      "tokenizer.ggml.bos_token_id": 151643,
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.merges": [],
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.token_type": [],
+      "tokenizer.ggml.tokens": []
+    },
+    "license": "Qwen RESEARCH LICENSE AGREEMENT\n\nQwen RESEARCH LICENSE AGREEMENT Release Date: September 19, 2024\n\nBy clicking to agree or by using or distributing any portion or element of the Qwen Materials, you will be deemed to have recognized and accepted the content of this Agreement, which is effective immediately.\n\n1. Definitions\n    a. This Qwen RESEARCH LICENSE AGREEMENT (this \"Agreement\") shall mean the terms and conditions for use, reproduction, distribution and modification of the Materials as defined by this Agreement.\n    b. \"We\" (or \"Us\") shall mean Alibaba Cloud.\n    c. \"You\" (or \"Your\") shall mean a natural person or legal entity exercising the rights granted by this Agreement and/or using the Materials for any purpose and in any field of use.\n    d. \"Third Parties\" shall mean individuals or legal entities that are not under common control with us or you.\n    e. \"Qwen\" shall mean the large language models, and software and algorithms, consisting of trained model weights, parameters (including optimizer states), machine-learning model code, inference-enabling code, training-enabling code, fine-tuning enabling code and other elements of the foregoing distributed by us.\n    f. \"Materials\" shall mean, collectively, Alibaba Cloud's proprietary Qwen and Documentation (and any portion thereof) made available under this Agreement.\n    g. \"Source\" form shall mean the preferred form for making modifications, including but not limited to model source code, documentation source, and configuration files.\n    h. \"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\n    i. \"Non-Commercial\" shall mean for research or evaluation purposes only.\n\n2. Grant of Rights\n    a. You are granted a non-exclusive, worldwide, non-transferable and royalty-free limited license under Alibaba Cloud's intellectual property or other rights owned by us embodied in the Materials to use, reproduce, distribute, copy, create derivative works of, and make modifications to the Materials FOR NON-COMMERCIAL PURPOSES ONLY. \n    b. If you are commercially using the Materials, you shall request a license from us.\n\n3. Redistribution\nYou may distribute copies or make the Materials, or derivative works thereof, available as part of a product or service that contains any of them, with or without modifications, and in Source or Object form, provided that you meet the following conditions:\n    a. You shall give any other recipients of the Materials or derivative works a copy of this Agreement;\n    b. You shall cause any modified files to carry prominent notices stating that you changed the files;\n    c. You shall retain in all copies of the Materials that you distribute the following attribution notices within a \"Notice\" text file distributed as a part of such copies: \"Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.\"; and\n    d. You may add your own copyright statement to your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of your modifications, or for any such derivative works as a whole, provided your use, reproduction, and distribution of the work otherwise complies with the terms and conditions of this Agreement.\n\n4. Rules of use\n    a. The Materials may be subject to export controls or restrictions in China, the United States or other countries or regions. You shall comply with applicable laws and regulations in your use of the Materials.\n    b. If you use the Materials or any outputs or results therefrom to create, train, fine-tune, or improve an AI model that is distributed or made available, you shall prominently display “Built with Qwen” or “Improved using Qwen” in the related product documentation.\n\n5. Intellectual Property\n    a. We retain ownership of all intellectual property rights in and to the Materials and derivatives made by or for us. Conditioned upon compliance with the terms and conditions of this Agreement, with respect to any derivative works and modifications of the Materials that are made by you, you are and will be the owner of such derivative works and modifications.\n    b. No trademark license is granted to use the trade names, trademarks, service marks, or product names of us, except as required to fulfill notice requirements under this Agreement or as required for reasonable and customary use in describing and redistributing the Materials.\n    c. If you commence a lawsuit or other proceedings (including a cross-claim or counterclaim in a lawsuit) against us or any entity alleging that the Materials or any output therefrom, or any part of the foregoing, infringe any intellectual property or other right owned or licensable by you, then all licenses granted to you under this Agreement shall terminate as of the date such lawsuit or other proceeding is commenced or brought.\n\n6. Disclaimer of Warranty and Limitation of Liability\n    a. We are not obligated to support, update, provide training for, or develop any further version of the Qwen Materials or to grant any license thereto.\n    b. THE MATERIALS ARE PROVIDED \"AS IS\" WITHOUT ANY EXPRESS OR IMPLIED WARRANTY OF ANY KIND INCLUDING WARRANTIES OF MERCHANTABILITY, NONINFRINGEMENT, OR FITNESS FOR A PARTICULAR PURPOSE. WE MAKE NO WARRANTY AND ASSUME NO RESPONSIBILITY FOR THE SAFETY OR STABILITY OF THE MATERIALS AND ANY OUTPUT THEREFROM.\n    c. IN NO EVENT SHALL WE BE LIABLE TO YOU FOR ANY DAMAGES, INCLUDING, BUT NOT LIMITED TO ANY DIRECT, OR INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING FROM YOUR USE OR INABILITY TO USE THE MATERIALS OR ANY OUTPUT OF IT, NO MATTER HOW IT’S CAUSED.\n    d. You will defend, indemnify and hold harmless us from and against any claim by any third party arising out of or related to your use or distribution of the Materials.\n\n7. Survival and Termination.\n    a. The term of this Agreement shall commence upon your acceptance of this Agreement or access to the Materials and will continue in full force and effect until terminated in accordance with the terms and conditions herein.\n    b. We may terminate this Agreement if you breach any of the terms or conditions of this Agreement. Upon termination of this Agreement, you must delete and cease use of the Materials. Sections 6 and 8 shall survive the termination of this Agreement.\n\n8. Governing Law and Jurisdiction.\n    a. This Agreement and any dispute arising out of or relating to it will be governed by the laws of China, without regard to conflict of law principles, and the UN Convention on Contracts for the International Sale of Goods does not apply to this Agreement.\n    b. The People's Courts in Hangzhou City shall have exclusive jurisdiction over any dispute arising out of this Agreement.\n\n9. Other Terms and Conditions.\n    a. Any arrangements, understandings, or agreements regarding the Material not stated herein are separate from and independent of the terms and conditions of this Agreement. You shall request a separate license from us, if you use the Materials in ways not expressly agreed to in this Agreement. \n    b. We shall not be bound by any additional or different terms or conditions communicated by you unless expressly agreed.",
+    "parameters": null,
+    "template": "{{- if .Messages }}\n{{- if or .System .Tools }}<|im_start|>system\n{{- if .System }}\n{{ .System }}\n{{- end }}\n{{- if .Tools }}\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{{- range .Tools }}\n{\"type\": \"function\", \"function\": {{ .Function }}}\n{{- end }}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call>\n{{- end }}<|im_end|>\n{{ end }}\n{{- range $i, $_ := .Messages }}\n{{- $last := eq (len (slice $.Messages $i)) 1 -}}\n{{- if eq .Role \"user\" }}<|im_start|>user\n{{ .Content }}<|im_end|>\n{{ else if eq .Role \"assistant\" }}<|im_start|>assistant\n{{ if .Content }}{{ .Content }}\n{{- else if .ToolCalls }}<tool_call>\n{{ range .ToolCalls }}{\"name\": \"{{ .Function.Name }}\", \"arguments\": {{ .Function.Arguments }}}\n{{ end }}</tool_call>\n{{- end }}{{ if not $last }}<|im_end|>\n{{ end }}\n{{- else if eq .Role \"tool\" }}<|im_start|>user\n<tool_response>\n{{ .Content }}\n</tool_response><|im_end|>\n{{ end }}\n{{- if and (ne .Role \"assistant\") $last }}<|im_start|>assistant\n{{ end }}\n{{- end }}\n{{- else }}\n{{- if .System }}<|im_start|>system\n{{ .System }}<|im_end|>\n{{ end }}{{ if .Prompt }}<|im_start|>user\n{{ .Prompt }}<|im_end|>\n{{ end }}<|im_start|>assistant\n{{ end }}{{ .Response }}{{ if .Response }}<|im_end|>{{ end }}",
+    "size_bytes": 1929912432
+  },
+  "hardware": {
+    "timestamp": "2026-12-05T21:53:42.925502+00:00",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\nirma\\OneDrive\\Desktop\\CriticRAG\\.venv\\Scripts\\python.exe",
+    "os": "Windows-10-10.0.26300-SP0",
+    "gpus": [
+      {
+        "index": "0",
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "uuid": "GPU-2f52a94c-6c60-edb1-5816-452b89d3d5a0",
+        "memory_total_mib": "6144",
+        "memory_used_mib": "79",
+        "utilization_percent": "0",
+        "driver": "610.60",
+        "compute_capability": "8.6"
+      }
+    ],
+    "torch": "2.7.1+cu128",
+    "torch_cuda_build": "12.8",
+    "cuda_available": true,
+    "cuda_count": 1,
+    "ram": {
+      "total": 16849256448,
+      "available": 5795393536,
+      "percent": 65.6,
+      "used": 11053862912,
+      "free": 5795393536
+    },
+    "disk": {
+      "total": 483211079680,
+      "used": 420465168384,
+      "free": 62745911296
+    }
+  },
+  "timestamp": "2026-12-05T21:53:43.142059+00:00",
+  "fixture_only": true,
+  "contract_hash": "93683778b306bc718bd046a862170922f91eda68b2195f4412cf6bde8636baba",
+  "context": 8192,
+  "max_tokens": 1024,
+  "warm": {
+    "warm_load_seconds": 5.602876599994488,
+    "placement": {
+      "name": "qwen2.5:3b-instruct-q4_K_M",
+      "model": "qwen2.5:3b-instruct-q4_K_M",
+      "size": 2411577999,
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-06T03:53:50.3456336+05:30",
+      "size_vram": 2411577999,
+      "context_length": 8192,
+      "runner": "llamacpp"
+    }
+  },
+  "checks": {
+    "correct_year": true,
+    "citation": true,
+    "no_incorrect_year": true
+  },
+  "passed": true,
+  "responses": [
+    {
+      "text": "The company was founded in 2010. This information is directly provided in chunk [e1].",
+      "latency_seconds": 0.7217058000096586,
+      "model": "qwen2.5:3b-instruct-q4_K_M",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "usage": {
+        "prompt_tokens": 66,
+        "completion_tokens": 23
+      },
+      "load_seconds": 0.0219257,
+      "tokens_per_second": 70.05381960836868,
+      "placement_before": {
+        "name": "qwen2.5:3b-instruct-q4_K_M",
+        "model": "qwen2.5:3b-instruct-q4_K_M",
+        "size": 2411577999,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T03:53:50.3456336+05:30",
+        "size_vram": 2411577999,
+        "context_length": 8192,
+        "runner": "llamacpp"
+      },
+      "placement_after": {
+        "name": "qwen2.5:3b-instruct-q4_K_M",
+        "model": "qwen2.5:3b-instruct-q4_K_M",
+        "size": 2411577999,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-12-06T03:53:59.074342+05:30",
+        "size_vram": 2411577999,
+        "context_length": 8192,
+        "runner": "llamacpp"
+      },
+      "context": 8192,
+      "input_byte_bound": 500,
+      "input_token_bound": 309,
+      "token_budget_method": "Pinned GGUF tokenization including schema plus 256-token chat-template reserve",
+      "done_reason": "stop",
+      "backend": {
+        "model": "qwen2.5:3b-instruct-q4_K_M",
+        "created_at": "2026-12-05T21:53:59.0733314Z",
+        "message": {
+          "role": "assistant",
+          "content": "The company was founded in 2010. This information is directly provided in chunk [e1]."
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 718882300,
+        "load_duration": 21925700,
+        "prompt_eval_count": 66,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 363523000,
+        "eval_count": 23,
+        "eval_duration": 328319000
+      },
+      "request": {
+        "model": "qwen2.5:3b-instruct-q4_K_M",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Answer only from supplied evidence. Cite every factual claim with its exact chunk ID. Say when evidence is insufficient."
+          },
+          {
+            "role": "user",
+            "content": "Question: When was the company founded?\n\nEvidence:\n[e1] The company was founded in 2010. It provides cloud storage services."
+          }
+        ],
+        "stream": false,
+        "keep_alive": "30m",
+        "options": {
+          "temperature": 0,
+          "seed": 17,
+          "top_p": 1,
+          "num_ctx": 8192,
+          "num_predict": 1024,
+          "num_gpu": 999,
+          "main_gpu": 0
+        }
+      },
+      "gpu_telemetry": {
+        "samples": [
+          {
+            "timestamp": "2026-12-05T21:53:58.352709+00:00",
+            "used_bytes": 2819129344,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-05T21:53:58.353710+00:00",
+            "used_bytes": 2819129344,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-05T21:53:58.613937+00:00",
+            "used_bytes": 2819129344,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 0
+          },
+          {
+            "timestamp": "2026-12-05T21:53:58.878281+00:00",
+            "used_bytes": 2819129344,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 100
+          },
+          {
+            "timestamp": "2026-12-05T21:53:59.074342+00:00",
+            "used_bytes": 2819129344,
+            "total_bytes": 6442450944,
+            "gpu_utilization_percent": 100
+          }
+        ],
+        "sample_errors": [],
+        "peak_device_used_bytes": 2819129344,
+        "peak_gpu_utilization_percent": 100,
+        "interval_seconds": 0.25,
+        "scope": "device-wide sampled memory; not exclusive process allocation"
+      }
+    }
+  ],
+  "lifecycle": [
+    {
+      "stage": "qualification_generator",
+      "seconds": 15.966940900019836,
+      "baseline_bytes": 308285440,
+      "released_bytes": 308285440,
+      "samples": [
+        {
+          "timestamp": "2026-12-05T21:53:43.251694+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:43.252686+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:43.516453+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 2
+        },
+        {
+          "timestamp": "2026-12-05T21:53:43.780285+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:44.030687+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:44.281526+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:44.545793+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:44.810959+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:45.062704+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:45.316371+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:45.582003+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:45.836062+00:00",
+          "used_bytes": 317227008,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:46.087667+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:46.338996+00:00",
+          "used_bytes": 316674048,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:46.591162+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:46.842697+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:47.095267+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:47.347000+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:47.612433+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:47.864320+00:00",
+          "used_bytes": 308285440,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:48.114828+00:00",
+          "used_bytes": 384335872,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:48.366569+00:00",
+          "used_bytes": 384335872,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:48.631128+00:00",
+          "used_bytes": 2309521408,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:48.882836+00:00",
+          "used_bytes": 2309521408,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 18
+        },
+        {
+          "timestamp": "2026-12-05T21:53:49.133265+00:00",
+          "used_bytes": 2309521408,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 18
+        },
+        {
+          "timestamp": "2026-12-05T21:53:49.384030+00:00",
+          "used_bytes": 2309521408,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 16
+        },
+        {
+          "timestamp": "2026-12-05T21:53:49.634704+00:00",
+          "used_bytes": 2309521408,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 16
+        },
+        {
+          "timestamp": "2026-12-05T21:53:49.898966+00:00",
+          "used_bytes": 2309521408,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 20
+        },
+        {
+          "timestamp": "2026-12-05T21:53:50.152502+00:00",
+          "used_bytes": 2810740736,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 20
+        },
+        {
+          "timestamp": "2026-12-05T21:53:50.417279+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 35
+        },
+        {
+          "timestamp": "2026-12-05T21:53:50.669392+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 35
+        },
+        {
+          "timestamp": "2026-12-05T21:53:50.923944+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:51.174990+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:51.518291+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:51.773884+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:52.024930+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:52.282531+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:52.561154+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:52.835225+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:53.098845+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:53.365462+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:53.620525+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:53.887135+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:54.141214+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:54.394790+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:54.660407+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:54.912484+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:55.178036+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:55.578154+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:55.829194+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:56.094793+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:56.348878+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:56.700393+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:57.011556+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:57.323808+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:57.636623+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:57.937717+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:58.261132+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:58.519885+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:58.770236+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 0
+        },
+        {
+          "timestamp": "2026-12-05T21:53:59.033866+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 100
+        },
+        {
+          "timestamp": "2026-12-05T21:53:59.075381+00:00",
+          "used_bytes": 2819129344,
+          "total_bytes": 6442450944,
+          "gpu_utilization_percent": 100
+        }
+      ],
+      "sample_errors": [],
+      "peak_device_used_bytes": 2819129344,
+      "peak_gpu_utilization_percent": 100,
+      "interval_seconds": 0.25,
+      "scope": "device-wide sampled memory; not exclusive process allocation"
+    }
+  ],
+  "cpu_fallback_count": 0
+}

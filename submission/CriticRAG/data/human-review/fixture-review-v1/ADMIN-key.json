@@ -1,0 +1,290 @@
+[
+  {
+    "item_id": "F-08d573cd1ad63e5dff29",
+    "fixture_id": "D-negation-0",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-92ae0f7c91a8eb1bfca9",
+    "fixture_id": "Q-negation-1",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-52cd318ab3cec13abe01",
+    "fixture_id": "Q-negation-2",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-8bafe337121f0debd500",
+    "fixture_id": "D-entity_binding-0",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-a9a4bce10890144fff8c",
+    "fixture_id": "Q-entity_binding-1",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-2e1c572b0d576c4647df",
+    "fixture_id": "Q-entity_binding-2",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-ca75f82aba0f293b6a39",
+    "fixture_id": "D-numeric-0",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-229655091b455f79d115",
+    "fixture_id": "Q-numeric-1",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-eae6526c4222f13db2fd",
+    "fixture_id": "Q-numeric-2",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-034676a2adaf4451b91a",
+    "fixture_id": "D-units-0",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-6d3968704426fc38e375",
+    "fixture_id": "Q-units-1",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-cefb2c27d51b1026ab1c",
+    "fixture_id": "Q-units-2",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-34c346c32dce5c3b11fb",
+    "fixture_id": "D-percentage-0",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-5dfec57d8060de65173a",
+    "fixture_id": "Q-percentage-1",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-082b14c9647237dcd2d4",
+    "fixture_id": "Q-percentage-2",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-526b7b553c829db63045",
+    "fixture_id": "D-temporal-0",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-85c5992c09e0d863e257",
+    "fixture_id": "Q-temporal-1",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-99dc1e99f78319963833",
+    "fixture_id": "Q-temporal-2",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-0d713c40ff96822a99c5",
+    "fixture_id": "D-quantifier-0",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-2c6bfe90d31e6bd64073",
+    "fixture_id": "Q-quantifier-1",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-31e34e4c7daf21b397e2",
+    "fixture_id": "Q-quantifier-2",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-1f0f503e90871f5d4638",
+    "fixture_id": "D-conditional-0",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-a3c06aa6de5381a27317",
+    "fixture_id": "Q-conditional-1",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-e2a45876f24fe9fb4282",
+    "fixture_id": "Q-conditional-2",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-54cc27178335c3f85386",
+    "fixture_id": "D-modality-0",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-421d1ac74de2c899c3bd",
+    "fixture_id": "Q-modality-1",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-ca209ad6732ab045e3af",
+    "fixture_id": "Q-modality-2",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-0ea89bb1bac262e244b0",
+    "fixture_id": "D-missing-0",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-c1e4b93ab7583544a74c",
+    "fixture_id": "Q-missing-1",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-839fa2546c2396443619",
+    "fixture_id": "Q-missing-2",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-4be96edd06d81becdfb3",
+    "fixture_id": "D-explicit_contradiction-0",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-793e4ff78068bb14f394",
+    "fixture_id": "Q-explicit_contradiction-1",
+    "provisional_expected": "CONTRADICTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-4ee0c6cc3ed2f1f17cec",
+    "fixture_id": "Q-explicit_contradiction-2",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-fa73d82220ca2a3de79d",
+    "fixture_id": "D-irrelevant-0",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-93c3a12324b0cbce82c9",
+    "fixture_id": "Q-irrelevant-1",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-7219d11a73443b883f78",
+    "fixture_id": "Q-irrelevant-2",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-b308f484785e348b58d1",
+    "fixture_id": "D-multipassage-0",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-d16092d81f2c57717d8c",
+    "fixture_id": "Q-multipassage-1",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-fc43cb8b8c4dbfec6f2d",
+    "fixture_id": "Q-multipassage-2",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-c54521991e59d032fa94",
+    "fixture_id": "D-conflict-0",
+    "provisional_expected": "UNCERTAIN",
+    "critical": true
+  },
+  {
+    "item_id": "F-9391a63a367e0e29719f",
+    "fixture_id": "Q-conflict-1",
+    "provisional_expected": "UNCERTAIN",
+    "critical": true
+  },
+  {
+    "item_id": "F-3d96180e6eeaf6128ff0",
+    "fixture_id": "Q-conflict-2",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-23bcf50062197e9e76dd",
+    "fixture_id": "D-null-0",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-eadb755f12efe8e5101d",
+    "fixture_id": "Q-null-1",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-16f05275e873a316290b",
+    "fixture_id": "Q-null-2",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-3df128d734913d69e2e9",
+    "fixture_id": "D-attribution-0",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  },
+  {
+    "item_id": "F-697b755eb78a43d69747",
+    "fixture_id": "Q-attribution-1",
+    "provisional_expected": "SUPPORTED",
+    "critical": false
+  },
+  {
+    "item_id": "F-7793d8926e0d823c6f72",
+    "fixture_id": "Q-attribution-2",
+    "provisional_expected": "UNSUPPORTED",
+    "critical": true
+  }
+]

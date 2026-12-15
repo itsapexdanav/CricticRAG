@@ -1,0 +1,80 @@
+Frozen common population: 186 propositions; fallback records: 2
+E4 ragtruth_1382 6
+E4 ragtruth_687 8
+E4 ragtruth_13839 6
+E4 ragtruth_6306 22
+E4 ragtruth_2748 5
+E4 ragtruth_14538 3
+E4 ragtruth_9224 11
+E4 ragtruth_2807 8
+E4 ragtruth_13323 5
+E4 ragtruth_8849 21
+E4 ragtruth_3880 5
+E4 ragtruth_13415 6
+E4 ragtruth_10897 11
+E4 ragtruth_889 20
+E4 ragtruth_16390 7
+E8 ragtruth_8655 8
+E8 ragtruth_14078 8
+E8 ragtruth_2968 6
+E8 ragtruth_11702 13
+E8 ragtruth_15043 7
+E8 ragtruth_1382 6
+E8 ragtruth_687 8
+E8 ragtruth_13839 6
+E8 ragtruth_6306 22
+E8 ragtruth_2748 5
+E8 ragtruth_14538 3
+E8 ragtruth_9224 11
+E8 ragtruth_2807 8
+E8 ragtruth_13323 5
+E8 ragtruth_8849 21
+E8 ragtruth_3880 5
+E8 ragtruth_13415 6
+E8 ragtruth_10897 11
+E8 ragtruth_889 20
+E8 ragtruth_16390 7
+E9 ragtruth_8655 8
+E9 ragtruth_14078 8
+E9 ragtruth_2968 6
+E9 ragtruth_11702 13
+E9 ragtruth_15043 7
+E9 ragtruth_1382 6
+E9 ragtruth_687 8
+E9 ragtruth_13839 6
+E9 ragtruth_6306 22
+E9 ragtruth_2748 5
+E9 ragtruth_14538 3
+E9 ragtruth_9224 11
+E9 ragtruth_2807 8
+E9 ragtruth_13323 5
+E9 ragtruth_8849 21
+E9 ragtruth_3880 5
+E9 ragtruth_13415 6
+E9 ragtruth_10897 11
+E9 ragtruth_889 20
+E9 ragtruth_16390 7
+independent ragtruth_8655 8
+independent ragtruth_14078 8
+independent ragtruth_2968 6
+independent ragtruth_11702 13
+independent ragtruth_15043 7
+Traceback (most recent call last):
+  File "C:\Users\nirma\OneDrive\Desktop\CriticRAG\scripts\phase16_run.py", line 39, in <module>
+    js=[verify(client,r['original_prompt'],draft(r).evidence,c,mode,stage=='independent') for c in claims[r['id']]]
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nirma\OneDrive\Desktop\CriticRAG\scripts\phase16_run.py", line 39, in <listcomp>
+    js=[verify(client,r['original_prompt'],draft(r).evidence,c,mode,stage=='independent') for c in claims[r['id']]]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nirma\OneDrive\Desktop\CriticRAG\phase16\verification.py", line 21, in verify
+    if mode=='ordinary':return verify_one(client,question,evidence,claim,independent)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nirma\OneDrive\Desktop\CriticRAG\critic\audited_verification.py", line 48, in verify_one
+    result,meta=structured_call(client,messages(question,evidence,claim,independent),validate,attempts=3,schema=schema)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nirma\OneDrive\Desktop\CriticRAG\generation\generator.py", line 125, in structured_call
+    response = client.complete(history, temperature=0, json_mode=schema or True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nirma\OneDrive\Desktop\CriticRAG\generation\generator.py", line 78, in complete
+    raise GPUExecutionError(f"CONTEXT_BUDGET: conservative input bound {bound} + output {self.max_tokens} > {self.context}; evidence was not truncated")
+gpu.policy.GPUExecutionError: CONTEXT_BUDGET: conservative input bound 8510 + output 1024 > 8192; evidence was not truncated

@@ -1,0 +1,26 @@
+{
+  "ragtruth": {
+    "final": {
+      "records": 100,
+      "median_source_chars": 2002.5,
+      "max_source_chars": 6504
+    },
+    "pilot": {
+      "records": 15,
+      "median_source_chars": 2179,
+      "max_source_chars": 9411
+    }
+  },
+  "llm-aggrefact": {
+    "development": {
+      "records": 50,
+      "median_source_chars": 2021.5,
+      "max_source_chars": 12988
+    },
+    "test": {
+      "records": 300,
+      "median_source_chars": 2296.5,
+      "max_source_chars": 54234
+    }
+  }
+}

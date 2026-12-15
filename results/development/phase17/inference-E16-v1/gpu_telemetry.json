@@ -1,0 +1,1311 @@
+[
+  {
+    "stage": "phase17_MiniCheck_T5_binary",
+    "seconds": 54.343694700015476,
+    "baseline_bytes": 462942208,
+    "released_bytes": 515371008,
+    "samples": [
+      {
+        "timestamp": "2026-12-06T19:22:33.014172+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:33.015169+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:33.280114+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:33.530708+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:33.781335+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:34.031382+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:34.282988+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:34.537565+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:34.791156+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:35.043181+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:35.293777+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:35.551838+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:35.813418+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:36.068494+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:36.320060+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:36.571124+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:36.823714+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:37.078793+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:37.332366+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:37.584928+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:37.840967+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:38.094533+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:38.347564+00:00",
+        "used_bytes": 462942208,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:38.600167+00:00",
+        "used_bytes": 1224208384,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:38.852221+00:00",
+        "used_bytes": 2109206528,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 32
+      },
+      {
+        "timestamp": "2026-12-06T19:22:39.105805+00:00",
+        "used_bytes": 2121789440,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 32
+      },
+      {
+        "timestamp": "2026-12-06T19:22:39.359874+00:00",
+        "used_bytes": 2159538176,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:39.610457+00:00",
+        "used_bytes": 2159538176,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 0
+      },
+      {
+        "timestamp": "2026-12-06T19:22:39.863517+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 8
+      },
+      {
+        "timestamp": "2026-12-06T19:22:40.117088+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 8
+      },
+      {
+        "timestamp": "2026-12-06T19:22:40.373132+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 41
+      },
+      {
+        "timestamp": "2026-12-06T19:22:40.623687+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 41
+      },
+      {
+        "timestamp": "2026-12-06T19:22:40.875769+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 30
+      },
+      {
+        "timestamp": "2026-12-06T19:22:41.130322+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 30
+      },
+      {
+        "timestamp": "2026-12-06T19:22:41.383901+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 29
+      },
+      {
+        "timestamp": "2026-12-06T19:22:41.637940+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 29
+      },
+      {
+        "timestamp": "2026-12-06T19:22:41.889516+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 36
+      },
+      {
+        "timestamp": "2026-12-06T19:22:42.140581+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 36
+      },
+      {
+        "timestamp": "2026-12-06T19:22:42.392368+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 37
+      },
+      {
+        "timestamp": "2026-12-06T19:22:42.645446+00:00",
+        "used_bytes": 2161635328,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 37
+      },
+      {
+        "timestamp": "2026-12-06T19:22:42.903007+00:00",
+        "used_bytes": 2163732480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 38
+      },
+      {
+        "timestamp": "2026-12-06T19:22:43.168067+00:00",
+        "used_bytes": 2163732480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 38
+      },
+      {
+        "timestamp": "2026-12-06T19:22:43.419640+00:00",
+        "used_bytes": 2163732480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 39
+      },
+      {
+        "timestamp": "2026-12-06T19:22:43.671735+00:00",
+        "used_bytes": 2660757504,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 39
+      },
+      {
+        "timestamp": "2026-12-06T19:22:43.925325+00:00",
+        "used_bytes": 2660757504,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:44.178426+00:00",
+        "used_bytes": 2660757504,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:44.431065+00:00",
+        "used_bytes": 2660757504,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:44.683669+00:00",
+        "used_bytes": 2660757504,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:44.934763+00:00",
+        "used_bytes": 2950164480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:45.187383+00:00",
+        "used_bytes": 2950164480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:45.440483+00:00",
+        "used_bytes": 2950164480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:45.696125+00:00",
+        "used_bytes": 2950164480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 98
+      },
+      {
+        "timestamp": "2026-12-06T19:22:45.948218+00:00",
+        "used_bytes": 2950164480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 98
+      },
+      {
+        "timestamp": "2026-12-06T19:22:46.198827+00:00",
+        "used_bytes": 2950164480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 64
+      },
+      {
+        "timestamp": "2026-12-06T19:22:46.449903+00:00",
+        "used_bytes": 2950164480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 64
+      },
+      {
+        "timestamp": "2026-12-06T19:22:46.701532+00:00",
+        "used_bytes": 2950164480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 87
+      },
+      {
+        "timestamp": "2026-12-06T19:22:46.956595+00:00",
+        "used_bytes": 2950164480,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 87
+      },
+      {
+        "timestamp": "2026-12-06T19:22:47.219212+00:00",
+        "used_bytes": 2996301824,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 42
+      },
+      {
+        "timestamp": "2026-12-06T19:22:47.471289+00:00",
+        "used_bytes": 2996301824,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 42
+      },
+      {
+        "timestamp": "2026-12-06T19:22:47.722871+00:00",
+        "used_bytes": 2996301824,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 77
+      },
+      {
+        "timestamp": "2026-12-06T19:22:47.976919+00:00",
+        "used_bytes": 2996301824,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 77
+      },
+      {
+        "timestamp": "2026-12-06T19:22:48.228501+00:00",
+        "used_bytes": 2996301824,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 84
+      },
+      {
+        "timestamp": "2026-12-06T19:22:48.483569+00:00",
+        "used_bytes": 2996301824,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 84
+      },
+      {
+        "timestamp": "2026-12-06T19:22:48.734152+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 67
+      },
+      {
+        "timestamp": "2026-12-06T19:22:48.987719+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 67
+      },
+      {
+        "timestamp": "2026-12-06T19:22:49.239802+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:49.492390+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:49.744481+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 56
+      },
+      {
+        "timestamp": "2026-12-06T19:22:49.997097+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 56
+      },
+      {
+        "timestamp": "2026-12-06T19:22:50.249161+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:50.503776+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:50.756848+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 73
+      },
+      {
+        "timestamp": "2026-12-06T19:22:51.010438+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 73
+      },
+      {
+        "timestamp": "2026-12-06T19:22:51.266504+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 60
+      },
+      {
+        "timestamp": "2026-12-06T19:22:51.519132+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 60
+      },
+      {
+        "timestamp": "2026-12-06T19:22:51.772239+00:00",
+        "used_bytes": 2998398976,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 48
+      },
+      {
+        "timestamp": "2026-12-06T19:22:52.024831+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 48
+      },
+      {
+        "timestamp": "2026-12-06T19:22:52.278914+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:52.529297+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:52.782358+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:53.035973+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:53.289599+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 65
+      },
+      {
+        "timestamp": "2026-12-06T19:22:53.542713+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 65
+      },
+      {
+        "timestamp": "2026-12-06T19:22:53.795338+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:54.049428+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:54.301046+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:54.556131+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:54.809717+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:55.062792+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:55.316396+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:55.569491+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:55.821097+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 77
+      },
+      {
+        "timestamp": "2026-12-06T19:22:56.074173+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 77
+      },
+      {
+        "timestamp": "2026-12-06T19:22:56.326787+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 76
+      },
+      {
+        "timestamp": "2026-12-06T19:22:56.578927+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 76
+      },
+      {
+        "timestamp": "2026-12-06T19:22:56.831533+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 61
+      },
+      {
+        "timestamp": "2026-12-06T19:22:57.085632+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 61
+      },
+      {
+        "timestamp": "2026-12-06T19:22:57.339220+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 61
+      },
+      {
+        "timestamp": "2026-12-06T19:22:57.592849+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 61
+      },
+      {
+        "timestamp": "2026-12-06T19:22:57.846378+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 80
+      },
+      {
+        "timestamp": "2026-12-06T19:22:58.097428+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 80
+      },
+      {
+        "timestamp": "2026-12-06T19:22:58.349384+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 97
+      },
+      {
+        "timestamp": "2026-12-06T19:22:58.606716+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 97
+      },
+      {
+        "timestamp": "2026-12-06T19:22:58.873233+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:59.123913+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:22:59.380439+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 87
+      },
+      {
+        "timestamp": "2026-12-06T19:22:59.636626+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 87
+      },
+      {
+        "timestamp": "2026-12-06T19:22:59.901333+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 68
+      },
+      {
+        "timestamp": "2026-12-06T19:23:00.151962+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 68
+      },
+      {
+        "timestamp": "2026-12-06T19:23:00.417320+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:00.682525+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:00.933056+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 51
+      },
+      {
+        "timestamp": "2026-12-06T19:23:01.185081+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 51
+      },
+      {
+        "timestamp": "2026-12-06T19:23:01.450303+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 89
+      },
+      {
+        "timestamp": "2026-12-06T19:23:01.700746+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:01.965165+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:02.220604+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 60
+      },
+      {
+        "timestamp": "2026-12-06T19:23:02.470908+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 60
+      },
+      {
+        "timestamp": "2026-12-06T19:23:02.725452+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 93
+      },
+      {
+        "timestamp": "2026-12-06T19:23:02.979687+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 93
+      },
+      {
+        "timestamp": "2026-12-06T19:23:03.231112+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 61
+      },
+      {
+        "timestamp": "2026-12-06T19:23:03.482573+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 61
+      },
+      {
+        "timestamp": "2026-12-06T19:23:03.734669+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 86
+      },
+      {
+        "timestamp": "2026-12-06T19:23:03.985719+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 86
+      },
+      {
+        "timestamp": "2026-12-06T19:23:04.239330+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 79
+      },
+      {
+        "timestamp": "2026-12-06T19:23:04.493489+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 79
+      },
+      {
+        "timestamp": "2026-12-06T19:23:04.753592+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:05.017187+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:05.269309+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 62
+      },
+      {
+        "timestamp": "2026-12-06T19:23:05.521948+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 62
+      },
+      {
+        "timestamp": "2026-12-06T19:23:05.774032+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:06.025671+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:06.280805+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:06.533938+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:06.785005+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 61
+      },
+      {
+        "timestamp": "2026-12-06T19:23:07.036570+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 61
+      },
+      {
+        "timestamp": "2026-12-06T19:23:07.287616+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 82
+      },
+      {
+        "timestamp": "2026-12-06T19:23:07.539218+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 82
+      },
+      {
+        "timestamp": "2026-12-06T19:23:07.792263+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 57
+      },
+      {
+        "timestamp": "2026-12-06T19:23:08.047358+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 57
+      },
+      {
+        "timestamp": "2026-12-06T19:23:08.310956+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 72
+      },
+      {
+        "timestamp": "2026-12-06T19:23:08.562073+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 72
+      },
+      {
+        "timestamp": "2026-12-06T19:23:08.815207+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 59
+      },
+      {
+        "timestamp": "2026-12-06T19:23:09.069249+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 59
+      },
+      {
+        "timestamp": "2026-12-06T19:23:09.320845+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 81
+      },
+      {
+        "timestamp": "2026-12-06T19:23:09.574919+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 81
+      },
+      {
+        "timestamp": "2026-12-06T19:23:09.827493+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 95
+      },
+      {
+        "timestamp": "2026-12-06T19:23:10.080538+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 95
+      },
+      {
+        "timestamp": "2026-12-06T19:23:10.332138+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 96
+      },
+      {
+        "timestamp": "2026-12-06T19:23:10.585265+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 96
+      },
+      {
+        "timestamp": "2026-12-06T19:23:10.838042+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 69
+      },
+      {
+        "timestamp": "2026-12-06T19:23:11.089704+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 69
+      },
+      {
+        "timestamp": "2026-12-06T19:23:11.341268+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 71
+      },
+      {
+        "timestamp": "2026-12-06T19:23:11.592354+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 71
+      },
+      {
+        "timestamp": "2026-12-06T19:23:11.844673+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 92
+      },
+      {
+        "timestamp": "2026-12-06T19:23:12.095757+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 92
+      },
+      {
+        "timestamp": "2026-12-06T19:23:12.347308+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 71
+      },
+      {
+        "timestamp": "2026-12-06T19:23:12.597455+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 71
+      },
+      {
+        "timestamp": "2026-12-06T19:23:12.847529+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 54
+      },
+      {
+        "timestamp": "2026-12-06T19:23:13.099101+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 54
+      },
+      {
+        "timestamp": "2026-12-06T19:23:13.352178+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 68
+      },
+      {
+        "timestamp": "2026-12-06T19:23:13.604799+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 68
+      },
+      {
+        "timestamp": "2026-12-06T19:23:13.858866+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 60
+      },
+      {
+        "timestamp": "2026-12-06T19:23:14.111976+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 60
+      },
+      {
+        "timestamp": "2026-12-06T19:23:14.365581+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 72
+      },
+      {
+        "timestamp": "2026-12-06T19:23:14.619208+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 72
+      },
+      {
+        "timestamp": "2026-12-06T19:23:14.873272+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:15.124895+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:15.377962+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 73
+      },
+      {
+        "timestamp": "2026-12-06T19:23:15.629570+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 73
+      },
+      {
+        "timestamp": "2026-12-06T19:23:15.881640+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 82
+      },
+      {
+        "timestamp": "2026-12-06T19:23:16.132332+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 82
+      },
+      {
+        "timestamp": "2026-12-06T19:23:16.386437+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:16.641030+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:16.895116+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:17.146714+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:17.400327+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:17.653405+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:17.906028+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:18.160085+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:18.415698+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:18.667785+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:18.918416+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 70
+      },
+      {
+        "timestamp": "2026-12-06T19:23:19.168488+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 70
+      },
+      {
+        "timestamp": "2026-12-06T19:23:19.421103+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 77
+      },
+      {
+        "timestamp": "2026-12-06T19:23:19.675179+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 77
+      },
+      {
+        "timestamp": "2026-12-06T19:23:19.928785+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:20.182862+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:20.435484+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:20.689585+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:20.942169+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:21.195807+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:21.448405+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:21.701032+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:21.953142+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:22.204747+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 82
+      },
+      {
+        "timestamp": "2026-12-06T19:23:22.455904+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 82
+      },
+      {
+        "timestamp": "2026-12-06T19:23:22.710512+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 68
+      },
+      {
+        "timestamp": "2026-12-06T19:23:22.964592+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 68
+      },
+      {
+        "timestamp": "2026-12-06T19:23:23.217730+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:23.470360+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:23.723964+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:23.977049+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:24.227679+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:24.479748+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:24.734361+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:24.987467+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:25.242103+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:25.497172+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:25.748184+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:26.001276+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 100
+      },
+      {
+        "timestamp": "2026-12-06T19:23:26.252414+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 79
+      },
+      {
+        "timestamp": "2026-12-06T19:23:26.506959+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 79
+      },
+      {
+        "timestamp": "2026-12-06T19:23:26.759564+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 64
+      },
+      {
+        "timestamp": "2026-12-06T19:23:27.011815+00:00",
+        "used_bytes": 3375886336,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 64
+      },
+      {
+        "timestamp": "2026-12-06T19:23:27.186751+00:00",
+        "used_bytes": 515371008,
+        "total_bytes": 6442450944,
+        "gpu_utilization_percent": 64
+      }
+    ],
+    "sample_errors": [],
+    "peak_device_used_bytes": 3375886336,
+    "peak_gpu_utilization_percent": 100,
+    "interval_seconds": 0.25,
+    "scope": "device-wide sampled memory; not exclusive process allocation"
+  }
+]
